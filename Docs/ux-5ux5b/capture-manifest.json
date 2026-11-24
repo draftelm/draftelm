@@ -1,0 +1,144 @@
+{
+  "phase": "5UX.5B",
+  "date": "2026-11-24",
+  "result": "PASS",
+  "repositoryHead": "fd7d436",
+  "committedOrPushed": false,
+  "automatedTests": {
+    "passed": 852,
+    "failed": 0,
+    "baseline": 831,
+    "added": 21
+  },
+  "typeScript": "PASS",
+  "lint": "PASS",
+  "webpackProductionBuild": "PASS",
+  "browser": {
+    "version": "158.0.8127.37",
+    "source": "production build artifacts",
+    "groups": 28,
+    "compact": 6,
+    "guided": 8,
+    "workspace": 14,
+    "errors": []
+  },
+  "drawings": {
+    "referencePages": 16,
+    "comparedSvgSheets": 16,
+    "comparedPdfPageStreams": 16,
+    "guidedSyntheticPages": 17
+  },
+  "measurements": [
+    {
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "panel": {
+        "x": 187.15127563476562,
+        "y": 761.4258422851562,
+        "width": 429.6817932128906,
+        "height": 101.1483154296875
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "panel": {
+        "x": 130.81533813476562,
+        "y": 761.4258422851562,
+        "width": 429.6818542480469,
+        "height": 101.1483154296875
+      }
+    },
+    {
+      "reviewHeight": 412
+    }
+  ],
+  "referenceInvariants": {
+    "panels": 29,
+    "nominalMeasurements": 87,
+    "coreRelationships": 26,
+    "supportingDeferrals": 20,
+    "manufacturingReady": false,
+    "complianceVerified": false,
+    "unverifiedHardwarePurchasing": "Excluded"
+  },
+  "captures": [
+    {
+      "file": "advanced.png",
+      "width": 1500,
+      "height": 1100,
+      "kind": "Desktop viewport"
+    },
+    {
+      "file": "after-desktop.png",
+      "width": 1500,
+      "height": 1100,
+      "kind": "Desktop viewport"
+    },
+    {
+      "file": "after-small-desktop.png",
+      "width": 1280,
+      "height": 900,
+      "kind": "Desktop viewport"
+    },
+    {
+      "file": "before-desktop.png",
+      "width": 1500,
+      "height": 1100,
+      "kind": "Desktop viewport"
+    },
+    {
+      "file": "compact-review.png",
+      "width": 1500,
+      "height": 1100,
+      "kind": "Desktop viewport"
+    },
+    {
+      "file": "edge-editing.png",
+      "width": 1500,
+      "height": 1100,
+      "kind": "Desktop viewport"
+    },
+    {
+      "file": "good-face.png",
+      "width": 1500,
+      "height": 1100,
+      "kind": "Desktop viewport"
+    },
+    {
+      "file": "material-products.png",
+      "width": 1500,
+      "height": 1100,
+      "kind": "Desktop viewport"
+    },
+    {
+      "file": "mobile.png",
+      "width": 390,
+      "height": 844,
+      "kind": "Mobile viewport"
+    },
+    {
+      "file": "reference-ga-pdf.png",
+      "width": 1785,
+      "height": 1262,
+      "kind": "A3 PDF rendering at 108 dpi"
+    },
+    {
+      "file": "reviewed-panel-pdf.png",
+      "width": 1785,
+      "height": 1262,
+      "kind": "A3 PDF rendering at 108 dpi"
+    },
+    {
+      "file": "scope.png",
+      "width": 1500,
+      "height": 1100,
+      "kind": "Desktop viewport"
+    }
+  ],
+  "provenance": "Before desktop: freshly captured pre-change production artifact at 1500 x 1100. After: final production artifact. Before/after desktop defaults use an empty catalogue. Non-default product/property examples use explicitly SYNTHETIC provisional records in isolated Chrome contexts. PDF renderings were visually inspected at A3 media dimensions; no printer or formal standards verification."
+}

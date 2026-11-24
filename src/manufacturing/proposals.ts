@@ -44,6 +44,8 @@ function fieldValue(p: PanelManufacturingProperties, field: PanelProposalField):
   const face = p.faces.find(f => f.faceId.endsWith(`:${field.split(":")[1]}`))!;
   return field.endsWith("finish") ? face.finish : face.requirements;
 }
+/** Read-only access for contextual reviews; application still uses the exact field command. */
+export { fieldValue as panelProposalValue };
 function copyField(target: PanelManufacturingProperties, from: PanelManufacturingProperties, field: PanelProposalField) {
   if (field === "material") { target.material = structuredClone(from.material); target.stockOrientation = structuredClone(from.stockOrientation); }
   else if (field === "grain") target.grain = structuredClone(from.grain);

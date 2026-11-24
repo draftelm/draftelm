@@ -91,13 +91,13 @@ export default function FurniturePreview() {
   }
   return (
     <div className="mx-auto max-w-[1600px] px-4 pb-12 sm:px-8">
-      <header className="mb-6 mt-8 flex flex-wrap items-start justify-between gap-4">
-        <div><p className="text-sm tracking-wide text-blue-200">DRAFTELM / Furniture project</p><h1 className="mt-2 text-3xl font-semibold tracking-tight">Chest of drawers</h1><p className="mt-2 text-sm text-slate-400">One project · single drawer column · millimetres</p></div>
-        <div className="max-w-md rounded-xl border border-amber-300/30 bg-amber-300/10 px-4 py-3 text-sm text-amber-100"><strong>Preliminary design — not manufacturing-ready</strong><p className="mt-1 text-amber-100/75">Materials, hardware, fixings, loads and stability remain unverified.</p></div>
+      <header className={`${workspace === "manufacturing" ? "mb-2 mt-0" : "mb-6 mt-8"} flex flex-wrap items-start justify-between gap-3`}>
+        <div><p hidden={workspace === "manufacturing"} className="text-sm tracking-wide text-blue-200">DRAFTELM / Furniture project</p><h1 className={`${workspace === "manufacturing" ? "mt-1 text-xl" : "mt-2 text-3xl"} font-semibold tracking-tight`}>Chest of drawers</h1><p hidden={workspace === "manufacturing"} className="mt-2 text-sm text-slate-400">One project · single drawer column · millimetres</p></div>
+        <div className="max-w-md rounded-xl border border-amber-300/30 bg-amber-300/10 px-4 py-3 text-sm text-amber-100"><strong>Preliminary design — not manufacturing-ready</strong><p hidden={workspace === "manufacturing"} className="mt-1 text-amber-100/75">Materials, hardware, fixings, loads and stability remain unverified.</p></div>
       </header>
-      <div className="mb-6 rounded-2xl border border-white/10 bg-slate-900/70 p-3">
-        <WorkspaceTabs id="furniture-workspace" label="Furniture workspaces" value={workspace} onChange={setWorkspace} items={[{ id: "design", label: "Design", hint: "Size, arrangement and inspection" }, { id: "manufacturing", label: "Manufacturing", hint: "Panel requirements, schedules and drawings" }]} />
-        <p role="status" className="mt-3 px-1 text-xs text-slate-400">{pendingPanels ? `${pendingPanels} panel draft${pendingPanels === 1 ? "" : "s"} retained in this session. Apply in Manufacturing to update the project; drafts are not saved locally.` : "Design and Manufacturing share the same panels and engineering model. Local saves are explicit."}</p>
+      <div className={`${workspace === "manufacturing" ? "mb-3" : "mb-6"} rounded-2xl border border-white/10 bg-slate-900/70 p-2`}>
+        <WorkspaceTabs id="furniture-workspace" label="Furniture workspaces" compact={workspace === "manufacturing"} value={workspace} onChange={setWorkspace} items={[{ id: "design", label: "Design", hint: "Size, arrangement and inspection" }, { id: "manufacturing", label: "Manufacturing", hint: "Panel requirements, schedules and drawings" }]} />
+        <p hidden={workspace === "manufacturing" && !pendingPanels} role="status" className="mt-2 px-1 text-xs text-slate-400">{pendingPanels ? `${pendingPanels} panel draft${pendingPanels === 1 ? "" : "s"} retained in this session. Apply in Manufacturing to update the project; drafts are not saved locally.` : "Design and Manufacturing share the same panels and engineering model. Local saves are explicit."}</p>
       </div>
       {errors.length > 0 && <section role="alert" className="mb-5 rounded-xl border border-red-400/30 bg-red-400/10 p-5"><h2 className="font-medium text-red-200">Parameters need attention</h2><ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-red-100">{errors.map((issue, i) => <li key={`${issue.code}-${i}`}>{issue.message}</li>)}</ul><p className="mt-3 text-sm text-red-100">Preview, BOM and export are withheld. Correct the Design inputs. Manufacturing drafts remain in this session.</p></section>}
       <div role="tabpanel" id="furniture-workspace-panel-design" aria-labelledby="furniture-workspace-tab-design" hidden={workspace !== "design"}>
@@ -138,11 +138,12 @@ export default function FurniturePreview() {
       <DrawerControls suspended={explosionAmount > 0 || explosionBusy} drawers={drawers} positions={positions} selectedIds={motionSelection.drawerIds} travelInput={travelInput} visible={visible} onSelect={selectDrawer} onOpening={(id, value) => setDrawerPositions(current => setDrawerOpening(drawers, current, id, value))} onTravel={setTravelInput} onReset={() => setDrawerPositions(resetDrawerPositions(drawers))} />
       </details>
       </div>
-      <details className="mt-5 rounded-xl border border-white/10 p-4 text-sm"><summary className="cursor-pointer text-slate-300">Engineering assumptions & limitations ({assumptions.length})</summary><ul className="mt-3 list-disc space-y-2 pl-5 text-slate-400">{assumptions.map(issue => <li key={issue.code}>{issue.message}</li>)}</ul></details>
+
       <div role="tabpanel" id="furniture-workspace-panel-manufacturing" aria-labelledby="furniture-workspace-tab-manufacturing" hidden={workspace !== "manufacturing"}>
         <PanelManufacturingEditor result={result} activeId={selection.activeId} onSelect={onSelect} onPendingCount={reportPending} />
         <details className="mt-5 rounded-xl border border-white/10 p-4"><summary className="cursor-pointer text-sm">Engineering components & nominal BOM</summary><FurnitureBOM result={result} selection={selection} onSelect={onSelect} /></details>
       </div>
+      <details className="mt-5 rounded-xl border border-white/10 p-4 text-sm"><summary className="cursor-pointer text-slate-300">Engineering assumptions & limitations ({assumptions.length})</summary><ul className="mt-3 list-disc space-y-2 pl-5 text-slate-400">{assumptions.map(issue => <li key={issue.code}>{issue.message}</li>)}</ul></details>
       {confirmReset && <ConfirmProjectAction action={{ title: "Reset design to the reference?", description: "Restore 900 × 850 × 500 mm and four drawers, reset inspection tools and select the first front. Applied properties and pending drafts are retained; changed source bindings will require review. Locally saved data is unchanged.", run: reset }} onClose={() => setConfirmReset(false)} />}
     </div>
   );

@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "checks": [
+    "reference 4/5/20 identity groups; Basic is preset-first and initially empty",
+    "no-preset grain-only group proposal requires review and conserves all schedule occurrences",
+    "catalogue proposals do not commit; catalogue changes invalidate review; applied snapshots stay pinned",
+    "physical edge, unspecified/none and treatment proposals survive face flip/rotation, mode and panel/workspace navigation",
+    "field-specific Basic Apply preserves unrelated pending Advanced values",
+    "mixed orientation conflicts block group copying; explicit individual scope remains usable",
+    "source changes invalidate review and withhold exports without losing the proposal",
+    "local applied-property save, vector PDF, responsive Basic and keyboard navigation"
+  ],
+  "examplePages": 17
+}

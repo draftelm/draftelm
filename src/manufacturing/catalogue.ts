@@ -2,7 +2,10 @@ import type { ManufacturerCode, MaterialSpecification, EdgeTreatment, SurfaceFin
 import { manufacturingFingerprint } from "./canonical";
 
 export type CatalogueKind = "material" | "edge-treatment" | "finish";
-interface Codes { manufacturerCodes: ManufacturerCode[]; supplierCodes: { supplierId: string; code: string }[] }
+/** Optional supplied product facts. Absence never establishes a brand, decor or approval.
+ * Existing v1 entries and fingerprints remain byte-for-byte unchanged when omitted. */
+export interface CatalogueProduct { schemaVersion: 1; manufacturer?: string; product?: string; range?: string; type?: string; decor?: string; sku?: string }
+interface Codes { manufacturerCodes: ManufacturerCode[]; supplierCodes: { supplierId: string; code: string }[]; product?: CatalogueProduct }
 export type CatalogueDefinition = Codes & (
   | { kind: "material"; stockMaterialId: string; grade?: string | null; nominalThicknessMm?: number; appearance?: string; orientation?: StockOrientation }
   | { kind: "edge-treatment"; treatmentKind: "edge-band" | "lipping" | "other"; specificationId?: string; materialId?: string; nominalThicknessMm?: number; appearance?: string; process?: ProcessMetadata }
@@ -38,11 +41,13 @@ export function validateCatalogueEntry(input: unknown): string[] {
   if (shape(p, ["status", "reason"]) && p.status === "unassigned" && text(p.reason)) return [];
   if (!object(p) || !["provisional", "verified"].includes(String(p.status)) || !shape(p, ["status", "value", p.status === "verified" ? "verification" : "reason"])) return ["Catalogue definition requires an explicit unknown, provisional or verified state."];
   const d = p.value;
-  const common = ["kind", "manufacturerCodes", "supplierCodes"], optional = ["nominalThicknessMm", "appearance"];
-  const ok = object(d) && d.kind === input.kind && codes(d.manufacturerCodes, "manufacturerId") && codes(d.supplierCodes, "supplierId") && (d.nominalThicknessMm === undefined || positive(d.nominalThicknessMm)) && (d.appearance === undefined || text(d.appearance)) && (
+  const common = ["kind", "manufacturerCodes", "supplierCodes"], optional = ["nominalThicknessMm", "appearance", "product"];
+  const product = object(d) ? d.product : undefined;
+  const productValid = product === undefined || shape(product, ["schemaVersion"], ["manufacturer", "product", "range", "type", "decor", "sku"]) && product.schemaVersion === 1 && Object.entries(product).every(([k, v]) => k === "schemaVersion" || text(v));
+  const ok = object(d) && productValid && d.kind === input.kind && codes(d.manufacturerCodes, "manufacturerId") && codes(d.supplierCodes, "supplierId") && (d.nominalThicknessMm === undefined || positive(d.nominalThicknessMm)) && (d.appearance === undefined || text(d.appearance)) && (
     d.kind === "material" && shape(d, [...common, "stockMaterialId"], [...optional, "grade", "orientation"]) && text(d.stockMaterialId) && (d.grade === undefined || d.grade === null || text(d.grade)) && (d.orientation === undefined || orientation(d.orientation)) ||
     d.kind === "edge-treatment" && shape(d, [...common, "treatmentKind"], [...optional, "specificationId", "materialId", "process"]) && ["edge-band", "lipping", "other"].includes(String(d.treatmentKind)) && (d.specificationId === undefined || text(d.specificationId)) && (d.materialId === undefined || text(d.materialId)) && (d.process === undefined || process(d.process)) ||
-    d.kind === "finish" && shape(d, [...common, "specificationId"], ["appearance", "process"]) && text(d.specificationId) && (d.process === undefined || process(d.process)));
+    d.kind === "finish" && shape(d, [...common, "specificationId"], ["appearance", "process", "product"]) && text(d.specificationId) && (d.process === undefined || process(d.process)));
   if (!ok) return ["Invalid catalogue definition or unsupported fields; unknown attributes must be omitted."];
   if (p.status === "provisional" && !text(p.reason)) return ["Provisional catalogue definitions require a reason."];
   if (p.status === "verified") {

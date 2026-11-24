@@ -1,5 +1,7 @@
 # Hybrid guided manufacturing — Phase 5UX.3
 
+**Phase 5UX.5B implementation:** [Compact visual manufacturing](compact-visual-manufacturing.md) now provides the compact panel/scope view, contextual product selection, optional supplied product metadata and condensed field review. Historical descriptions below remain as phase records; full-project recovery and approval services are still future work.
+
 Implemented 23 November 2026. This delivers the approved **HYBRID** direction as a bounded manufacturing workflow: real reusable definitions, visual decisions, an actionable unresolved-question summary and precise Advanced editing over the same source. It does not add an AI service, company approval system or furniture family.
 
 ## Basic workflow

@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "referencePages": 16,
+  "comparedSvgSheets": 16,
+  "comparedPdfPages": 16,
+  "examplePages": 16,
+  "checks": [
+    "initial Design focus, four inputs, shared selection and keyboard workspace navigation",
+    "3D orbit/zoom retained across workspace navigation",
+    "visibility, drawer opening, both explosion modes and reset confirmation",
+    "16 A3 reference pages, vector PDF and pre-change SVG/PDF parity",
+    "multi-panel draft, face/edge, mode and cross-workspace selection persistence; no implicit Apply",
+    "exact bulk scope, confirmation of other dirty targets, conservative grouping and schedule-to-panel selection",
+    "draft undo/restore; explicit applied-property save; load/reset/Escape protection",
+    "retained library creation inputs, reviewed version staging and separate library persistence",
+    "pending-source pinning, stale export withholding, cancellation recovery and explicit provisional rebase",
+    "both profiles/projections; settings, source independence and explicit preference replacement",
+    "synthetic provenance, reversible example and reviewed A3 panel PDF",
+    "390px responsive tasks, contained sheet/table overflow and hidden-panel keyboard exclusion",
+    "No-WebGL fallback retains component selection and manufacturing access",
+    "unsaved applied-data unload warning; source edit during lazy PDF export cancels the stale download"
+  ]
+}

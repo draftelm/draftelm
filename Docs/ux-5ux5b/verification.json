@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "source": "production build artifacts",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "first desktop view, smaller desktop, empty catalogue and retained contextual authoring",
+    "multiple exact products, search/details, incompatible thickness and proposal versus applied schedule",
+    "keyboard physical edge mapping, explicit none/unknown, exact scopes, concise complete review, stale catalogue and safe Apply",
+    "differing existing values remain visible; heterogeneous orientations block the complete group",
+    "custom provisional product, local property Save/Load and geometry stale-state safeguards",
+    "mobile containment and keyboard workspace navigation"
+  ],
+  "measurements": [
+    {
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "panel": {
+        "x": 187.15127563476562,
+        "y": 761.4258422851562,
+        "width": 429.6817932128906,
+        "height": 101.1483154296875
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "panel": {
+        "x": 130.81533813476562,
+        "y": 761.4258422851562,
+        "width": 429.6818542480469,
+        "height": 101.1483154296875
+      }
+    },
+    {
+      "reviewHeight": 412
+    }
+  ],
+  "errors": [],
+  "fixture": "Explicitly synthetic isolated local catalogue; no supplier claims or approvals."
+}

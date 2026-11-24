@@ -1,0 +1,241 @@
+{
+  "auditDate": "2026-11-24",
+  "url": "http://localhost:3105/furniture",
+  "source": "Current checkout served by Next dev --webpack, not historical screenshots",
+  "desktopViewport": {
+    "width": 1500,
+    "height": 1100
+  },
+  "browser": "157.0.8103.79",
+  "fixture": "Only screenshots 01–03 use untouched defaults. 04 onward use explicitly synthetic provisional records in an isolated browser context; not real company product/approval data.",
+  "observations": [
+    {
+      "file": "01-design.png",
+      "note": "Untouched reference; default Design; no catalogue or user edits.",
+      "scrollY": 0,
+      "height": 1344,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 5
+    },
+    {
+      "file": "02-basic-groups.png",
+      "note": "Default Basic; fronts 4, carcass 5, boxes 20; empty library.",
+      "scrollY": 0,
+      "height": 2348,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 2
+    },
+    {
+      "file": "03-material-empty.png",
+      "note": "Current Basic material choice with no company records.",
+      "scrollY": 1007,
+      "height": 2348,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 2
+    },
+    {
+      "file": "04-material-proposal.png",
+      "note": "Explicitly synthetic provisional catalogue loaded through supported local library Load; material staged, not applied.",
+      "scrollY": 1031,
+      "height": 2462,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 3
+    },
+    {
+      "file": "05-guided-edging.png",
+      "note": "Face B/90; left displayed edge has synthetic treatment; proposal only.",
+      "scrollY": 1366,
+      "height": 2466,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 6
+    },
+    {
+      "file": "06-physical-edge.png",
+      "note": "Physical B/90 mapping; selected edge data and draft arrow visible.",
+      "scrollY": 1134,
+      "height": 2466,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 6
+    },
+    {
+      "file": "07-review-before-apply.png",
+      "note": "Three explicitly selected fields; four fronts; old/new values; no confirmation yet.",
+      "scrollY": 1971,
+      "height": 4486,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 7
+    },
+    {
+      "file": "07b-review-confirmation.png",
+      "note": "Bottom of the same review; full catalogue information precedes confirmation.",
+      "scrollY": 3386,
+      "height": 4486,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 7
+    },
+    {
+      "reviewHeight": 2000,
+      "reviewText": "Review before applying · 4 panels\n\nRevision compatibility checked against the current source. All newly assigned values remain provisional. No manufacturing approval is established.\n\nComplete physical scope: chest/drawer-1/front, chest/drawer-2/front, chest/drawer-3/front, chest/drawer-4/front. Different existing values below are explicit replacements, not merged variants.\n\nPreserved: Face A appearance requirements, Face A finish, Face B appearance requirements, Face B finish, bottom edge (E1), top edge (E2), right edge (E4); original identities, geometry/BOM, matching registrations and other requirements always retained.\n\nSeparate drawer front · chest/drawer-1/front · demo-sheet · 3 changed field(s)\nleft edge (E3)\n\nBefore: Not specified\n\nAfter: edge-band · SYNTHETIC-EDGE · thickness: 1 [P] [P]\n\nComplete before/after, unknowns and pinned evidence\nGrain direction\n\nBefore: Not specified\n\nAfter: longitudinal / either [P]\n\nComplete before/after, unknowns and pinned evidence\nMaterial / stock restriction\n\nBefore: demo-sheet · grade: Not specified [P] / stock constraint: Not specified\n\nAfter: SYNTHETIC Board · demo-sheet · grade: Not specified [P] / stock constraint: Not specified\n\nComplete before/after, unknowns and pinned evidence\nSeparate drawer front · chest/drawer-2/front · demo-sheet · 3 changed field(s)\nleft edge (E3)\n\nBefore: Not specified\n\nAfter: edge-band · SYNTHETIC-EDGE · thickness: 1 [P] [P]\n\nComplete before/after, unknowns and pinned evidence\nGrain direction\n\nBefore: Not specified\n\nAfter: longitudinal / either [P]\n\nComplete before/after, unknowns and pinned evidence\nMaterial / stock restriction\n\nBefore: demo-sheet · grade: Not specified [P] / stock constraint: Not specified\n\nAfter: SYNTHETIC Board · demo-sheet · grade: Not specified [P] / stock constraint: Not specified\n\nComplete before/after, unknowns and pinned evidence\nSeparate drawer front · chest/drawer-3/front · demo-sheet · 3 changed field(s)\nleft edge (E3)\n\nBefore: Not specified\n\nAfter: edge-band · SYNTHETIC-EDGE · thickness: 1 [P] [P]\n\nComplete before/after, unknowns and pinned evidence\nGrain direction\n\nBefore: Not specified\n\nAfter: longitudinal / either [P]\n\nComplete before/after, unknowns and pinned evidence\nMaterial / stock restriction\n\nBefore: demo-sheet · grade: Not specified [P] / stock constraint: Not specified\n\nAfter: SYNTHETIC Board · demo-sheet · grade: Not specified [P] / stock constraint: Not specified\n\nComplete before/after, unknowns and pinned evidence\nSeparate drawer front · chest/drawer-4/front · demo-sheet · 3 changed field(s)\nleft edge (E3)\n\nBefore: Not specified\n\nAfter: edge-band · SYNTHETIC-EDGE · thickness: 1 [P] [P]\n\nComplete before/after, unknowns and pinned evidence\nGrain direction\n\nBefore: Not specified\n\nAfter: longitudinal / either [P]\n\nComplete before/after, unknowns and pinned evidence\nMaterial / stock restriction\n\nBefore: demo-sheet · grade: Not specified [P] / stock constraint: Not specified\n\nAfter: SYNTHETIC Board · demo-sheet · grade: Not specified [P] / stock constraint: Not specified\n\nComplete before/after, unknowns and pinned evidence\n\nNot specified remains unknown; explicit none is a decision. Library verification is supplied evidence only. Current catalogue and proposed pins are captured in this review.\n\nSYNTHETIC Band · v1 · company/UX-AUDIT-SYNTHETIC\n\nprovisional\n\nTreatment: edge-band; code: SYNTHETIC-EDGE; material: Not specified; thickness: 1 mm\nAppearance: Not specified\nProcess: Not specified\nManufacturer codes: Not specified\nSupplier codes: Not specified\n\nFull pinned definition and evidence\nSYNTHETIC Board · v1 · company/UX-AUDIT-SYNTHETIC\n\nprovisional\n\nStock: demo-sheet; grade: Not specified; thickness: 18 mm\nStock orientation: Not specified\nAppearance: Synthetic sample only\nManufacturer codes: Not specified\nSupplier codes: Not specified\n\nFull pinned definition and evidence\nI reviewed these exact fields and physical panel IDs, including replacements and unknowns.\nApply reviewed proposal",
+      "edges": [
+        {
+          "label": "Top edge",
+          "id": "panel-edge:chest%2Fdrawer-1%2Ffront:u-max",
+          "state": "unknown"
+        },
+        {
+          "label": "Bottom edge",
+          "id": "panel-edge:chest%2Fdrawer-1%2Ffront:u-min",
+          "state": "unknown"
+        },
+        {
+          "label": "Left edge",
+          "id": "panel-edge:chest%2Fdrawer-1%2Ffront:v-min",
+          "state": "assigned"
+        },
+        {
+          "label": "Right edge",
+          "id": "panel-edge:chest%2Fdrawer-1%2Ffront:v-max",
+          "state": "unknown"
+        }
+      ]
+    },
+    {
+      "file": "08-advanced.png",
+      "note": "Same pending source-bound draft; Advanced exposes full controls.",
+      "scrollY": 698,
+      "height": 3531,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 19
+    },
+    {
+      "file": "09-schedule.png",
+      "note": "Applied synthetic proposal; conservative occurrence rows remain; ten-field schedule.",
+      "scrollY": 848,
+      "height": 4076,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 1
+    },
+    {
+      "file": "10-drawings.png",
+      "note": "Existing vector preview/export; applied synthetic properties only.",
+      "scrollY": 777,
+      "height": 2283,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 1
+    },
+    {
+      "sheetOptions": [
+        "1/17 · GA-001 · Drawer chest - General assembly",
+        "2/17 · EA-001 · Exploded assembly - carcass panels and rigid drawer groups",
+        "3/17 · DS-001 · Drawer subassembly - qty 4",
+        "4/17 · CS-001 · Carcass subassembly - qty 1",
+        "5/17 · SC-001 · SC-001 - Assembly section A-A and contextual detail",
+        "6/17 · FC-001 · FC-001 - Contextual functional relationships",
+        "7/17 · FC-002 · FC-002 - Contextual functional relationships",
+        "8/17 · CP-001 · Carcass components",
+        "9/17 · CP-002 · Panel components",
+        "10/17 · CP-003 · Panel components",
+        "11/17 · MP-001 · Manufacturing panel: chest/drawer-1/front",
+        "12/17 · LC-001 · Manufacturing library definitions - pinned preliminary snapshots",
+        "13/17 · MS-001 · Panel manufacturing schedule - preliminary",
+        "14/17 · MS-002 · Panel manufacturing schedule - preliminary",
+        "15/17 · MS-003 · Panel manufacturing schedule - preliminary",
+        "16/17 · MS-004 · Panel manufacturing schedule - preliminary",
+        "17/17 · HW-001 · UNVERIFIED hardware allowances"
+      ]
+    },
+    {
+      "file": "11-pdf-settings.png",
+      "note": "Expanded output settings and separate preferences save controls.",
+      "scrollY": 867,
+      "height": 2833,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 24
+    },
+    {
+      "file": "12-mobile-basic.png",
+      "note": "390px layout; same applied synthetic session.",
+      "scrollY": 1699,
+      "height": 4161,
+      "width": 390,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "visibleInputs": 3
+    },
+    {
+      "file": "13-stale-source.png",
+      "note": "Design changed after Apply: old property bindings retained, source-review warning shown.",
+      "scrollY": 620,
+      "height": 1720,
+      "width": 1500,
+      "viewport": {
+        "width": 1500,
+        "height": 1100
+      },
+      "visibleInputs": 2
+    },
+    {
+      "staleExportDisabled": true
+    }
+  ],
+  "errors": [],
+  "repositoryHead": "fd7d436",
+  "latestSourceMilestone": "7b4ef10",
+  "researchPdf": {
+    "path": "Docs/DRAFTELM-Competitor-UX-and-Workflow-Study.pdf",
+    "pages": 19,
+    "sha256": "c505b34151c582e22aeb3d651980da832715680b60a30c083d3b87880e843931",
+    "review": "All-page text review; wireframes on pages 12–14 also rendered and visually inspected."
+  },
+  "limits": "Documentation audit on current development server. No full test/build rerun, new PDF export/parity comparison, printer trial, or formal accessibility/usability certification."
+}

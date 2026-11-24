@@ -59,7 +59,7 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
   }
   return <div>
     <div hidden={mode !== "basic"}>
-      <GuidedPanelSetup diagnostics={diagnostics} group={group} record={record} source={source} document={document} catalogue={catalogue} draft={draft} onStage={update} view={displayView} onView={onDrawingViewChange} selectedEdge={selectedEdge} onEdge={setSelectedEdge} onPending={setGuidedPending} epoch={proposalEpoch} currentRevision={currentRevision} sourceCurrent={sourceCurrent} syntheticExample={syntheticExample} onRequestApply={onRequestApply} onCommit={(next, fields, ids) => {
+      <GuidedPanelSetup onCatalogueChange={onCatalogueChange} diagnostics={diagnostics} group={group} record={record} source={source} document={document} catalogue={catalogue} draft={draft} onStage={update} view={displayView} onView={onDrawingViewChange} selectedEdge={selectedEdge} onEdge={setSelectedEdge} onPending={setGuidedPending} epoch={proposalEpoch} currentRevision={currentRevision} sourceCurrent={sourceCurrent} syntheticExample={syntheticExample} onRequestApply={onRequestApply} onCommit={(next, fields, ids) => {
         const applied = next.panels.find(p => p.componentId === record.componentId)!;
         setSavedFingerprint(manufacturingFingerprint(applied));
         // Rebase only fields actually applied to the representative; retain other Advanced edits.
