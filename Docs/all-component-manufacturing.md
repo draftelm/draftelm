@@ -1,5 +1,7 @@
 # Compact manufacturing across all component groups — Phase 5UX.5C
 
+**Phase 5UX.5D.1 update:** [Workshop Schedule and issue navigation](intelligent-manufacturing-schedule.md) adds concise role summaries, exact occurrence detail/actions and evidence-backed review links. The original ten-field dataset, manufacturing variants, drawing/PDF engines and project schema v1 remain unchanged. Earlier descriptions of the dense screen table are historical.
+
 The same compact Basic editor now covers Drawer fronts, Carcass panels, Back panel and Drawer boxes. It retains the material, edge banding and good face/grain/finish tasks, exact product picker, physical face/edge diagram, expandable details and reviewed field-specific Apply. There is no second engineering store or editor per group.
 
 ## Navigation and actual membership

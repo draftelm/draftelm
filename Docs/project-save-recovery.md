@@ -1,5 +1,7 @@
 # Complete project saving and recovery — Phase 5UX.4
 
+**Phase 5UX.5D.1 update:** [Workshop Schedule and issue navigation](intelligent-manufacturing-schedule.md) adds concise role summaries, exact occurrence detail/actions and evidence-backed review links. The original ten-field dataset, manufacturing variants, drawing/PDF engines and project schema v1 remain unchanged. Earlier descriptions of the dense screen table are historical.
+
 **Phase 5UX.5C compatibility:** Project schema remains 1. [Four-group manufacturing navigation](all-component-manufacturing.md) and structural role views derive from saved physical IDs. Older broad carcass/box draft scopes are preserved exactly by the existing import boundary; Basic flags cross-role scopes and requires explicit narrowing before review/Apply. Applied data, pins, drawing settings and draft fields are not migrated or discarded.
 
 The furniture route now offers **New project / Open project / Save project** at project level, beside an editable name, downloaded revision and unsaved-change indication. Save downloads a portable `.draftelm.json` file. There is no automatic browser backup, cloud storage, account or database.

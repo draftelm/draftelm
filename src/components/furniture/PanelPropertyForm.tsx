@@ -1,6 +1,8 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import type { PanelDraftRecovery, GuidedRecovery } from "../../project/projectFile";
+import type { PanelNavigationIntent } from "../../manufacturing/reviewIssues";
+import { manufacturingFocusSelector, focusManufacturingControl } from "./focusManufacturingControl";
 import type { FurnitureResult } from "../../furniture";
 import { applyReviewedPanelPropertyEdit, createPanelTopology, emptyEdgeTreatment, manufacturingFingerprint, panelFaceView, panelPropertyDraft, parseEdgeTreatmentPresets, reviewPanelPropertyEdit } from "../../manufacturing";
 import type { EdgeKey, EdgeTreatmentPreset, FaceKey, PanelEditReview, PanelManufacturingDocument, PanelManufacturingProperties, PanelPropertyDraft, PanelViewRotation } from "../../manufacturing";
@@ -15,7 +17,8 @@ import type { ManufacturingCatalogue } from "../../manufacturing";
 const inputClass = "mt-1 w-full rounded-lg border border-white/20 bg-slate-900 px-3 py-2 text-sm";
 const buttonClass = "rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10 disabled:opacity-40";
 const PRESETS_KEY = "draftelm.edging-presets.v1";
-export default function PanelPropertyForm({ record, source, document, syntheticExample, mode, onSave, catalogue, onCatalogueChange, onDrawingViewChange, displayView, onDraftStatus, onRequestApply, group, currentRevision, sourceCurrent, diagnostics, recovery, onRecovery }: { recovery?: PanelDraftRecovery; onRecovery: (snapshot: PanelDraftRecovery, dirty: boolean) => void; diagnostics: ManufacturingDiagnostic[]; group: ManufacturingNavigationGroup; currentRevision: string; sourceCurrent: boolean; onDraftStatus: (id: string, dirty: boolean) => void; onRequestApply: (ids: string[], apply: () => void) => void; displayView: { face: FaceKey; rotation: PanelViewRotation }; catalogue: ManufacturingCatalogue; onCatalogueChange: (c: ManufacturingCatalogue) => void; onDrawingViewChange: (v: { face: FaceKey; rotation: PanelViewRotation }) => void; record: PanelManufacturingProperties; source: FurnitureResult; document: PanelManufacturingDocument; syntheticExample: boolean; mode: "basic" | "advanced"; onSave: (document: PanelManufacturingDocument, count: number, panelId: string) => void }) {
+export default function PanelPropertyForm({ record, source, document, syntheticExample, mode, onSave, catalogue, onCatalogueChange, onDrawingViewChange, displayView, onDraftStatus, onRequestApply, group, currentRevision, sourceCurrent, diagnostics, recovery, onRecovery, navigationIntent }: { navigationIntent?: PanelNavigationIntent; recovery?: PanelDraftRecovery; onRecovery: (snapshot: PanelDraftRecovery, dirty: boolean) => void; diagnostics: ManufacturingDiagnostic[]; group: ManufacturingNavigationGroup; currentRevision: string; sourceCurrent: boolean; onDraftStatus: (id: string, dirty: boolean) => void; onRequestApply: (ids: string[], apply: () => void) => void; displayView: { face: FaceKey; rotation: PanelViewRotation }; catalogue: ManufacturingCatalogue; onCatalogueChange: (c: ManufacturingCatalogue) => void; onDrawingViewChange: (v: { face: FaceKey; rotation: PanelViewRotation }) => void; record: PanelManufacturingProperties; source: FurnitureResult; document: PanelManufacturingDocument; syntheticExample: boolean; mode: "basic" | "advanced"; onSave: (document: PanelManufacturingDocument, count: number, panelId: string) => void }) {
+  const form = useRef<HTMLDivElement>(null), handledNavigation = useRef<number | undefined>(undefined);
   const [guidedPending, setGuidedPending] = useState(!!recovery?.guided.fields.length), [proposalEpoch, setProposalEpoch] = useState(0);
   const initial = panelPropertyDraft(record);
   const fingerprint = manufacturingFingerprint(record);
@@ -35,6 +38,16 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
   const dirty = manufacturingFingerprint(draft) !== manufacturingFingerprint(initial) || guidedPending;
   useEffect(() => { onDraftStatus(record.componentId, dirty); }, [record.componentId, dirty, onDraftStatus]);
   useEffect(() => { onRecovery({ componentId: record.componentId, baseRecordFingerprint: fingerprint, draft, selectedEdge, advancedScope: scope, guided: guidedRecovery }, dirty); }, [record.componentId, fingerprint, draft, selectedEdge, scope, guidedRecovery, dirty, onRecovery]);
+  useEffect(() => {
+    if (!navigationIntent || handledNavigation.current === navigationIntent.serial || navigationIntent.componentId !== record.componentId || navigationIntent.engineeringRevision !== currentRevision || navigationIntent.appliedFingerprint !== manufacturingFingerprint(document) || navigationIntent.sourceEvidenceFingerprint !== manufacturingFingerprint(source.issues) || !sourceCurrent) return;
+    let focusFrame = 0;
+    const frame = requestAnimationFrame(() => {
+      handledNavigation.current = navigationIntent.serial;
+      if (navigationIntent.target.edge) setSelectedEdge(navigationIntent.target.edge);
+      if (mode === "advanced" || navigationIntent.target.category === "general") focusFrame = requestAnimationFrame(() => focusManufacturingControl(form.current, manufacturingFocusSelector(navigationIntent.target, mode, face)));
+    });
+    return () => { cancelAnimationFrame(frame); cancelAnimationFrame(focusFrame); };
+  }, [navigationIntent, record.componentId, currentRevision, document, sourceCurrent, mode, face, source.issues]);
   const panel = source.components.find(p => p.kind === "panel" && p.id === record.componentId)!;
   if (panel.kind !== "panel") return null;
   const topology = createPanelTopology(panel, record.orientation), view = panelFaceView(topology, face, rotation);
@@ -60,9 +73,10 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
       window.localStorage.setItem(PRESETS_KEY, JSON.stringify(next)); setPresets(next); setPresetMessage("Preset saved locally as an unverified proposal. Project/company labels do not grant approval.");
     } catch (e) { setPresetMessage(e instanceof Error ? e.message : "Preset could not be saved."); }
   }
-  return <div>
+  return <div ref={form} tabIndex={-1} aria-label="Selected panel manufacturing review">
+    {navigationIntent && <p role="status" className="mb-2 text-xs text-blue-200">Reviewing {navigationIntent.target.category}{navigationIntent.target.face ? ` on Face ${navigationIntent.target.face.toUpperCase()}` : ""}{navigationIntent.target.edge ? ` on physical edge ${navigationIntent.target.edge}` : ""}. Applied specifications, drafts and target scope are retained.{navigationIntent.target.face && navigationIntent.target.face !== face ? ` Select Face ${navigationIntent.target.face.toUpperCase()} to inspect it; navigation does not flip the panel or invalidate a checked proposal.` : ""}</p>}
     <div hidden={mode !== "basic"}>
-      <GuidedPanelSetup initialRecovery={recovery?.guided} onRecovery={setGuidedRecovery} onCatalogueChange={onCatalogueChange} diagnostics={diagnostics} group={group} record={record} source={source} document={document} catalogue={catalogue} draft={draft} onStage={update} view={displayView} onView={onDrawingViewChange} selectedEdge={selectedEdge} onEdge={setSelectedEdge} onPending={setGuidedPending} epoch={proposalEpoch} currentRevision={currentRevision} sourceCurrent={sourceCurrent} syntheticExample={syntheticExample} onRequestApply={onRequestApply} onCommit={(next, fields, ids) => {
+      <GuidedPanelSetup navigationIntent={mode === "basic" ? navigationIntent : undefined} initialRecovery={recovery?.guided} onRecovery={setGuidedRecovery} onCatalogueChange={onCatalogueChange} diagnostics={diagnostics} group={group} record={record} source={source} document={document} catalogue={catalogue} draft={draft} onStage={update} view={displayView} onView={onDrawingViewChange} selectedEdge={selectedEdge} onEdge={setSelectedEdge} onPending={setGuidedPending} epoch={proposalEpoch} currentRevision={currentRevision} sourceCurrent={sourceCurrent} syntheticExample={syntheticExample} onRequestApply={onRequestApply} onCommit={(next, fields, ids) => {
         const applied = next.panels.find(p => p.componentId === record.componentId)!;
         setSavedFingerprint(manufacturingFingerprint(applied));
         // Rebase only fields actually applied to the representative; retain other Advanced edits.
@@ -80,7 +94,7 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
     <div hidden={mode !== "advanced"}>
     <div className="mt-4 grid gap-5 lg:grid-cols-[300px_1fr]">
       <div className="rounded-xl border border-white/10 p-4">
-        <div className="mb-3 flex flex-wrap gap-2"><button type="button" className={buttonClass} onClick={() => { const next = face === "a" ? "b" : "a"; onDrawingViewChange({ face: next, rotation }); }}>Flip to face {face === "a" ? "B" : "A"}</button><button type="button" className={buttonClass} onClick={() => { const next = ((rotation + 90) % 360) as PanelViewRotation; onDrawingViewChange({ face, rotation: next }); }}>Rotate diagram 90°</button></div>
+        <div className="mb-3 flex flex-wrap gap-2"><button type="button" className={buttonClass} data-focus-face={face === "a" ? "b" : "a"} onClick={() => { const next = face === "a" ? "b" : "a"; onDrawingViewChange({ face: next, rotation }); }}>Flip to face {face === "a" ? "B" : "A"}</button><button type="button" className={buttonClass} onClick={() => { const next = ((rotation + 90) % 360) as PanelViewRotation; onDrawingViewChange({ face, rotation: next }); }}>Rotate diagram 90°</button></div>
         <PanelFaceDiagram topology={topology} face={face} rotation={rotation} draft={draft} selectedEdge={selectedEdge} onSelect={setSelectedEdge} />
         <p className="mt-3 text-sm">Viewing face <strong>{face.toUpperCase()}</strong> · {rotation}° diagram rotation</p>
         <p className="mt-2 text-xs text-slate-400">Choose an edge. Blue = selected; amber = treatment assigned; dashed = not specified; dotted = no treatment. Schematic, not a cutting template.</p>

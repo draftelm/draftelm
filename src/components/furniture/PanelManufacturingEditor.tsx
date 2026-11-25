@@ -8,6 +8,9 @@ import type { FurnitureResult } from "../../furniture";
 import { manufacturingNavigationGroups, createPanelManufacturingDocument, parseManufacturingCatalogue, mergeManufacturingCatalogue, collectCatalogueReferences, hasSyntheticCatalogue, manufacturingFingerprint, parsePanelPropertyStorage, rebasePanelManufacturing, syntheticPanelExample, validatePanelManufacturingDocument } from "../../manufacturing";
 import type { ManufacturingCatalogue, FaceKey, PanelViewRotation, PanelManufacturingDocument } from "../../manufacturing";
 import type { ManufacturingDrawingInput } from "../../drawings/manufacturing";
+import ManufacturingSchedule from "./ManufacturingSchedule";
+import { canNavigateManufacturing } from "../../manufacturing/reviewIssues";
+import type { PanelNavigationIntent, PanelNavigationRequest } from "../../manufacturing/reviewIssues";
 import DrawingPanel from "../drawings/DrawingPanel";
 import PanelPropertyForm from "./PanelPropertyForm";
 import WorkspaceTabs from "./WorkspaceTabs";
@@ -34,6 +37,8 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
   const [action, setAction] = useState<ProjectAction | null>(null);
   const [pending, setPending] = useState<Record<string, boolean>>({});
   const [visited, setVisited] = useState<string[]>(initial?.drafts.map(p => p.componentId) ?? []), [formEpoch, setFormEpoch] = useState(0);
+  const [navigationIntent, setNavigationIntent] = useState<PanelNavigationIntent | undefined>();
+  const sourceReview = useRef<HTMLDivElement>(null);
   const [drawingRequest, setDrawingRequest] = useState<{ panelId: string; serial: number } | undefined>();
   const defaults = useMemo(() => result.geometryValid ? createPanelManufacturingDocument(result) : null, [result]);
   const properties = session?.properties ?? defaults;
@@ -75,11 +80,18 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
   useImperativeHandle(ref, () => ({ snapshot: capture }), [capture]);
   useEffect(() => { if (properties) onSnapshotChange(manufacturingFingerprint(capture())); }, [capture, draftVersion, onSnapshotChange, properties]);
   const input: ManufacturingDrawingInput | undefined = useMemo(() => properties ? { properties, requestedPanelIds: panelId ? [panelId] : [], syntheticExample: session?.syntheticExample ?? false, panelViews: panelId ? { [panelId]: panelViews[panelId] ?? { face: "a", rotation: 0 } } : {} } : undefined, [properties, panelId, session?.syntheticExample, panelViews]);
-  function clearDrafts() { draftSnapshots.current.clear(); setDraftVersion(v => v + 1); setPending({}); setVisited([]); setFormEpoch(n => n + 1); }
+  function navigate(request: PanelNavigationRequest) {
+    if (!canNavigateManufacturing(request, result, properties)) { setMessage("Schedule inputs changed. Review the current source and applied specifications before opening this issue."); return; }
+    setArea("panels");
+    if (request.componentId) { onSelect([request.componentId], request.componentId); setNavigationIntent(old => ({ ...request, serial: (old?.serial ?? 0) + 1 })); }
+    else { setNavigationIntent(undefined); requestAnimationFrame(() => { sourceReview.current?.focus(); sourceReview.current?.scrollIntoView({ block: "nearest" }); }); }
+  }
+  function clearDrafts() { setNavigationIntent(undefined); draftSnapshots.current.clear(); setDraftVersion(v => v + 1); setPending({}); setVisited([]); setFormEpoch(n => n + 1); }
   function replacement(title: string, description: string, run: () => void) {
     setAction({ title, description: `${description}\n${pendingCount ? `This will discard pending drafts on ${pendingCount} panel(s): ${pendingIds.join(", ")}.` : "No pending panel property drafts will be discarded."}\nPanel-form undo history, bulk reviews and unfinished library-entry forms will also reset. Locally saved records are unchanged until you explicitly save again.`, run });
   }
   function changed(next: PanelManufacturingDocument, count: number, id: string) {
+    setNavigationIntent(undefined);
     if (!session?.syntheticExample && hasSyntheticCatalogue(next)) setBeforeExample(session);
     setSession({ properties: next, syntheticExample: (session?.syntheticExample ?? false) || hasSyntheticCatalogue(next) });
     setMessage(`Applied provisional properties to ${count} explicitly selected panel${count === 1 ? "" : "s"} in this project. Use Save project to download the full project.`);
@@ -108,7 +120,7 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
   return <>
     <h2 className="sr-only">Prepare your panels</h2>
     <div className="my-3"><WorkspaceTabs compact id="manufacturing-area" label="Manufacturing views" value={area} onChange={setArea} items={[{ id: "panels", label: "Panel setup" }, { id: "schedule", label: "Schedule" }, { id: "drawings", label: "Drawings & PDF" }]} /></div>
-    <div className="mb-4 rounded-xl border border-amber-300/25 bg-amber-300/5 px-3 py-2 text-xs text-amber-100" aria-label="Manufacturing information status">
+    <div ref={sourceReview} tabIndex={-1} className="mb-4 rounded-xl border border-amber-300/25 bg-amber-300/5 px-3 py-2 text-xs text-amber-100" aria-label="Manufacturing information status">
       <strong>{stale ? "Design changed — manufacturing review required" : `${unresolvedPanels} panels need manufacturing information`}</strong>
       <span className="ml-2 text-xs">Not approved for manufacture.</span>
       {pendingCount > 0 && <p role="status" className="mt-2 text-xs">{pendingCount} panel draft(s) retained in this session. Drawings and schedules show applied values only.</p>}
@@ -128,7 +140,7 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
       {stale && <div role="alert" className="mt-4 rounded-xl border border-amber-300/30 p-4 text-sm text-amber-100"><strong>Manufacturing properties need review: the engineering model or binding changed.</strong><p className="mt-2">Applied values and pending drafts are retained against the earlier source. Drawings/export are withheld. Review surviving physical IDs and orientation; carrying applied values forward discards pending drafts after confirmation.</p><details className="mt-3"><summary>Panel IDs to review</summary><p className="mt-2 break-all text-xs">{properties?.panels.map(p => p.componentId).join(", ")}</p></details><label className="mt-3 flex gap-2"><input aria-label="Reviewed surviving panel identities and orientation" type="checkbox" checked={reviewed === result.specificationRevision} onChange={e => setReviewed(e.target.checked ? result.specificationRevision : "")} />I reviewed the surviving panel IDs and physical orientation for this engineering revision.</label><button type="button" className={`${buttonClass} mt-3`} disabled={reviewed !== result.specificationRevision || !result.geometryValid} onClick={() => replacement("Carry reviewed applied values?", "Rebind compatible applied values as provisional to the current engineering source. Pending drafts cannot be automatically transferred to changed geometry.", rebase)}>Carry reviewed edits as provisional</button></div>}
       {!panelId && result.geometryValid && !stale && <p className="mt-4 text-slate-300">Choose a physical panel above or in Design to begin.</p>}
       {editing && <div hidden={stale || !result.geometryValid} inert={stale || !result.geometryValid}>{editing.properties.panels.filter(p => visited.includes(p.componentId)).map(record => <div key={`${formEpoch}:${record.componentId}`} hidden={panelId !== record.componentId} inert={panelId !== record.componentId} data-panel-form={record.componentId}>
-        <PanelPropertyForm recovery={formEpoch === 0 ? initial?.drafts.find(p => p.componentId === record.componentId) : undefined} onRecovery={reportRecovery} diagnostics={validation?.diagnostics ?? []} group={editingGroups.find(g => g.componentIds.includes(record.componentId))!} currentRevision={result.specificationRevision} sourceCurrent={!stale && result.geometryValid} displayView={panelViews[record.componentId] ?? { face: "a", rotation: 0 }} catalogue={catalogue} onCatalogueChange={setCatalogue} onDrawingViewChange={v => setPanelViews(old => ({ ...old, [record.componentId]: v }))} mode={mode} record={record} source={editing.source} document={editing.properties} syntheticExample={session?.syntheticExample ?? false} onDraftStatus={reportDraft} onSave={changed} onRequestApply={(ids, apply) => {
+        <PanelPropertyForm navigationIntent={panelId === record.componentId ? navigationIntent : undefined} recovery={formEpoch === 0 ? initial?.drafts.find(p => p.componentId === record.componentId) : undefined} onRecovery={reportRecovery} diagnostics={validation?.diagnostics ?? []} group={editingGroups.find(g => g.componentIds.includes(record.componentId))!} currentRevision={result.specificationRevision} sourceCurrent={!stale && result.geometryValid} displayView={panelViews[record.componentId] ?? { face: "a", rotation: 0 }} catalogue={catalogue} onCatalogueChange={setCatalogue} onDrawingViewChange={v => setPanelViews(old => ({ ...old, [record.componentId]: v }))} mode={mode} record={record} source={editing.source} document={editing.properties} syntheticExample={session?.syntheticExample ?? false} onDraftStatus={reportDraft} onSave={changed} onRequestApply={(ids, apply) => {
           const conflicts = ids.filter(id => id !== record.componentId && pending[id]);
           if (conflicts.length) setAction({ title: "Replace other panels' pending drafts?", description: `The reviewed bulk update also targets pending drafts on: ${conflicts.join(", ")}. Confirming replaces those drafts with the applied proposal. Other panel drafts and locally saved records are unchanged.`, run: apply });
           else apply();
@@ -145,8 +157,9 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
       <details className="mt-4 rounded-lg border border-white/10 p-3 text-sm"><summary>Manufacturing libraries · {catalogue.entries.length} versions</summary><p className="mt-2 text-xs text-slate-400">Local project/company proposals. Create entries beside material, face finish or selected-edge controls. New versions never replace pinned applied definitions. Save libraries separately for reuse.</p><div className="mt-3 flex flex-wrap gap-2"><button type="button" className={buttonClass} onClick={() => { try { window.localStorage.setItem("draftelm.manufacturing-catalogue.v1", JSON.stringify(catalogue)); setLibraryMessage("Versioned libraries saved locally. Panel drafts were not applied."); } catch { setLibraryMessage("Local catalogue storage is unavailable."); } }}>Save libraries locally</button><button type="button" className={buttonClass} onClick={() => { try { const raw = window.localStorage.getItem("draftelm.manufacturing-catalogue.v1"); if (!raw) throw new Error("No manufacturing library has been saved."); setCatalogue(mergeManufacturingCatalogue(catalogue, parseManufacturingCatalogue(raw), properties ? collectCatalogueReferences(properties) : [])); setLibraryMessage("Library versions merged. Pinned panel references and pending drafts are unchanged."); } catch (e) { setLibraryMessage(e instanceof Error ? e.message : "Library could not be loaded."); } }}>Load libraries</button></div>{libraryMessage && <p role="status" className="mt-2 text-xs text-blue-200">{libraryMessage}</p>}</details>
     </section>
     </section>
-    <div hidden={area === "panels"}>
-      <DrawingPanel settings={drawing} onSettingsChange={setDrawing} result={result} manufacturingInput={input} requestedManufacturingDrawing={drawingRequest} mode={area === "schedule" ? "schedule" : "drawings"} pendingCount={pendingCount} onSelectManufacturingPanel={id => { onSelect([id], id); setArea("panels"); document.getElementById("manufacturing-area-tab-panels")?.focus(); }} />
+    <div role="tabpanel" id="manufacturing-area-panel-schedule" aria-labelledby="manufacturing-area-tab-schedule" hidden={area !== "schedule"}><ManufacturingSchedule properties={properties} source={result} syntheticExample={session?.syntheticExample ?? false} activeId={activeId} onNavigate={navigate} /></div>
+    <div hidden={area !== "drawings"}>
+      <DrawingPanel settings={drawing} onSettingsChange={setDrawing} result={result} manufacturingInput={input} requestedManufacturingDrawing={drawingRequest} mode="drawings" pendingCount={pendingCount} />
     </div>
     {action && <ConfirmProjectAction action={action} onClose={() => setAction(null)} />}
   </>;

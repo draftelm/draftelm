@@ -9,12 +9,11 @@ import SheetPreview from "./SheetPreview";
 import DrawingSettings from "./DrawingSettings";
 
 import type { ManufacturingDrawingInput } from "../../drawings/manufacturing";
-import ManufacturingSchedule from "../furniture/ManufacturingSchedule";
 import { manufacturingWorkflowProfile } from "../../drawings/manufacturingOutput";
 import ConfirmProjectAction from "../furniture/ConfirmProjectAction";
 import type { ProjectAction } from "../furniture/ConfirmProjectAction";
 
-export default function DrawingPanel({ result, manufacturingInput, requestedManufacturingDrawing, onSelectManufacturingPanel, mode = "drawings", pendingCount = 0, settings, onSettingsChange }: { settings: DrawingProjectSettings; onSettingsChange: (settings: DrawingProjectSettings) => void; mode?: "drawings" | "schedule"; pendingCount?: number; result: FurnitureResult; manufacturingInput?: ManufacturingDrawingInput; requestedManufacturingDrawing?: { panelId: string; serial: number }; onSelectManufacturingPanel?: (id: string) => void }) {
+export default function DrawingPanel({ result, manufacturingInput, requestedManufacturingDrawing, mode = "drawings", pendingCount = 0, settings, onSettingsChange }: { settings: DrawingProjectSettings; onSettingsChange: (settings: DrawingProjectSettings) => void; mode?: "drawings" | "schedule"; pendingCount?: number; result: FurnitureResult; manufacturingInput?: ManufacturingDrawingInput; requestedManufacturingDrawing?: { panelId: string; serial: number }; onSelectManufacturingPanel?: (id: string) => void }) {
   const [action, setAction] = useState<ProjectAction | null>(null);
   const { profile, baseProfileId } = settings;
   const setProfile = (profile: DrawingProfile) => onSettingsChange({ ...settings, profile });
@@ -63,13 +62,6 @@ export default function DrawingPanel({ result, manufacturingInput, requestedManu
     finally { setExporting(false); }
   }
   return <section className="mt-4" aria-label="Engineering drawings">
-    <div role="tabpanel" id="manufacturing-area-panel-schedule" aria-labelledby="manufacturing-area-tab-schedule" hidden={mode !== "schedule"}>
-      <h3 className="text-lg font-medium">Panel manufacturing schedule</h3>
-      <p className="mt-2 text-sm text-slate-400">Applied project values. Select a description to return to that physical panel&apos;s setup.</p>
-      {document ? <>
-        {document.manufacturing && <ManufacturingSchedule properties={document.manufacturing.properties} source={result} rows={document.manufacturing.rows} syntheticExample={document.manufacturing.syntheticExample} onSelect={id => { onSelectManufacturingPanel?.(id); setSelectedSheet(`panel:${id}`); setHandledRequest(requestedManufacturingDrawing?.serial); }} />}
-      </> : <p role="status" className="mt-4 text-amber-200">{generation.issues.join(" ")}</p>}
-    </div>
     <div role="tabpanel" id="manufacturing-area-panel-drawings" aria-labelledby="manufacturing-area-tab-drawings" hidden={mode !== "drawings"}>
       <div className="flex flex-wrap items-center justify-between gap-3"><h3 className="text-lg font-medium">Drawings & PDF</h3><button type="button" disabled={!document || exporting} className="rounded-lg border border-white/20 px-3 py-2 text-sm disabled:opacity-40" onClick={exportPDF}>{exporting ? "Exporting…" : "Export preliminary vector PDF"}</button></div>
       <p className="mt-2 text-sm text-amber-200">Preliminary nominal drawings — not for manufacture. BS 8888:2025 requirements have not been individually verified against licensed standards.</p>

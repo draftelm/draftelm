@@ -1,5 +1,7 @@
 # DRAFTELM interface redesign blueprint — Phase 5UX.5A
 
+**Phase 5UX.5D.1 update:** [Workshop Schedule and issue navigation](intelligent-manufacturing-schedule.md) adds concise role summaries, exact occurrence detail/actions and evidence-backed review links. The original ten-field dataset, manufacturing variants, drawing/PDF engines and project schema v1 remain unchanged. Earlier descriptions of the dense screen table are historical.
+
 **Phase 5UX.5C update:** [Compact manufacturing across all component groups](all-component-manufacturing.md) adds four navigation groups (4 fronts / 4 main carcass / 1 back / 20 box panels), derived role views and role-scoped Basic proposals. Older three-group descriptions below are historical. Physical assemblies, generic reviewed Apply and project schema v1 remain unchanged; older broad draft scopes recover intact and require explicit narrowing in Basic.
 
 **Phase 5UX.5B implementation:** [Compact visual manufacturing](compact-visual-manufacturing.md) now provides the compact panel/scope view, contextual product selection, optional supplied product metadata and condensed field review. Historical descriptions below remain as phase records; full-project recovery and approval services are still future work.

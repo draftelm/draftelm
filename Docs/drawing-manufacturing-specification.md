@@ -1,5 +1,7 @@
 # Drawing and manufacturing documentation specification — Phase 5A
 
+**Phase 5UX.5D.1 update:** [Workshop Schedule and issue navigation](intelligent-manufacturing-schedule.md) adds concise role summaries, exact occurrence detail/actions and evidence-backed review links. The original ten-field dataset, manufacturing variants, drawing/PDF engines and project schema v1 remain unchanged. Earlier descriptions of the dense screen table are historical.
+
 **Phase 5C.2 update:** [Functional assembly dimensions and geometric references](functional-assembly-dimensions.md) now add source-bound gaps, reveals, clearances and offsets, with measured geometry separate from nominal intent. Optional FD sheets show core relationships while the clean GA and all component/BOM identities remain unchanged.
 
 **Phase 5C.1 update:** [Semantic component dimensioning](component-dimensioning.md) now resolves length/width/thickness for every rectangular panel occurrence, with grouped traceability, collision-checked placement and linked normal-to-face thickness notes. GA/assembly semantics, profiles and source engineering/BOM remain unchanged.

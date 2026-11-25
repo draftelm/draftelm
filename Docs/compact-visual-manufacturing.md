@@ -1,5 +1,7 @@
 # Compact visual manufacturing — Phase 5UX.5B
 
+**Phase 5UX.5D.1 update:** [Workshop Schedule and issue navigation](intelligent-manufacturing-schedule.md) adds concise role summaries, exact occurrence detail/actions and evidence-backed review links. The original ten-field dataset, manufacturing variants, drawing/PDF engines and project schema v1 remain unchanged. Earlier descriptions of the dense screen table are historical.
+
 **Phase 5UX.5C update:** [Compact manufacturing across all component groups](all-component-manufacturing.md) adds four navigation groups (4 fronts / 4 main carcass / 1 back / 20 box panels), derived role views and role-scoped Basic proposals. Older three-group descriptions below are historical. Physical assemblies, generic reviewed Apply and project schema v1 remain unchanged; older broad draft scopes recover intact and require explicit narrowing in Basic.
 
 **Phase 5UX.4 implemented:** [Complete project saving and recovery](project-save-recovery.md) now provides portable Save/Open/New project, full source and catalogue/profile recovery, and optional source-bound uncommitted panel drafts. Earlier partial-save audits below are historical where superseded. The [version-1 file contract](project-file-format.md) documents validation, exclusions and compatibility.

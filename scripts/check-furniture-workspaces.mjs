@@ -145,7 +145,8 @@ try {
   await select.selectOption(second); await expect(material()).toHaveValue("SYNTHETIC UX SECOND DRAFT"); await select.selectOption(id);
   await apply().click(); await confirm(); await expect(material()).toHaveValue("SYNTHETIC UX FIRST DRAFT");
   await select.selectOption(second); await expect(material()).toHaveValue("SYNTHETIC UX FIRST DRAFT");
-  await tab("Schedule").click(); await expect(schedule.locator("tbody tr")).toHaveCount(29); await expect(schedule.locator("thead th")).toHaveCount(10); await expect(row(second)).toContainText("SYNTHETIC UX FIRST DRAFT"); await expect(row("chest/drawer-3/front")).not.toContainText("SYNTHETIC UX FIRST DRAFT");
+  await tab("Schedule").click(); await expect(schedule.locator("[data-manufacturing-row]")).toHaveCount(29); await expect(schedule.locator("[data-schedule-field]")).toHaveCount(290); await expect(row(second)).toContainText("SYNTHETIC UX FIRST DRAFT"); await expect(row("chest/drawer-3/front")).not.toContainText("SYNTHETIC UX FIRST DRAFT");
+  const roleDetails = row(id).locator("xpath=ancestor::details[1]"); if (await roleDetails.getAttribute("open") === null) await roleDetails.locator(":scope > summary").click();
   await row(id).getByRole("button").first().click(); await expect(select).toHaveValue(id); await expect(tab("Panel setup")).toHaveAttribute("aria-selected", "true");
   mark("exact bulk scope, confirmation of other dirty targets, conservative grouping and schedule-to-panel selection");
 
