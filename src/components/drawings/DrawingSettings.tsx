@@ -3,14 +3,14 @@ import type { DrawingProfile, Projection } from "../../drawings";
 import { manufacturingOutput } from "../../drawings/manufacturingOutput";
 
 interface Props {
-  profile: DrawingProfile; baseProfileId: string; message: string;
+  packageScope?: boolean; profile: DrawingProfile; baseProfileId: string; message: string;
   onChange: (profile: DrawingProfile) => void; onSelect: (id: string) => void;
   onReset: () => void; onSave: () => void; onLoad: () => void;
 }
 const inputClass = "mt-1 w-full rounded-lg border border-white/20 bg-slate-900 p-2";
 const buttonClass = "rounded-lg border border-white/20 px-3 py-2 text-xs";
 
-export default function DrawingSettings({ profile, baseProfileId, message, onChange, onSelect, onReset, onSave, onLoad }: Props) {
+export default function DrawingSettings({ packageScope, profile, baseProfileId, message, onChange, onSelect, onReset, onSave, onLoad }: Props) {
   const { contents, titleBlock, numbering } = profile;
   const output = manufacturingOutput(profile);
   const setContents = (patch: Partial<DrawingProfile["contents"]>) => onChange({ ...profile, contents: { ...contents, ...patch } });
@@ -63,7 +63,7 @@ export default function DrawingSettings({ profile, baseProfileId, message, onCha
         <summary className="cursor-pointer">Panel property output</summary>
         <p className="mt-2 text-xs text-slate-400">Hidden sheets keep their source properties and validation. Compact notes are the workshop default; continuations are added only when needed for readability.</p>
         <div className="mt-3 flex flex-wrap gap-4">{([['propertyDrawings', 'Panel property drawings'], ['detailedTables', 'Detailed panel property tables'], ['schedule', 'Printed manufacturing schedule'], ['keyedAnnotations', 'Grain, face and edging drawing keys'], ['catalogueLegend', 'Referenced library definitions']] as const).map(([key, label]) => <label key={key} className="flex items-center gap-2"><input aria-label={label} type="checkbox" checked={!!output[key]} onChange={e => setContents({ manufacturingOutput: { ...output, [key]: e.target.checked } })} />{label}</label>)}</div>
-        <label className="mt-3 block">Panel drawing scope<select aria-label="Panel property drawing scope" className={inputClass} value={output.panelScope} onChange={e => setContents({ manufacturingOutput: { ...output, panelScope: e.target.value as typeof output.panelScope } })}><option value="selected">Selected panel only</option><option value="selected-and-edited">Selected and all edited panels</option></select></label>
+        <label className="mt-3 block">Panel drawing scope<select aria-label="Panel property drawing scope" className={inputClass} value={output.panelScope} onChange={e => setContents({ manufacturingOutput: { ...output, panelScope: e.target.value as typeof output.panelScope } })}><option value="selected">Selected panel only</option><option value="selected-and-edited">{packageScope ? "All applied edited panels" : "Selected and all edited panels"}</option></select></label>
         <p className="mt-2 text-xs text-slate-400">Property drawings/tables also require Component drawings. Printing the schedule also requires Cutting list. The live schedule remains available.</p>
       </details>
       <details className="mt-3 text-sm">

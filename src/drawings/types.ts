@@ -10,6 +10,8 @@ export type ProjectionConvention = "first-angle" | "third-angle";
 export type DrawingTemplate = "workshop" | "engineering";
 export type SheetFormat = "A4" | "A3" | "A2" | "A1";
 export type IsometricMode = "visible-edges" | "diagnostic-wireframe";
+/** Reserved versioned presentation recipes; not a manufacturing approval. */
+export const DRAWING_PACKAGE_PROFILE_IDS = { workshop: "draftelm-workshop-v1", detailed: "draftelm-detailed-v1", custom: "draftelm-custom-v1" };
 export interface TitleBlockField { label: string; value: string }
 /** Presentation only. Reserved extension IDs are inert references, never markup or URLs. */
 export interface DrawingProfile {

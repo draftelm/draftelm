@@ -1,0 +1,166 @@
+{
+  "recipeVersion": 1,
+  "source": "Reference 900 x 850 x 500 mm, four drawers, unapplied default manufacturing properties, A3 third-angle. Intentionally new output fixtures; original 16-page baseline is separate.",
+  "packages": {
+    "workshop": [
+      {
+        "id": "GA-001",
+        "subject": "Drawer chest - General assembly",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "EA-001",
+        "subject": "Exploded assembly - carcass panels and rigid drawer groups",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "DS-001",
+        "subject": "Drawer subassembly - qty 4",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "CS-001",
+        "subject": "Carcass subassembly - qty 1",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "CP-001",
+        "subject": "Carcass components",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "CP-002",
+        "subject": "Panel components",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "CP-003",
+        "subject": "Panel components",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "MS-001",
+        "subject": "Panel manufacturing schedule - preliminary",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "MS-002",
+        "subject": "Panel manufacturing schedule - preliminary",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "MS-003",
+        "subject": "Panel manufacturing schedule - preliminary",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "MS-004",
+        "subject": "Panel manufacturing schedule - preliminary",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      }
+    ],
+    "detailed": [
+      {
+        "id": "GA-001",
+        "subject": "Drawer chest - General assembly",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "EA-001",
+        "subject": "Exploded assembly - carcass panels and rigid drawer groups",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "DS-001",
+        "subject": "Drawer subassembly - qty 4",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "CS-001",
+        "subject": "Carcass subassembly - qty 1",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "SC-001",
+        "subject": "SC-001 - Assembly section A-A and contextual detail",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "FC-001",
+        "subject": "FC-001 - Contextual functional relationships",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "FC-002",
+        "subject": "FC-002 - Contextual functional relationships",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "CP-001",
+        "subject": "Carcass components",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "CP-002",
+        "subject": "Panel components",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "CP-003",
+        "subject": "Panel components",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "MS-001",
+        "subject": "Panel manufacturing schedule - preliminary",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "MS-002",
+        "subject": "Panel manufacturing schedule - preliminary",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "MS-003",
+        "subject": "Panel manufacturing schedule - preliminary",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "MS-004",
+        "subject": "Panel manufacturing schedule - preliminary",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      },
+      {
+        "id": "HW-001",
+        "subject": "UNVERIFIED hardware allowances",
+        "format": "A3",
+        "status": "PRELIMINARY - NOT FOR MANUFACTURE"
+      }
+    ]
+  }
+}

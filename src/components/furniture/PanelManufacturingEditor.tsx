@@ -81,7 +81,7 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
   useEffect(() => { if (properties) onSnapshotChange(manufacturingFingerprint(capture())); }, [capture, draftVersion, onSnapshotChange, properties]);
   const input: ManufacturingDrawingInput | undefined = useMemo(() => properties ? { properties, requestedPanelIds: panelId ? [panelId] : [], syntheticExample: session?.syntheticExample ?? false, panelViews: panelId ? { [panelId]: panelViews[panelId] ?? { face: "a", rotation: 0 } } : {} } : undefined, [properties, panelId, session?.syntheticExample, panelViews]);
   function navigate(request: PanelNavigationRequest) {
-    if (!canNavigateManufacturing(request, result, properties)) { setMessage("Schedule inputs changed. Review the current source and applied specifications before opening this issue."); return; }
+    if (!canNavigateManufacturing(request, result, properties)) { setMessage("Review inputs changed. Review the current source and applied specifications before opening this issue."); return; }
     setArea("panels");
     if (request.componentId) { onSelect([request.componentId], request.componentId); setNavigationIntent(old => ({ ...request, serial: (old?.serial ?? 0) + 1 })); }
     else { setNavigationIntent(undefined); requestAnimationFrame(() => { sourceReview.current?.focus(); sourceReview.current?.scrollIntoView({ block: "nearest" }); }); }
@@ -159,7 +159,7 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
     </section>
     <div role="tabpanel" id="manufacturing-area-panel-schedule" aria-labelledby="manufacturing-area-tab-schedule" hidden={area !== "schedule"}><ManufacturingSchedule properties={properties} source={result} syntheticExample={session?.syntheticExample ?? false} activeId={activeId} onNavigate={navigate} /></div>
     <div hidden={area !== "drawings"}>
-      <DrawingPanel settings={drawing} onSettingsChange={setDrawing} result={result} manufacturingInput={input} requestedManufacturingDrawing={drawingRequest} mode="drawings" pendingCount={pendingCount} />
+      <DrawingPanel onNavigate={navigate} panelViews={panelViews} settings={drawing} onSettingsChange={setDrawing} result={result} manufacturingInput={input} requestedManufacturingDrawing={drawingRequest} mode="drawings" pendingCount={pendingCount} />
     </div>
     {action && <ConfirmProjectAction action={action} onClose={() => setAction(null)} />}
   </>;

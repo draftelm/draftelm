@@ -1,3 +1,4 @@
+import { usesPackageScope } from "./outputPackages";
 import type { DrawingProfile } from "./types";
 import { parseDrawingProfile } from "./profiles";
 
@@ -11,7 +12,7 @@ export function saveDrawingPreferences(storage: PreferenceStorage, profile: Draw
   if (!parsed.profile) return { profile: null, message: parsed.issues.join(" ") };
   if (!["furniture-workshop", "engineering"].includes(baseProfileId)) return { profile: null, message: "Unknown base drawing profile." };
   try {
-    const custom = { ...parsed.profile, id: `custom-${baseProfileId}`, name: `Custom ${baseProfileId === "engineering" ? "Engineering" : "Furniture Workshop"}` };
+    const custom = usesPackageScope(parsed.profile) ? parsed.profile : { ...parsed.profile, id: `custom-${baseProfileId}`, name: `Custom ${baseProfileId === "engineering" ? "Engineering" : "Furniture Workshop"}` };
     storage.setItem(DRAWING_PREFERENCES_KEY, JSON.stringify({ schemaVersion: 3, baseProfileId, profile: custom }));
     return { profile: custom, message: "Drawing preferences saved in this browser." };
   } catch { return { profile: null, message: "Browser storage is unavailable or full. Current settings remain available." }; }

@@ -33,7 +33,7 @@ async function download(name, action = () => button("Save project").click()) { c
 async function details(text, scope = page) { const el = scope.getByText(text, { exact: true }).filter({ visible: true }); if (await el.locator("..").getAttribute("open") === null) await el.click(); }
 async function mode(name) { await editor.getByRole("button", { name, exact: true }).click(); }
 async function applyGuided() { await guided.getByRole("button", { name: /^Review proposal for / }).click(); await guided.getByRole("checkbox", { name: "Confirm guided proposal scope and fields", exact: true }).check(); await guided.getByRole("button", { name: "Apply reviewed proposal", exact: true }).click(); }
-async function pdf(name) { const event = page.waitForEvent("download"); await page.getByRole("button", { name: "Export preliminary vector PDF", exact: true }).click(); const d = await event; const file = path.join(artifacts, name); await d.saveAs(file); return PDFDocument.load(await fs.readFile(file)); }
+async function pdf(name) { const event = page.waitForEvent("download"); await page.getByRole("button", { name: "Generate draft PDF", exact: true }).click(); const d = await event; const file = path.join(artifacts, name); await d.saveAs(file); return PDFDocument.load(await fs.readFile(file)); }
 const streams = d => d.getPages().map(p => { const c = p.node.Contents(); return (c?.asArray ? c.asArray() : [c]).filter(Boolean).map(ref => { const stream = d.context.lookup(ref); return stream instanceof PDFRawStream ? createHash("sha256").update(decodePDFRawStream(stream).decode()).digest("hex") : ""; }); });
 const lib = { schemaVersion: 1, id: "SYNTHETIC-project-library", entries: [{ id: "SYNTHETIC-board", name: "SYNTHETIC recovery board", owner: { kind: "company", id: "SYNTHETIC-workshop" }, version: 1, kind: "material", syntheticExample: true, specification: { status: "provisional", reason: "SYNTHETIC TEST ONLY", value: { kind: "material", stockMaterialId: "demo-sheet", nominalThicknessMm: 18, manufacturerCodes: [{ manufacturerId: "SYNTHETIC-MAKER", code: "RECOVERY-1" }], supplierCodes: [], product: { schemaVersion: 1, manufacturer: "SYNTHETIC maker", product: "Test sheet", sku: "RECOVERY-1" } } } }] };
 try {
@@ -108,7 +108,7 @@ try {
   // The PDF module is still lazy in this document (the earlier reload cleared it).
   // Hold that request, replace the session, then finish the obsolete export.
   let obsoleteDownloads = 0; page.on("download", () => obsoleteDownloads++);
-  delayPDF = true; await ws("Manufacturing").click(); await tab("Drawings & PDF").click(); await page.getByRole("button", { name: "Export preliminary vector PDF", exact: true }).click();
+  delayPDF = true; await ws("Manufacturing").click(); await tab("Drawings & PDF").click(); await page.getByRole("button", { name: "Generate draft PDF", exact: true }).click();
   await expect.poll(() => delayedPDF).toBeGreaterThan(0);
   await openJSON(baseline.value); await confirm(); releasePDF(); await page.waitForLoadState("networkidle"); await page.waitForTimeout(2000);
   assert.equal(obsoleteDownloads, 0, "Replaced session downloaded an obsolete PDF"); await expect(page.getByLabel("Carcass width (mm)", { exact: true })).toHaveValue("900");

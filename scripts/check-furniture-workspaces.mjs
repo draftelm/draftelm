@@ -46,7 +46,7 @@ const apply = () => editor.getByRole("button", { name: "Apply to current project
 const schedule = page.getByRole("region", { name: "Panel manufacturing schedule", exact: true });
 const row = id => schedule.locator(`[data-manufacturing-row="${id}"]`);
 const sheet = page.getByRole("combobox", { name: "Drawing sheet", exact: true });
-const exportButton = () => page.getByRole("button", { name: "Export preliminary vector PDF", exact: true });
+const exportButton = () => page.getByRole("button", { name: "Generate draft PDF", exact: true });
 const id = "chest/drawer-1/front", second = "chest/drawer-2/front";
 async function openSummary(text) {
   const summary = page.getByText(text, { exact: true }).filter({ visible: true });

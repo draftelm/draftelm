@@ -7,22 +7,29 @@ import type { DrawingProfile } from "../../drawings";
 import type { DrawingProjectSettings } from "../../project/projectFile";
 import SheetPreview from "./SheetPreview";
 import DrawingSettings from "./DrawingSettings";
+import DrawingReview from "./DrawingReview";
+import { customiseDrawingPackage, drawingPurpose, packageExclusions, packageManufacturingInput, PACKAGE_CHOICES, selectDrawingPackage, usesPackageScope } from "../../drawings/outputPackages";
+import type { PanelNavigationRequest } from "../../manufacturing/reviewIssues";
 
 import type { ManufacturingDrawingInput } from "../../drawings/manufacturing";
 import { manufacturingWorkflowProfile } from "../../drawings/manufacturingOutput";
 import ConfirmProjectAction from "../furniture/ConfirmProjectAction";
 import type { ProjectAction } from "../furniture/ConfirmProjectAction";
 
-export default function DrawingPanel({ result, manufacturingInput, requestedManufacturingDrawing, mode = "drawings", pendingCount = 0, settings, onSettingsChange }: { settings: DrawingProjectSettings; onSettingsChange: (settings: DrawingProjectSettings) => void; mode?: "drawings" | "schedule"; pendingCount?: number; result: FurnitureResult; manufacturingInput?: ManufacturingDrawingInput; requestedManufacturingDrawing?: { panelId: string; serial: number }; onSelectManufacturingPanel?: (id: string) => void }) {
+export default function DrawingPanel({ result, manufacturingInput, panelViews, onNavigate, requestedManufacturingDrawing, mode = "drawings", pendingCount = 0, settings, onSettingsChange }: { settings: DrawingProjectSettings; onSettingsChange: (settings: DrawingProjectSettings) => void; mode?: "drawings" | "schedule"; pendingCount?: number; result: FurnitureResult; manufacturingInput?: ManufacturingDrawingInput; panelViews?: ManufacturingDrawingInput["panelViews"]; onNavigate: (request: PanelNavigationRequest) => void; requestedManufacturingDrawing?: { panelId: string; serial: number } }) {
   const [action, setAction] = useState<ProjectAction | null>(null);
   const { profile, baseProfileId } = settings;
-  const setProfile = (profile: DrawingProfile) => onSettingsChange({ ...settings, profile });
+  const setProfile = (profile: DrawingProfile) => onSettingsChange({ ...settings, profile: customiseDrawingPackage(profile) });
+  const settingsDisclosure = useRef<HTMLDetailsElement>(null);
+  const previewHeading = useRef<HTMLHeadingElement>(null);
+  const purpose = drawingPurpose(profile);
+  const packageInput = useMemo(() => packageManufacturingInput(profile, manufacturingInput, panelViews), [profile, manufacturingInput, panelViews]);
   const [preferencesMessage, setPreferencesMessage] = useState("");
   const [selectedSheet, setSelectedSheet] = useState("GA-001");
   const [handledRequest, setHandledRequest] = useState<number | undefined>();
   const [exporting, setExporting] = useState(false);
   const [exportError, setExportError] = useState("");
-  const generation = useMemo(() => generateDrawingDocument(result, profile, undefined, manufacturingInput), [result, profile, manufacturingInput]);
+  const generation = useMemo(() => generateDrawingDocument(result, profile, undefined, packageInput), [result, profile, packageInput]);
   const document = generation.document;
   const latestDocument = useRef(document);
   useEffect(() => { latestDocument.current = document; return () => { latestDocument.current = null; }; }, [document]);
@@ -45,6 +52,14 @@ export default function DrawingPanel({ result, manufacturingInput, requestedManu
       setPreferencesMessage(saved.message);
     } catch { setPreferencesMessage("Browser storage is unavailable. Current settings are unchanged."); }
   }
+  function showSheet(id: string) {
+    setSelectedSheet(id); setHandledRequest(requestedManufacturingDrawing?.serial);
+    requestAnimationFrame(() => { previewHeading.current?.focus(); previewHeading.current?.scrollIntoView({ block: "nearest" }); });
+  }
+  function choosePackage(value: "workshop" | "detailed" | "custom") {
+    onSettingsChange({ ...settings, profile: selectDrawingPackage(profile, value) });
+    if (value === "custom" && settingsDisclosure.current) settingsDisclosure.current.open = true;
+  }
   async function exportPDF() {
     if (!document) return;
     const captured = document;
@@ -61,20 +76,38 @@ export default function DrawingPanel({ result, manufacturingInput, requestedManu
     } catch (error) { setExportError(error instanceof Error && (error.message.startsWith("Drawing inputs changed") || error.message.startsWith("Manufacturing PDF requires")) ? error.message : "PDF export failed. The drawing preview is still available; please try again."); }
     finally { setExporting(false); }
   }
-  return <section className="mt-4" aria-label="Engineering drawings">
+  return <section className="mt-4 min-w-0 break-words" aria-label="Engineering drawings">
     <div role="tabpanel" id="manufacturing-area-panel-drawings" aria-labelledby="manufacturing-area-tab-drawings" hidden={mode !== "drawings"}>
-      <div className="flex flex-wrap items-center justify-between gap-3"><h3 className="text-lg font-medium">Drawings & PDF</h3><button type="button" disabled={!document || exporting} className="rounded-lg border border-white/20 px-3 py-2 text-sm disabled:opacity-40" onClick={exportPDF}>{exporting ? "Exporting…" : "Export preliminary vector PDF"}</button></div>
-      <p className="mt-2 text-sm text-amber-200">Preliminary nominal drawings — not for manufacture. BS 8888:2025 requirements have not been individually verified against licensed standards.</p>
-      {pendingCount > 0 && <p role="status" className="mt-2 text-sm text-amber-200">{pendingCount} panel draft(s) are pending. Preview and PDF contain applied project values only.</p>}
-      <details className="mt-4 rounded-xl border border-white/10 p-3"><summary className="cursor-pointer text-sm">Drawing settings & local preferences</summary>
-      <DrawingSettings profile={profile} baseProfileId={baseProfileId} message={preferencesMessage}
-        onChange={p => { setProfile(p); setPreferencesMessage(""); }} onSelect={selectProfile}
-        onReset={() => setAction({ title: "Reset drawing settings?", description: "Replace active output settings with the selected profile defaults. Panel properties and locally saved preferences are unchanged.", run: () => selectProfile(baseProfileId) })} onSave={savePreferences} onLoad={() => setAction({ title: "Load drawing preferences?", description: "Replace active drawing settings with the preferences saved in this browser. Panel drafts and applied properties are unchanged.", run: loadPreferences })} />
+      <h3 className="text-lg font-medium">Drawings &amp; Export</h3>
+      <p className="mt-1 text-sm text-amber-200">Draft / Preliminary — not for manufacture. Generating a PDF does not approve production or save your project.</p>
+      <p className="mt-1 text-xs text-slate-400">Use Save project for a portable job file; its unsaved-change status appears in the project bar. BS 8888:2025 compliance remains unverified. Sizes are nominal, with no verified cutting allowances or finished sizes.</p>
+      {pendingCount > 0 && <p role="status" className="mt-2 text-sm text-amber-200">{pendingCount} panel draft(s) are pending. Preview and PDF contain applied project values only. No draft will be applied.</p>}
+      <div className="mt-4 grid min-w-0 grid-cols-1 gap-4 lg:grid-cols-2">
+        <div className="min-w-0 rounded-xl border border-white/15 p-3">
+          <fieldset><legend className="text-sm font-medium">Documentation package</legend><div className="mt-3 space-y-2">{PACKAGE_CHOICES.map(choice => <label key={choice.id} className={`flex cursor-pointer items-start gap-3 rounded-lg border p-3 ${purpose === choice.id ? "border-blue-300/60 bg-blue-300/10" : "border-white/15"}`}><input className="mt-1" type="radio" name="drawing-purpose" value={choice.id} checked={purpose === choice.id} onChange={() => choosePackage(choice.id)} /><span><strong className="text-sm">{choice.label}</strong><span className="mt-1 block text-xs text-slate-300">{choice.description}</span></span></label>)}</div></fieldset>
+          <p className="mt-3 text-xs text-slate-400">{usesPackageScope(profile) ? "Version 1 package · property sheets cover all applied edited panels, independent of inspection, unless Custom explicitly selects one panel." : "Original / saved configuration retained. Custom preserves its existing selected-panel scope; changing the inspected panel can change property sheets."}</p>
+          <div className="mt-3 flex flex-wrap gap-2"><button type="button" disabled={!document || exporting} className="rounded-lg border border-blue-300/50 bg-blue-300/10 px-3 py-2 text-sm disabled:opacity-40" onClick={exportPDF}>{exporting ? "Generating…" : "Generate draft PDF"}</button><button type="button" className="rounded-lg border border-white/20 px-3 py-2 text-sm" onClick={() => { if (settingsDisclosure.current) { settingsDisclosure.current.open = true; settingsDisclosure.current.scrollIntoView({ block: "nearest" }); settingsDisclosure.current.querySelector("summary")?.focus(); } }}>Customise / Advanced</button></div>
+        </div>
+        <section aria-label="Package contents" className="min-w-0 rounded-xl border border-white/15 p-3 text-xs">
+          <h4 className="text-sm font-medium">{PACKAGE_CHOICES.find(c => c.id === purpose)!.label} · {document ? `${document.sheets.length} sheets` : "contents withheld"}</h4>
+          <p className="mt-2">{profile.sheet.format} landscape · {profile.sheet.projectionConvention} · drawing revision {profile.numbering.revision} · Preliminary</p>
+          {document && <ol aria-label="Included sheets in order" className="mt-3 max-h-64 space-y-1 overflow-y-auto">{document.sheets.map(s => <li key={s.id} data-package-sheet={s.id}><button type="button" aria-current={sheet?.id === s.id ? "page" : undefined} className="w-full rounded px-2 py-2 text-left hover:bg-white/10 aria-[current=page]:bg-blue-300/15" onClick={() => showSheet(s.id)}>{s.metadata.number}. {s.metadata.subject}<span className="block text-slate-400">{s.metadata.drawingNumber} · {s.format} · {s.widthMm} × {s.heightMm} mm</span></button></li>)}</ol>}
+          <details className="mt-3"><summary>Excluded / outside this package</summary><ul className="mt-2 list-inside list-disc space-y-1">{packageExclusions(profile, document).map((value, i) => <li key={i}>{value}</li>)}<li>Verified cutting allowances, finished-size calculations and approved purchasing/release documents are not implemented.</li></ul><p className="mt-2">Property sheets: {document?.sheets.filter(s => s.manufacturingComponentId).length ?? "unavailable"}. Counts include actual continuations. The screen Schedule remains available when printed schedules are excluded.</p></details>
+          <details className="mt-3"><summary>Project source &amp; output scope</summary><p className="mt-2 break-all">Engineering revision: {result.specificationRevision}</p><p className="mt-2">Profile: {profile.id}. Export captures this complete generated document. Source, applied values, scope or preference changes regenerate it and cancel an obsolete in-flight export.</p><ul className="mt-2 space-y-1">{[...new Set(document?.sheets.flatMap(s => s.manufacturingComponentId ? [s.manufacturingComponentId] : []) ?? [])].map(id => <li key={id} className="break-all">{id}</li>)}</ul></details>
+        </section>
+      </div>
+      {!document && <p role="alert" className="mt-3 text-sm text-amber-200">{generation.issues.join(" ")}</p>}
+      <details ref={settingsDisclosure} className="mt-4 rounded-xl border border-white/10 p-3"><summary className="cursor-pointer text-sm">Drawing settings &amp; local preferences</summary>
+        <p className="mt-2 text-xs text-slate-400">Customise retains existing values. Changing settings marks the package Custom; selecting a named package reapplies its versioned content choices. Original profile defaults remain available below.</p>
+        <DrawingSettings profile={profile} baseProfileId={baseProfileId} message={preferencesMessage} packageScope={usesPackageScope(profile)}
+          onChange={p => { setProfile(p); setPreferencesMessage(""); }} onSelect={selectProfile}
+          onReset={() => setAction({ title: "Reset drawing settings?", description: "Replace active output settings with the selected original profile defaults. Panel properties and locally saved preferences are unchanged.", run: () => selectProfile(baseProfileId) })} onSave={savePreferences} onLoad={() => setAction({ title: "Load drawing preferences?", description: "Replace active drawing settings with the preferences saved in this browser. Panel drafts and applied properties are unchanged.", run: loadPreferences })} />
       </details>
-      <p className="mt-3 text-xs text-slate-400">{profile.sheet.format} landscape · {profile.name} · {document?.sheets.length ?? 0} pages · {profile.sheet.projectionConvention}. Scales are shown per view.</p>
+      <DrawingReview source={result} properties={manufacturingInput?.properties ?? null} document={document} onNavigate={onNavigate} onSheet={showSheet} />
       {document && sheet ? <>
 
-        <label className="mt-4 block text-sm">Drawing sheet<select aria-label="Drawing sheet" className="ml-3 max-w-full rounded-lg border border-white/20 bg-slate-900 p-2" value={sheet.id} onChange={e => { setSelectedSheet(e.target.value); setHandledRequest(requestedManufacturingDrawing?.serial); }}>{document.sheets.map(s => <option key={s.id} value={s.id}>{s.metadata.number}/{s.metadata.total} · {s.id} · {s.metadata.subject}</option>)}</select></label>
+        <h4 ref={previewHeading} tabIndex={-1} className="mt-4 text-sm font-medium">Sheet preview · {sheet.metadata.number} of {document.sheets.length} · {sheet.metadata.subject}</h4>
+        <label className="mt-3 block text-sm">Drawing sheet<select aria-label="Drawing sheet" className="ml-3 max-w-full rounded-lg border border-white/20 bg-slate-900 p-2" value={sheet.id} onChange={e => { setSelectedSheet(e.target.value); setHandledRequest(requestedManufacturingDrawing?.serial); }}>{document.sheets.map(s => <option key={s.id} value={s.id}>{s.metadata.number}/{s.metadata.total} · {s.id} · {s.metadata.subject}</option>)}</select></label>
         <div className="mt-4 overflow-auto rounded-lg bg-slate-200 p-2 sm:p-4"><div className="min-w-[720px]"><SheetPreview document={document} sheet={sheet} /></div></div>
         <p className="mt-2 text-xs text-slate-400">Scroll the sheet horizontally on small screens. Drawings use parallel projections of source panels and explicit presentation translations. {document.gaPlan.visibility.isometricMode === "diagnostic-wireframe" ? "Diagnostic isometric wireframe includes hidden edges." : "Isometric hidden edges are removed against solid panels."} PDF: print at Actual size / 100%; browser scaling changes physical print scale.</p>
         <details className="mt-4 rounded-xl border border-white/10 p-4"><summary className="cursor-pointer text-sm">Engineering checks & source traceability · {document.reconciliation.panelQuantity} panels · {document.componentDimensionCoverage.displayedDimensionIds.length} component measurements · {document.functionalDimensionCoverage.displayedRequestIds.length} core relationships</summary>

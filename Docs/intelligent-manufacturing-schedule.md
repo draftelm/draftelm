@@ -1,5 +1,7 @@
 # Workshop schedule and issue-to-panel navigation — Phase 5UX.5D.1
 
+**Phase 5UX.5D.2:** [Purpose-based drawing packages](purpose-based-drawing-packages.md) adds Workshop / Detailed Engineering / Custom, exact generated contents and linked review. Original output remains available; project schema v1 and drawing engines remain unchanged.
+
 Schedule now presents the existing applied specification as short role summaries and expandable individual occurrences. The normal view has no horizontally scrolling ten-column table. The complete original ten-field dataset remains available under each occurrence and remains the source used by printed schedules/PDF.
 
 ## Workshop view

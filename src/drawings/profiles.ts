@@ -1,4 +1,5 @@
 import type { DrawingOptions, DrawingProfile } from "./types";
+import { DRAWING_PACKAGE_PROFILE_IDS } from "./types";
 import { STROKE_ROLES } from "./style";
 
 const workshop: DrawingProfile = {
@@ -56,6 +57,7 @@ export function parseDrawingProfile(value: unknown): { profile: DrawingProfile |
   if (v.presentation !== undefined && (!keys(v.presentation, ["lineWeights"]) || !record(v.presentation) || (v.presentation.lineWeights !== undefined && (!keys(v.presentation.lineWeights, [...STROKE_ROLES]) || !record(v.presentation.lineWeights) || Object.values(v.presentation.lineWeights).some(w => typeof w !== "number" || !Number.isFinite(w) || w < 0.13 || w > 0.7))))) issues.push("Company line weights must use semantic roles and finite paper widths from 0.13 to 0.7 mm.");
   if (![1, 2, 3].includes(Number(v.schemaVersion)) || typeof v.schemaVersion !== "number") issues.push("Unsupported drawing profile version.");
   if (!token(v.id) || !text(v.name)) issues.push("Profile ID/name is invalid.");
+  if (typeof v.id === "string" && /^draftelm-(workshop|detailed|custom)-v/.test(v.id) && !Object.values(DRAWING_PACKAGE_PROFILE_IDS).includes(v.id)) issues.push("Unsupported drawing package recipe version. Current drawing settings were not replaced.");
   if (!choice(v.template, ["workshop", "engineering"])) issues.push("Unsupported drawing template.");
   const s = v.sheet;
   if (!keys(s, ["format", "projectionConvention", "isometricMode"]) || !record(s) || !choice(s.format, ["A4", "A3", "A2", "A1"]) || !choice(s.projectionConvention, ["first-angle", "third-angle"]) ||
