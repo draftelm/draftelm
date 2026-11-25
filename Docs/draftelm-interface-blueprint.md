@@ -1,5 +1,7 @@
 # DRAFTELM interface redesign blueprint — Phase 5UX.5A
 
+**Phase 5UX.5C update:** [Compact manufacturing across all component groups](all-component-manufacturing.md) adds four navigation groups (4 fronts / 4 main carcass / 1 back / 20 box panels), derived role views and role-scoped Basic proposals. Older three-group descriptions below are historical. Physical assemblies, generic reviewed Apply and project schema v1 remain unchanged; older broad draft scopes recover intact and require explicit narrowing in Basic.
+
 **Phase 5UX.5B implementation:** [Compact visual manufacturing](compact-visual-manufacturing.md) now provides the compact panel/scope view, contextual product selection, optional supplied product metadata and condensed field review. Historical descriptions below remain as phase records; full-project recovery and approval services are still future work.
 
 **Proposed, not implemented.** Decisions below respond to the [current browser audit](competitor-ux-gap-analysis.md) and the [19-page research input](DRAFTELM-Competitor-UX-and-Workflow-Study.pdf). The [execution plan](ux-redesign-execution-plan.md) divides them into independently testable changes. Preserve the existing engineering and manufacturing contracts.

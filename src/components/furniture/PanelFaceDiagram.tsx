@@ -6,10 +6,11 @@ import { panelFaceView } from "../../manufacturing";
 export default function PanelFaceDiagram({ topology, face, rotation, draft, selectedEdge, onSelect, large = false }: { large?: boolean; topology: PanelTopology; face: FaceKey; rotation: PanelViewRotation; draft: PanelPropertyDraft; selectedEdge: EdgeKey; onSelect: (key: EdgeKey) => void }) {
   const markerId = useId();
   const view = panelFaceView(topology, face, rotation);
-  const scale = Math.min(410 / view.widthMm, 220 / view.heightMm);
+  const wide = view.widthMm >= view.heightMm;
+  // Reserve room for all four readable edge labels on broad top/base/bottom faces.
+  const scale = Math.min(410 / view.widthMm, (wide ? 160 : 220) / view.heightMm);
   const width = large ? view.widthMm * scale : Math.max(60, 176 * view.widthMm / Math.max(view.widthMm, view.heightMm));
   const height = large ? view.heightMm * scale : Math.max(24, 176 * view.heightMm / Math.max(view.widthMm, view.heightMm));
-  const wide = view.widthMm >= view.heightMm;
   const cx = large ? 260 : 130, cy = large ? wide ? 110 : 175 : 125;
   const x = cx - width / 2, y = cy - height / 2;
   const line = { top: [x, y, x + width, y], bottom: [x, y + height, x + width, y + height], left: [x, y, x, y + height], right: [x + width, y, x + width, y + height] };

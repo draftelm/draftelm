@@ -1,5 +1,7 @@
 # DRAFTELM project file format — version 1
 
+**Phase 5UX.5C compatibility:** Project schema remains 1. [Four-group manufacturing navigation](all-component-manufacturing.md) and structural role views derive from saved physical IDs. Older broad carcass/box draft scopes are preserved exactly by the existing import boundary; Basic flags cross-role scopes and requires explicit narrowing before review/Apply. Applied data, pins, drawing settings and draft fields are not migrated or discarded.
+
 Phase 5UX.4 introduces the first **complete** furniture project file: `name.draftelm.json`. It is UTF-8 JSON, downloaded explicitly by the customer. It needs no account, server storage or database. A saved file is a preliminary engineering snapshot, never a manufacturing release or authenticated approval.
 
 The type and validation contract is [projectFile.ts](../src/project/projectFile.ts). `PortableDraftelmProjectFile` describes the on-disk representation; `DraftelmProjectFile` is the validated in-memory representation with regenerated source bindings. The existing furniture and manufacturing types remain the engineering authority.

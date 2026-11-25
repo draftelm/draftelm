@@ -182,7 +182,8 @@ export function parseProjectFile(raw: string): ProjectCandidate {
       const draftMaterial = (p.draft as PanelPropertyDraft).library?.material?.entry.specification;
       const physical = result.components.find(c => c.id === p.componentId)!;
       if (draftMaterial && draftMaterial.status !== "unassigned" && draftMaterial.value.kind === "material" && physical.kind === "panel" && (draftMaterial.value.stockMaterialId !== physical.materialId || draftMaterial.value.nominalThicknessMm !== undefined && draftMaterial.value.nominalThicknessMm !== physical.thickness)) fail("Draft catalogue material is incompatible with the saved panel stock/thickness. Nothing was opened.");
-      // Basic proposals cannot target occurrences outside their existing component group.
+      // Schema-v1 recovery retains original group scopes. Basic separately requires
+      // role-scoped review; old broad carcass/box drafts must not be discarded.
       const group = manufacturingComponentGroups(result).find(g => g.componentIds.includes(String(p.componentId)))!;
       if ((p.guided.scope as string[]).some(id => !group.componentIds.includes(id))) fail("Guided draft scope crosses component groups.");
     }

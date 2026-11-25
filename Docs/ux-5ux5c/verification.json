@@ -1,0 +1,175 @@
+{
+  "phase": "5UX.5C",
+  "result": "PASS",
+  "buildId": "1Q2b-akQrUQphJHRLkQMa",
+  "validation": {
+    "automatedTests": 986,
+    "historicalBaseline": 908,
+    "newAutomatedCases": 78,
+    "typescript": "PASS",
+    "eslint": "PASS",
+    "webpackProductionBuild": "PASS",
+    "browserCheckGroups": 42,
+    "counts": {
+      "allGroups": 6,
+      "compact": 6,
+      "guided": 8,
+      "workspaces": 14,
+      "recovery": 8
+    },
+    "reference": {
+      "panels": 29,
+      "mainCarcassPanels": 4,
+      "internalCarcassPanels": 5,
+      "nominalMeasurements": 87,
+      "coreRelationships": 26,
+      "pdfPages": 16,
+      "referenceSvgAndPdfStreamsUnchanged": true,
+      "manufacturingReady": false,
+      "unverifiedHardwarePurchasing": false
+    },
+    "projectSchema": 1,
+    "multiRoleDraftsRecovered": 3
+  },
+  "notes": [
+    "Before screenshots captured from the prior Phase 5UX.4 production build.",
+    "One concurrent graphics-heavy camera comparison exceeded its existing pixel threshold; the isolated workspace rerun passed unchanged, without camera code or threshold changes."
+  ],
+  "reports": {
+    "allGroups": {
+      "result": "PASS",
+      "source": "Final Webpack production artifacts",
+      "browser": "158.0.8127.37",
+      "checks": [
+        "four-group counts, 1500/1280 desktop preview beside controls, before/after captures and unchanged 16-page reference PDF",
+        "all structural roles use shared Basic, exact stock/thickness products, provisional custom back, excluded occurrence and persistent horizontal physical edge",
+        "role exceptions, compact destructive comparison, three retained drafts, exact version-1 Save/Open and identical regenerated multi-role PDF",
+        "older five-panel carcass draft remains intact in schema v1; explicit narrowing required before Basic review",
+        "same-role mirrored frames still block atomic group Apply; explicitly selected occurrence remains usable",
+        "dynamic five-drawer counts, side/back/bottom B/90 mapping, accessible edge selection, retained mode/workspace selection and 390px keyboard containment"
+      ],
+      "reference": {
+        "groups": [
+          4,
+          4,
+          1,
+          20
+        ],
+        "panels": 29,
+        "pdfPages": 16,
+        "referencePdfStreamsMatched": true
+      },
+      "projectSchema": 1,
+      "recoveredDrafts": 3,
+      "recoveredPins": 5,
+      "multiRolePdfPages": 16,
+      "errors": []
+    },
+    "compact": {
+      "result": "PASS",
+      "source": "production build artifacts",
+      "browser": "158.0.8127.37",
+      "checks": [
+        "first desktop view, smaller desktop, empty catalogue and retained contextual authoring",
+        "multiple exact products, search/details, incompatible thickness and proposal versus applied schedule",
+        "keyboard physical edge mapping, explicit none/unknown, exact scopes, concise complete review, stale catalogue and safe Apply",
+        "differing existing values remain visible; carcass proposals default to the selected structural role",
+        "custom provisional product, local property Save/Load and geometry stale-state safeguards",
+        "mobile containment and keyboard workspace navigation"
+      ],
+      "measurements": [
+        {
+          "viewport": {
+            "width": 1500,
+            "height": 1100
+          },
+          "panel": {
+            "x": 187.15127563476562,
+            "y": 775.4258422851562,
+            "width": 429.6817932128906,
+            "height": 101.1483154296875
+          }
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "panel": {
+            "x": 130.81533813476562,
+            "y": 775.4258422851562,
+            "width": 429.6818542480469,
+            "height": 101.1483154296875
+          }
+        },
+        {
+          "reviewHeight": 412
+        }
+      ],
+      "errors": [],
+      "fixture": "Explicitly synthetic isolated local catalogue; no supplier claims or approvals."
+    },
+    "guided": {
+      "result": "PASS",
+      "checks": [
+        "reference 4/4/1/20 navigation groups; Basic is preset-first and initially empty",
+        "no-preset grain-only group proposal requires review and conserves all schedule occurrences",
+        "catalogue proposals do not commit; catalogue changes invalidate review; applied snapshots stay pinned",
+        "physical edge, unspecified/none and treatment proposals survive face flip/rotation, mode and panel/workspace navigation",
+        "field-specific Basic Apply preserves unrelated pending Advanced values",
+        "role-specific carcass scope excludes back and horizontal panels; individual scope remains usable",
+        "source changes invalidate review and withhold exports without losing the proposal",
+        "local applied-property save, vector PDF, responsive Basic and keyboard navigation"
+      ],
+      "examplePages": 17
+    },
+    "workspaces": {
+      "result": "PASS",
+      "referencePages": 16,
+      "comparedSvgSheets": 16,
+      "comparedPdfPages": 16,
+      "examplePages": 16,
+      "checks": [
+        "initial Design focus, four inputs, shared selection and keyboard workspace navigation",
+        "3D orbit/zoom retained across workspace navigation",
+        "visibility, drawer opening, both explosion modes and reset confirmation",
+        "16 A3 reference pages, vector PDF and pre-change SVG/PDF parity",
+        "multi-panel draft, face/edge, mode and cross-workspace selection persistence; no implicit Apply",
+        "exact bulk scope, confirmation of other dirty targets, conservative grouping and schedule-to-panel selection",
+        "draft undo/restore; explicit applied-property save; load/reset/Escape protection",
+        "retained library creation inputs, reviewed version staging and separate library persistence",
+        "pending-source pinning, stale export withholding, cancellation recovery and explicit provisional rebase",
+        "both profiles/projections; settings, source independence and explicit preference replacement",
+        "synthetic provenance, reversible example and reviewed A3 panel PDF",
+        "390px responsive tasks, contained sheet/table overflow and hidden-panel keyboard exclusion",
+        "No-WebGL fallback retains component selection and manufacturing access",
+        "unsaved applied-data unload warning; source edit during lazy PDF export cancels the stale download"
+      ]
+    },
+    "recovery": {
+      "result": "PASS",
+      "source": "Webpack production build artifacts",
+      "browser": "158.0.8127.37",
+      "checks": [
+        "real portable reference download, no derived geometry snapshots, saved status, 16-page vector PDF parity",
+        "modified dimensions/count, exact company product, per-occurrence exception, first-angle engineering profile and two independent Basic/Advanced drafts",
+        "applied-only exclusion warning/cancellation, real applied-only download, optional draft recovery and no saved review consent",
+        "cancelled replacement preserves modified live model; confirmed atomic restore recovers dimensions, products, exceptions, draft scope/edge and identical applied PDF",
+        "invalid JSON, future version, engine mismatch, missing pins and missing occurrence reject without partial mutation; file chooser and preview cancellation preserve current work",
+        "New project confirmation and new identity, invalid typed input safe save failure, dimension-only link/unload warnings",
+        "390px project workflow, keyboard control order, contained modal focus/Escape and responsive workspace transitions",
+        "confirmed Open invalidates an in-flight lazy PDF export from the replaced project"
+      ],
+      "referencePages": 16,
+      "referencePdfCompared": true,
+      "restoredWidth": 1000,
+      "restoredHeight": 900,
+      "restoredDepth": 550,
+      "restoredDrawerCount": 3,
+      "restoredPanels": 23,
+      "draftCount": 2,
+      "comparedAppliedPdfPages": 16,
+      "errors": []
+    }
+  }
+}

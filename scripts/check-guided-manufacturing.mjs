@@ -41,9 +41,9 @@ const lib = { schemaVersion: 1, id: "synthetic-guided-browser", entries: [entry(
 try {
   await page.goto("http://draftelm-guided-test.local/furniture", { waitUntil: "networkidle" }); await workspace("Manufacturing").click();
   const groups = editor.getByRole("group", { name: "Manufacturing component groups", exact: true });
-  await expect(groups.getByRole("button", { name: /Drawer fronts/ })).toContainText("4 panels"); await expect(groups.getByRole("button", { name: /Carcass/ })).toContainText("5 panels"); await expect(groups.getByRole("button", { name: /Drawer boxes/ })).toContainText("20 panels");
+  await expect(groups.getByRole("button", { name: /Drawer fronts/ })).toContainText("4 panels"); await expect(groups.getByRole("button", { name: /Carcass/ })).toContainText("4 panels"); await expect(groups.getByRole("button", { name: /Back panel/ })).toContainText("1 panel"); await expect(groups.getByRole("button", { name: /Drawer boxes/ })).toContainText("20 panels");
   await expect(select.locator("option")).toHaveCount(5); await expect(guided.getByRole("button", { name: "Add provisional board", exact: true })).toBeVisible(); await expect(editor.getByRole("textbox", { name: "Panel material description", exact: true })).not.toBeVisible();
-  await page.screenshot({ path: path.join(artifacts, "basic-groups.png"), fullPage: true }); pass("reference 4/5/20 identity groups; Basic is preset-first and initially empty");
+  await page.screenshot({ path: path.join(artifacts, "basic-groups.png"), fullPage: true }); pass("reference 4/4/1/20 navigation groups; Basic is preset-first and initially empty");
 
   await openQuestion("Does the panel need a grain direction"); await guided.getByRole("button", { name: /Along displayed width/ }).click(); await guided.getByRole("button", { name: /^Board material/ }).click();
   await prepare(); await expect(review).toContainText(second); await expect(review).toContainText("Preserved:"); await expect(review.getByRole("button", { name: "Apply reviewed proposal", exact: true })).toBeDisabled(); await apply();
@@ -81,8 +81,8 @@ try {
   pass("field-specific Basic Apply preserves unrelated pending Advanced values");
 
   // Group changes cannot auto-map different physical frames or mixed stock.
-  await groups.getByRole("button", { name: /Carcass/ }).click(); await expect(select.locator("option")).toHaveCount(6); await openQuestion("Does the panel need a grain direction"); await guided.getByRole("button", { name: /Along displayed width/ }).click(); await prepare(5); await expect(review.getByRole("alert").first()).toContainText("orientation differs"); await expect(review.getByRole("checkbox", { name: "Confirm guided proposal scope and fields", exact: true })).toBeDisabled();
-  await guided.getByRole("button", { name: "Selected panel only", exact: true }).click(); await prepare(1); await apply(); pass("mixed orientation conflicts block group copying; explicit individual scope remains usable");
+  await groups.getByRole("button", { name: /Carcass/ }).click(); await expect(select.locator("option")).toHaveCount(3); await openQuestion("Does the panel need a grain direction"); await guided.getByRole("button", { name: /Along displayed width/ }).click(); await prepare(2); await expect(review.getByRole("checkbox", { name: "Confirm guided proposal scope and fields", exact: true })).toBeEnabled(); await expect(select.locator('option[value="chest/carcass/back"]')).toHaveCount(0);
+  await guided.getByRole("button", { name: "Selected panel only", exact: true }).click(); await prepare(1); await apply(); pass("role-specific carcass scope excludes back and horizontal panels; individual scope remains usable");
 
   await groups.getByRole("button", { name: /Drawer fronts/ }).click(); await openQuestion("Does the panel need a grain direction"); await guided.getByRole("button", { name: "Non-directional", exact: true }).click(); await prepare();
   await workspace("Design").click(); await page.getByLabel("Carcass width (mm)", { exact: true }).fill("1000"); await workspace("Manufacturing").click(); await expect(editor.getByRole("alert")).toContainText("need review");

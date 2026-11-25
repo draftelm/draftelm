@@ -7,7 +7,7 @@ import type { EdgeKey, EdgeTreatmentPreset, FaceKey, PanelEditReview, PanelManuf
 import PanelFaceDiagram from "./PanelFaceDiagram";
 import GuidedPanelSetup from "./GuidedPanelSetup";
 import { mergePanelDraftFields } from "../../manufacturing";
-import type { ManufacturingComponentGroup, ManufacturingDiagnostic } from "../../manufacturing";
+import type { ManufacturingNavigationGroup, ManufacturingDiagnostic } from "../../manufacturing";
 import CataloguePresetPicker from "./CataloguePresetPicker";
 import { detachChangedCatalogueSelections, collectCatalogueReferences } from "../../manufacturing";
 import type { ManufacturingCatalogue } from "../../manufacturing";
@@ -15,7 +15,7 @@ import type { ManufacturingCatalogue } from "../../manufacturing";
 const inputClass = "mt-1 w-full rounded-lg border border-white/20 bg-slate-900 px-3 py-2 text-sm";
 const buttonClass = "rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10 disabled:opacity-40";
 const PRESETS_KEY = "draftelm.edging-presets.v1";
-export default function PanelPropertyForm({ record, source, document, syntheticExample, mode, onSave, catalogue, onCatalogueChange, onDrawingViewChange, displayView, onDraftStatus, onRequestApply, group, currentRevision, sourceCurrent, diagnostics, recovery, onRecovery }: { recovery?: PanelDraftRecovery; onRecovery: (snapshot: PanelDraftRecovery, dirty: boolean) => void; diagnostics: ManufacturingDiagnostic[]; group: ManufacturingComponentGroup; currentRevision: string; sourceCurrent: boolean; onDraftStatus: (id: string, dirty: boolean) => void; onRequestApply: (ids: string[], apply: () => void) => void; displayView: { face: FaceKey; rotation: PanelViewRotation }; catalogue: ManufacturingCatalogue; onCatalogueChange: (c: ManufacturingCatalogue) => void; onDrawingViewChange: (v: { face: FaceKey; rotation: PanelViewRotation }) => void; record: PanelManufacturingProperties; source: FurnitureResult; document: PanelManufacturingDocument; syntheticExample: boolean; mode: "basic" | "advanced"; onSave: (document: PanelManufacturingDocument, count: number, panelId: string) => void }) {
+export default function PanelPropertyForm({ record, source, document, syntheticExample, mode, onSave, catalogue, onCatalogueChange, onDrawingViewChange, displayView, onDraftStatus, onRequestApply, group, currentRevision, sourceCurrent, diagnostics, recovery, onRecovery }: { recovery?: PanelDraftRecovery; onRecovery: (snapshot: PanelDraftRecovery, dirty: boolean) => void; diagnostics: ManufacturingDiagnostic[]; group: ManufacturingNavigationGroup; currentRevision: string; sourceCurrent: boolean; onDraftStatus: (id: string, dirty: boolean) => void; onRequestApply: (ids: string[], apply: () => void) => void; displayView: { face: FaceKey; rotation: PanelViewRotation }; catalogue: ManufacturingCatalogue; onCatalogueChange: (c: ManufacturingCatalogue) => void; onDrawingViewChange: (v: { face: FaceKey; rotation: PanelViewRotation }) => void; record: PanelManufacturingProperties; source: FurnitureResult; document: PanelManufacturingDocument; syntheticExample: boolean; mode: "basic" | "advanced"; onSave: (document: PanelManufacturingDocument, count: number, panelId: string) => void }) {
   const [guidedPending, setGuidedPending] = useState(!!recovery?.guided.fields.length), [proposalEpoch, setProposalEpoch] = useState(0);
   const initial = panelPropertyDraft(record);
   const fingerprint = manufacturingFingerprint(record);
