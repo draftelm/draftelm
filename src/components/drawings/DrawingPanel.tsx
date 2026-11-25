@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { FurnitureResult } from "../../furniture";
 import { generateDrawingDocument, getDrawingProfile, loadDrawingPreferences, saveDrawingPreferences } from "../../drawings";
 import type { DrawingProfile } from "../../drawings";
+import type { DrawingProjectSettings } from "../../project/projectFile";
 import SheetPreview from "./SheetPreview";
 import DrawingSettings from "./DrawingSettings";
 
@@ -13,10 +14,10 @@ import { manufacturingWorkflowProfile } from "../../drawings/manufacturingOutput
 import ConfirmProjectAction from "../furniture/ConfirmProjectAction";
 import type { ProjectAction } from "../furniture/ConfirmProjectAction";
 
-export default function DrawingPanel({ result, manufacturingInput, requestedManufacturingDrawing, onSelectManufacturingPanel, mode = "drawings", pendingCount = 0 }: { mode?: "drawings" | "schedule"; pendingCount?: number; result: FurnitureResult; manufacturingInput?: ManufacturingDrawingInput; requestedManufacturingDrawing?: { panelId: string; serial: number }; onSelectManufacturingPanel?: (id: string) => void }) {
+export default function DrawingPanel({ result, manufacturingInput, requestedManufacturingDrawing, onSelectManufacturingPanel, mode = "drawings", pendingCount = 0, settings, onSettingsChange }: { settings: DrawingProjectSettings; onSettingsChange: (settings: DrawingProjectSettings) => void; mode?: "drawings" | "schedule"; pendingCount?: number; result: FurnitureResult; manufacturingInput?: ManufacturingDrawingInput; requestedManufacturingDrawing?: { panelId: string; serial: number }; onSelectManufacturingPanel?: (id: string) => void }) {
   const [action, setAction] = useState<ProjectAction | null>(null);
-  const [profile, setProfile] = useState<DrawingProfile>(() => manufacturingInput ? manufacturingWorkflowProfile(getDrawingProfile()) : getDrawingProfile());
-  const [baseProfileId, setBaseProfileId] = useState("furniture-workshop");
+  const { profile, baseProfileId } = settings;
+  const setProfile = (profile: DrawingProfile) => onSettingsChange({ ...settings, profile });
   const [preferencesMessage, setPreferencesMessage] = useState("");
   const [selectedSheet, setSelectedSheet] = useState("GA-001");
   const [handledRequest, setHandledRequest] = useState<number | undefined>();
@@ -25,12 +26,12 @@ export default function DrawingPanel({ result, manufacturingInput, requestedManu
   const generation = useMemo(() => generateDrawingDocument(result, profile, undefined, manufacturingInput), [result, profile, manufacturingInput]);
   const document = generation.document;
   const latestDocument = useRef(document);
-  useEffect(() => { latestDocument.current = document; }, [document]);
+  useEffect(() => { latestDocument.current = document; return () => { latestDocument.current = null; }; }, [document]);
   const requestedPanel = requestedManufacturingDrawing && requestedManufacturingDrawing.serial !== handledRequest ? requestedManufacturingDrawing.panelId : selectedSheet.startsWith("panel:") ? selectedSheet.slice(6) : undefined;
   const sheet = (requestedPanel ? document?.sheets.find(s => s.manufacturingComponentId === requestedPanel && s.viewports.length) : document?.sheets.find(s => s.id === selectedSheet)) ?? document?.sheets[0];
   const annotationModel = sheet?.annotationModel ?? document?.drawingAnnotations;
   function selectProfile(id: string) {
-    setBaseProfileId(id); setProfile(manufacturingInput ? manufacturingWorkflowProfile(getDrawingProfile(id)) : getDrawingProfile(id)); setPreferencesMessage("Profile defaults applied. Preview updated.");
+    onSettingsChange({ baseProfileId: id, profile: manufacturingInput ? manufacturingWorkflowProfile(getDrawingProfile(id)) : getDrawingProfile(id) }); setPreferencesMessage("Profile defaults applied. Preview updated.");
   }
   function savePreferences() {
     try {
@@ -41,7 +42,7 @@ export default function DrawingPanel({ result, manufacturingInput, requestedManu
   function loadPreferences() {
     try {
       const saved = loadDrawingPreferences(window.localStorage);
-      if (saved.profile && saved.baseProfileId) { setProfile(saved.profile); setBaseProfileId(saved.baseProfileId); }
+      if (saved.profile && saved.baseProfileId) { onSettingsChange({ profile: saved.profile, baseProfileId: saved.baseProfileId }); }
       setPreferencesMessage(saved.message);
     } catch { setPreferencesMessage("Browser storage is unavailable. Current settings are unchanged."); }
   }

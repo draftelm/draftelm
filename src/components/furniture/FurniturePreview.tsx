@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useMemo, useState, useRef } from "react";
 import { createDemoChestSpecification, generateFurniture } from "../../furniture";
 import { createPreviewModel, PANEL_STYLES, selectPanels } from "./viewerGeometry";
 import type { PanelRole, PanelSelection } from "./viewerGeometry";
@@ -11,6 +11,10 @@ import ViewerBoundary from "./ViewerBoundary";
 import DrawerControls from "./DrawerControls";
 import ExplosionControls from "./ExplosionControls";
 import PanelManufacturingEditor from "./PanelManufacturingEditor";
+import type { ManufacturingProjectHandle } from "./PanelManufacturingEditor";
+import ProjectFileControls from "./ProjectFileControls";
+import type { DraftelmProjectFile, ManufacturingSessionSnapshot, ProjectContent } from "../../project/projectFile";
+import { manufacturingFingerprint } from "../../manufacturing";
 import WorkspaceTabs from "./WorkspaceTabs";
 import ConfirmProjectAction from "./ConfirmProjectAction";
 import type { ExplosionMode } from "./explosion";
@@ -29,12 +33,22 @@ const FIELDS = [
 const numeric = (value: string) => value.trim() === "" ? NaN : Number(value);
 
 export default function FurniturePreview() {
-  const [workspace, setWorkspace] = useState<"design" | "manufacturing">("design");
+  const [session, setSession] = useState<{ file: DraftelmProjectFile | null; epoch: number }>({ file: null, epoch: 0 });
+  return <FurnitureProjectSession key={session.epoch} initialFile={session.file ?? undefined} onReplace={file => setSession(old => ({ file, epoch: old.epoch + 1 }))} />;
+}
+function FurnitureProjectSession({ initialFile, onReplace }: { initialFile?: DraftelmProjectFile; onReplace: (file: DraftelmProjectFile | null) => void }) {
+  const [identity, setIdentity] = useState(() => initialFile?.identity ?? { id: `draftelm-${Array.from(crypto.getRandomValues(new Uint32Array(4)), n => n.toString(16).padStart(8, "0")).join("")}`, name: "Chest of drawers" });
+  const [sourceSpecification, setSourceSpecification] = useState(initialFile?.specification ?? createDemoChestSpecification());
+  const initialManufacturing: ManufacturingSessionSnapshot | undefined = initialFile ? { ...initialFile.manufacturing, drafts: initialFile.recovery?.panels ?? [] } : undefined;
+  const manufacturing = useRef<ManufacturingProjectHandle>(null);
+  const [editorSignature, setEditorSignature] = useState(initialManufacturing ? manufacturingFingerprint(initialManufacturing) : "");
+  const reportSnapshot = useCallback((signature: string) => setEditorSignature(signature), []);
+  const [workspace, setWorkspace] = useState<"design" | "manufacturing">(initialFile?.presentation.workspace ?? "design");
   const [confirmReset, setConfirmReset] = useState(false);
   const [pendingPanels, setPendingPanels] = useState(0);
   const reportPending = useCallback((count: number) => setPendingPanels(count), []);
-  const [inputs, setInputs] = useState(DEFAULT_INPUTS);
-  const [requestedSelection, setRequestedSelection] = useState<PanelSelection>({ ids: ["chest/drawer-1/front"], activeId: "chest/drawer-1/front" });
+  const [inputs, setInputs] = useState(sourceSpecification ? { width: String(sourceSpecification.dimensions.width), height: String(sourceSpecification.dimensions.height), depth: String(sourceSpecification.dimensions.depth), drawerCount: String(sourceSpecification.drawerCount) } : DEFAULT_INPUTS);
+  const [requestedSelection, setRequestedSelection] = useState<PanelSelection>(initialFile ? { ids: initialFile.presentation.selectedIds, activeId: initialFile.presentation.activeId } : { ids: ["chest/drawer-1/front"], activeId: "chest/drawer-1/front" });
   const [visible, setVisible] = useState(ALL_LAYERS);
   const [resetKey, setResetKey] = useState(0);
   const [drawerPositions, setDrawerPositions] = useState<DrawerPositions>({});
@@ -45,12 +59,12 @@ export default function FurniturePreview() {
   const [rendererReady, setRendererReady] = useState(false);
   const rendererStatus = useCallback((ready: boolean) => { setRendererReady(ready); if (!ready) setExplosionBusy(false); }, []);
   const { specification, result, model } = useMemo(() => {
-    const specification = createDemoChestSpecification();
+    const specification = sourceSpecification ? structuredClone(sourceSpecification) : createDemoChestSpecification();
     specification.dimensions = { width: numeric(inputs.width), height: numeric(inputs.height), depth: numeric(inputs.depth) };
     specification.drawerCount = numeric(inputs.drawerCount);
     const result = generateFurniture(specification);
     return { specification, result, model: createPreviewModel(result) };
-  }, [inputs]);
+  }, [inputs, sourceSpecification]);
   const selection = selectPanels(requestedSelection.ids, model.panels, requestedSelection.activeId);
   const drawers = useMemo(() => groupDrawerPanels(result.assemblies, model), [result.assemblies, model]);
   const positions = useMemo(() => reconcileDrawerPositions(drawers, drawerPositions), [drawers, drawerPositions]);
@@ -59,6 +73,12 @@ export default function FurniturePreview() {
   const parentDrawer = drawers.find(d => d.panels.some(p => p.component.id === selection.activeId));
   const errors = result.issues.filter(i => i.severity === "error");
   const assumptions = result.issues.filter(i => i.severity !== "error");
+  const capture = useCallback((includeDrafts: boolean): ProjectContent => {
+    if (!manufacturing.current) throw new Error("Project editor is not ready. Try again.");
+    const { drafts, ...snapshot } = manufacturing.current.snapshot();
+    return { identity, specification, manufacturing: snapshot, presentation: { workspace, selectedIds: selection.ids, activeId: selection.activeId }, recovery: includeDrafts && drafts.length ? { schemaVersion: 1, projectId: identity.id, engineeringRevision: result.specificationRevision, appliedFingerprint: manufacturingFingerprint(snapshot.properties), panels: drafts } : null };
+  }, [identity, specification, workspace, selection.ids, selection.activeId, result.specificationRevision]);
+  const changeKey = manufacturingFingerprint({ identity, inputs, sourceSpecification, editorSignature });
   function onSelect(ids: string[], activeId?: string) {
     const next = selectPanels(ids, model.panels, activeId);
     setRequestedSelection(next);
@@ -85,19 +105,20 @@ export default function FurniturePreview() {
     setDrawerPositions({}); setExplosionAmount(0); setExplosionBusy(false);
   }
   function reset() {
-    setInputs(DEFAULT_INPUTS); setVisible(ALL_LAYERS);
+    setSourceSpecification(createDemoChestSpecification()); setInputs(DEFAULT_INPUTS); setVisible(ALL_LAYERS);
     clearVisualState(); setExplosionMode("assembly"); setTravelInput(String(DEFAULT_DEMO_TRAVEL_MM));
     setRequestedSelection({ ids: ["chest/drawer-1/front"], activeId: "chest/drawer-1/front" }); setResetKey(k => k + 1);
   }
   return (
     <div className="mx-auto max-w-[1600px] px-4 pb-12 sm:px-8">
-      <header className={`${workspace === "manufacturing" ? "mb-2 mt-0" : "mb-6 mt-8"} flex flex-wrap items-start justify-between gap-3`}>
+      <header hidden={workspace === "manufacturing"} className={`${workspace === "manufacturing" ? "mb-2 mt-0" : "mb-6 mt-8"} flex flex-wrap items-start justify-between gap-3`}>
         <div><p hidden={workspace === "manufacturing"} className="text-sm tracking-wide text-blue-200">DRAFTELM / Furniture project</p><h1 className={`${workspace === "manufacturing" ? "mt-1 text-xl" : "mt-2 text-3xl"} font-semibold tracking-tight`}>Chest of drawers</h1><p hidden={workspace === "manufacturing"} className="mt-2 text-sm text-slate-400">One project · single drawer column · millimetres</p></div>
         <div className="max-w-md rounded-xl border border-amber-300/30 bg-amber-300/10 px-4 py-3 text-sm text-amber-100"><strong>Preliminary design — not manufacturing-ready</strong><p hidden={workspace === "manufacturing"} className="mt-1 text-amber-100/75">Materials, hardware, fixings, loads and stability remain unverified.</p></div>
       </header>
+      <ProjectFileControls compact={workspace === "manufacturing"} identity={identity} onName={name => setIdentity(old => ({ ...old, name }))} capture={capture} changeKey={changeKey} pendingCount={pendingPanels} initialFile={initialFile} onReplace={onReplace} />
       <div className={`${workspace === "manufacturing" ? "mb-3" : "mb-6"} rounded-2xl border border-white/10 bg-slate-900/70 p-2`}>
         <WorkspaceTabs id="furniture-workspace" label="Furniture workspaces" compact={workspace === "manufacturing"} value={workspace} onChange={setWorkspace} items={[{ id: "design", label: "Design", hint: "Size, arrangement and inspection" }, { id: "manufacturing", label: "Manufacturing", hint: "Panel requirements, schedules and drawings" }]} />
-        <p hidden={workspace === "manufacturing" && !pendingPanels} role="status" className="mt-2 px-1 text-xs text-slate-400">{pendingPanels ? `${pendingPanels} panel draft${pendingPanels === 1 ? "" : "s"} retained in this session. Apply in Manufacturing to update the project; drafts are not saved locally.` : "Design and Manufacturing share the same panels and engineering model. Local saves are explicit."}</p>
+        <p hidden={workspace === "manufacturing" && !pendingPanels} role="status" className="mt-2 px-1 text-xs text-slate-400">{pendingPanels ? `${pendingPanels} panel draft${pendingPanels === 1 ? "" : "s"} retained in this session. Apply in Manufacturing to update the project; Save project can include uncommitted draft recovery.` : "Design and Manufacturing share the same panels and engineering model. Save project downloads a complete applied snapshot."}</p>
       </div>
       {errors.length > 0 && <section role="alert" className="mb-5 rounded-xl border border-red-400/30 bg-red-400/10 p-5"><h2 className="font-medium text-red-200">Parameters need attention</h2><ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-red-100">{errors.map((issue, i) => <li key={`${issue.code}-${i}`}>{issue.message}</li>)}</ul><p className="mt-3 text-sm text-red-100">Preview, BOM and export are withheld. Correct the Design inputs. Manufacturing drafts remain in this session.</p></section>}
       <div role="tabpanel" id="furniture-workspace-panel-design" aria-labelledby="furniture-workspace-tab-design" hidden={workspace !== "design"}>
@@ -140,7 +161,7 @@ export default function FurniturePreview() {
       </div>
 
       <div role="tabpanel" id="furniture-workspace-panel-manufacturing" aria-labelledby="furniture-workspace-tab-manufacturing" hidden={workspace !== "manufacturing"}>
-        <PanelManufacturingEditor result={result} activeId={selection.activeId} onSelect={onSelect} onPendingCount={reportPending} />
+        <PanelManufacturingEditor ref={manufacturing} initial={initialManufacturing} onSnapshotChange={reportSnapshot} result={result} activeId={selection.activeId} onSelect={onSelect} onPendingCount={reportPending} />
         <details className="mt-5 rounded-xl border border-white/10 p-4"><summary className="cursor-pointer text-sm">Engineering components & nominal BOM</summary><FurnitureBOM result={result} selection={selection} onSelect={onSelect} /></details>
       </div>
       <details className="mt-5 rounded-xl border border-white/10 p-4 text-sm"><summary className="cursor-pointer text-slate-300">Engineering assumptions & limitations ({assumptions.length})</summary><ul className="mt-3 list-disc space-y-2 pl-5 text-slate-400">{assumptions.map(issue => <li key={issue.code}>{issue.message}</li>)}</ul></details>

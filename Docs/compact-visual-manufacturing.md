@@ -1,5 +1,7 @@
 # Compact visual manufacturing — Phase 5UX.5B
 
+**Phase 5UX.4 implemented:** [Complete project saving and recovery](project-save-recovery.md) now provides portable Save/Open/New project, full source and catalogue/profile recovery, and optional source-bound uncommitted panel drafts. Earlier partial-save audits below are historical where superseded. The [version-1 file contract](project-file-format.md) documents validation, exclusions and compatibility.
+
 Implemented 24 November 2026 from the [5UX.5A audit](competitor-ux-gap-analysis.md), [interface blueprint](draftelm-interface-blueprint.md) and [execution plan](ux-redesign-execution-plan.md). This is a focused drawer-front workflow, extended through the existing rectangular-panel editor. It is not the full proposed project-start, company-account, Review/Export or recovery system.
 
 ## What is visibly simpler

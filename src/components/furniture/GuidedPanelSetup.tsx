@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import type { GuidedRecovery } from "../../project/projectFile";
 import type { FurnitureResult, PanelComponent } from "../../furniture";
 import { applyReviewedPanelFields, catalogueReference, createPanelTopology, emptyEdgeTreatment, manufacturingFingerprint as fingerprint, panelFaceView, panelPropertyDraft, PANEL_PROPOSAL_FIELDS, proposalFieldLabel, proposalValueText, reviewPanelFields, stageCataloguePreset } from "../../manufacturing";
 import type { CatalogueEntry, CatalogueKind, CatalogueTarget, EdgeKey, FaceKey, ManufacturingCatalogue, ManufacturingComponentGroup, PanelFieldReview, PanelManufacturingDocument, PanelManufacturingProperties, PanelPropertyDraft, PanelProposalField, PanelViewRotation, ManufacturingDiagnostic, CatalogueReference } from "../../manufacturing";
@@ -13,21 +14,26 @@ const panelCount = (n: number) => `${n} ${n === 1 ? "panel" : "panels"}`;
 const input = "mt-2 w-full rounded-lg border border-white/20 bg-slate-900 px-3 py-2 text-sm";
 type Question = "material" | "face" | "grain" | "edge" | "finish";
 interface Props {
+  initialRecovery?: GuidedRecovery; onRecovery: (snapshot: GuidedRecovery) => void;
   diagnostics: ManufacturingDiagnostic[]; group: ManufacturingComponentGroup; record: PanelManufacturingProperties; source: FurnitureResult; document: PanelManufacturingDocument; catalogue: ManufacturingCatalogue; onCatalogueChange: (c: ManufacturingCatalogue) => void;
   draft: PanelPropertyDraft; onStage: (draft: PanelPropertyDraft, library?: boolean) => void; view: { face: FaceKey; rotation: PanelViewRotation }; onView: (v: Props["view"]) => void;
   selectedEdge: EdgeKey; onEdge: (key: EdgeKey) => void; onPending: (pending: boolean) => void; epoch: number; currentRevision: string; sourceCurrent: boolean; syntheticExample: boolean;
   onCommit: (next: PanelManufacturingDocument, fields: PanelProposalField[], ids: string[]) => void; onRequestApply: (ids: string[], apply: () => void) => void;
 }
-export default function GuidedPanelSetup({ diagnostics, group, record, source, document, catalogue, onCatalogueChange, draft, onStage, view, onView, selectedEdge, onEdge, onPending, epoch, currentRevision, sourceCurrent, syntheticExample, onCommit, onRequestApply }: Props) {
+export default function GuidedPanelSetup({ diagnostics, group, record, source, document, catalogue, onCatalogueChange, draft, onStage, view, onView, selectedEdge, onEdge, onPending, epoch, currentRevision, sourceCurrent, syntheticExample, onCommit, onRequestApply, initialRecovery, onRecovery }: Props) {
   const reviewElement = useRef<HTMLElement>(null);
-  const [question, setQuestion] = useState<Question>("material"), [fields, setFields] = useState<PanelProposalField[]>([]), [scope, setScope] = useState(group.componentIds);
+  const [question, setQuestion] = useState<Question>(initialRecovery?.question ?? "material"), [fields, setFields] = useState<PanelProposalField[]>(initialRecovery?.fields ?? []), [scope, setScope] = useState(initialRecovery?.scope ?? group.componentIds);
   const [review, setReview] = useState<PanelFieldReview | null>(null), [confirmed, setConfirmed] = useState(false), [error, setError] = useState("");
+  // A clean regenerated source can remove occurrences without remounting this form.
+  // Keep only surviving explicit targets; adding drawers never expands the proposal.
+  if (scope.some(id => !group.componentIds.includes(id))) { setScope(scope.filter(id => group.componentIds.includes(id))); setReview(null); setConfirmed(false); }
   useEffect(() => { if (review) { reviewElement.current?.focus(); reviewElement.current?.scrollIntoView({ block: "start" }); } }, [review]);
   const [seenEpoch, setSeenEpoch] = useState(epoch), [reviewContext, setReviewContext] = useState("");
   if (seenEpoch !== epoch) { setSeenEpoch(epoch); setFields([]); setReview(null); setConfirmed(false); }
   const context = fingerprint({ document, catalogue, draft, fields, scope, currentRevision, sourceCurrent, view, group: group.componentIds, syntheticExample });
   if (review && context !== reviewContext) { setReview(null); setConfirmed(false); }
   useEffect(() => { onPending(fields.length > 0); }, [fields.length, onPending]);
+  useEffect(() => { onRecovery({ fields, scope, question }); }, [fields, scope, question, onRecovery]);
   const panel = source.components.find((p): p is PanelComponent => p.kind === "panel" && p.id === record.componentId)!;
   if (panel.kind !== "panel") return null;
   const topology = createPanelTopology(panel, record.orientation), display = panelFaceView(topology, view.face, view.rotation);
@@ -93,7 +99,7 @@ export default function GuidedPanelSetup({ diagnostics, group, record, source, d
           </div>
         </div>
         <details className="rounded-xl border border-amber-200/15 p-3 text-xs"><summary>Applied group information still needs review</summary>{(["material", "edge", "face", "grain", "finish"] as const).map(k => <button type="button" className="mt-2 block text-left text-blue-100 underline" key={k} onClick={() => setQuestion(k)}>{k === "face" ? "Good face" : k}: {actionSummary(k)}</button>)}<p className="mt-2">Counts can overlap: a provisional board can still lack a grade. These describe applied information, not pending proposals. No manufacturing approval is established.</p></details>
-        <section aria-label="Fields to apply" className="rounded-xl border border-white/10 p-4"><h4 className="text-sm font-medium">Review your proposal · {panelCount(scope.length)}</h4><div className="mt-3 flex flex-wrap gap-3">{PANEL_PROPOSAL_FIELDS.filter(f => fields.includes(f) || fingerprint(mergeDraftForCompare(f)) !== fingerprint(panelPropertyDraft(record))).map(f => <label className="flex items-center gap-2 text-xs" key={f}><input type="checkbox" aria-label={`Include ${label(f)}`} checked={fields.includes(f)} onChange={e => { setFields(old => e.target.checked ? [...old, f] : old.filter(x => x !== f)); setReview(null); }} />{label(f)}</label>)}</div>{!fields.length && <p className="mt-2 text-xs text-slate-400">No fields selected. Choose a product or a visual requirement; skipping never clears values.</p>}<button type="button" className={`${button} mt-3 bg-blue-600/40`} disabled={!fields.length || !scope.length || !sourceCurrent} onClick={prepare}>Review proposal for {panelCount(scope.length)}</button><p className="mt-2 text-xs text-slate-400">Drawings and schedules use applied values. Save locally is a separate, partial save.</p></section>
+        <section aria-label="Fields to apply" className="rounded-xl border border-white/10 p-4"><h4 className="text-sm font-medium">Review your proposal · {panelCount(scope.length)}</h4><div className="mt-3 flex flex-wrap gap-3">{PANEL_PROPOSAL_FIELDS.filter(f => fields.includes(f) || fingerprint(mergeDraftForCompare(f)) !== fingerprint(panelPropertyDraft(record))).map(f => <label className="flex items-center gap-2 text-xs" key={f}><input type="checkbox" aria-label={`Include ${label(f)}`} checked={fields.includes(f)} onChange={e => { setFields(old => e.target.checked ? [...old, f] : old.filter(x => x !== f)); setReview(null); }} />{label(f)}</label>)}</div>{!fields.length && <p className="mt-2 text-xs text-slate-400">No fields selected. Choose a product or a visual requirement; skipping never clears values.</p>}<button type="button" className={`${button} mt-3 bg-blue-600/40`} disabled={!fields.length || !scope.length || !sourceCurrent} onClick={prepare}>Review proposal for {panelCount(scope.length)}</button><p className="mt-2 text-xs text-slate-400">Drawings and schedules use applied values. Save project downloads applied values, with optional uncommitted draft recovery.</p></section>
       </section>
     </div>
     {error && <p role="alert" className="mt-3 text-sm text-red-200">{error}</p>}

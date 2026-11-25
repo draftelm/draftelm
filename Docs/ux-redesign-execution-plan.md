@@ -1,5 +1,7 @@
 # UX redesign execution plan — Phase 5UX.5A
 
+**Phase 5UX.4 implemented:** [Complete project saving and recovery](project-save-recovery.md) now provides portable Save/Open/New project, full source and catalogue/profile recovery, and optional source-bound uncommitted panel drafts. Earlier partial-save audits below are historical where superseded. The [version-1 file contract](project-file-format.md) documents validation, exclusions and compatibility.
+
 **Phase 5UX.5B implementation:** [Compact visual manufacturing](compact-visual-manufacturing.md) now provides the compact panel/scope view, contextual product selection, optional supplied product metadata and condensed field review. Historical descriptions below remain as phase records; full-project recovery and approval services are still future work.
 
 **Planning only, 24 November 2026.** The [gap analysis](competitor-ux-gap-analysis.md) records observations; the [interface blueprint](draftelm-interface-blueprint.md) defines proposed behaviour. This document authorises no source change or release transition. Milestone labels below are proposed planning labels, not claims that 5UX.4 or later code exists.

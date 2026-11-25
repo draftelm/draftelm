@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import type { PanelDraftRecovery, GuidedRecovery } from "../../project/projectFile";
 import type { FurnitureResult } from "../../furniture";
 import { applyReviewedPanelPropertyEdit, createPanelTopology, emptyEdgeTreatment, manufacturingFingerprint, panelFaceView, panelPropertyDraft, parseEdgeTreatmentPresets, reviewPanelPropertyEdit } from "../../manufacturing";
 import type { EdgeKey, EdgeTreatmentPreset, FaceKey, PanelEditReview, PanelManufacturingDocument, PanelManufacturingProperties, PanelPropertyDraft, PanelViewRotation } from "../../manufacturing";
@@ -14,15 +15,15 @@ import type { ManufacturingCatalogue } from "../../manufacturing";
 const inputClass = "mt-1 w-full rounded-lg border border-white/20 bg-slate-900 px-3 py-2 text-sm";
 const buttonClass = "rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10 disabled:opacity-40";
 const PRESETS_KEY = "draftelm.edging-presets.v1";
-export default function PanelPropertyForm({ record, source, document, syntheticExample, mode, onSave, catalogue, onCatalogueChange, onDrawingViewChange, displayView, onDraftStatus, onRequestApply, group, currentRevision, sourceCurrent, diagnostics }: { diagnostics: ManufacturingDiagnostic[]; group: ManufacturingComponentGroup; currentRevision: string; sourceCurrent: boolean; onDraftStatus: (id: string, dirty: boolean) => void; onRequestApply: (ids: string[], apply: () => void) => void; displayView: { face: FaceKey; rotation: PanelViewRotation }; catalogue: ManufacturingCatalogue; onCatalogueChange: (c: ManufacturingCatalogue) => void; onDrawingViewChange: (v: { face: FaceKey; rotation: PanelViewRotation }) => void; record: PanelManufacturingProperties; source: FurnitureResult; document: PanelManufacturingDocument; syntheticExample: boolean; mode: "basic" | "advanced"; onSave: (document: PanelManufacturingDocument, count: number, panelId: string) => void }) {
-  const [guidedPending, setGuidedPending] = useState(false), [proposalEpoch, setProposalEpoch] = useState(0);
+export default function PanelPropertyForm({ record, source, document, syntheticExample, mode, onSave, catalogue, onCatalogueChange, onDrawingViewChange, displayView, onDraftStatus, onRequestApply, group, currentRevision, sourceCurrent, diagnostics, recovery, onRecovery }: { recovery?: PanelDraftRecovery; onRecovery: (snapshot: PanelDraftRecovery, dirty: boolean) => void; diagnostics: ManufacturingDiagnostic[]; group: ManufacturingComponentGroup; currentRevision: string; sourceCurrent: boolean; onDraftStatus: (id: string, dirty: boolean) => void; onRequestApply: (ids: string[], apply: () => void) => void; displayView: { face: FaceKey; rotation: PanelViewRotation }; catalogue: ManufacturingCatalogue; onCatalogueChange: (c: ManufacturingCatalogue) => void; onDrawingViewChange: (v: { face: FaceKey; rotation: PanelViewRotation }) => void; record: PanelManufacturingProperties; source: FurnitureResult; document: PanelManufacturingDocument; syntheticExample: boolean; mode: "basic" | "advanced"; onSave: (document: PanelManufacturingDocument, count: number, panelId: string) => void }) {
+  const [guidedPending, setGuidedPending] = useState(!!recovery?.guided.fields.length), [proposalEpoch, setProposalEpoch] = useState(0);
   const initial = panelPropertyDraft(record);
   const fingerprint = manufacturingFingerprint(record);
   const [savedFingerprint, setSavedFingerprint] = useState(fingerprint);
-  const [draft, setDraft] = useState(initial), [history, setHistory] = useState<PanelPropertyDraft[]>([]);
+  const [draft, setDraft] = useState(recovery?.draft ?? initial), [history, setHistory] = useState<PanelPropertyDraft[]>([]);
   const { face, rotation } = displayView;
-  const [selectedEdge, setSelectedEdge] = useState<EdgeKey>("v-min");
-  const [scope, setScope] = useState<string[]>([record.componentId]), [review, setReview] = useState<PanelEditReview | null>(null), [confirmed, setConfirmed] = useState(false), [error, setError] = useState("");
+  const [selectedEdge, setSelectedEdge] = useState<EdgeKey>(recovery?.selectedEdge ?? "v-min");
+  const [scope, setScope] = useState<string[]>(recovery?.advancedScope ?? [record.componentId]), [review, setReview] = useState<PanelEditReview | null>(null), [confirmed, setConfirmed] = useState(false), [error, setError] = useState("");
   const [presets, setPresets] = useState<EdgeTreatmentPreset[]>([]), [presetName, setPresetName] = useState(""), [presetScope, setPresetScope] = useState<"project" | "company">("project"), [presetMessage, setPresetMessage] = useState("");
   // Synchronize a newly applied/loaded record while retaining face, rotation and
   // loaded presets. Mode changes do not replace the record or the pending draft.
@@ -30,8 +31,10 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
     setSavedFingerprint(fingerprint); setProposalEpoch(n => n + 1); setDraft(initial); setHistory([]); setScope([record.componentId]); setReview(null); setConfirmed(false); setError("");
   }
   if (review && review.documentFingerprint !== manufacturingFingerprint(document)) { setReview(null); setConfirmed(false); }
+  const [guidedRecovery, setGuidedRecovery] = useState<GuidedRecovery>(recovery?.guided ?? { fields: [], scope: group.componentIds, question: "material" });
   const dirty = manufacturingFingerprint(draft) !== manufacturingFingerprint(initial) || guidedPending;
   useEffect(() => { onDraftStatus(record.componentId, dirty); }, [record.componentId, dirty, onDraftStatus]);
+  useEffect(() => { onRecovery({ componentId: record.componentId, baseRecordFingerprint: fingerprint, draft, selectedEdge, advancedScope: scope, guided: guidedRecovery }, dirty); }, [record.componentId, fingerprint, draft, selectedEdge, scope, guidedRecovery, dirty, onRecovery]);
   const panel = source.components.find(p => p.kind === "panel" && p.id === record.componentId)!;
   if (panel.kind !== "panel") return null;
   const topology = createPanelTopology(panel, record.orientation), view = panelFaceView(topology, face, rotation);
@@ -59,7 +62,7 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
   }
   return <div>
     <div hidden={mode !== "basic"}>
-      <GuidedPanelSetup onCatalogueChange={onCatalogueChange} diagnostics={diagnostics} group={group} record={record} source={source} document={document} catalogue={catalogue} draft={draft} onStage={update} view={displayView} onView={onDrawingViewChange} selectedEdge={selectedEdge} onEdge={setSelectedEdge} onPending={setGuidedPending} epoch={proposalEpoch} currentRevision={currentRevision} sourceCurrent={sourceCurrent} syntheticExample={syntheticExample} onRequestApply={onRequestApply} onCommit={(next, fields, ids) => {
+      <GuidedPanelSetup initialRecovery={recovery?.guided} onRecovery={setGuidedRecovery} onCatalogueChange={onCatalogueChange} diagnostics={diagnostics} group={group} record={record} source={source} document={document} catalogue={catalogue} draft={draft} onStage={update} view={displayView} onView={onDrawingViewChange} selectedEdge={selectedEdge} onEdge={setSelectedEdge} onPending={setGuidedPending} epoch={proposalEpoch} currentRevision={currentRevision} sourceCurrent={sourceCurrent} syntheticExample={syntheticExample} onRequestApply={onRequestApply} onCommit={(next, fields, ids) => {
         const applied = next.panels.find(p => p.componentId === record.componentId)!;
         setSavedFingerprint(manufacturingFingerprint(applied));
         // Rebase only fields actually applied to the representative; retain other Advanced edits.
@@ -71,7 +74,7 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
       <button type="button" hidden={mode !== "advanced"} className={`${buttonClass} bg-blue-600/40`} disabled={!scope.length || scope.length > 1 && !confirmed} onClick={save}>Apply to current project</button>
       <button type="button" className={buttonClass} disabled={!history.length} onClick={() => { setDraft(history[history.length - 1]); setHistory(h => h.slice(0, -1)); setReview(null); setConfirmed(false); }}>Undo draft change</button>
       <button type="button" className={buttonClass} disabled={!dirty} onClick={() => { update(initial, true); setProposalEpoch(n => n + 1); }}>Restore applied values</button>
-      <p role="status" className="text-sm text-blue-200">{dirty ? "Pending draft — not applied or saved locally. Apply updates drawings and schedules." : "Applied project values — use Save locally to keep them for later."}</p>
+      <p role="status" className="text-sm text-blue-200">{dirty ? "Pending draft — not applied. Save project can include an uncommitted recovery copy." : "Applied project values — use Save project to download the complete project."}</p>
     </div>
     {error && <p role="alert" className="mt-3 text-sm text-red-200">{error}</p>}
     <div hidden={mode !== "advanced"}>
