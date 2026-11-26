@@ -1,10 +1,14 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useCallback, useMemo, useState, useRef } from "react";
+import { useCallback, useSyncExternalStore, useMemo, useState, useRef } from "react";
 import { createDemoChestSpecification, generateFurniture } from "../../furniture";
 import { createPreviewModel, PANEL_STYLES, selectPanels } from "./viewerGeometry";
 import type { PanelRole, PanelSelection } from "./viewerGeometry";
+import UnifiedPartsTree from "./UnifiedPartsTree";
+import { taskArea, unifiedFlag } from "./unifiedWorkspace";
+import type { ManufacturingArea, UnifiedTask } from "./unifiedWorkspace";
+import "./unified-workspace.css";
 import ComponentInspector from "./ComponentInspector";
 import FurnitureBOM from "./FurnitureBOM";
 import ViewerBoundary from "./ViewerBoundary";
@@ -32,11 +36,16 @@ const FIELDS = [
 ] as const;
 const numeric = (value: string) => value.trim() === "" ? NaN : Number(value);
 
+const subscribeWorkspaceFlag = (changed: () => void) => { window.addEventListener("popstate", changed); return () => window.removeEventListener("popstate", changed); };
+
 export default function FurniturePreview() {
   const [session, setSession] = useState<{ file: DraftelmProjectFile | null; epoch: number }>({ file: null, epoch: 0 });
-  return <FurnitureProjectSession key={session.epoch} initialFile={session.file ?? undefined} onReplace={file => setSession(old => ({ file, epoch: old.epoch + 1 }))} />;
+  const flag = useSyncExternalStore(subscribeWorkspaceFlag, () => unifiedFlag(window.location.search, process.env.NEXT_PUBLIC_DRAFTELM_UNIFIED_WORKSPACE), () => false);
+  const [override, setUnified] = useState<boolean | null>(null);
+  const unified = override ?? flag;
+  return <div className={unified ? "unified-workspace" : "legacy-workspace"}><div className="workspace-feature-control"><span>DRAFTELM <small> / Live workspace prototype · preliminary</small></span><button type="button" aria-pressed={unified} onClick={() => setUnified(!unified)}>{unified ? "Use original workspace" : "Try light workspace"}</button></div><FurnitureProjectSession unified={unified} key={session.epoch} initialFile={session.file ?? undefined} onReplace={file => setSession(old => ({ file, epoch: old.epoch + 1 }))} /></div>;
 }
-function FurnitureProjectSession({ initialFile, onReplace }: { initialFile?: DraftelmProjectFile; onReplace: (file: DraftelmProjectFile | null) => void }) {
+function FurnitureProjectSession({ unified, initialFile, onReplace }: { unified: boolean; initialFile?: DraftelmProjectFile; onReplace: (file: DraftelmProjectFile | null) => void }) {
   const [identity, setIdentity] = useState(() => initialFile?.identity ?? { id: `draftelm-${Array.from(crypto.getRandomValues(new Uint32Array(4)), n => n.toString(16).padStart(8, "0")).join("")}`, name: "Chest of drawers" });
   const [sourceSpecification, setSourceSpecification] = useState(initialFile?.specification ?? createDemoChestSpecification());
   const initialManufacturing: ManufacturingSessionSnapshot | undefined = initialFile ? { ...initialFile.manufacturing, drafts: initialFile.recovery?.panels ?? [] } : undefined;
@@ -44,6 +53,11 @@ function FurnitureProjectSession({ initialFile, onReplace }: { initialFile?: Dra
   const [editorSignature, setEditorSignature] = useState(initialManufacturing ? manufacturingFingerprint(initialManufacturing) : "");
   const reportSnapshot = useCallback((signature: string) => setEditorSignature(signature), []);
   const [workspace, setWorkspace] = useState<"design" | "manufacturing">(initialFile?.presentation.workspace ?? "design");
+  const [unifiedTask, setUnifiedTask] = useState<UnifiedTask>(initialManufacturing?.area === "drawings" ? "drawings" : initialFile?.presentation.workspace === "manufacturing" ? "manufacturing" : "design");
+  const [miniModel, setMiniModel] = useState(false);
+  const onAreaNavigate = useCallback((area: ManufacturingArea) => { setWorkspace("manufacturing"); setUnifiedTask(area === "drawings" ? "drawings" : area === "schedule" ? "inspect" : "manufacturing"); }, []);
+  function changeWorkspace(value: "design" | "manufacturing") { setWorkspace(value); const area = manufacturing.current?.area; setUnifiedTask(value === "design" ? "design" : area === "drawings" ? "drawings" : area === "schedule" ? "inspect" : "manufacturing"); }
+  function selectTask(task: UnifiedTask) { setUnifiedTask(task); setWorkspace(task === "design" ? "design" : "manufacturing"); if (task !== "design") manufacturing.current?.openArea(taskArea(task)); }
   const [confirmReset, setConfirmReset] = useState(false);
   const [pendingPanels, setPendingPanels] = useState(0);
   const reportPending = useCallback((count: number) => setPendingPanels(count), []);
@@ -110,21 +124,24 @@ function FurnitureProjectSession({ initialFile, onReplace }: { initialFile?: Dra
     setRequestedSelection({ ids: ["chest/drawer-1/front"], activeId: "chest/drawer-1/front" }); setResetKey(k => k + 1);
   }
   return (
-    <div className="mx-auto max-w-[1600px] px-4 pb-12 sm:px-8">
-      <header hidden={workspace === "manufacturing"} className={`${workspace === "manufacturing" ? "mb-2 mt-0" : "mb-6 mt-8"} flex flex-wrap items-start justify-between gap-3`}>
+    <div className={unified ? `unified-session unified-task-${unifiedTask}${miniModel ? " unified-mini-model" : ""}` : "mx-auto max-w-[1600px] px-4 pb-12 sm:px-8"}>
+      <header hidden={unified || workspace === "manufacturing"} className={`${workspace === "manufacturing" ? "mb-2 mt-0" : "mb-6 mt-8"} flex flex-wrap items-start justify-between gap-3`}>
         <div><p hidden={workspace === "manufacturing"} className="text-sm tracking-wide text-blue-200">DRAFTELM / Furniture project</p><h1 className={`${workspace === "manufacturing" ? "mt-1 text-xl" : "mt-2 text-3xl"} font-semibold tracking-tight`}>Chest of drawers</h1><p hidden={workspace === "manufacturing"} className="mt-2 text-sm text-slate-400">One project · single drawer column · millimetres</p></div>
         <div className="max-w-md rounded-xl border border-amber-300/30 bg-amber-300/10 px-4 py-3 text-sm text-amber-100"><strong>Preliminary design — not manufacturing-ready</strong><p hidden={workspace === "manufacturing"} className="mt-1 text-amber-100/75">Materials, hardware, fixings, loads and stability remain unverified.</p></div>
       </header>
-      <ProjectFileControls compact={workspace === "manufacturing"} identity={identity} onName={name => setIdentity(old => ({ ...old, name }))} capture={capture} changeKey={changeKey} pendingCount={pendingPanels} initialFile={initialFile} onReplace={onReplace} />
-      <div className={`${workspace === "manufacturing" ? "mb-3" : "mb-6"} rounded-2xl border border-white/10 bg-slate-900/70 p-2`}>
-        <WorkspaceTabs id="furniture-workspace" label="Furniture workspaces" compact={workspace === "manufacturing"} value={workspace} onChange={setWorkspace} items={[{ id: "design", label: "Design", hint: "Size, arrangement and inspection" }, { id: "manufacturing", label: "Manufacturing", hint: "Panel requirements, schedules and drawings" }]} />
+      <ProjectFileControls compact={unified || workspace === "manufacturing"} identity={identity} onName={name => setIdentity(old => ({ ...old, name }))} capture={capture} changeKey={changeKey} pendingCount={pendingPanels} initialFile={initialFile} onReplace={onReplace} />
+      <div className={`legacy-workspace-nav ${workspace === "manufacturing" ? "mb-3" : "mb-6"} rounded-2xl border border-white/10 bg-slate-900/70 p-2`}>
+        <WorkspaceTabs id="furniture-workspace" label="Furniture workspaces" compact={workspace === "manufacturing"} value={workspace} onChange={changeWorkspace} items={[{ id: "design", label: "Design", hint: "Size, arrangement and inspection" }, { id: "manufacturing", label: "Manufacturing", hint: "Panel requirements, schedules and drawings" }]} />
         <p hidden={workspace === "manufacturing" && !pendingPanels} role="status" className="mt-2 px-1 text-xs text-slate-400">{pendingPanels ? `${pendingPanels} panel draft${pendingPanels === 1 ? "" : "s"} retained in this session. Apply in Manufacturing to update the project; Save project can include uncommitted draft recovery.` : "Design and Manufacturing share the same panels and engineering model. Save project downloads a complete applied snapshot."}</p>
       </div>
+      {unified && <div className="unified-task-bar"><WorkspaceTabs compact panelId="unified-stage" id="unified-task" label="Unified project views" value={unifiedTask} onChange={selectTask} items={[{id:"design",label:"Design"},{id:"manufacturing",label:"Manufacturing"},{id:"inspect",label:"Inspect"},{id:"drawings",label:"Drawings review"}]} /><span>{pendingPanels} pending panel drafts · not applied</span>{unifiedTask === "drawings" && <button type="button" aria-pressed={miniModel} onClick={()=>setMiniModel(!miniModel)}>Inspect in 3D</button>}</div>}
       {errors.length > 0 && <section role="alert" className="mb-5 rounded-xl border border-red-400/30 bg-red-400/10 p-5"><h2 className="font-medium text-red-200">Parameters need attention</h2><ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-red-100">{errors.map((issue, i) => <li key={`${issue.code}-${i}`}>{issue.message}</li>)}</ul><p className="mt-3 text-sm text-red-100">Preview, BOM and export are withheld. Correct the Design inputs. Manufacturing drafts remain in this session.</p></section>}
-      <div role="tabpanel" id="furniture-workspace-panel-design" aria-labelledby="furniture-workspace-tab-design" hidden={workspace !== "design"}>
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-3"><div><h2 className="text-xl font-medium">Shape your cabinet</h2><p className="mt-1 text-sm text-slate-400">Set the carcass size, then inspect the assembly.</p></div><button type="button" className="rounded-lg bg-blue-600 px-4 py-2 text-sm" onClick={() => { setWorkspace("manufacturing"); document.getElementById("furniture-workspace-tab-manufacturing")?.focus(); }}>Set up manufacturing</button></div>
-      <div className="grid items-start gap-5 xl:grid-cols-[240px_minmax(0,1fr)_300px]">
+      <div className="furniture-workspace-stage" id="unified-stage" role={unified ? "tabpanel" : undefined} aria-labelledby={unified ? `unified-task-tab-${unifiedTask}` : undefined}>
+      <div className="design-zone" role="tabpanel" id="furniture-workspace-panel-design" aria-labelledby="furniture-workspace-tab-design" hidden={!unified && workspace !== "design"}>
+      <div className="design-heading mb-4 flex flex-wrap items-center justify-between gap-3"><div><h2 className="text-xl font-medium">Shape your cabinet</h2><p className="mt-1 text-sm text-slate-400">Set the carcass size, then inspect the assembly.</p></div><button type="button" className="rounded-lg bg-blue-600 px-4 py-2 text-sm" onClick={() => { changeWorkspace("manufacturing"); document.getElementById("furniture-workspace-tab-manufacturing")?.focus(); }}>Set up manufacturing</button></div>
+      <div className="design-grid grid items-start gap-5 xl:grid-cols-[240px_minmax(0,1fr)_300px]">
         <section className="rounded-2xl border border-white/10 bg-white/[0.03] p-5" aria-label="Furniture parameters">
+          <details className="workspace-dimensions" open={!unified}><summary>Design dimensions & visibility</summary>
           <h2 className="text-lg font-medium">Dimensions</h2>
           <div className="mt-4 grid grid-cols-2 gap-4 xl:grid-cols-1">{FIELDS.map(field => (
             <label key={field.key} className="block text-sm" htmlFor={`furniture-${field.key}`}>
@@ -144,27 +161,30 @@ function FurnitureProjectSession({ initialFile, onReplace }: { initialFile?: Dra
           </fieldset>
           <p className="mt-4 text-xs leading-relaxed text-slate-400">Hide outer panels to inspect the boxes. Layer visibility does not change the engineering specification or BOM.</p>
           </details>
+          </details>
+          {unified && <UnifiedPartsTree source={result} activeId={selection.activeId} onSelect={onSelect} />}
         </section>
         <section className="overflow-hidden rounded-2xl border border-white/10 bg-[#101b2b]" aria-label="Interactive furniture model">
           <div className="flex items-center justify-between border-b border-white/10 px-4 py-3 text-sm"><span aria-live="polite">{model.error ? "Preview unavailable" : `${model.panels.length} physical panels`}</span><button type="button" disabled={!!model.error} className="rounded border border-white/20 px-3 py-1 disabled:opacity-40" onClick={() => setResetKey(k => k + 1)}>Reset view</button></div>
           <div className="h-[450px] touch-none sm:h-[570px]" aria-label="3D panel canvas">
-            {model.error ? <div role="status" className="flex h-full items-center justify-center p-8 text-center text-amber-200">{model.error}</div> : <ViewerBoundary onFailure={() => rendererStatus(false)}><FurnitureCanvas key={result.specificationRevision} model={model} drawers={drawers} positions={positions} maximumMm={maximumMm} visible={visible} selectedIds={motionSelection.highlightedIds} onSelect={onSelect} resetKey={resetKey} explosionMode={explosionMode} explosionAmount={explosionAmount} explosionBusy={explosionBusy} onExplosionBusy={setExplosionBusy} onRendererReady={rendererStatus} /></ViewerBoundary>}
+            {model.error ? <div role="status" className="flex h-full items-center justify-center p-8 text-center text-amber-200">{model.error}</div> : <ViewerBoundary onFailure={() => rendererStatus(false)}><FurnitureCanvas key={result.specificationRevision} model={model} drawers={drawers} positions={positions} maximumMm={maximumMm} visible={visible} background={unified ? "#eef0eb" : undefined} selectedIds={unified ? selection.ids : motionSelection.highlightedIds} onSelect={onSelect} resetKey={resetKey} explosionMode={explosionMode} explosionAmount={explosionAmount} explosionBusy={explosionBusy} onExplosionBusy={setExplosionBusy} onRendererReady={rendererStatus} /></ViewerBoundary>}
           </div>
           <div className="border-t border-white/10 px-4 py-3 text-xs leading-relaxed text-slate-400"><p>Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.</p><p className="mt-1">World axes: X right · Y up · Z rearward. Drawers open along negative Z. Hardware allowances are listed in the BOM, not modelled as physical parts.</p></div>
         </section>
-        <ComponentInspector model={model} result={result} specification={specification} selection={selection} highlightedCount={motionSelection.highlightedIds.length} parentDrawerName={parentDrawer?.name} onSelect={onSelect} />
+        <div className="legacy-component-inspector"><ComponentInspector model={model} result={result} specification={specification} selection={selection} highlightedCount={motionSelection.highlightedIds.length} parentDrawerName={parentDrawer?.name} onSelect={onSelect} /></div>
       </div>
-      <details className="mt-5 rounded-2xl border border-white/10 p-4"><summary className="cursor-pointer text-sm font-medium">Inspect movement & exploded assembly</summary>
+      <details className="model-tools mt-5 rounded-2xl border border-white/10 p-4"><summary className="cursor-pointer text-sm font-medium">Inspect movement & exploded assembly</summary>
       <ExplosionControls mode={explosionMode} amount={explosionAmount} disabled={!!model.error} busy={explosionAmount > 0 || explosionBusy} onMode={setExplosionMode} onAmount={changeExplosion} onReset={() => changeExplosion(0)} />
       <DrawerControls suspended={explosionAmount > 0 || explosionBusy} drawers={drawers} positions={positions} selectedIds={motionSelection.drawerIds} travelInput={travelInput} visible={visible} onSelect={selectDrawer} onOpening={(id, value) => setDrawerPositions(current => setDrawerOpening(drawers, current, id, value))} onTravel={setTravelInput} onReset={() => setDrawerPositions(resetDrawerPositions(drawers))} />
       </details>
       </div>
 
-      <div role="tabpanel" id="furniture-workspace-panel-manufacturing" aria-labelledby="furniture-workspace-tab-manufacturing" hidden={workspace !== "manufacturing"}>
-        <PanelManufacturingEditor ref={manufacturing} initial={initialManufacturing} onSnapshotChange={reportSnapshot} result={result} activeId={selection.activeId} onSelect={onSelect} onPendingCount={reportPending} />
-        <details className="mt-5 rounded-xl border border-white/10 p-4"><summary className="cursor-pointer text-sm">Engineering components & nominal BOM</summary><FurnitureBOM result={result} selection={selection} onSelect={onSelect} /></details>
+      <div className="manufacturing-zone" role="tabpanel" id="furniture-workspace-panel-manufacturing" aria-labelledby="furniture-workspace-tab-manufacturing" hidden={!unified && workspace !== "manufacturing"}>
+        <PanelManufacturingEditor selectionEvent={requestedSelection} unified={unified} onAreaNavigate={onAreaNavigate} ref={manufacturing} initial={initialManufacturing} onSnapshotChange={reportSnapshot} result={result} activeId={selection.activeId} onSelect={onSelect} onPendingCount={reportPending} />
+        <details className="legacy-engineering-bom mt-5 rounded-xl border border-white/10 p-4"><summary className="cursor-pointer text-sm">Engineering components & nominal BOM</summary><FurnitureBOM result={result} selection={selection} onSelect={onSelect} /></details>
       </div>
-      <details className="mt-5 rounded-xl border border-white/10 p-4 text-sm"><summary className="cursor-pointer text-slate-300">Engineering assumptions & limitations ({assumptions.length})</summary><ul className="mt-3 list-disc space-y-2 pl-5 text-slate-400">{assumptions.map(issue => <li key={issue.code}>{issue.message}</li>)}</ul></details>
+      </div>
+      <details className="engineering-assumptions mt-5 rounded-xl border border-white/10 p-4 text-sm"><summary className="cursor-pointer text-slate-300">Engineering assumptions & limitations ({assumptions.length})</summary><ul className="mt-3 list-disc space-y-2 pl-5 text-slate-400">{assumptions.map(issue => <li key={issue.code}>{issue.message}</li>)}</ul></details>
       {confirmReset && <ConfirmProjectAction action={{ title: "Reset design to the reference?", description: "Restore 900 × 850 × 500 mm and four drawers, reset inspection tools and select the first front. Applied properties and pending drafts are retained; changed source bindings will require review. Locally saved data is unchanged.", run: reset }} onClose={() => setConfirmReset(false)} />}
     </div>
   );

@@ -1,0 +1,62 @@
+{
+  "buildId": "XTMXs2MxmI0UFmzzTIVvX",
+  "captures": [
+    {
+      "name": "before-design",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "modelVisible": true
+    },
+    {
+      "name": "before-manufacturing",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "modelVisible": false
+    },
+    {
+      "name": "before-inspect",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "modelVisible": false
+    },
+    {
+      "name": "before-drawings",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "modelVisible": false
+    },
+    {
+      "name": "before-mobile-drawings",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "modelVisible": false
+    },
+    {
+      "name": "before-mobile-inspect",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "modelVisible": false
+    },
+    {
+      "name": "before-mobile-design",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "modelVisible": true
+    }
+  ],
+  "errors": []
+}

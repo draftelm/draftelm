@@ -1,0 +1,14 @@
+/** Capture untouched production UI at the same sizes used by UX7A after checks. */
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+const require=createRequire(import.meta.url),{chromium,expect}=require(process.env.DRAFTELM_PLAYWRIGHT_MODULE||'@playwright/test');
+const root=fileURLToPath(new URL('../',import.meta.url)),out=process.env.DRAFTELM_UX_ARTIFACTS||'/private/tmp/draftelm-ux7a-before';await fs.mkdir(out,{recursive:true});
+const browser=await chromium.launch({channel:'chrome',headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']}),page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.route('**/*',async route=>{const u=new URL(route.request().url()),file=u.pathname==='/furniture'?path.join(root,'.next/server/app/furniture.html'):u.pathname.startsWith('/_next/static/')?path.join(root,'.next',u.pathname.slice(7)):null;try{if(!file)throw Error();await route.fulfill({body:await fs.readFile(file),contentType:{'.html':'text/html','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2'}[path.extname(file)]||'application/octet-stream'});}catch{await route.fulfill({status:404,body:''});}});
+const ws=name=>page.getByRole('tablist',{name:'Furniture workspaces'}).getByRole('tab').filter({hasText:name}),tab=name=>page.getByRole('tab',{name,exact:true});
+const captures=[];
+async function capture(name){await page.evaluate(()=>scrollTo(0,0));await page.screenshot({path:path.join(out,name+'.png')});captures.push({name,viewport:page.viewportSize(),modelVisible:await page.getByRole('region',{name:'Interactive furniture model',exact:true}).isVisible()});}
+try{await page.goto('http://draftelm-ux7a-before.local/furniture',{waitUntil:'networkidle'});await page.locator('canvas').waitFor();await page.waitForTimeout(1200);await capture('before-design');await ws('Manufacturing').click();await capture('before-manufacturing');await tab('Schedule').click();await capture('before-inspect');await tab('Drawings & PDF').click();await expect(page.getByRole('combobox',{name:'Drawing sheet',exact:true}).locator('option')).toHaveCount(16);await capture('before-drawings');await page.setViewportSize({width:390,height:844});await capture('before-mobile-drawings');await tab('Schedule').click();await capture('before-mobile-inspect');await ws('Design').click();await capture('before-mobile-design');assertNoErrors();await fs.writeFile(path.join(out,'captures.json'),JSON.stringify({buildId:(await fs.readFile(path.join(root,'.next/BUILD_ID'),'utf8')).trim(),captures,errors},null,2));}finally{await browser.close();}
+function assertNoErrors(){if(errors.length)throw Error(errors.join('\n'));}

@@ -12,7 +12,7 @@ const button = "rounded-lg border border-white/20 px-3 py-2 text-left text-xs ho
 export default function DrawingReview({ source, properties, document, onNavigate, onSheet }: { source: FurnitureResult; properties: PanelManufacturingDocument | null; document: DrawingDocument | null; onNavigate: (request: PanelNavigationRequest) => void; onSheet: (id: string) => void }) {
   const review = useMemo(() => createManufacturingReview(source, properties), [source, properties]);
   const [category, setCategory] = useState<ReviewCategory | null>(null);
-  return <section aria-label="Drawing review items" className="mt-4 min-w-0 rounded-xl border border-amber-200/20 p-3">
+  return <section aria-label="Drawing review items" className="drawing-review mt-4 min-w-0 rounded-xl border border-amber-200/20 p-3">
     <h4 className="text-sm font-medium">Review before sharing</h4>
     <p className="mt-1 text-xs text-slate-400">Project evidence remains unresolved even when its property sheets are excluded. Optional matching and additional notes are informational unless the domain reports an error. Opening an item applies nothing.</p>
     <div className="mt-3 flex flex-wrap gap-2">{(Object.keys(REVIEW_LABELS) as ReviewCategory[]).map(key => <button key={key} type="button" className={button} aria-expanded={category === key} onClick={() => setCategory(category === key ? null : key)}>{REVIEW_LABELS[key]} · {review.issues.filter(i => i.category === key).length} items</button>)}</div>

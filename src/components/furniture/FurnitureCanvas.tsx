@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { PerspectiveCamera } from "three";
+import { PerspectiveCamera, Mesh, MeshStandardMaterial } from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import SceneTransforms from "./SceneTransforms";
 import { createExplosionPlan, explosionBounds } from "./explosion";
@@ -47,7 +47,7 @@ function RendererUnavailable({ onReady }: { onReady: (ready: boolean) => void })
   useEffect(() => { onReady(false); }, [onReady]);
   return <p className="p-8">WebGL is unavailable. You can still inspect components and the BOM below.</p>;
 }
-function RendererStatus({ onReady }: { onReady: (ready: boolean) => void }) {
+function RendererStatus({ onReady, selectedIds }: { onReady: (ready: boolean) => void; selectedIds: string[] }) {
   const get = useThree(s => s.get);
   useEffect(() => {
     const canvas = get().gl.domElement;
@@ -56,11 +56,18 @@ function RendererStatus({ onReady }: { onReady: (ready: boolean) => void }) {
     canvas.addEventListener("webglcontextrestored", restored);
     return () => { canvas.removeEventListener("webglcontextlost", lost); canvas.removeEventListener("webglcontextrestored", restored); };
   }, [get, onReady]);
+  // Read actual rendered mesh colours. This evidence is never project authority.
+  useEffect(() => {
+    const { gl, scene } = get(), ids: string[] = [];
+    scene.traverse(node => { if (node instanceof Mesh && node.material instanceof MeshStandardMaterial && node.userData.componentId && node.material.color.getHexString() === "fbbf24") ids.push(node.userData.componentId); });
+    gl.domElement.dataset.highlightedOccurrences = JSON.stringify(ids.sort());
+    gl.domElement.setAttribute("aria-label", `3D furniture model · ${ids.length} highlighted physical panels`);
+  }, [get, selectedIds]);
   return null;
 }
 
 interface Props {
-  model: PreviewModel;
+  background?: string; model: PreviewModel;
   drawers: DrawerGroup[];
   positions: DrawerPositions;
   maximumMm: number;
@@ -75,7 +82,7 @@ interface Props {
   onRendererReady: (ready: boolean) => void;
 }
 
-export default function FurnitureCanvas({ model, drawers, positions, maximumMm, visible, selectedIds, onSelect, resetKey, explosionMode, explosionAmount, explosionBusy, onExplosionBusy, onRendererReady }: Props) {
+export default function FurnitureCanvas({ background = "#101b2b", model, drawers, positions, maximumMm, visible, selectedIds, onSelect, resetKey, explosionMode, explosionAmount, explosionBusy, onExplosionBusy, onRendererReady }: Props) {
   const plan = useMemo(() => createExplosionPlan(model, drawers), [model, drawers]);
   const expanded = explosionAmount > 0 || explosionBusy;
   const bounds = useMemo(() => expanded ? explosionBounds(model, drawers, plan, maximumMm) : drawerMotionBounds(model, drawers, maximumMm), [expanded, model, drawers, plan, maximumMm]);
@@ -90,12 +97,12 @@ export default function FurnitureCanvas({ model, drawers, positions, maximumMm, 
       onCreated={() => onRendererReady(true)}
       onPointerMissed={event => { if (event.type === "click") onSelect([]); }}
     >
-      <color attach="background" args={["#101b2b"]} />
+      <color attach="background" args={[background]} />
       <ambientLight intensity={1.4} />
       <directionalLight position={[-2, 3, -4]} intensity={2.5} />
       <directionalLight position={[2, 1, 3]} intensity={1.5} />
       <CameraControls bounds={bounds} resetKey={resetKey} />
-      <RendererStatus onReady={onRendererReady} />
+      <RendererStatus onReady={onRendererReady} selectedIds={selectedIds} />
       <SceneTransforms model={model} drawers={drawers} positions={positions} maximumMm={maximumMm} mode={explosionMode} amount={explosionAmount} plan={plan} visible={visible} selectedIds={selectedIds} onSelect={onSelect} onBusy={onExplosionBusy} />
     </Canvas>
   );

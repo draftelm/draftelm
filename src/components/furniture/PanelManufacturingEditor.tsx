@@ -9,6 +9,10 @@ import { manufacturingNavigationGroups, createPanelManufacturingDocument, parseM
 import type { ManufacturingCatalogue, FaceKey, PanelViewRotation, PanelManufacturingDocument } from "../../manufacturing";
 import type { ManufacturingDrawingInput } from "../../drawings/manufacturing";
 import ManufacturingSchedule from "./ManufacturingSchedule";
+import type { PanelSelection } from "./viewerGeometry";
+import UnifiedInspector from "./UnifiedInspector";
+import UnifiedInspectionDock from "./UnifiedInspectionDock";
+import type { ManufacturingArea } from "./unifiedWorkspace";
 import { canNavigateManufacturing } from "../../manufacturing/reviewIssues";
 import type { PanelNavigationIntent, PanelNavigationRequest } from "../../manufacturing/reviewIssues";
 import DrawingPanel from "../drawings/DrawingPanel";
@@ -23,10 +27,11 @@ const buttonClass = "rounded-lg border border-white/20 px-3 py-2 text-sm hover:b
 interface Session { properties: PanelManufacturingDocument; syntheticExample: boolean }
 interface EditingContext { source: FurnitureResult; properties: PanelManufacturingDocument }
 
-export interface ManufacturingProjectHandle { snapshot: () => ManufacturingSessionSnapshot }
+export interface ManufacturingProjectHandle { snapshot: () => ManufacturingSessionSnapshot; area: ManufacturingArea; openArea: (area: ManufacturingArea) => void }
 
-export default function PanelManufacturingEditor({ result, activeId, onSelect, onPendingCount, initial, ref, onSnapshotChange }: { initial?: ManufacturingSessionSnapshot; ref: Ref<ManufacturingProjectHandle>; onSnapshotChange: (signature: string) => void; result: FurnitureResult; activeId: string | null; onSelect: (ids: string[], activeId?: string) => void; onPendingCount: (count: number) => void }) {
+export default function PanelManufacturingEditor({ selectionEvent, unified = false, onAreaNavigate, result, activeId, onSelect, onPendingCount, initial, ref, onSnapshotChange }: { selectionEvent?: PanelSelection; unified?: boolean; onAreaNavigate?: (area: ManufacturingArea) => void; initial?: ManufacturingSessionSnapshot; ref: Ref<ManufacturingProjectHandle>; onSnapshotChange: (signature: string) => void; result: FurnitureResult; activeId: string | null; onSelect: (ids: string[], activeId?: string) => void; onPendingCount: (count: number) => void }) {
   const [area, setArea] = useState<"panels" | "schedule" | "drawings">(initial?.area ?? "panels");
+  const chooseArea = useCallback((value: ManufacturingArea) => { setArea(value); onAreaNavigate?.(value); }, [onAreaNavigate]);
   const [catalogue, setCatalogue] = useState<ManufacturingCatalogue>(initial?.catalogue ?? { schemaVersion: 1, id: "local-manufacturing", entries: [] });
   const [libraryMessage, setLibraryMessage] = useState("");
   const [panelViews, setPanelViews] = useState<Record<string, { face: FaceKey; rotation: PanelViewRotation }>>(initial?.panelViews ?? {});
@@ -77,12 +82,12 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
     if (!properties) throw new Error("Correct the Design inputs before saving a complete project.");
     return structuredClone({ properties, syntheticExample: session?.syntheticExample ?? false, beforeExample, catalogue, panelViews, drawing, mode, area, drafts: [...draftSnapshots.current.values()] });
   }, [properties, session?.syntheticExample, beforeExample, catalogue, panelViews, drawing, mode, area]);
-  useImperativeHandle(ref, () => ({ snapshot: capture }), [capture]);
+  useImperativeHandle(ref, () => ({ snapshot: capture, area, openArea: chooseArea }), [capture, area, chooseArea]);
   useEffect(() => { if (properties) onSnapshotChange(manufacturingFingerprint(capture())); }, [capture, draftVersion, onSnapshotChange, properties]);
   const input: ManufacturingDrawingInput | undefined = useMemo(() => properties ? { properties, requestedPanelIds: panelId ? [panelId] : [], syntheticExample: session?.syntheticExample ?? false, panelViews: panelId ? { [panelId]: panelViews[panelId] ?? { face: "a", rotation: 0 } } : {} } : undefined, [properties, panelId, session?.syntheticExample, panelViews]);
   function navigate(request: PanelNavigationRequest) {
     if (!canNavigateManufacturing(request, result, properties)) { setMessage("Review inputs changed. Review the current source and applied specifications before opening this issue."); return; }
-    setArea("panels");
+    chooseArea("panels");
     if (request.componentId) { onSelect([request.componentId], request.componentId); setNavigationIntent(old => ({ ...request, serial: (old?.serial ?? 0) + 1 })); }
     else { setNavigationIntent(undefined); requestAnimationFrame(() => { sourceReview.current?.focus(); sourceReview.current?.scrollIntoView({ block: "nearest" }); }); }
   }
@@ -118,8 +123,9 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
   const unresolvedPanels = new Set(validation?.diagnostics.filter(d => d.code === "unresolved-property" || d.code === "provisional-property").map(d => d.componentId).filter(Boolean)).size;
   const provisional = validation?.diagnostics.filter(d => d.code === "provisional-property").length ?? 0;
   return <>
+    <div className="manufacturing-setup-zone">
     <h2 className="sr-only">Prepare your panels</h2>
-    <div className="my-3"><WorkspaceTabs compact id="manufacturing-area" label="Manufacturing views" value={area} onChange={setArea} items={[{ id: "panels", label: "Panel setup" }, { id: "schedule", label: "Schedule" }, { id: "drawings", label: "Drawings & PDF" }]} /></div>
+    <div className="my-3"><WorkspaceTabs compact id="manufacturing-area" label="Manufacturing views" value={area} onChange={chooseArea} items={[{ id: "panels", label: "Panel setup" }, { id: "schedule", label: "Schedule" }, { id: "drawings", label: "Drawings & PDF" }]} /></div>
     <div ref={sourceReview} tabIndex={-1} className="mb-4 rounded-xl border border-amber-300/25 bg-amber-300/5 px-3 py-2 text-xs text-amber-100" aria-label="Manufacturing information status">
       <strong>{stale ? "Design changed — manufacturing review required" : `${unresolvedPanels} panels need manufacturing information`}</strong>
       <span className="ml-2 text-xs">Not approved for manufacture.</span>
@@ -146,7 +152,7 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
           else apply();
         }} />
       </div>)}</div>}
-      {panelId && !stale && <button type="button" className={`${buttonClass} mt-4`} onClick={() => { setDrawingRequest(r => ({ panelId, serial: (r?.serial ?? 0) + 1 })); setArea("drawings"); document.getElementById("manufacturing-area-tab-drawings")?.focus(); }}>View this panel&apos;s manufacturing drawing</button>}
+      {panelId && !stale && <button type="button" className={`${buttonClass} mt-4`} onClick={() => { setDrawingRequest(r => ({ panelId, serial: (r?.serial ?? 0) + 1 })); chooseArea("drawings"); document.getElementById(unified ? "unified-task-tab-drawings" : "manufacturing-area-tab-drawings")?.focus(); }}>View this panel&apos;s manufacturing drawing</button>}
       <details className="mt-5 rounded-xl border border-white/10 p-4 text-sm"><summary>Save locally, load & examples</summary>
         <p className="mt-3 text-xs text-slate-400">Apply updates this project. Save locally keeps applied panel properties in this browser, not cabinet dimensions, library edits or pending drafts. These are separate from drawing preferences and library saves.</p>
         <p role="status" className="mt-2 text-xs text-blue-200">{properties && savedSnapshot === manufacturingFingerprint(properties) ? "Current applied properties match the local save loaded or written this session." : "Current applied properties have not been saved locally in this session."}</p>
@@ -157,10 +163,12 @@ export default function PanelManufacturingEditor({ result, activeId, onSelect, o
       <details className="mt-4 rounded-lg border border-white/10 p-3 text-sm"><summary>Manufacturing libraries · {catalogue.entries.length} versions</summary><p className="mt-2 text-xs text-slate-400">Local project/company proposals. Create entries beside material, face finish or selected-edge controls. New versions never replace pinned applied definitions. Save libraries separately for reuse.</p><div className="mt-3 flex flex-wrap gap-2"><button type="button" className={buttonClass} onClick={() => { try { window.localStorage.setItem("draftelm.manufacturing-catalogue.v1", JSON.stringify(catalogue)); setLibraryMessage("Versioned libraries saved locally. Panel drafts were not applied."); } catch { setLibraryMessage("Local catalogue storage is unavailable."); } }}>Save libraries locally</button><button type="button" className={buttonClass} onClick={() => { try { const raw = window.localStorage.getItem("draftelm.manufacturing-catalogue.v1"); if (!raw) throw new Error("No manufacturing library has been saved."); setCatalogue(mergeManufacturingCatalogue(catalogue, parseManufacturingCatalogue(raw), properties ? collectCatalogueReferences(properties) : [])); setLibraryMessage("Library versions merged. Pinned panel references and pending drafts are unchanged."); } catch (e) { setLibraryMessage(e instanceof Error ? e.message : "Library could not be loaded."); } }}>Load libraries</button></div>{libraryMessage && <p role="status" className="mt-2 text-xs text-blue-200">{libraryMessage}</p>}</details>
     </section>
     </section>
-    <div role="tabpanel" id="manufacturing-area-panel-schedule" aria-labelledby="manufacturing-area-tab-schedule" hidden={area !== "schedule"}><ManufacturingSchedule properties={properties} source={result} syntheticExample={session?.syntheticExample ?? false} activeId={activeId} onNavigate={navigate} /></div>
-    <div hidden={area !== "drawings"}>
+    </div>
+    <div className="legacy-manufacturing-schedule" role="tabpanel" id="manufacturing-area-panel-schedule" aria-labelledby="manufacturing-area-tab-schedule" hidden={area !== "schedule"}><ManufacturingSchedule properties={properties} source={result} syntheticExample={session?.syntheticExample ?? false} activeId={activeId} onNavigate={navigate} /></div>
+    <div className="manufacturing-drawing-zone" hidden={area !== "drawings"}>
       <DrawingPanel onNavigate={navigate} panelViews={panelViews} settings={drawing} onSettingsChange={setDrawing} result={result} manufacturingInput={input} requestedManufacturingDrawing={drawingRequest} mode="drawings" pendingCount={pendingCount} />
     </div>
+    {unified && <><UnifiedInspector source={result} properties={properties} activeId={activeId} onNavigate={navigate} /><UnifiedInspectionDock selectionEvent={selectionEvent} source={result} properties={properties} activeId={activeId} syntheticExample={session?.syntheticExample ?? false} onSelect={onSelect} onNavigate={navigate} /></>}
     {action && <ConfirmProjectAction action={action} onClose={() => setAction(null)} />}
   </>;
 }

@@ -1,0 +1,805 @@
+{
+  "phase": "5UX.7A",
+  "result": "PASS",
+  "clientDate": "2026-11-26",
+  "branch": "main",
+  "baselineCommit": "8730eddf528bb47bc4e8bbade79a18d5b1132cc2",
+  "initialTrackedState": "clean",
+  "initialUntrackedInputs": [
+    "Docs/DRAFTELM_ChippyMate_Mozaik_UX_Research_2026-11-26.md",
+    "Docs/DRAFTELM_Phase_5UX7A_Codex_Brief.md"
+  ],
+  "providedInputsPreserved": true,
+  "buildId": "YZP3YTLlZQkV2xizvaP6h",
+  "beforeBuildId": "XTMXs2MxmI0UFmzzTIVvX",
+  "featureFlag": {
+    "default": "original interface",
+    "query": "/furniture?workspace=unified",
+    "buildEnvironment": "NEXT_PUBLIC_DRAFTELM_UNIFIED_WORKSPACE=1",
+    "switch": "Try light workspace / Use original workspace",
+    "persistedInProject": false
+  },
+  "validation": {
+    "baselineTests": 1053,
+    "automatedTests": 1063,
+    "newFocusedCases": 10,
+    "typescript": "PASS",
+    "eslint": "PASS",
+    "webpackProductionBuild": "PASS",
+    "browserCheckGroups": 67,
+    "counts": {
+      "unified": 11,
+      "workspaces": 14,
+      "recovery": 8,
+      "packages": 8,
+      "schedule": 6,
+      "groups": 6,
+      "compact": 6,
+      "guided": 8
+    },
+    "prototypeRuntimeErrors": 0,
+    "prototypeConsoleErrors": 0,
+    "prototypeFailedRequests": 0
+  },
+  "engineeringInvariants": {
+    "referencePanels": 29,
+    "nominalMeasurements": 87,
+    "coreRelationships": 26,
+    "originalSvgSheetsMatched": 16,
+    "originalPdfVectorTextStreamsMatched": 16,
+    "workshopReferenceSheets": 11,
+    "detailedEngineeringReferenceSheets": 15,
+    "originalReferenceSheets": 16,
+    "projectFileSchema": 1,
+    "drawingProfileSchema": 3,
+    "bomReconciled": true,
+    "manufacturingVariantsAndPhysicalIdsPreserved": true,
+    "cataloguePinsPreserved": true,
+    "manufacturingReady": false,
+    "complianceVerified": false,
+    "unverifiedHardwareApprovedPurchasingQuantity": 0
+  },
+  "screenshots": {
+    "retainedCount": 23,
+    "comparisons": [
+      {
+        "view": "design",
+        "before": "Docs/ux-5ux7a/before-design.png",
+        "after": "Docs/ux-5ux7a/after-design.png",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "source": "Reference four-drawer default applied state; original versus opt-in layout/highlight policy"
+      },
+      {
+        "view": "manufacturing",
+        "before": "Docs/ux-5ux7a/before-manufacturing.png",
+        "after": "Docs/ux-5ux7a/after-manufacturing.png",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "source": "Reference four-drawer default applied state; original versus opt-in layout/highlight policy"
+      },
+      {
+        "view": "inspect",
+        "before": "Docs/ux-5ux7a/before-inspect.png",
+        "after": "Docs/ux-5ux7a/after-inspect.png",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "source": "Reference four-drawer default applied state; original versus opt-in layout/highlight policy"
+      },
+      {
+        "view": "drawings",
+        "before": "Docs/ux-5ux7a/before-drawings.png",
+        "after": "Docs/ux-5ux7a/after-drawings.png",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "source": "Reference four-drawer default applied state; original versus opt-in layout/highlight policy"
+      },
+      {
+        "view": "mobile-design",
+        "before": "Docs/ux-5ux7a/before-mobile-design.png",
+        "after": "Docs/ux-5ux7a/after-mobile-design.png",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "source": "Reference four-drawer default applied state; original versus opt-in layout/highlight policy"
+      },
+      {
+        "view": "mobile-inspect",
+        "before": "Docs/ux-5ux7a/before-mobile-inspect.png",
+        "after": "Docs/ux-5ux7a/after-mobile-inspect.png",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "source": "Reference four-drawer default applied state; original versus opt-in layout/highlight policy"
+      },
+      {
+        "view": "mobile-drawings",
+        "before": "Docs/ux-5ux7a/before-mobile-drawings.png",
+        "after": "Docs/ux-5ux7a/after-mobile-drawings.png",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "source": "Reference four-drawer default applied state; original versus opt-in layout/highlight policy"
+      }
+    ],
+    "beforeCaptures": [
+      {
+        "name": "before-design",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "modelVisible": true
+      },
+      {
+        "name": "before-manufacturing",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "modelVisible": false
+      },
+      {
+        "name": "before-inspect",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "modelVisible": false
+      },
+      {
+        "name": "before-drawings",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "modelVisible": false
+      },
+      {
+        "name": "before-mobile-drawings",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "modelVisible": false
+      },
+      {
+        "name": "before-mobile-inspect",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "modelVisible": false
+      },
+      {
+        "name": "before-mobile-design",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "modelVisible": true
+      }
+    ],
+    "afterCaptures": [
+      {
+        "name": "after-design",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "name": "after-inspect",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "name": "after-drawings",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "name": "after-smaller-desktop",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        }
+      },
+      {
+        "name": "after-mobile-inspect",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        }
+      },
+      {
+        "name": "after-mobile-design",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        }
+      },
+      {
+        "name": "after-mobile-drawings",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        }
+      },
+      {
+        "name": "after-manufacturing",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "name": "after-reviewed-scope",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "name": "after-issue-navigation",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "name": "after-drawings-pending",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "name": "after-drawings-linked-model",
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "name": "after-smaller-desktop-recovered",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        }
+      },
+      {
+        "name": "after-mobile-inspect-recovered",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        }
+      },
+      {
+        "name": "after-mobile-design-recovered",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        }
+      },
+      {
+        "name": "after-mobile-drawings-recovered",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        }
+      }
+    ],
+    "directory": "Docs/ux-5ux7a"
+  },
+  "sourceEvidence": {
+    "observed": "Current repository and actual before/after production builds",
+    "research": "User-supplied public-source desk research; no repeated hands-on competitor validation",
+    "designInference": "Context-preserving light layout is original DRAFTELM design; usability advantage awaits workshop study",
+    "implemented": "Exact live BOM/model/tree selection, applied inspector, bottom dock, retained editor/issue navigation and optional same-canvas drawing inspection",
+    "deferred": "Side docking, persisted layout, full theme migration, large-job virtualisation, richer drawing thumbnail/picking studio and verified release process"
+  },
+  "implementationFiles": [
+    "Docs/5ux7a-interactive-prototype.md",
+    "Docs/5ux7a-verification.json",
+    "Docs/unified-workspace-architecture.md",
+    "Docs/ux-5ux7a/after-design.png",
+    "Docs/ux-5ux7a/after-drawings-linked-model.png",
+    "Docs/ux-5ux7a/after-drawings-pending.png",
+    "Docs/ux-5ux7a/after-drawings.png",
+    "Docs/ux-5ux7a/after-inspect.png",
+    "Docs/ux-5ux7a/after-issue-navigation.png",
+    "Docs/ux-5ux7a/after-manufacturing.png",
+    "Docs/ux-5ux7a/after-mobile-design-recovered.png",
+    "Docs/ux-5ux7a/after-mobile-design.png",
+    "Docs/ux-5ux7a/after-mobile-drawings-recovered.png",
+    "Docs/ux-5ux7a/after-mobile-drawings.png",
+    "Docs/ux-5ux7a/after-mobile-inspect-recovered.png",
+    "Docs/ux-5ux7a/after-mobile-inspect.png",
+    "Docs/ux-5ux7a/after-reviewed-scope.png",
+    "Docs/ux-5ux7a/after-smaller-desktop-recovered.png",
+    "Docs/ux-5ux7a/after-smaller-desktop.png",
+    "Docs/ux-5ux7a/before-captures.json",
+    "Docs/ux-5ux7a/before-design.png",
+    "Docs/ux-5ux7a/before-drawings.png",
+    "Docs/ux-5ux7a/before-inspect.png",
+    "Docs/ux-5ux7a/before-manufacturing.png",
+    "Docs/ux-5ux7a/before-mobile-design.png",
+    "Docs/ux-5ux7a/before-mobile-drawings.png",
+    "Docs/ux-5ux7a/before-mobile-inspect.png",
+    "scripts/capture-unified-workspace-before.mjs",
+    "scripts/check-unified-workspace.mjs",
+    "src/components/drawings/DrawingPanel.tsx",
+    "src/components/drawings/DrawingReview.tsx",
+    "src/components/furniture/FurnitureCanvas.tsx",
+    "src/components/furniture/FurniturePreview.tsx",
+    "src/components/furniture/ManufacturingSchedule.tsx",
+    "src/components/furniture/PanelManufacturingEditor.tsx",
+    "src/components/furniture/UnifiedInspectionDock.tsx",
+    "src/components/furniture/UnifiedInspector.tsx",
+    "src/components/furniture/UnifiedPartsTree.tsx",
+    "src/components/furniture/WorkspaceTabs.tsx",
+    "src/components/furniture/unified-workspace.css",
+    "src/components/furniture/unifiedWorkspace.ts",
+    "tests/unifiedWorkspace.test.ts"
+  ],
+  "artifacts": {
+    "unified": "/private/tmp/draftelm-ux7a",
+    "workspaces": "/private/tmp/draftelm-ux7a-workspaces",
+    "recovery": "/private/tmp/draftelm-ux7a-recovery",
+    "packages": "/private/tmp/draftelm-ux7a-packages",
+    "schedule": "/private/tmp/draftelm-ux7a-schedule",
+    "groups": "/private/tmp/draftelm-ux7a-groups",
+    "compact": "/private/tmp/draftelm-ux7a-compact",
+    "guided": "/private/tmp/draftelm-ux7a-guided"
+  },
+  "reports": {
+    "unified": {
+      "result": "PASS",
+      "buildId": "YZP3YTLlZQkV2xizvaP6h",
+      "browser": "158.0.8127.37",
+      "checks": [
+        "1440px live model, docked BOM and selected inspector visible together; four real groups/29 independently selectable occurrences; exact one-mesh highlight",
+        "real WebGL pointer picking of D2 updates exact BOM row, auto-scroll and selected inspector in reverse",
+        "back/side/horizontal/box/rear role selection is exact; tree shares state; group expansion selects no representative",
+        "dock pointer/keyboard resizing, collapse/maximise/restore and keyboard bounds work without applying specifications",
+        "real issue opens exact existing grain editor; pending Advanced draft, three-target scope and valid checked review survive navigation",
+        "feature flag switches back to original UI without remounting viewer/forms, follows legacy task changes and preserves all ten Schedule fields",
+        "source change invalidates applied inspector/field actions and preserves source-bound drafts until original geometry returns",
+        "drawing studio keeps actual 16-page original PDF streams, 11/15 package counts and optional same-canvas linked model",
+        "portable schema-v1 Open restores package/applied data/selection and optional draft separately; prior review consent does not recover",
+        "1280px model/dock/inspector and deliberate 390px stacked views stay contained; matching before/after desktop/mobile captures",
+        "three-drawer model regenerates 23 exact occurrences with dynamic roles, shared picking and keyboard task navigation; no runtime errors"
+      ],
+      "captures": [
+        {
+          "name": "after-design",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "name": "after-inspect",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "name": "after-drawings",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "name": "after-smaller-desktop",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "name": "after-mobile-inspect",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        },
+        {
+          "name": "after-mobile-design",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        },
+        {
+          "name": "after-mobile-drawings",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        },
+        {
+          "name": "after-manufacturing",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "name": "after-reviewed-scope",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "name": "after-issue-navigation",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "name": "after-drawings-pending",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "name": "after-drawings-linked-model",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "name": "after-smaller-desktop-recovered",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        },
+        {
+          "name": "after-mobile-inspect-recovered",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        },
+        {
+          "name": "after-mobile-design-recovered",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        },
+        {
+          "name": "after-mobile-drawings-recovered",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        }
+      ],
+      "errors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "originalPdfStreamsMatched": 16,
+      "projectSchema": 1
+    },
+    "workspaces": {
+      "result": "PASS",
+      "referencePages": 16,
+      "comparedSvgSheets": 16,
+      "comparedPdfPages": 16,
+      "examplePages": 16,
+      "checks": [
+        "initial Design focus, four inputs, shared selection and keyboard workspace navigation",
+        "3D orbit/zoom retained across workspace navigation",
+        "visibility, drawer opening, both explosion modes and reset confirmation",
+        "16 A3 reference pages, vector PDF and pre-change SVG/PDF parity",
+        "multi-panel draft, face/edge, mode and cross-workspace selection persistence; no implicit Apply",
+        "exact bulk scope, confirmation of other dirty targets, conservative grouping and schedule-to-panel selection",
+        "draft undo/restore; explicit applied-property save; load/reset/Escape protection",
+        "retained library creation inputs, reviewed version staging and separate library persistence",
+        "pending-source pinning, stale export withholding, cancellation recovery and explicit provisional rebase",
+        "both profiles/projections; settings, source independence and explicit preference replacement",
+        "synthetic provenance, reversible example and reviewed A3 panel PDF",
+        "390px responsive tasks, contained sheet/table overflow and hidden-panel keyboard exclusion",
+        "No-WebGL fallback retains component selection and manufacturing access",
+        "unsaved applied-data unload warning; source edit during lazy PDF export cancels the stale download"
+      ]
+    },
+    "recovery": {
+      "result": "PASS",
+      "source": "Webpack production build artifacts",
+      "browser": "158.0.8127.37",
+      "checks": [
+        "real portable reference download, no derived geometry snapshots, saved status, 16-page vector PDF parity",
+        "modified dimensions/count, exact company product, per-occurrence exception, first-angle engineering profile and two independent Basic/Advanced drafts",
+        "applied-only exclusion warning/cancellation, real applied-only download, optional draft recovery and no saved review consent",
+        "cancelled replacement preserves modified live model; confirmed atomic restore recovers dimensions, products, exceptions, draft scope/edge and identical applied PDF",
+        "invalid JSON, future version, engine mismatch, missing pins and missing occurrence reject without partial mutation; file chooser and preview cancellation preserve current work",
+        "New project confirmation and new identity, invalid typed input safe save failure, dimension-only link/unload warnings",
+        "390px project workflow, keyboard control order, contained modal focus/Escape and responsive workspace transitions",
+        "confirmed Open invalidates an in-flight lazy PDF export from the replaced project"
+      ],
+      "referencePages": 16,
+      "referencePdfCompared": true,
+      "restoredWidth": 1000,
+      "restoredHeight": 900,
+      "restoredDepth": 550,
+      "restoredDrawerCount": 3,
+      "restoredPanels": 23,
+      "draftCount": 2,
+      "comparedAppliedPdfPages": 16,
+      "errors": []
+    },
+    "packages": {
+      "result": "PASS",
+      "source": "Webpack production artifacts",
+      "buildId": "YZP3YTLlZQkV2xizvaP6h",
+      "browser": "158.0.8127.37",
+      "checks": [
+        "original profile remains Custom with all 16 pages and unchanged preliminary PDF vector/text streams",
+        "Workshop 11 / Detailed Engineering 15 exact ordered sheets, exclusions, real marked PDF downloads and schema-v1 package round trips",
+        "Custom controls retain supported preferences; old schema-v1 files keep their original output; invalid/newer files preserve current work; local preferences retain package scope",
+        "drawing evidence links focus exact Basic grain control and actual referenced sheet, preserving Advanced draft, three-panel scope and checked review",
+        "changed geometry withholds package, PDF and exact editor actions; safe source review and returning source preserve pending drafts",
+        "multiple applied roles and independent package scope survive inspection, local preferences and full Save/Open; pending recovery never enters PDF or applied records",
+        "1500/1280/390 layouts contained, native radio keyboard switching and keyboard sheet navigation focus the real preview",
+        "package change cancels obsolete captured export during held lazy PDF load; no mixed-revision download"
+      ],
+      "packages": {
+        "workshop": {
+          "sheets": [
+            "GA-001",
+            "EA-001",
+            "DS-001",
+            "CS-001",
+            "CP-001",
+            "CP-002",
+            "CP-003",
+            "MS-001",
+            "MS-002",
+            "MS-003",
+            "MS-004"
+          ],
+          "pages": 11,
+          "streamHashes": [
+            [
+              "a14c4a9cbb70b68b51fef0b51d3411d013ab54774995ddd7e957093309bdf4a5"
+            ],
+            [
+              "a01af3ef8dc53a3a3b961a9b70d48d0f8a98855b7cdd2a5507bd270e745913a6"
+            ],
+            [
+              "5f1d179b8a7114491d2c0f45a686d06ddc11f6de0359d2ed4d0100f2536ef647"
+            ],
+            [
+              "5796530799cad4dcfff6f70dccda072365feba46c4c354d929c9e85045b76a5a"
+            ],
+            [
+              "a59266218fe37eb59eced6762f2c75b30b9aab10046b8ca10817446be50cadb3"
+            ],
+            [
+              "be54ea4c15b66da5e3d60150ac2778fb38e8d6c239f27352d85fcdf040944283"
+            ],
+            [
+              "4647af41027418e8605f0393c47b7688a375a2ffc56a1a488553950ac19c2aaa"
+            ],
+            [
+              "433278dba82dbe295b137c0aea24f983324b3d1a33f3ab245ccec969254d6a34"
+            ],
+            [
+              "42e5e267f3a623dcb9f78626fd91df525ab66c64d336fbfeb8b4f75952699dfe"
+            ],
+            [
+              "4e691ea7031dc19666e6f19ec378bd53c25cf4143eac2a880b6713ec5eb8fbc6"
+            ],
+            [
+              "b58dff031ec7caffea8a61a9a4e4f1da30c7acdd1df023219656b82efef2d569"
+            ]
+          ]
+        },
+        "detailed": {
+          "sheets": [
+            "GA-001",
+            "EA-001",
+            "DS-001",
+            "CS-001",
+            "SC-001",
+            "FC-001",
+            "FC-002",
+            "CP-001",
+            "CP-002",
+            "CP-003",
+            "MS-001",
+            "MS-002",
+            "MS-003",
+            "MS-004",
+            "HW-001"
+          ],
+          "pages": 15,
+          "streamHashes": [
+            [
+              "3c8bceaea169e3d381ea66278da9f37ddbecb7b5a9897c2d1c666f37da37ac7b"
+            ],
+            [
+              "eaac1c0bfd03cf700429980c7c30963d44994038bd9a929040d223b38404ea09"
+            ],
+            [
+              "b9d9bd363697fe82404487630c528e7c7051f659acb270d337db692e47cee576"
+            ],
+            [
+              "31fe6d9cde55b4e072e87fe9b6744f49226dc34cb956f3a15c6b16a44749fd76"
+            ],
+            [
+              "1375f9c0ee489b1e8edeffa1e0f28d51a06b48dbd4445c1e8e28bee8474020d9"
+            ],
+            [
+              "641e657b51d3f25262217b333b72a80aab797efb05c959b49eb3a9efc0730f2c"
+            ],
+            [
+              "85bb95e867bd36fecacbf2a58624171ea593c65944d9472bf4a487422e8fa967"
+            ],
+            [
+              "bc2439164528c8759d02ea82aa03adf27e534a3155264fbfcdeae99e8b53c1d5"
+            ],
+            [
+              "1263bba645e74fca01f71d7251893d98f952d818d5d54e848d336aeced06ab02"
+            ],
+            [
+              "5b7c328418b12aae6faafef44a2c7a4636fc7cb9121fa23514718dad82a9509e"
+            ],
+            [
+              "8344ead3ae1886ba22d90bfe641ee461afd0c9017f24a989f6af3b349795c1eb"
+            ],
+            [
+              "98ad2ac751d07ad0105d6c34d1f1ccda2a6e9260285197e68be400faaea9e295"
+            ],
+            [
+              "e6b5e052bcfb38ec15ccd191d24ed575ccde25b8eced2389d2927d587ffb45de"
+            ],
+            [
+              "38369d1ad06da08a5af01962212cbf30b243386f1bdc7383f7a3fd270c2998a6"
+            ],
+            [
+              "d9ce57cfe65baa64786a067f51a8b6b068061d6347b1dfc2b2ec8e084ce8a7e2"
+            ]
+          ]
+        }
+      },
+      "originalPages": 16,
+      "originalPdfStreamsMatched": true,
+      "projectSchema": 1,
+      "errors": []
+    },
+    "schedule": {
+      "result": "PASS",
+      "source": "Webpack production build artifacts",
+      "browser": "158.0.8127.37",
+      "checks": [
+        "compact four-group/role summaries, exact quantities, 29 occurrences, ten-field detail and no horizontal table on desktop/mobile",
+        "expandable complete occurrence traceability and exact row-to-panel/shared viewer selection without group selection",
+        "material/grain/edge/face/finish issue focus in Basic/Advanced; drafts, three-target scope and valid consent retained until an explicit face flip",
+        "optional unknowns remain informational; generic source review preserves selection; stale bindings withhold rows and exact field actions without losing drafts",
+        "applied exception and pending draft remain distinct after exact schema-v1 Save/Open; matching regenerated PDF, mobile expansion and keyboard exact occurrence navigation",
+        "unchanged 16-page reference PDF vector/text streams and no browser runtime errors"
+      ],
+      "referencePages": 16,
+      "referencePdfStreamsMatched": true,
+      "recoveredDrafts": 1,
+      "projectSchema": 1,
+      "errors": []
+    },
+    "groups": {
+      "result": "PASS",
+      "source": "Final Webpack production artifacts",
+      "browser": "158.0.8127.37",
+      "checks": [
+        "four-group counts, 1500/1280 desktop preview beside controls, before/after captures and unchanged 16-page reference PDF",
+        "all structural roles use shared Basic, exact stock/thickness products, provisional custom back, excluded occurrence and persistent horizontal physical edge",
+        "role exceptions, compact destructive comparison, three retained drafts, exact version-1 Save/Open and identical regenerated multi-role PDF",
+        "older five-panel carcass draft remains intact in schema v1; explicit narrowing required before Basic review",
+        "same-role mirrored frames still block atomic group Apply; explicitly selected occurrence remains usable",
+        "dynamic five-drawer counts, side/back/bottom B/90 mapping, accessible edge selection, retained mode/workspace selection and 390px keyboard containment"
+      ],
+      "reference": {
+        "groups": [
+          4,
+          4,
+          1,
+          20
+        ],
+        "panels": 29,
+        "pdfPages": 16,
+        "referencePdfStreamsMatched": true
+      },
+      "projectSchema": 1,
+      "recoveredDrafts": 3,
+      "recoveredPins": 5,
+      "multiRolePdfPages": 16,
+      "errors": []
+    },
+    "compact": {
+      "result": "PASS",
+      "source": "production build artifacts",
+      "browser": "158.0.8127.37",
+      "checks": [
+        "first desktop view, smaller desktop, empty catalogue and retained contextual authoring",
+        "multiple exact products, search/details, incompatible thickness and proposal versus applied schedule",
+        "keyboard physical edge mapping, explicit none/unknown, exact scopes, concise complete review, stale catalogue and safe Apply",
+        "differing existing values remain visible; carcass proposals default to the selected structural role",
+        "custom provisional product, local property Save/Load and geometry stale-state safeguards",
+        "mobile containment and keyboard workspace navigation"
+      ],
+      "measurements": [
+        {
+          "viewport": {
+            "width": 1500,
+            "height": 1100
+          },
+          "panel": {
+            "x": 187.15127563476562,
+            "y": 775.4258422851562,
+            "width": 429.6817932128906,
+            "height": 101.1483154296875
+          }
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "panel": {
+            "x": 130.81533813476562,
+            "y": 775.4258422851562,
+            "width": 429.6818542480469,
+            "height": 101.1483154296875
+          }
+        },
+        {
+          "reviewHeight": 412
+        }
+      ],
+      "errors": [],
+      "fixture": "Explicitly synthetic isolated local catalogue; no supplier claims or approvals."
+    },
+    "guided": {
+      "result": "PASS",
+      "checks": [
+        "reference 4/4/1/20 navigation groups; Basic is preset-first and initially empty",
+        "no-preset grain-only group proposal requires review and conserves all schedule occurrences",
+        "catalogue proposals do not commit; catalogue changes invalidate review; applied snapshots stay pinned",
+        "physical edge, unspecified/none and treatment proposals survive face flip/rotation, mode and panel/workspace navigation",
+        "field-specific Basic Apply preserves unrelated pending Advanced values",
+        "role-specific carcass scope excludes back and horizontal panels; individual scope remains usable",
+        "source changes invalidate review and withhold exports without losing the proposal",
+        "local applied-property save, vector PDF, responsive Basic and keyboard navigation"
+      ],
+      "examplePages": 17
+    }
+  },
+  "committed": false,
+  "pushed": false
+}
