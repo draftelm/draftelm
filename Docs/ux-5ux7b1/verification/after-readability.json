@@ -1,0 +1,622 @@
+{
+  "result": "PASS",
+  "buildId": "HIKQ2-S8UaNsmFzvcz8Lf",
+  "title": [
+    {
+      "name": "Drawing project name",
+      "width": 273.625,
+      "height": 40,
+      "x": 257,
+      "label": "Project name",
+      "wordSplits": []
+    },
+    {
+      "name": "Drawing company name",
+      "width": 273.625,
+      "height": 40,
+      "x": 257,
+      "label": "Company name (optional)",
+      "wordSplits": []
+    },
+    {
+      "name": "Drawing prefix",
+      "width": 273.625,
+      "height": 40,
+      "x": 257,
+      "label": "Drawing prefix",
+      "wordSplits": []
+    },
+    {
+      "name": "Drawing revision",
+      "width": 273.625,
+      "height": 40,
+      "x": 257,
+      "label": "Revision",
+      "wordSplits": []
+    },
+    {
+      "name": "Drawing numbering",
+      "width": 273.625,
+      "height": 40,
+      "x": 257,
+      "label": "Drawing numberingBy sheet kind (GA / EA ",
+      "wordSplits": []
+    },
+    {
+      "name": "First drawing number",
+      "width": 273.625,
+      "height": 40,
+      "x": 257,
+      "label": "First drawing number",
+      "wordSplits": []
+    }
+  ],
+  "wide": [
+    {
+      "name": "Drawing project name",
+      "width": 549.5,
+      "height": 40,
+      "x": 257,
+      "label": "Project name",
+      "wordSplits": []
+    },
+    {
+      "name": "Drawing company name",
+      "width": 549.5,
+      "height": 40,
+      "x": 818.5,
+      "label": "Company name (optional)",
+      "wordSplits": []
+    },
+    {
+      "name": "Drawing prefix",
+      "width": 549.5,
+      "height": 40,
+      "x": 257,
+      "label": "Drawing prefix",
+      "wordSplits": []
+    },
+    {
+      "name": "Drawing revision",
+      "width": 549.5,
+      "height": 40,
+      "x": 818.5,
+      "label": "Revision",
+      "wordSplits": []
+    },
+    {
+      "name": "Drawing numbering",
+      "width": 549.5,
+      "height": 40,
+      "x": 257,
+      "label": "Drawing numberingBy sheet kind (GA / EA ",
+      "wordSplits": []
+    },
+    {
+      "name": "First drawing number",
+      "width": 549.5,
+      "height": 40,
+      "x": 818.5,
+      "label": "First drawing number",
+      "wordSplits": []
+    }
+  ],
+  "layouts": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "title": [
+        {
+          "name": "Drawing project name",
+          "width": 408.03125,
+          "height": 40,
+          "x": 257,
+          "label": "Project name",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing company name",
+          "width": 408.03125,
+          "height": 40,
+          "x": 257,
+          "label": "Company name (optional)",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing prefix",
+          "width": 408.03125,
+          "height": 40,
+          "x": 257,
+          "label": "Drawing prefix",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing revision",
+          "width": 408.03125,
+          "height": 40,
+          "x": 257,
+          "label": "Revision",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing numbering",
+          "width": 408.03125,
+          "height": 40,
+          "x": 257,
+          "label": "Drawing numberingBy sheet kind (GA / EA ",
+          "wordSplits": []
+        },
+        {
+          "name": "First drawing number",
+          "width": 408.03125,
+          "height": 40,
+          "x": 257,
+          "label": "First drawing number",
+          "wordSplits": []
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": [
+        {
+          "name": "Drawing project name",
+          "width": 273.625,
+          "height": 40,
+          "x": 257,
+          "label": "Project name",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing company name",
+          "width": 273.625,
+          "height": 40,
+          "x": 257,
+          "label": "Company name (optional)",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing prefix",
+          "width": 273.625,
+          "height": 40,
+          "x": 257,
+          "label": "Drawing prefix",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing revision",
+          "width": 273.625,
+          "height": 40,
+          "x": 257,
+          "label": "Revision",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing numbering",
+          "width": 273.625,
+          "height": 40,
+          "x": 257,
+          "label": "Drawing numberingBy sheet kind (GA / EA ",
+          "wordSplits": []
+        },
+        {
+          "name": "First drawing number",
+          "width": 273.625,
+          "height": 40,
+          "x": 257,
+          "label": "First drawing number",
+          "wordSplits": []
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": [
+        {
+          "name": "Drawing project name",
+          "width": 228.828125,
+          "height": 40,
+          "x": 257,
+          "label": "Project name",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing company name",
+          "width": 228.828125,
+          "height": 40,
+          "x": 257,
+          "label": "Company name (optional)",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing prefix",
+          "width": 228.828125,
+          "height": 40,
+          "x": 257,
+          "label": "Drawing prefix",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing revision",
+          "width": 228.828125,
+          "height": 40,
+          "x": 257,
+          "label": "Revision",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing numbering",
+          "width": 228.828125,
+          "height": 40,
+          "x": 257,
+          "label": "Drawing numberingBy sheet kind (GA / EA ",
+          "wordSplits": []
+        },
+        {
+          "name": "First drawing number",
+          "width": 228.828125,
+          "height": 40,
+          "x": 257,
+          "label": "First drawing number",
+          "wordSplits": []
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "title": [
+        {
+          "name": "Drawing project name",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Project name",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing company name",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Company name (optional)",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing prefix",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Drawing prefix",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing revision",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Revision",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing numbering",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Drawing numberingBy sheet kind (GA / EA ",
+          "wordSplits": []
+        },
+        {
+          "name": "First drawing number",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "First drawing number",
+          "wordSplits": []
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 900,
+        "height": 800
+      },
+      "title": [
+        {
+          "name": "Drawing project name",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Project name",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing company name",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Company name (optional)",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing prefix",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Drawing prefix",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing revision",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Revision",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing numbering",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Drawing numberingBy sheet kind (GA / EA ",
+          "wordSplits": []
+        },
+        {
+          "name": "First drawing number",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "First drawing number",
+          "wordSplits": []
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 851,
+        "height": 800
+      },
+      "title": [
+        {
+          "name": "Drawing project name",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Project name",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing company name",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Company name (optional)",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing prefix",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Drawing prefix",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing revision",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Revision",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing numbering",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "Drawing numberingBy sheet kind (GA / EA ",
+          "wordSplits": []
+        },
+        {
+          "name": "First drawing number",
+          "width": 228,
+          "height": 40,
+          "x": 217,
+          "label": "First drawing number",
+          "wordSplits": []
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": [
+        {
+          "name": "Drawing project name",
+          "width": 277,
+          "height": 40,
+          "x": 49,
+          "label": "Project name",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing company name",
+          "width": 277,
+          "height": 40,
+          "x": 49,
+          "label": "Company name (optional)",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing prefix",
+          "width": 277,
+          "height": 40,
+          "x": 49,
+          "label": "Drawing prefix",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing revision",
+          "width": 277,
+          "height": 40,
+          "x": 49,
+          "label": "Revision",
+          "wordSplits": []
+        },
+        {
+          "name": "Drawing numbering",
+          "width": 277,
+          "height": 40,
+          "x": 49,
+          "label": "Drawing numberingBy sheet kind (GA / EA ",
+          "wordSplits": []
+        },
+        {
+          "name": "First drawing number",
+          "width": 277,
+          "height": 40,
+          "x": 49,
+          "label": "First drawing number",
+          "wordSplits": []
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "narrow title block: six whole labels, one actual column, usable input widths/heights and contained desktop workspace",
+    "source summary uses actual configuration; exact canonical revision copies byte-for-byte and appears only after explicit technical inspection",
+    "expanded container pairs fields; all title, numbering and metadata controls remain operable, keyboard editable and portable through schema-v1 Open",
+    "expanded BOM and complete ten-field Schedule show structured summaries; exact variant IDs remain unchanged and copyable, selection highlights the actual physical panel",
+    "Basic custom catalogue and Advanced forms use their real widths; expanding the inspector preserves both independent pending editing values",
+    "1920/1440/1280/1024/900/851/390 layouts: whole words, usable controls, internal desktop scrolling and no page-wide overflow in drawing and manufacturing work areas"
+  ],
+  "captures": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "title-block",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "drawing-source",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "technical-details",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "expanded-title-block",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "bom-expanded",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "schedule-expanded",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "schedule-full-details",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "basic-material-editor",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "advanced-editor",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "advanced-fields",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "expanded-editor",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "macbook-title-block",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      }
+    },
+    {
+      "name": "tablet-title-block",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "mobile-title-block",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "desktop-final",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    }
+  ],
+  "errors": [],
+  "consoleErrors": []
+}

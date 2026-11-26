@@ -9,6 +9,7 @@ import UnifiedPartsTree from "./UnifiedPartsTree";
 import { taskArea, unifiedFlag } from "./unifiedWorkspace";
 import type { ManufacturingArea, UnifiedTask } from "./unifiedWorkspace";
 import "./unified-workspace.css";
+import "../presentation/forms.css";
 import ComponentInspector from "./ComponentInspector";
 import FurnitureBOM from "./FurnitureBOM";
 import ViewerBoundary from "./ViewerBoundary";
@@ -54,6 +55,7 @@ function FurnitureProjectSession({ unified, initialFile, onReplace }: { unified:
   const reportSnapshot = useCallback((signature: string) => setEditorSignature(signature), []);
   const [workspace, setWorkspace] = useState<"design" | "manufacturing">(initialFile?.presentation.workspace ?? "design");
   const [unifiedTask, setUnifiedTask] = useState<UnifiedTask>(initialManufacturing?.area === "drawings" ? "drawings" : initialFile?.presentation.workspace === "manufacturing" ? "manufacturing" : "design");
+  const [editorExpanded, setEditorExpanded] = useState(false);
   const [miniModel, setMiniModel] = useState(false);
   const onAreaNavigate = useCallback((area: ManufacturingArea) => { setWorkspace("manufacturing"); setUnifiedTask(area === "drawings" ? "drawings" : area === "schedule" ? "inspect" : "manufacturing"); }, []);
   function changeWorkspace(value: "design" | "manufacturing") { setWorkspace(value); const area = manufacturing.current?.area; setUnifiedTask(value === "design" ? "design" : area === "drawings" ? "drawings" : area === "schedule" ? "inspect" : "manufacturing"); }
@@ -124,7 +126,7 @@ function FurnitureProjectSession({ unified, initialFile, onReplace }: { unified:
     setRequestedSelection({ ids: ["chest/drawer-1/front"], activeId: "chest/drawer-1/front" }); setResetKey(k => k + 1);
   }
   return (
-    <div className={unified ? `unified-session unified-task-${unifiedTask}${miniModel ? " unified-mini-model" : ""}` : "mx-auto max-w-[1600px] px-4 pb-12 sm:px-8"}>
+    <div className={unified ? `unified-session unified-task-${unifiedTask}${miniModel ? " unified-mini-model" : ""}${editorExpanded ? " unified-editor-expanded" : ""}` : "mx-auto max-w-[1600px] px-4 pb-12 sm:px-8"}>
       <header hidden={unified || workspace === "manufacturing"} className={`${workspace === "manufacturing" ? "mb-2 mt-0" : "mb-6 mt-8"} flex flex-wrap items-start justify-between gap-3`}>
         <div><p hidden={workspace === "manufacturing"} className="text-sm tracking-wide text-blue-200">DRAFTELM / Furniture project</p><h1 className={`${workspace === "manufacturing" ? "mt-1 text-xl" : "mt-2 text-3xl"} font-semibold tracking-tight`}>Chest of drawers</h1><p hidden={workspace === "manufacturing"} className="mt-2 text-sm text-slate-400">One project · single drawer column · millimetres</p></div>
         <div className="max-w-md rounded-xl border border-amber-300/30 bg-amber-300/10 px-4 py-3 text-sm text-amber-100"><strong>Preliminary design — not manufacturing-ready</strong><p hidden={workspace === "manufacturing"} className="mt-1 text-amber-100/75">Materials, hardware, fixings, loads and stability remain unverified.</p></div>
@@ -134,7 +136,7 @@ function FurnitureProjectSession({ unified, initialFile, onReplace }: { unified:
         <WorkspaceTabs id="furniture-workspace" label="Furniture workspaces" compact={workspace === "manufacturing"} value={workspace} onChange={changeWorkspace} items={[{ id: "design", label: "Design", hint: "Size, arrangement and inspection" }, { id: "manufacturing", label: "Manufacturing", hint: "Panel requirements, schedules and drawings" }]} />
         <p hidden={workspace === "manufacturing" && !pendingPanels} role="status" className="mt-2 px-1 text-xs text-slate-400">{pendingPanels ? `${pendingPanels} panel draft${pendingPanels === 1 ? "" : "s"} retained in this session. Apply in Manufacturing to update the project; Save project can include uncommitted draft recovery.` : "Design and Manufacturing share the same panels and engineering model. Save project downloads a complete applied snapshot."}</p>
       </div>
-      {unified && <div className="unified-task-bar"><WorkspaceTabs compact panelId="unified-stage" id="unified-task" label="Unified project views" value={unifiedTask} onChange={selectTask} items={[{id:"design",label:"Design"},{id:"manufacturing",label:"Manufacturing"},{id:"inspect",label:"Inspect"},{id:"drawings",label:"Drawings review"}]} /><span>{pendingPanels} pending panel drafts · not applied</span>{unifiedTask === "drawings" && <button type="button" aria-pressed={miniModel} onClick={()=>setMiniModel(!miniModel)}>Inspect in 3D</button>}</div>}
+      {unified && <div className="unified-task-bar"><WorkspaceTabs compact panelId="unified-stage" id="unified-task" label="Unified project views" value={unifiedTask} onChange={selectTask} items={[{id:"design",label:"Design"},{id:"manufacturing",label:"Manufacturing"},{id:"inspect",label:"Inspect"},{id:"drawings",label:"Drawings review"}]} /><span>{pendingPanels} pending panel drafts · not applied</span>{unifiedTask === "manufacturing" && <button type="button" aria-pressed={editorExpanded} onClick={()=>setEditorExpanded(!editorExpanded)}>{editorExpanded ? "Compact editor" : "Expand editor"}</button>}{unifiedTask === "drawings" && <button type="button" aria-pressed={miniModel} onClick={()=>setMiniModel(!miniModel)}>Inspect in 3D</button>}</div>}
       {errors.length > 0 && <section role="alert" className="mb-5 rounded-xl border border-red-400/30 bg-red-400/10 p-5"><h2 className="font-medium text-red-200">Parameters need attention</h2><ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-red-100">{errors.map((issue, i) => <li key={`${issue.code}-${i}`}>{issue.message}</li>)}</ul><p className="mt-3 text-sm text-red-100">Preview, BOM and export are withheld. Correct the Design inputs. Manufacturing drafts remain in this session.</p></section>}
       <div className="furniture-workspace-stage" id="unified-stage" role={unified ? "tabpanel" : undefined} aria-labelledby={unified ? `unified-task-tab-${unifiedTask}` : undefined}>
       <div className="design-zone" role="tabpanel" id="furniture-workspace-panel-design" aria-labelledby="furniture-workspace-tab-design" hidden={!unified && workspace !== "design"}>

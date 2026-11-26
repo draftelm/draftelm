@@ -1,5 +1,7 @@
 # Unified live workspace architecture — Phase 5UX.7A
 
+**5UX.7B.1 update:** [Layout, readable forms and engineering references](5ux7b1-layout-readability.md) adds container-aware form primitives, focused editor expansion and explicit technical disclosures. Source/applied/draft ownership and project format remain as described here.
+
 This is an opt-in, original light workspace prototype around the existing furniture application. It fixes simultaneous model/BOM inspection using the same live source, applied specification, occurrence selection and canvas. It adds no geometry, BOM, manufacturing calculation, catalogue authority or drawing engine.
 
 ## Actual repository audit

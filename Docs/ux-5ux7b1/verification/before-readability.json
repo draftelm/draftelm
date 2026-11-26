@@ -1,0 +1,115 @@
+{
+  "phase": "untouched baseline",
+  "buildId": "E8QeUBoJ-QKhFtiTBwTMX",
+  "title": [
+    {
+      "name": "Drawing project name",
+      "width": 40.5,
+      "height": 38,
+      "x": 257,
+      "label": "Project name",
+      "wordSplits": [
+        "Project"
+      ]
+    },
+    {
+      "name": "Drawing company name",
+      "width": 40.5,
+      "height": 38,
+      "x": 309.5,
+      "label": "Company name (optional)",
+      "wordSplits": [
+        "Company",
+        "(optional)"
+      ]
+    },
+    {
+      "name": "Drawing prefix",
+      "width": 40.5,
+      "height": 38,
+      "x": 362,
+      "label": "Drawing prefix",
+      "wordSplits": [
+        "Drawing"
+      ]
+    },
+    {
+      "name": "Drawing revision",
+      "width": 40.5,
+      "height": 38,
+      "x": 414.5,
+      "label": "Revision",
+      "wordSplits": [
+        "Revision"
+      ]
+    },
+    {
+      "name": "Drawing numbering",
+      "width": 40.5,
+      "height": 36,
+      "x": 257,
+      "label": "Drawing numberingBy sheet kind (GA / EA ",
+      "wordSplits": [
+        "Drawing",
+        "numbering"
+      ]
+    },
+    {
+      "name": "First drawing number",
+      "width": 40.5,
+      "height": 38,
+      "x": 309.5,
+      "label": "First drawing number",
+      "wordSplits": [
+        "drawing",
+        "number"
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "title-block",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "drawing-source",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "bom-expanded",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "schedule-expanded",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "advanced-editor",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    }
+  ],
+  "errors": [],
+  "consoleErrors": []
+}

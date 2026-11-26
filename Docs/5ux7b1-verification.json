@@ -1,0 +1,415 @@
+{
+  "phase": "5UX.7B.1",
+  "result": "PASS",
+  "date": "2026-11-26",
+  "baseline": {
+    "commit": "dff89a4",
+    "trackedWorkingTree": "clean",
+    "tests": 1063,
+    "titleBlock": [
+      {
+        "name": "Drawing project name",
+        "width": 40.5,
+        "height": 38,
+        "x": 257,
+        "label": "Project name",
+        "wordSplits": [
+          "Project"
+        ]
+      },
+      {
+        "name": "Drawing company name",
+        "width": 40.5,
+        "height": 38,
+        "x": 309.5,
+        "label": "Company name (optional)",
+        "wordSplits": [
+          "Company",
+          "(optional)"
+        ]
+      },
+      {
+        "name": "Drawing prefix",
+        "width": 40.5,
+        "height": 38,
+        "x": 362,
+        "label": "Drawing prefix",
+        "wordSplits": [
+          "Drawing"
+        ]
+      },
+      {
+        "name": "Drawing revision",
+        "width": 40.5,
+        "height": 38,
+        "x": 414.5,
+        "label": "Revision",
+        "wordSplits": [
+          "Revision"
+        ]
+      },
+      {
+        "name": "Drawing numbering",
+        "width": 40.5,
+        "height": 36,
+        "x": 257,
+        "label": "Drawing numberingBy sheet kind (GA / EA ",
+        "wordSplits": [
+          "Drawing",
+          "numbering"
+        ]
+      },
+      {
+        "name": "First drawing number",
+        "width": 40.5,
+        "height": 38,
+        "x": 309.5,
+        "label": "First drawing number",
+        "wordSplits": [
+          "drawing",
+          "number"
+        ]
+      }
+    ]
+  },
+  "buildId": "HIKQ2-S8UaNsmFzvcz8Lf",
+  "engineeringEngineChanges": false,
+  "projectSchema": 1,
+  "checks": {
+    "typeScript": "PASS",
+    "lint": "PASS",
+    "automatedTests": {
+      "tests": 1068,
+      "passed": 1068,
+      "failed": 0
+    },
+    "webpackProductionBuild": "PASS",
+    "productionChromeGroups": 73
+  },
+  "screenshots": [
+    {
+      "name": "before-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/before-desktop.png"
+    },
+    {
+      "name": "before-title-block.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/before-title-block.png"
+    },
+    {
+      "name": "before-drawing-source.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/before-drawing-source.png"
+    },
+    {
+      "name": "before-bom-expanded.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/before-bom-expanded.png"
+    },
+    {
+      "name": "before-schedule-expanded.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/before-schedule-expanded.png"
+    },
+    {
+      "name": "before-advanced-editor.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/before-advanced-editor.png"
+    },
+    {
+      "name": "after-desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-desktop.png"
+    },
+    {
+      "name": "after-title-block.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-title-block.png"
+    },
+    {
+      "name": "after-drawing-source.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-drawing-source.png"
+    },
+    {
+      "name": "after-technical-details.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-technical-details.png"
+    },
+    {
+      "name": "after-expanded-title-block.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-expanded-title-block.png"
+    },
+    {
+      "name": "after-bom-expanded.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-bom-expanded.png"
+    },
+    {
+      "name": "after-schedule-expanded.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-schedule-expanded.png"
+    },
+    {
+      "name": "after-schedule-full-details.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-schedule-full-details.png"
+    },
+    {
+      "name": "after-basic-material-editor.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-basic-material-editor.png"
+    },
+    {
+      "name": "after-advanced-editor.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-advanced-editor.png"
+    },
+    {
+      "name": "after-advanced-fields.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-advanced-fields.png"
+    },
+    {
+      "name": "after-expanded-editor.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-expanded-editor.png"
+    },
+    {
+      "name": "after-macbook-title-block.png",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "path": "ux-5ux7b1/after-macbook-title-block.png"
+    },
+    {
+      "name": "after-tablet-title-block.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "path": "ux-5ux7b1/after-tablet-title-block.png"
+    },
+    {
+      "name": "after-mobile-title-block.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "path": "ux-5ux7b1/after-mobile-title-block.png"
+    },
+    {
+      "name": "after-desktop-final.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "path": "ux-5ux7b1/after-desktop-final.png"
+    },
+    {
+      "name": "after-mobile-workspace.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "path": "ux-5ux7b1/after-mobile-workspace.png"
+    }
+  ],
+  "browserSuites": [
+    {
+      "name": "readability",
+      "groups": 6,
+      "report": "ux-5ux7b1/verification/after-readability.json"
+    },
+    {
+      "name": "unified",
+      "groups": 11,
+      "report": "ux-5ux7b1/verification/unified.json"
+    },
+    {
+      "name": "workspaces",
+      "groups": 14,
+      "report": "ux-5ux7b1/verification/workspaces.json"
+    },
+    {
+      "name": "recovery",
+      "groups": 8,
+      "report": "ux-5ux7b1/verification/recovery.json"
+    },
+    {
+      "name": "packages",
+      "groups": 8,
+      "report": "ux-5ux7b1/verification/packages.json"
+    },
+    {
+      "name": "schedule",
+      "groups": 6,
+      "report": "ux-5ux7b1/verification/schedule.json"
+    },
+    {
+      "name": "groups",
+      "groups": 6,
+      "report": "ux-5ux7b1/verification/groups.json"
+    },
+    {
+      "name": "compact",
+      "groups": 6,
+      "report": "ux-5ux7b1/verification/compact.json"
+    },
+    {
+      "name": "guided",
+      "groups": 8,
+      "report": "ux-5ux7b1/verification/guided.json"
+    }
+  ],
+  "filesChanged": [
+    "Docs/5ux7b1-layout-readability.md",
+    "Docs/5ux7b1-verification.json",
+    "Docs/unified-workspace-architecture.md",
+    "Docs/ux-5ux7b1/after-advanced-editor.png",
+    "Docs/ux-5ux7b1/after-advanced-fields.png",
+    "Docs/ux-5ux7b1/after-basic-material-editor.png",
+    "Docs/ux-5ux7b1/after-bom-expanded.png",
+    "Docs/ux-5ux7b1/after-desktop-final.png",
+    "Docs/ux-5ux7b1/after-desktop.png",
+    "Docs/ux-5ux7b1/after-drawing-source.png",
+    "Docs/ux-5ux7b1/after-expanded-editor.png",
+    "Docs/ux-5ux7b1/after-expanded-title-block.png",
+    "Docs/ux-5ux7b1/after-macbook-title-block.png",
+    "Docs/ux-5ux7b1/after-mobile-title-block.png",
+    "Docs/ux-5ux7b1/after-mobile-workspace.png",
+    "Docs/ux-5ux7b1/after-schedule-expanded.png",
+    "Docs/ux-5ux7b1/after-schedule-full-details.png",
+    "Docs/ux-5ux7b1/after-tablet-title-block.png",
+    "Docs/ux-5ux7b1/after-technical-details.png",
+    "Docs/ux-5ux7b1/after-title-block.png",
+    "Docs/ux-5ux7b1/before-advanced-editor.png",
+    "Docs/ux-5ux7b1/before-bom-expanded.png",
+    "Docs/ux-5ux7b1/before-desktop.png",
+    "Docs/ux-5ux7b1/before-drawing-source.png",
+    "Docs/ux-5ux7b1/before-schedule-expanded.png",
+    "Docs/ux-5ux7b1/before-title-block.png",
+    "Docs/ux-5ux7b1/reference-output.pdf",
+    "Docs/ux-5ux7b1/verification/after-readability.json",
+    "Docs/ux-5ux7b1/verification/automated-tests.log",
+    "Docs/ux-5ux7b1/verification/before-readability.json",
+    "Docs/ux-5ux7b1/verification/compact.json",
+    "Docs/ux-5ux7b1/verification/groups.json",
+    "Docs/ux-5ux7b1/verification/guided.json",
+    "Docs/ux-5ux7b1/verification/lint.log",
+    "Docs/ux-5ux7b1/verification/packages.json",
+    "Docs/ux-5ux7b1/verification/recovery.json",
+    "Docs/ux-5ux7b1/verification/schedule.json",
+    "Docs/ux-5ux7b1/verification/typescript.log",
+    "Docs/ux-5ux7b1/verification/unified.json",
+    "Docs/ux-5ux7b1/verification/webpack-build.log",
+    "Docs/ux-5ux7b1/verification/workspaces.json",
+    "Docs/ux-redesign-execution-plan.md",
+    "scripts/check-layout-readability.mjs",
+    "src/components/drawings/DrawingPanel.tsx",
+    "src/components/drawings/DrawingReview.tsx",
+    "src/components/drawings/DrawingSettings.tsx",
+    "src/components/furniture/CataloguePresetPicker.tsx",
+    "src/components/furniture/ConfirmProjectAction.tsx",
+    "src/components/furniture/FurniturePreview.tsx",
+    "src/components/furniture/GuidedPanelSetup.tsx",
+    "src/components/furniture/ManufacturingProductChooser.tsx",
+    "src/components/furniture/ManufacturingSchedule.tsx",
+    "src/components/furniture/PanelManufacturingEditor.tsx",
+    "src/components/furniture/PanelPropertyForm.tsx",
+    "src/components/furniture/ProjectFileControls.tsx",
+    "src/components/furniture/UnifiedInspectionDock.tsx",
+    "src/components/furniture/UnifiedInspector.tsx",
+    "src/components/furniture/unified-workspace.css",
+    "src/components/presentation/TechnicalSourceDetails.tsx",
+    "src/components/presentation/engineeringText.ts",
+    "src/components/presentation/forms.css",
+    "tests/engineeringPresentation.test.ts"
+  ],
+  "measuredTitleBlock": {
+    "beforeWidthPx": 40.5,
+    "afterWidthPx": 273.625,
+    "afterHeightPx": 40,
+    "narrowColumns": 1,
+    "expandedColumns": 2,
+    "splitWords": []
+  },
+  "originalDrawingRegression": {
+    "unchangedSvgSheets": 16,
+    "unchangedPdfPageStreams": 16,
+    "pdfIsVector": true,
+    "format": "A3 landscape",
+    "printedSerializedObjectsFound": 0,
+    "fixturesReplaced": false,
+    "generatedPdf": "ux-5ux7b1/reference-output.pdf",
+    "generatedPdfSha256": "5d6a024f36b583f9ec10d9909c1317b1b30e46e8031c8a6d5897975e98a38ea9",
+    "baselinePdfSha256": "a36de35a034bb25cc864d42ee9f5c2e0298c3c86a844d59eac379bec1d6f409b",
+    "note": "Content-stream equality, not timestamp-dependent whole-file equality, is the output regression authority."
+  },
+  "invariants": {
+    "physicalPanels": 29,
+    "nominalMeasurements": 87,
+    "functionalRelationships": 26,
+    "manufacturingReady": false,
+    "unverifiedHardwareApprovedPurchasingQuantity": 0,
+    "exactIdentitiesAndPinsPreserved": true,
+    "draftsRequireExplicitApply": true
+  }
+}

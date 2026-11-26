@@ -1,4 +1,5 @@
 "use client";
+import { TechnicalReference } from "../presentation/TechnicalSourceDetails";
 import { useMemo, useState } from "react";
 import type { FurnitureResult } from "../../furniture";
 import type { PanelManufacturingDocument } from "../../manufacturing";
@@ -27,7 +28,7 @@ export default function DrawingReview({ source, properties, document, onNavigate
         </li>;
       })}</ul>
       {(issue.generic || !review.current) && <button type="button" className={`${button} mt-2`} onClick={() => onNavigate({ ...review.proof, target: { category: "general" } })}>Review project source</button>}
-      <details className="mt-3 text-xs"><summary>Evidence & revision · {issue.evidence.length} records</summary><p className="mt-2 break-all">Engineering revision: {review.proof.engineeringRevision}</p><p>Actions recheck the source evidence and applied specification fingerprint.</p><ul className="mt-2 space-y-2">{issue.evidence.map((e, i) => <li key={i} className="break-words">{e.origin} / {e.code} / {e.severity}<p>{e.message}</p><p className="break-all">{e.componentId ?? e.componentIds?.join(", ") ?? "Project source"}{e.path ? ` · ${e.path}` : ""}</p></li>)}</ul></details>
+      <details className="mt-3 text-xs"><summary>Evidence & revision · {issue.evidence.length} records</summary><details className="mt-2"><summary>Technical source details</summary><TechnicalReference label="Engineering revision" value={review.proof.engineeringRevision} /></details><p>Actions recheck the source evidence and applied specification fingerprint.</p><ul className="mt-2 space-y-2">{issue.evidence.map((e, i) => <li key={i} className="break-words">{e.origin} / {e.code} / {e.severity}<p>{e.message}</p><p className="engineering-identifier">{e.componentId ?? e.componentIds?.join(", ") ?? "Project source"}{e.path ? ` · ${e.path}` : ""}</p></li>)}</ul></details>
     </details>)}{!review.issues.some(i => i.category === category) && <p className="text-xs">No supported items in this category. This does not grant approval.</p>}</div>}
   </section>;
 }

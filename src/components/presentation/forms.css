@@ -1,0 +1,33 @@
+/* Container-aware form primitives shared by original and unified workspaces. */
+.ui-form-surface { container: form-surface / inline-size; min-width:0; }
+.ui-form-grid, .ui-choice-grid, .ui-summary-grid, .ui-split-grid, .ui-facts { display:grid; grid-template-columns:minmax(0,1fr); }
+.ui-form-grid > *, .ui-choice-grid > *, .ui-summary-grid > *, .ui-split-grid > *, .ui-facts > * { min-width:0; }
+.ui-form-surface :is(label,legend,summary,h3,h4,h5,dt) { word-break:normal; overflow-wrap:normal; hyphens:none; }
+.ui-form-surface label:has(> input:not([type=checkbox]):not([type=radio]), > select, > textarea) { display:block; min-width:0; }
+.ui-form-surface :is(input:not([type=checkbox]):not([type=radio]),select,textarea) { display:block; box-sizing:border-box; width:100%; min-width:0; max-width:100%; min-height:40px; margin-left:0; }
+.ui-form-surface :is(input[type=checkbox],input[type=radio]) { flex-shrink:0; }
+.ui-form-surface fieldset { min-width:0; }
+.ui-form-surface .ui-metadata-row { display:grid; grid-template-columns:minmax(0,1fr); gap:12px; }
+.ui-facts dd { overflow-wrap:break-word; }
+/* Read-only values can contain long product/source codes; labels stay whole. */
+.ui-summary-grid > * { overflow-wrap:anywhere; word-break:normal; }
+@container form-surface (min-width:36rem) {
+ .ui-form-grid, .ui-choice-grid, .ui-summary-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .ui-facts { grid-template-columns:minmax(150px,1fr) minmax(0,2fr); }
+ .ui-metadata-row { grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto; align-items:end; }
+}
+@container form-surface (min-width:52rem) {
+ .ui-split-grid { grid-template-columns:minmax(260px,.9fr) minmax(0,1.1fr); }
+ .ui-summary-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+ .ui-choice-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+.engineering-identifier { overflow-wrap:anywhere; word-break:normal; font-family:monospace; }
+.technical-reference { margin:12px 0; min-width:0; font-size:12px; }
+.technical-reference > button { margin:6px 8px 4px 0; }
+.technical-reference > [role=status] { display:block; }
+.technical-source-details { margin-top:10px; min-width:0; }
+.technical-note { font-size:12px; margin:10px 0; }
+.technical-payload { margin-top:8px; max-height:260px; max-width:100%; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; word-break:normal; font-size:12px; }
+.source-summary { display:grid; grid-template-columns:minmax(0,1fr); gap:4px; margin-top:12px; }
+.source-summary dt { margin-top:6px; font-weight:600; }
+.source-summary dd { min-width:0; overflow-wrap:break-word; }

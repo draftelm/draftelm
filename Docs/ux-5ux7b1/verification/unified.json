@@ -1,0 +1,137 @@
+{
+  "result": "PASS",
+  "buildId": "HIKQ2-S8UaNsmFzvcz8Lf",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "1440px live model, docked BOM and selected inspector visible together; four real groups/29 independently selectable occurrences; exact one-mesh highlight",
+    "real WebGL pointer picking of D2 updates exact BOM row, auto-scroll and selected inspector in reverse",
+    "back/side/horizontal/box/rear role selection is exact; tree shares state; group expansion selects no representative",
+    "dock pointer/keyboard resizing, collapse/maximise/restore and keyboard bounds work without applying specifications",
+    "real issue opens exact existing grain editor; pending Advanced draft, three-target scope and valid checked review survive navigation",
+    "feature flag switches back to original UI without remounting viewer/forms, follows legacy task changes and preserves all ten Schedule fields",
+    "source change invalidates applied inspector/field actions and preserves source-bound drafts until original geometry returns",
+    "drawing studio keeps actual 16-page original PDF streams, 11/15 package counts and optional same-canvas linked model",
+    "portable schema-v1 Open restores package/applied data/selection and optional draft separately; prior review consent does not recover",
+    "1280px model/dock/inspector and deliberate 390px stacked views stay contained; matching before/after desktop/mobile captures",
+    "three-drawer model regenerates 23 exact occurrences with dynamic roles, shared picking and keyboard task navigation; no runtime errors"
+  ],
+  "captures": [
+    {
+      "name": "after-design",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "after-inspect",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "after-drawings",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "after-smaller-desktop",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "name": "after-mobile-inspect",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "after-mobile-design",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "after-mobile-drawings",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "after-manufacturing",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "after-reviewed-scope",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "after-issue-navigation",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "after-drawings-pending",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "after-drawings-linked-model",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "after-smaller-desktop-recovered",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      }
+    },
+    {
+      "name": "after-mobile-inspect-recovered",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "after-mobile-design-recovered",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "after-mobile-drawings-recovered",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "failedRequests": [],
+  "originalPdfStreamsMatched": 16,
+  "projectSchema": 1
+}

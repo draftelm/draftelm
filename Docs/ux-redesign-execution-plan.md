@@ -1,5 +1,7 @@
 # UX redesign execution plan — Phase 5UX.5A
 
+**Phase 5UX.7B.1:** [Unified layout and engineering-reference cleanup](5ux7b1-layout-readability.md) repairs container-aware forms, structured source summaries and desktop pane containment. Engineering engines, exact source identities, project schema v1 and the original drawing fixtures remain unchanged. Earlier layout descriptions below are historical.
+
 **Phase 5UX.5D.2:** [Purpose-based drawing packages](purpose-based-drawing-packages.md) adds Workshop / Detailed Engineering / Custom, exact generated contents and linked review. Original output remains available; project schema v1 and drawing engines remain unchanged.
 
 **Phase 5UX.5D.1 update:** [Workshop Schedule and issue navigation](intelligent-manufacturing-schedule.md) adds concise role summaries, exact occurrence detail/actions and evidence-backed review links. The original ten-field dataset, manufacturing variants, drawing/PDF engines and project schema v1 remain unchanged. Earlier descriptions of the dense screen table are historical.
