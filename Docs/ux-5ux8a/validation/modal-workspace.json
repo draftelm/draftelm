@@ -1,0 +1,214 @@
+{
+  "result": "PASS",
+  "source": "Finished Webpack production artifacts",
+  "browser": "158.0.8127.37",
+  "activeWebGLContexts": 1,
+  "buildId": "4aA6GdTNWitILiLmYpDxC",
+  "checks": [
+    "viewport CAD layout and reference schema-v1 project snapshot",
+    "compact quick dock supports keyboard resize and collapse without losing active data",
+    "model toolbar opens retained explosion and drawer movement controls without blocking the model",
+    "search and role/group filters retain real per-occurrence identities and quantities",
+    "real 3D pointer pick selects and locally locates the corresponding full-table row",
+    "reselecting the same physical panel clears a filter that concealed its exact row",
+    "full BOM exact row selection, same Canvas instance, retained selection and focus return",
+    "full Issues action closes inspection and focuses the existing exact physical grain editor",
+    "all ten existing Schedule fields for 29 occurrences, Issues and shared dock/full active tab",
+    "all 16 original SVG sheets and 16 reference PDF vector/text streams unchanged",
+    "actual Workshop 11 / Detailed Engineering 15 sheets, preview zoom/page navigation and exports",
+    "Advanced dialog retains uncommitted draft across Escape and Done with no Apply",
+    "searchable versioned product dialog, Cancel retains local authoring and Select stages a proposal without Apply",
+    "library administration and legacy browser-only saves remain accessible in focused surfaces",
+    "denied clipboard access gives accurate retry guidance without exposing serialized source text",
+    "reproduced exact-variant disclosure now shows structured source records; canonical full identifier still copies exactly",
+    "Save/Open restores pending Advanced and Basic proposals without placing draft material into applied records",
+    "1590/1440/1024/390 viewport fit, mobile sequential table/model, keyboard focus containment and restoration",
+    "repeated dialog cycles retain one active WebGL context"
+  ],
+  "captures": [
+    {
+      "name": "main-desktop-1590",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "model-tools",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "full-bom",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "full-schedule",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "issues",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "drawing-review",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "drawing-live-model",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "drawing-settings",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "advanced-technical",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "material-selection",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "material-catalogue",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "source-details",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "library",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "legacy-local-tools",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "structured-variant",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "workspace-1590",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "full-bom-1590",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "workspace-1440",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "full-bom-1440",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "workspace-1024",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "full-bom-1024",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "workspace-390",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-dialog",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-model",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-drawings",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "mobile-parts",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "errors": [],
+  "consoleErrors": []
+}

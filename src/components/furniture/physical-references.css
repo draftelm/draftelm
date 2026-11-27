@@ -1,0 +1,26 @@
+.physical-orientation-summary { padding-top:8px; min-width:0; }
+.physical-orientation-summary > svg { display:block; width:min(240px,100%); height:auto; margin:0 auto 8px; color:#24464c; font-size:13px; fill:currentColor; }
+.physical-orientation-summary > p { font-size:13px; overflow-wrap:anywhere; }
+.physical-traceability-launcher { margin-top:10px; }
+.unified-workspace button.technical-references-action,.workspace-dialog button.technical-references-action { font-size:12px; padding:5px 8px; min-height:32px; }
+.physical-traceability-dialog .trace-panel-context { margin-bottom:14px; font-size:14px; overflow-wrap:anywhere; }
+.physical-trace-rows { margin:0; min-width:0; }
+.physical-trace-row { display:grid; grid-template-columns:minmax(115px,.7fr) minmax(0,1.7fr) 34px; gap:10px; align-items:center; padding:12px 0; border-bottom:1px solid #d4ddd8; min-width:0; }
+.physical-trace-row dt { font-size:14px; font-weight:600; overflow-wrap:anywhere; }
+.physical-trace-row small { display:block; font-size:12px; font-weight:400; color:#53676b; margin-top:4px; }
+.physical-trace-row dd { min-width:0; margin:0; }
+.physical-trace-row code { display:block; white-space:pre-wrap; overflow-wrap:anywhere; word-break:break-word; font-size:12px; line-height:1.6; }
+.physical-traceability-dialog button.trace-copy-control { width:34px; min-height:34px; padding:7px; display:grid; place-items:center; }
+.trace-copy-control svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.4; }
+.physical-traceability-dialog .workspace-dialog-footer { flex-wrap:wrap; gap:8px; }
+.trace-copy-status { font-size:12px; flex:1 1 180px; min-width:0; overflow-wrap:anywhere; }
+.trace-frame-details { margin-top:16px; font-size:13px; }
+.trace-frame-details p { margin:8px 0; }
+.trace-frame-details dl > div { display:flex; justify-content:space-between; gap:12px; padding:5px 0; }
+@media(max-width:540px) {
+ .physical-trace-row { grid-template-columns:minmax(0,1fr) 34px; gap:6px 10px; }
+ .physical-trace-row dt { grid-column:1; }
+ .physical-trace-row dd { grid-column:1; }
+ .physical-trace-row .trace-copy-control { grid-column:2; grid-row:1/3; }
+ .physical-traceability-dialog .workspace-dialog-footer { justify-content:flex-end; }
+}

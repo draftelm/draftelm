@@ -1,0 +1,110 @@
+{
+  "result": "PASS",
+  "phase": "5UX.8A",
+  "baseline": true,
+  "buildId": "i5cH669rVHv6aJge2-tAn",
+  "browser": "158.0.8127.37",
+  "checks": [],
+  "captures": [
+    {
+      "name": "basic-orientation",
+      "file": "1590-basic-orientation.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "inline-exact-ids",
+      "file": "1590-inline-exact-ids.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "advanced-inline-ids",
+      "file": "1590-advanced-inline-ids.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "basic-orientation",
+      "file": "1440-basic-orientation.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "inline-exact-ids",
+      "file": "1440-inline-exact-ids.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "advanced-inline-ids",
+      "file": "1440-advanced-inline-ids.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "basic-orientation",
+      "file": "1024-basic-orientation.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "inline-exact-ids",
+      "file": "1024-inline-exact-ids.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "advanced-inline-ids",
+      "file": "1024-advanced-inline-ids.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "basic-orientation",
+      "file": "390-basic-orientation.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "inline-exact-ids",
+      "file": "390-inline-exact-ids.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "advanced-inline-ids",
+      "file": "390-advanced-inline-ids.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "scopes": [],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": []
+}

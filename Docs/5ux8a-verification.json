@@ -1,0 +1,146 @@
+{
+  "phase": "5UX.8A",
+  "result": "PASS",
+  "date": "2026-11-27",
+  "startingState": "Clean committed Phase 5UX.7 interface at 28c1372",
+  "head": "28c137224e7d85a78577011c7aa3b743558ac010",
+  "baselineBuildId": "i5cH669rVHv6aJge2-tAn",
+  "finalBuildId": "4aA6GdTNWitILiLmYpDxC",
+  "validation": {
+    "typescript": "PASS",
+    "lint": "PASS · zero warnings",
+    "webpackProductionBuild": "PASS",
+    "tests": {
+      "baseline": 1092,
+      "added": 6,
+      "total": 1098,
+      "failed": 0
+    },
+    "chrome": {
+      "browser": "158.0.8127.37",
+      "existingRelevantGroups": 49,
+      "newGroups": 14,
+      "totalGroups": 63,
+      "suites": [
+        {
+          "suite": "modal-workspace",
+          "groups": 19,
+          "buildId": "4aA6GdTNWitILiLmYpDxC",
+          "report": "ux-5ux8a/validation/modal-workspace.json"
+        },
+        {
+          "suite": "inspector-cleanup",
+          "groups": 15,
+          "buildId": "4aA6GdTNWitILiLmYpDxC",
+          "report": "ux-5ux8a/validation/inspector-cleanup.json"
+        },
+        {
+          "suite": "model-workflow-corrections",
+          "groups": 15,
+          "buildId": "4aA6GdTNWitILiLmYpDxC",
+          "report": "ux-5ux8a/validation/model-workflow-corrections.json"
+        }
+      ],
+      "coreReport": "ux-5ux8a/after/verification.json",
+      "pageErrors": [],
+      "consoleErrors": [],
+      "networkErrors": [],
+      "activeWebGLContexts": 1
+    }
+  },
+  "references": {
+    "canonicalOccurrenceFaceEdgeIdsUnchanged": true,
+    "rowsPerPanel": 7,
+    "individualCopy": "Original full exact string",
+    "copyAll": "Labelled plain-text rows with unchanged exact values",
+    "ordinaryBasicEncodedIds": false,
+    "ordinaryBasicCopyControls": 0,
+    "technicalEntryPoints": "One Technical references action in Basic summary and Advanced",
+    "orientation": "Existing panelFaceView for displayed labels and IDs",
+    "mirroredFrame": "Validated through a synthetic schema-v1 imported signed frame, both faces and all rotations",
+    "clipboardFailureAndRetry": "PASS"
+  },
+  "workflow": {
+    "selectionAndCameraPreserved": true,
+    "validBasicReviewConsentPreservedAcrossTrace": true,
+    "advancedDraftAndModePreservedAcrossTrace": true,
+    "childEscapePreservesAdvancedParent": true,
+    "schemaV1SaveOpen": "Pending drafts retained; consent invalidates on Open as before",
+    "explicitApply": "Basic face/edge fields apply only to the selected back; unrelated Advanced material remains unapplied"
+  },
+  "screenshots": {
+    "before": 12,
+    "after": 18,
+    "viewports": [
+      {
+        "width": 1590,
+        "height": 990
+      },
+      {
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "width": 1024,
+        "height": 768
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "gallery": "ux-5ux8a/index.html",
+    "visualReview": "Inspected actual compact Basic, laptop and mobile traceability, Advanced traceability and mirrored-frame captures for readable rows, compact copy controls and contained scrolling."
+  },
+  "invariants": {
+    "physicalReferencePanels": 29,
+    "nominalMeasurements": 87,
+    "functionalRelationships": 26,
+    "projectSchemaVersion": 1,
+    "manufacturingReady": false,
+    "unverifiedHardwareApprovedPurchasingQuantity": 0,
+    "geometryManufacturingDrawingProjectEngineChanges": [],
+    "cataloguePinsAndReviewedApplyPreserved": true
+  },
+  "referenceOutputs": {
+    "unchangedSVGStrings": 16,
+    "unchangedPDFDecodedVectorTextPages": 16,
+    "referencePackageCounts": {
+      "workshop": 11,
+      "detailedEngineering": 15,
+      "custom": 16
+    },
+    "pdfMetadataByteEqualityClaimed": false
+  },
+  "files": [
+    "src/components/furniture/PhysicalReferences.tsx",
+    "src/components/furniture/physical-references.css",
+    "src/components/furniture/physicalReferencePresentation.ts",
+    "src/components/furniture/GuidedPanelSetup.tsx",
+    "src/components/furniture/PanelPropertyForm.tsx",
+    "src/components/furniture/PanelManufacturingEditor.tsx",
+    "src/components/presentation/WorkspaceDialog.tsx",
+    "tests/physicalReferencePresentation.test.ts",
+    "scripts/check-physical-traceability.mjs",
+    "scripts/check-inspector-cleanup.mjs"
+  ],
+  "finalSourceHashes": {
+    "src/components/furniture/PhysicalReferences.tsx": "0c5772af0b58b9b56a92383fc8f4600229782beea856a4f3ade6649f3d56449b",
+    "src/components/furniture/physical-references.css": "7c801ac3b7c74a15f80aadf786d23183898e480f9131b8ac2ca568049821de9d",
+    "src/components/furniture/physicalReferencePresentation.ts": "55e6b7aca6ad3be6f3d0c570f1f02da125a6d133a24a89065fe2e251717c7efd",
+    "src/components/furniture/GuidedPanelSetup.tsx": "35f602c69df87b51d740c35a619133e727ca79b652d04cb602579e499ba111f2",
+    "src/components/furniture/PanelPropertyForm.tsx": "a38d5913834ad55531639d7415b54dd441b7c06b314b3042f847ecd9b810b63e",
+    "src/components/furniture/PanelManufacturingEditor.tsx": "a5ece156d491b44caa3f4ecd2a6168be32cf4c0c90266ac1f43359dc2906648f",
+    "src/components/presentation/WorkspaceDialog.tsx": "c9da445b4df2c2a25bab1bbc7a2bdee2f8d8fc8bce78968bd8ad1a18f4d8ed3a",
+    "tests/physicalReferencePresentation.test.ts": "5ce1b96df12be29efae173295ed806ba44f4f009da6b400ad22d4edd45449df9",
+    "scripts/check-physical-traceability.mjs": "b6b3236651be6da44a0b1febbfefe1c50b2b47c3027ba2370a2a0c8461e1727f",
+    "scripts/check-inspector-cleanup.mjs": "461e532772e0d809ed3ed185e67220c36d0245fdb4ec054feb09ac6f586b202b"
+  },
+  "committed": false,
+  "pushed": false,
+  "limitations": [
+    "Clipboard requires browser permission; failure gives accurate guidance.",
+    "Mobile validation uses Chrome viewport emulation; physical-device and assistive-technology checks remain recommended.",
+    "The compact diagram is an orientation aid, not a cutting or machining drawing."
+  ]
+}

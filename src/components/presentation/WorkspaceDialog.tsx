@@ -22,7 +22,7 @@ export default function WorkspaceDialog({ open, title, description, size = "larg
     }
   }, [open, title]);
   useEffect(() => { const dialog=ref.current; return () => { if(dialog?.open)dialog.close(); }; }, []);
-  return <dialog ref={ref} className={`workspace-dialog workspace-dialog-${size} ${className}`} aria-modal="true" aria-labelledby={`${id}-title`} aria-describedby={description ? `${id}-description` : undefined} onCancel={e => { e.preventDefault(); onClose(); }} onKeyDown={event => {
+  return <dialog ref={ref} className={`workspace-dialog workspace-dialog-${size} ${className}`} aria-modal="true" aria-labelledby={`${id}-title`} aria-describedby={description ? `${id}-description` : undefined} onCancel={e => { e.preventDefault(); e.stopPropagation(); onClose(); }} onKeyDown={event => {
     if(event.key !== "Tab" || (event.target instanceof Element && event.target.closest("dialog") !== event.currentTarget)) return;
     const nodes=Array.from(event.currentTarget.querySelectorAll<HTMLElement>('button,input,select,textarea,a[href],summary,[tabindex]')).filter(node=>node.tabIndex>=0&&!node.matches(":disabled")&&node.getClientRects().length&&getComputedStyle(node).visibility!=="hidden");
     const first=nodes[0],last=nodes[nodes.length-1];

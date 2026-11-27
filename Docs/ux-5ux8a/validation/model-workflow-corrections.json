@@ -1,0 +1,818 @@
+{
+  "phase": "5UX.7C.2",
+  "buildId": "4aA6GdTNWitILiLmYpDxC",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "1590: initial model and 42px dock; opening/repositioning tools leaves identical canvas and camera",
+    "1590: provisional E3 draft, visible guarded Review/Apply, exact MP-001 / Workshop CP-002, Manufacturing return and valid consent retained",
+    "1440: initial model and 42px dock; opening/repositioning tools leaves identical canvas and camera",
+    "1440: provisional E3 draft, visible guarded Review/Apply, exact MP-001 / Workshop CP-002, Manufacturing return and valid consent retained",
+    "1024: initial model and 42px dock; opening/repositioning tools leaves identical canvas and camera",
+    "1024: provisional E3 draft, visible guarded Review/Apply, exact MP-001 / Workshop CP-002, Manufacturing return and valid consent retained",
+    "390: initial model and 42px dock; opening/repositioning tools leaves identical canvas and camera",
+    "390: provisional E3 draft, visible guarded Review/Apply, exact MP-001 / Workshop CP-002, Manufacturing return and valid consent retained",
+    "applied E3 pin regenerates the actual individual drawing and vector PDF from the saved authoritative specification; generated/exported sheet counts match",
+    "manual orbit/relative zoom and exact selection survive pane collapse/maximise/restore; explicit Fit and Reset restore automatic framing",
+    "dock expand, keyboard resize, maximise and collapse preserve model and selected occurrence",
+    "Advanced draft, single-occurrence guarded review and valid consent survive Drawing Review without stacking complex dialogs",
+    "omitting component drawings shows an explicit unavailable state; GA opens only after the user requests it",
+    "toolbar Drawing Review and full inspection close to their invoking Design/Inspect workspace",
+    "repeated drawing-linked model/tools cycles preserve a single active WebGL context and normal views contain no serialized JSON"
+  ],
+  "captures": [
+    {
+      "name": "initial-fit",
+      "file": "1590-initial-fit.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "tools-closed",
+      "file": "1590-tools-closed.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "tools-open",
+      "file": "1590-tools-open.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "compact-dock",
+      "file": "1590-compact-dock.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "full-bom",
+      "file": "1590-full-bom.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "edging-draft",
+      "file": "1590-edging-draft.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "review-apply",
+      "file": "1590-review-apply.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "panel-drawing",
+      "file": "1590-panel-drawing.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "return-manufacturing",
+      "file": "1590-return-manufacturing.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "applied-unsaved",
+      "file": "1590-applied-unsaved.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "initial-fit",
+      "file": "1440-initial-fit.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "tools-closed",
+      "file": "1440-tools-closed.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "tools-open",
+      "file": "1440-tools-open.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "compact-dock",
+      "file": "1440-compact-dock.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "full-bom",
+      "file": "1440-full-bom.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "edging-draft",
+      "file": "1440-edging-draft.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "review-apply",
+      "file": "1440-review-apply.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "panel-drawing",
+      "file": "1440-panel-drawing.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "return-manufacturing",
+      "file": "1440-return-manufacturing.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "applied-unsaved",
+      "file": "1440-applied-unsaved.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "initial-fit",
+      "file": "1024-initial-fit.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "tools-closed",
+      "file": "1024-tools-closed.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "tools-open",
+      "file": "1024-tools-open.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "compact-dock",
+      "file": "1024-compact-dock.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "full-bom",
+      "file": "1024-full-bom.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "edging-draft",
+      "file": "1024-edging-draft.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "review-apply",
+      "file": "1024-review-apply.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "panel-drawing",
+      "file": "1024-panel-drawing.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "return-manufacturing",
+      "file": "1024-return-manufacturing.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "applied-unsaved",
+      "file": "1024-applied-unsaved.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "initial-fit",
+      "file": "390-initial-fit.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "tools-closed",
+      "file": "390-tools-closed.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "tools-open",
+      "file": "390-tools-open.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "compact-dock",
+      "file": "390-compact-dock.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "full-bom",
+      "file": "390-full-bom.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "edging-draft",
+      "file": "390-edging-draft.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "review-apply",
+      "file": "390-review-apply.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "panel-drawing",
+      "file": "390-panel-drawing.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "return-manufacturing",
+      "file": "390-return-manufacturing.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "applied-unsaved",
+      "file": "390-applied-unsaved.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "applied-manufacturing-drawing",
+      "file": "1590-applied-manufacturing-drawing.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "advanced-review",
+      "file": "1590-advanced-review.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "unsupported-panel-destination",
+      "file": "1590-unsupported-panel-destination.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    }
+  ],
+  "measurements": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "state": "tools-closed",
+      "canvas": {
+        "x": 211,
+        "y": 211.140625,
+        "width": 1038,
+        "height": 686.609375
+      },
+      "camera": {
+        "position": [
+          1.2936862842122496,
+          0.9312117705273494,
+          -1.4463725684244988
+        ],
+        "target": [
+          0.45,
+          0.42500000000000004,
+          0.241
+        ],
+        "relativeDistance": 1.0000000000000004,
+        "mode": "automatic",
+        "frameBounds": {
+          "center": [
+            0.45,
+            0.425,
+            0.241
+          ],
+          "size": [
+            0.9,
+            0.85,
+            0.518
+          ]
+        }
+      },
+      "dock": {
+        "x": 210,
+        "y": 936,
+        "width": 1040,
+        "height": 42
+      }
+    },
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "state": "tools-open",
+      "canvas": {
+        "x": 211,
+        "y": 211.140625,
+        "width": 1038,
+        "height": 686.609375
+      },
+      "camera": {
+        "position": [
+          1.2936862842122496,
+          0.9312117705273494,
+          -1.4463725684244988
+        ],
+        "target": [
+          0.45,
+          0.42500000000000004,
+          0.241
+        ],
+        "relativeDistance": 1.0000000000000004,
+        "mode": "automatic",
+        "frameBounds": {
+          "center": [
+            0.45,
+            0.425,
+            0.241
+          ],
+          "size": [
+            0.9,
+            0.85,
+            0.518
+          ]
+        }
+      },
+      "dock": {
+        "x": 210,
+        "y": 936,
+        "width": 1040,
+        "height": 42
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "state": "tools-closed",
+      "canvas": {
+        "x": 211,
+        "y": 211.140625,
+        "width": 888,
+        "height": 596.609375
+      },
+      "camera": {
+        "position": [
+          1.2936862842122496,
+          0.9312117705273494,
+          -1.4463725684244988
+        ],
+        "target": [
+          0.45,
+          0.42500000000000004,
+          0.241
+        ],
+        "relativeDistance": 1.0000000000000004,
+        "mode": "automatic",
+        "frameBounds": {
+          "center": [
+            0.45,
+            0.425,
+            0.241
+          ],
+          "size": [
+            0.9,
+            0.85,
+            0.518
+          ]
+        }
+      },
+      "dock": {
+        "x": 210,
+        "y": 846,
+        "width": 890,
+        "height": 42
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "state": "tools-open",
+      "canvas": {
+        "x": 211,
+        "y": 211.140625,
+        "width": 888,
+        "height": 596.609375
+      },
+      "camera": {
+        "position": [
+          1.2936862842122496,
+          0.9312117705273494,
+          -1.4463725684244988
+        ],
+        "target": [
+          0.45,
+          0.42500000000000004,
+          0.241
+        ],
+        "relativeDistance": 1.0000000000000004,
+        "mode": "automatic",
+        "frameBounds": {
+          "center": [
+            0.45,
+            0.425,
+            0.241
+          ],
+          "size": [
+            0.9,
+            0.85,
+            0.518
+          ]
+        }
+      },
+      "dock": {
+        "x": 210,
+        "y": 846,
+        "width": 890,
+        "height": 42
+      }
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "state": "tools-closed",
+      "canvas": {
+        "x": 166,
+        "y": 227.140625,
+        "width": 547,
+        "height": 448.609375
+      },
+      "camera": {
+        "position": [
+          1.2936862842122496,
+          0.9312117705273494,
+          -1.4463725684244988
+        ],
+        "target": [
+          0.45,
+          0.42500000000000004,
+          0.241
+        ],
+        "relativeDistance": 1.0000000000000004,
+        "mode": "automatic",
+        "frameBounds": {
+          "center": [
+            0.45,
+            0.425,
+            0.241
+          ],
+          "size": [
+            0.9,
+            0.85,
+            0.518
+          ]
+        }
+      },
+      "dock": {
+        "x": 165,
+        "y": 714,
+        "width": 549,
+        "height": 42
+      }
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "state": "tools-open",
+      "canvas": {
+        "x": 166,
+        "y": 227.140625,
+        "width": 547,
+        "height": 448.609375
+      },
+      "camera": {
+        "position": [
+          1.2936862842122496,
+          0.9312117705273494,
+          -1.4463725684244988
+        ],
+        "target": [
+          0.45,
+          0.42500000000000004,
+          0.241
+        ],
+        "relativeDistance": 1.0000000000000004,
+        "mode": "automatic",
+        "frameBounds": {
+          "center": [
+            0.45,
+            0.425,
+            0.241
+          ],
+          "size": [
+            0.9,
+            0.85,
+            0.518
+          ]
+        }
+      },
+      "dock": {
+        "x": 165,
+        "y": 714,
+        "width": 549,
+        "height": 42
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "tools-closed",
+      "canvas": {
+        "x": 7,
+        "y": 409.203125,
+        "width": 376,
+        "height": 332.296875
+      },
+      "camera": {
+        "position": [
+          1.2936862842122496,
+          0.9312117705273494,
+          -1.4463725684244988
+        ],
+        "target": [
+          0.45,
+          0.42500000000000004,
+          0.241
+        ],
+        "relativeDistance": 1.0000000000000004,
+        "mode": "automatic",
+        "frameBounds": {
+          "center": [
+            0.45,
+            0.425,
+            0.241
+          ],
+          "size": [
+            0.9,
+            0.85,
+            0.518
+          ]
+        }
+      },
+      "dock": {
+        "x": 6,
+        "y": 796,
+        "width": 378,
+        "height": 42
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "tools-open",
+      "canvas": {
+        "x": 7,
+        "y": 409.203125,
+        "width": 376,
+        "height": 332.296875
+      },
+      "camera": {
+        "position": [
+          1.2936862842122496,
+          0.9312117705273494,
+          -1.4463725684244988
+        ],
+        "target": [
+          0.45,
+          0.42500000000000004,
+          0.241
+        ],
+        "relativeDistance": 1.0000000000000004,
+        "mode": "automatic",
+        "frameBounds": {
+          "center": [
+            0.45,
+            0.425,
+            0.241
+          ],
+          "size": [
+            0.9,
+            0.85,
+            0.518
+          ]
+        }
+      },
+      "dock": {
+        "x": 6,
+        "y": 796,
+        "width": 378,
+        "height": 42
+      }
+    }
+  ],
+  "workflow": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "panel": "chest/drawer-1/bottom",
+      "selectedEdge": "v-min (E3)",
+      "reviewAction": {
+        "x": 1408.265625,
+        "y": 182.09375,
+        "width": 124.734375,
+        "height": 37
+      },
+      "customDestination": "MP-001",
+      "workshopDestination": "CP-002",
+      "returnedWorkspace": "Manufacturing",
+      "activeWebGLContexts": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "panel": "chest/drawer-1/bottom",
+      "selectedEdge": "v-min (E3)",
+      "reviewAction": {
+        "x": 1258.265625,
+        "y": 182.09375,
+        "width": 124.734375,
+        "height": 37
+      },
+      "customDestination": "MP-001",
+      "workshopDestination": "CP-002",
+      "returnedWorkspace": "Manufacturing",
+      "activeWebGLContexts": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "panel": "chest/drawer-1/bottom",
+      "selectedEdge": "v-min (E3)",
+      "reviewAction": {
+        "x": 842.265625,
+        "y": 281.09375,
+        "width": 124.734375,
+        "height": 37
+      },
+      "customDestination": "MP-001",
+      "workshopDestination": "CP-002",
+      "returnedWorkspace": "Manufacturing",
+      "activeWebGLContexts": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "panel": "chest/drawer-1/bottom",
+      "selectedEdge": "v-min (E3)",
+      "reviewAction": {
+        "x": 214.265625,
+        "y": 629.78125,
+        "width": 124.734375,
+        "height": 37
+      },
+      "customDestination": "MP-001",
+      "workshopDestination": "CP-002",
+      "returnedWorkspace": "Manufacturing",
+      "activeWebGLContexts": 1
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "appliedDrawing": {
+    "sheet": "MP-001",
+    "physicalOccurrence": "chest/drawer-1/bottom",
+    "physicalEdge": "v-min / E3",
+    "nominalBandingMm": 1,
+    "status": "provisional",
+    "actualGeneratedSheets": 20,
+    "pdfPages": 20,
+    "previewRetainedDuringExport": true
+  },
+  "result": "PASS"
+}
