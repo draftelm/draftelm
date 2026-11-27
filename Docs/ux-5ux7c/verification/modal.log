@@ -1,0 +1,19 @@
+PASS: viewport CAD layout and reference schema-v1 project snapshot
+PASS: compact quick dock supports keyboard resize and collapse without losing active data
+PASS: model toolbar opens retained explosion and drawer movement controls without blocking the model
+PASS: search and role/group filters retain real per-occurrence identities and quantities
+PASS: real 3D pointer pick selects and locally locates the corresponding full-table row
+PASS: reselecting the same physical panel clears a filter that concealed its exact row
+PASS: full BOM exact row selection, same Canvas instance, retained selection and focus return
+PASS: full Issues action closes inspection and focuses the existing exact physical grain editor
+PASS: all ten existing Schedule fields for 29 occurrences, Issues and shared dock/full active tab
+PASS: all 16 original SVG sheets and 16 reference PDF vector/text streams unchanged
+PASS: actual Workshop 11 / Detailed Engineering 15 sheets, preview zoom/page navigation and exports
+PASS: Advanced dialog retains uncommitted draft across Escape and Done with no Apply
+PASS: searchable versioned product dialog, Cancel retains local authoring and Select stages a proposal without Apply
+PASS: library administration and legacy browser-only saves remain accessible in focused surfaces
+PASS: denied clipboard access gives accurate retry guidance without exposing serialized source text
+PASS: reproduced exact-variant disclosure now shows structured source records; canonical full identifier still copies exactly
+PASS: Save/Open restores pending Advanced and Basic proposals without placing draft material into applied records
+PASS: 1590/1440/1024/390 viewport fit, mobile sequential table/model, keyboard focus containment and restoration
+PASS: repeated dialog cycles retain one active WebGL context

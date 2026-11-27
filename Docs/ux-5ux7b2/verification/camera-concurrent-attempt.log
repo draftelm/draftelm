@@ -1,0 +1,16 @@
+PASS: initial Design focus, four inputs, shared selection and keyboard workspace navigation
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Camera changed after workspace switch: 0.022626797601971387
+    at file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-furniture-workspaces.mjs:88:3 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.18.0

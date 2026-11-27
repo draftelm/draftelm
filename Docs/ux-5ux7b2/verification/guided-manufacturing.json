@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "checks": [
+    "reference 4/4/1/20 navigation groups; Basic is preset-first and initially empty",
+    "no-preset grain-only group proposal requires review and conserves all schedule occurrences",
+    "catalogue proposals do not commit; catalogue changes invalidate review; applied snapshots stay pinned",
+    "physical edge, unspecified/none and treatment proposals survive face flip/rotation, mode and panel/workspace navigation",
+    "field-specific Basic Apply preserves unrelated pending Advanced values",
+    "role-specific carcass scope excludes back and horizontal panels; individual scope remains usable",
+    "source changes invalidate review and withhold exports without losing the proposal",
+    "local applied-property save, vector PDF, responsive Basic and keyboard navigation"
+  ],
+  "examplePages": 17
+}

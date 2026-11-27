@@ -1,0 +1,42 @@
+{
+  "buildId": "93iQ5HvMdg3vlJSoxPJkO",
+  "suites": [
+    {
+      "suite": "furniture-workspaces",
+      "exitCode": 0
+    },
+    {
+      "suite": "project-recovery",
+      "exitCode": 0
+    },
+    {
+      "suite": "guided-manufacturing",
+      "exitCode": 0
+    },
+    {
+      "suite": "compact-manufacturing",
+      "exitCode": 0
+    },
+    {
+      "suite": "intelligent-schedule",
+      "exitCode": 0
+    },
+    {
+      "suite": "all-group-manufacturing",
+      "exitCode": 0
+    },
+    {
+      "suite": "drawing-packages",
+      "exitCode": 0
+    }
+  ],
+  "retries": [
+    {
+      "suite": "furniture-workspaces",
+      "initialExitCode": 1,
+      "finalExitCode": 0,
+      "reason": "Concurrent software-rendered camera image comparison exceeded its unchanged 0.015 pixel-difference threshold (observed 0.022626797601971387). The complete suite passed when rerun alone.",
+      "assertionsOrThresholdsChanged": false
+    }
+  ]
+}

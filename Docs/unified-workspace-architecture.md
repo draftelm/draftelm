@@ -1,5 +1,9 @@
 # Unified live workspace architecture — Phase 5UX.7A
 
+**5UX.7C update:** [Workspace and vector viewer refinement](5ux7c-complete-workspace-refinement.md) adds a spacious drawing viewer, viewer-only vector zoom/pan and resizable navigation/model panes. Model Tools now dock non-modally inside the retained live model; the earlier blocking Model Tools dialog is superseded. Engineering owners and project schema remain unchanged.
+
+**5UX.7B.2 update:** [Modal workspace](5ux7b2-modal-workspace.md) moves detailed inspection, drawings and technical tools into accessible retained dialogs, reusing the same live Canvas and owners. The CSS-only docking/inline drawing descriptions below describe the earlier prototype.
+
 **5UX.7B.1 update:** [Layout, readable forms and engineering references](5ux7b1-layout-readability.md) adds container-aware form primitives, focused editor expansion and explicit technical disclosures. Source/applied/draft ownership and project format remain as described here.
 
 This is an opt-in, original light workspace prototype around the existing furniture application. It fixes simultaneous model/BOM inspection using the same live source, applied specification, occurrence selection and canvas. It adds no geometry, BOM, manufacturing calculation, catalogue authority or drawing engine.

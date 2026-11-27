@@ -1,0 +1,69 @@
+.workspace-dialog { --work-ink:#233c43; --work-muted:#53676b; --work-line:#d4ddd8; --work-teal:#116674; color:var(--work-ink); background:#f8faf9; border:1px solid #bbcfc9; border-radius:14px; box-shadow:0 24px 100px #152d4050; padding:0; margin:auto; width:min(1540px,calc(100vw - 48px)); height:min(1040px,calc(100dvh - 48px)); max-width:100vw; max-height:100dvh; font-size:14px; overflow:hidden; }
+.workspace-dialog:not([open]) { display:none!important; }
+.workspace-dialog[open] { display:flex; flex-direction:column; }
+.workspace-dialog::backdrop { background:#162d405c; backdrop-filter:blur(3px); }
+.workspace-dialog-focused { width:min(780px,calc(100vw - 40px)); height:fit-content; max-height:min(820px,calc(100dvh - 64px)); }
+.workspace-dialog-header,.workspace-dialog-footer { display:flex; justify-content:space-between; align-items:center; gap:16px; flex:none; padding:16px 22px; background:white; }
+.workspace-dialog-header { border-bottom:1px solid var(--work-line); }
+.workspace-dialog-header h2 { font-size:20px; font-weight:650; }
+.workspace-dialog-header p { color:var(--work-muted); margin-top:4px; font-size:13px; }
+.workspace-dialog-footer { border-top:1px solid var(--work-line); justify-content:flex-end; }
+.workspace-dialog-body { flex:1; min-height:0; min-width:0; overflow:auto; overscroll-behavior:contain; padding:20px; }
+.workspace-dialog button { color:var(--work-ink); background:white; border:1px solid var(--work-line); border-radius:7px; padding:8px 12px; min-height:38px; cursor:pointer; }
+.workspace-dialog button:hover { background:#e6efeb; }
+.workspace-dialog button:disabled { opacity:.45; cursor:default; }
+.workspace-dialog :focus-visible { outline:3px solid #167f91; outline-offset:2px; }
+.workspace-dialog input,.workspace-dialog select,.workspace-dialog textarea { color:var(--work-ink); background:white; border:1px solid #afbfba; accent-color:#116674; }
+.workspace-dialog input:not([type=checkbox]):not([type=radio]),.workspace-dialog select,.workspace-dialog textarea { min-height:40px; padding:8px 10px; }
+.workspace-dialog [class*="text-slate-"],.workspace-dialog [class*="text-gray-"] { color:var(--work-muted); }
+.workspace-dialog [class*="text-blue-"],.workspace-dialog [class*="text-white"] { color:var(--work-ink); }
+.workspace-dialog [class*="text-amber-"] { color:#80530c; }
+.workspace-dialog [class*="text-red-"] { color:#a32937; }
+.workspace-dialog [class*="bg-slate-9"],.workspace-dialog [class*="bg-white/"] { background:white; }
+.workspace-dialog [class*="border-white/"] { border-color:var(--work-line); }
+.workspace-dialog button[aria-selected=true],.workspace-dialog button[aria-pressed=true],.workspace-dialog button[aria-current=true] { background:#e0efeb; border-color:#3c8990; }
+.workspace-dialog summary { cursor:pointer; }
+.workspace-dialog .ui-form-surface { font-size:14px; }
+.workspace-dialog .ui-form-surface label { font-size:14px; }
+.workspace-dialog .manufacturing-setup-zone { display:block!important; max-height:none!important; overflow:visible!important; padding:0!important; }
+.workspace-dialog .retained-surface { min-height:0; min-width:0; }
+.workspace-dialog .retained-model { height:100%; display:flex; }
+.workspace-dialog .retained-model > section { display:flex!important; flex-direction:column; width:100%; height:100%!important; min-height:0; background:#eef0eb; border:1px solid var(--work-line); border-radius:8px; overflow:hidden; }
+.workspace-dialog .retained-model [aria-label="3D panel canvas"] { flex:1; min-height:0; height:auto; }
+.workspace-dialog .retained-model > section > div:last-child { font-size:12px; }
+.workspace-dialog .retained-model > section > div:last-child p:last-child { display:none; }
+.inspection-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,34%); gap:18px; height:100%; min-height:0; }
+.inspection-data { display:flex; flex-direction:column; min-width:0; min-height:0; gap:12px; }
+.inspection-filters { display:flex; flex-wrap:wrap; gap:10px; align-items:end; }
+.inspection-filters label { display:flex; flex-direction:column; gap:4px; flex:1 1 160px; }
+.inspection-scroll { flex:1; min-height:0; overflow:auto; border:1px solid var(--work-line); border-radius:8px; background:white; }
+.inspection-table { width:100%; text-align:left; border-collapse:separate; border-spacing:0; font-size:14px; }
+.inspection-table th { position:sticky; top:0; background:#edf3f0; z-index:1; white-space:nowrap; }
+.inspection-table th,.inspection-table td { padding:12px; vertical-align:top; border-bottom:1px solid var(--work-line); min-width:150px; }
+.inspection-table td:first-child { min-width:220px; }
+.inspection-table small { display:block; margin-top:8px; color:var(--work-muted); }
+.inspection-table tr[aria-selected=true] td { background:#e1efeb; }
+.inspection-table details { margin-top:10px; }
+.inspection-mobile-views { display:none; }
+.product-results { display:flex; flex-direction:column; gap:12px; margin-top:12px; }
+.product-results > div { background:white; border:1px solid var(--work-line); padding:16px; border-radius:9px; }
+.product-dialog-actions { display:flex; gap:10px; align-items:center; }
+.technical-record { margin:8px 0; padding-left:12px; border-left:2px solid #cbd8d3; }
+.technical-record dt { font-weight:600; margin-top:10px; overflow-wrap:anywhere; }
+.technical-record dd { margin:4px 0 10px; overflow-wrap:anywhere; }
+@media(max-width:760px) {
+ .workspace-dialog,.workspace-dialog-focused { width:100vw; height:100dvh; max-height:100dvh; border:0; border-radius:0; }
+ .workspace-dialog-header,.workspace-dialog-footer { padding:12px 14px; }
+ .workspace-dialog-header h2 { font-size:18px; }
+ .workspace-dialog-body { padding:12px; }
+ .inspection-layout { display:flex; flex-direction:column; }
+ .inspection-mobile-views { display:flex; gap:8px; }
+ .inspection-layout[data-mobile-view=table] .retained-model,.inspection-layout[data-mobile-view=model] .inspection-data { display:none; }
+ .inspection-layout .retained-model { flex:1; }
+ .inspection-layout .inspection-data { flex:1; }
+}
+.workspace-dialog [aria-label="Furniture parameters"] { display:block; max-height:none; padding:0; background:transparent; }
+
+
+.workspace-dialog .retained-surface [aria-label="Furniture parameters"] { display:block!important; }
+

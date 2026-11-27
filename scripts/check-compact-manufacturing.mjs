@@ -42,8 +42,9 @@ try {
   }
   await page.setViewportSize({ width: 1500, height: 1100 });
   await guided.getByRole("button", { name: "Add provisional board", exact: true }).click(); await guided.getByRole("textbox", { name: "Custom board name", exact: true }).fill("SYNTHETIC unfinished custom");
-  await mode("Advanced"); await mode("Basic"); await select.selectOption(second); await select.selectOption(id); await ws("Design").click(); await ws("Manufacturing").click(); await expect(guided.getByRole("textbox", { name: "Custom board name", exact: true })).toHaveValue("SYNTHETIC unfinished custom");
-  await guided.getByRole("button", { name: "Add provisional board", exact: true }).click(); pass("first desktop view, smaller desktop, empty catalogue and retained contextual authoring");
+  await page.getByRole("dialog", { name: "Provisional board product", exact: true }).getByRole("button", { name: "Cancel", exact: true }).click();
+  await mode("Advanced"); await mode("Basic"); await select.selectOption(second); await select.selectOption(id); await ws("Design").click(); await ws("Manufacturing").click(); await guided.getByRole("button", { name: "Add provisional board", exact: true }).click(); await expect(guided.getByRole("textbox", { name: "Custom board name", exact: true })).toHaveValue("SYNTHETIC unfinished custom");
+  await page.getByRole("dialog", { name: "Provisional board product", exact: true }).getByRole("button", { name: "Cancel", exact: true }).click(); pass("first desktop view, smaller desktop, empty catalogue and retained contextual authoring");
 
   await page.evaluate(lib => localStorage.setItem("draftelm.manufacturing-catalogue.v1", JSON.stringify(lib)), lib); await details("Manufacturing libraries · 0 versions"); await editor.getByRole("button", { name: "Load libraries", exact: true }).click();
   await guided.getByRole("button", { name: /^Browse board products/ }).click(); const results = guided.locator('[aria-label="board product results"]'); await expect(results.getByRole("button", { name: /^Propose / })).toHaveCount(3); await expect(results.getByRole("button", { name: "Propose SYNTHETIC Wrong thickness version 1", exact: true })).toBeDisabled();

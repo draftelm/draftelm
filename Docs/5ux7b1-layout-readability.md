@@ -1,5 +1,7 @@
 # Phase 5UX.7B.1 — Layout, readable forms and engineering references
 
+**5UX.7B.2 update:** [Modal workspace](5ux7b2-modal-workspace.md) supersedes inline expansion with retained dialogs and replaces exact-reference JSON disclosures with structured source records.
+
 The unified workspace remains at `/furniture?workspace=unified`. This phase repairs constrained forms and customer-facing serialization; it does not replace engineering state or drawing generation. No commits or pushes are performed.
 
 ## Audited starting point

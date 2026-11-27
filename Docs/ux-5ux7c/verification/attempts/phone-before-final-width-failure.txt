@@ -1,0 +1,27 @@
+AssertionError [ERR_ASSERTION]: Workspace task label clips
+DRAFTELM
+Use original workspace
+Project name
+
+Unsaved changes · revision 0
+
+New project
+Open project
+Save project
+Save options & recovery
+Design
+Manufacturing
+Inspect
+Drawings review
+Expand model
+29 physical panels
+Parts
+Model tools
+Reset view
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+BOM
+Schedule
+Issues
+Open full inspection

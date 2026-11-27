@@ -5,7 +5,11 @@ export function isSerializedReference(value: string): boolean {
   try { const parsed: unknown = JSON.parse(value.slice(start)); return parsed !== null && typeof parsed === "object"; } catch { return false; }
 }
 export function referenceSummary(value: string): string {
-  return isSerializedReference(value) ? `Canonical engineering snapshot · ${value.length} characters` : value;
+  if (!isSerializedReference(value)) return value;
+  // Stable display checksum only; never a domain identity or comparison.
+  let hash = 2166136261;
+  for (let i = 0; i < value.length; i++) hash = Math.imul(hash ^ value.charCodeAt(i), 16777619);
+  return `${value.startsWith("manufacturing-variant:") ? "Manufacturing variant" : "Source snapshot"} · ${(hash >>> 0).toString(16).padStart(8, "0").toUpperCase()}`;
 }
 export function orientationText(value: unknown): string {
   if (!value || typeof value !== "object") return "Not specified";

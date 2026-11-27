@@ -1,0 +1,35 @@
+ M Docs/5ux7b1-layout-readability.md
+ M Docs/unified-workspace-architecture.md
+ M scripts/check-all-group-manufacturing.mjs
+ M scripts/check-compact-manufacturing.mjs
+ M src/components/drawings/DrawingPanel.tsx
+ M src/components/furniture/FurnitureCanvas.tsx
+ M src/components/furniture/FurniturePreview.tsx
+ M src/components/furniture/GuidedPanelSetup.tsx
+ M src/components/furniture/ManufacturingProductChooser.tsx
+ M src/components/furniture/ManufacturingSchedule.tsx
+ M src/components/furniture/PanelManufacturingEditor.tsx
+ M src/components/furniture/SceneTransforms.tsx
+ M src/components/furniture/UnifiedInspectionDock.tsx
+ M src/components/furniture/unified-workspace.css
+ M src/components/presentation/TechnicalSourceDetails.tsx
+ M src/components/presentation/engineeringText.ts
+?? Docs/5ux7b2-modal-workspace.md
+?? Docs/5ux7b2-verification.json
+?? Docs/5ux7c-complete-workspace-refinement.md
+?? Docs/5ux7c-verification.json
+?? Docs/ux-5ux7b2/
+?? Docs/ux-5ux7c/
+?? scripts/check-modal-workspace.mjs
+?? scripts/check-workspace-refinement.mjs
+?? src/components/drawings/DrawingReviewWorkspace.tsx
+?? src/components/drawings/DrawingViewport.tsx
+?? src/components/drawings/drawing-viewer.css
+?? src/components/drawings/drawingView.ts
+?? src/components/furniture/FullInspection.tsx
+?? src/components/furniture/ModelToolsPanel.tsx
+?? src/components/furniture/cameraFraming.ts
+?? src/components/furniture/model-tools.css
+?? src/components/presentation/WorkspaceDialog.tsx
+?? src/components/presentation/workspace-dialog.css
+?? tests/drawingViewer.test.ts

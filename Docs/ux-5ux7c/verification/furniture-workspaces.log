@@ -1,0 +1,37 @@
+PASS: initial Design focus, four inputs, shared selection and keyboard workspace navigation
+PASS: 3D orbit/zoom retained across workspace navigation
+PASS: visibility, drawer opening, both explosion modes and reset confirmation
+PASS: 16 A3 reference pages, vector PDF and pre-change SVG/PDF parity
+PASS: multi-panel draft, face/edge, mode and cross-workspace selection persistence; no implicit Apply
+PASS: exact bulk scope, confirmation of other dirty targets, conservative grouping and schedule-to-panel selection
+PASS: draft undo/restore; explicit applied-property save; load/reset/Escape protection
+PASS: retained library creation inputs, reviewed version staging and separate library persistence
+PASS: pending-source pinning, stale export withholding, cancellation recovery and explicit provisional rebase
+PASS: both profiles/projections; settings, source independence and explicit preference replacement
+PASS: synthetic provenance, reversible example and reviewed A3 panel PDF
+PASS: 390px responsive tasks, contained sheet/table overflow and hidden-panel keyboard exclusion
+PASS: No-WebGL fallback retains component selection and manufacturing access
+PASS: unsaved applied-data unload warning; source edit during lazy PDF export cancels the stale download
+{
+  "result": "PASS",
+  "referencePages": 16,
+  "comparedSvgSheets": 0,
+  "comparedPdfPages": 16,
+  "examplePages": 16,
+  "checks": [
+    "initial Design focus, four inputs, shared selection and keyboard workspace navigation",
+    "3D orbit/zoom retained across workspace navigation",
+    "visibility, drawer opening, both explosion modes and reset confirmation",
+    "16 A3 reference pages, vector PDF and pre-change SVG/PDF parity",
+    "multi-panel draft, face/edge, mode and cross-workspace selection persistence; no implicit Apply",
+    "exact bulk scope, confirmation of other dirty targets, conservative grouping and schedule-to-panel selection",
+    "draft undo/restore; explicit applied-property save; load/reset/Escape protection",
+    "retained library creation inputs, reviewed version staging and separate library persistence",
+    "pending-source pinning, stale export withholding, cancellation recovery and explicit provisional rebase",
+    "both profiles/projections; settings, source independence and explicit preference replacement",
+    "synthetic provenance, reversible example and reviewed A3 panel PDF",
+    "390px responsive tasks, contained sheet/table overflow and hidden-panel keyboard exclusion",
+    "No-WebGL fallback retains component selection and manufacturing access",
+    "unsaved applied-data unload warning; source edit during lazy PDF export cancels the stale download"
+  ]
+}

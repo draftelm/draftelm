@@ -1,0 +1,33 @@
+PASS: real portable reference download, no derived geometry snapshots, saved status, 16-page vector PDF parity
+PASS: modified dimensions/count, exact company product, per-occurrence exception, first-angle engineering profile and two independent Basic/Advanced drafts
+PASS: applied-only exclusion warning/cancellation, real applied-only download, optional draft recovery and no saved review consent
+PASS: cancelled replacement preserves modified live model; confirmed atomic restore recovers dimensions, products, exceptions, draft scope/edge and identical applied PDF
+PASS: invalid JSON, future version, engine mismatch, missing pins and missing occurrence reject without partial mutation; file chooser and preview cancellation preserve current work
+PASS: New project confirmation and new identity, invalid typed input safe save failure, dimension-only link/unload warnings
+PASS: 390px project workflow, keyboard control order, contained modal focus/Escape and responsive workspace transitions
+PASS: confirmed Open invalidates an in-flight lazy PDF export from the replaced project
+{
+  "result": "PASS",
+  "source": "Webpack production build artifacts",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "real portable reference download, no derived geometry snapshots, saved status, 16-page vector PDF parity",
+    "modified dimensions/count, exact company product, per-occurrence exception, first-angle engineering profile and two independent Basic/Advanced drafts",
+    "applied-only exclusion warning/cancellation, real applied-only download, optional draft recovery and no saved review consent",
+    "cancelled replacement preserves modified live model; confirmed atomic restore recovers dimensions, products, exceptions, draft scope/edge and identical applied PDF",
+    "invalid JSON, future version, engine mismatch, missing pins and missing occurrence reject without partial mutation; file chooser and preview cancellation preserve current work",
+    "New project confirmation and new identity, invalid typed input safe save failure, dimension-only link/unload warnings",
+    "390px project workflow, keyboard control order, contained modal focus/Escape and responsive workspace transitions",
+    "confirmed Open invalidates an in-flight lazy PDF export from the replaced project"
+  ],
+  "referencePages": 16,
+  "referencePdfCompared": true,
+  "restoredWidth": 1000,
+  "restoredHeight": 900,
+  "restoredDepth": 550,
+  "restoredDrawerCount": 3,
+  "restoredPanels": 23,
+  "draftCount": 2,
+  "comparedAppliedPdfPages": 16,
+  "errors": []
+}

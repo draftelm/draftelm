@@ -1,0 +1,9 @@
+PASS: all 16 original SVGs and PDF vector/text streams unchanged, with 29/87/26 coverage retained
+PASS: actual SVG zooms near the pointer, supports captured drag and keyboard pan, and retains the same vector DOM
+PASS: navigation collapse/resizing preserves zoom and wheel scrolling in settings never zooms the drawing
+PASS: fit page/width, 100% CSS-paper semantics, reset and 25–400% manual bounds work without changing source
+PASS: sheet transitions reset deliberately to Fit page; zoom/pan leave project source, applied state, drawing settings and PDF output unchanged
+PASS: non-modal tools move actual Three.js drawer/panel groups; orbit stays available and closing retains movement state
+PASS: model tools resize/collapse/expand by keyboard and Escape returns focus without resetting viewer state
+PASS: linked model expands/compacts/hides with orbit and relative framing retained; its tools stay inside the active drawing dialog and one Canvas
+PASS: matched 1590/1440/1024/390 layouts: dominant vector viewer, readable settings, full inspection, product selection and interactive model tools

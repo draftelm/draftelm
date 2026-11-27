@@ -1,0 +1,29 @@
+{
+  "buildId": "1uBEuAt7hsftFWepZHN5H",
+  "suites": [
+    {
+      "suite": "compact-manufacturing",
+      "exitCode": 0
+    },
+    {
+      "suite": "all-group-manufacturing",
+      "exitCode": 0
+    },
+    {
+      "suite": "project-recovery",
+      "exitCode": 0
+    },
+    {
+      "suite": "guided-manufacturing",
+      "exitCode": 0
+    },
+    {
+      "suite": "intelligent-schedule",
+      "exitCode": 0
+    },
+    {
+      "suite": "drawing-packages",
+      "exitCode": 0
+    }
+  ]
+}

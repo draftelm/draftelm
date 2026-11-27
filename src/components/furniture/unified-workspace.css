@@ -89,12 +89,6 @@ main:has(.unified-workspace) > nav { display:none; }
 .unified-dock [data-dock-panel] > details { font-size:10px; padding:0 4px; }
 .unified-selected { background:#e0efec; box-shadow:inset 3px 0 #087786; }
 .unified-dock-body [aria-label="Panel manufacturing schedule"] { margin:0; border:none; padding:0; }
-.unified-task-drawings .furniture-workspace-stage { grid-template-areas:"tree studio studio" "tree studio studio" "tree studio studio"; }
-.unified-task-drawings .manufacturing-drawing-zone { display:block; grid-area:studio; min-width:0; overflow:auto; background:#fff; padding:14px; border:1px solid var(--work-line); border-radius:8px; }
-.unified-task-drawings [aria-label="Interactive furniture model"], .unified-task-drawings .unified-inspector, .unified-task-drawings .unified-dock, .unified-task-drawings .model-tools { display:none; }
-.unified-task-drawings.unified-mini-model .furniture-workspace-stage { grid-template-areas:"tree studio model" "tree studio model" "tree studio model"; }
-.unified-task-drawings.unified-mini-model [aria-label="Interactive furniture model"] { display:flex; }
-.unified-task-drawings .manufacturing-drawing-zone [aria-label="Engineering drawings"] { margin-top:0; }
 @media(max-width:1100px) {
  .unified-workspace .furniture-workspace-stage { grid-template-columns:150px minmax(290px,1fr) 280px; }
  .unified-task-manufacturing .furniture-workspace-stage { grid-template-columns:130px minmax(250px,1fr) 390px; }
@@ -109,30 +103,10 @@ main:has(.unified-workspace) > nav { display:none; }
  .unified-workspace .unified-inspector, .unified-workspace .manufacturing-setup-zone { order:2; max-height:650px; }
  .unified-workspace .model-tools { order:4; }
  .unified-workspace .manufacturing-drawing-zone { order:0; max-height:none; }
- .unified-task-drawings.unified-mini-model [aria-label="Interactive furniture model"] { order:1; }
  .unified-dock [data-dock-panel] > button { grid-template-columns:minmax(0,1fr); gap:2px; }
  .unified-task-bar [role="tab"] { flex:1; padding:7px 8px; }
 }
 /* Reflow the same drawing DOM; all sheet/PDF generation stays untouched. */
-@media(min-width:851px) {
- .unified-task-drawings [aria-label="Engineering drawings"] > [role="tabpanel"] { display:grid; grid-template-columns:250px minmax(0,1fr); gap:10px; align-items:start; }
- .unified-task-drawings .drawing-studio-heading { grid-column:1/-1; grid-row:1; }
- .unified-task-drawings .drawing-studio-lead { grid-column:1/-1; grid-row:2; }
- .unified-task-drawings .drawing-studio-status { grid-column:1/-1; grid-row:3; }
- .unified-task-drawings .drawing-studio-pending { grid-column:1/-1; grid-row:4; }
- .unified-task-drawings .drawing-package-overview { grid-column:1; grid-row:5/10; grid-template-columns:minmax(0,1fr); margin:0; }
- .unified-task-drawings .drawing-package-overview label { padding:8px; gap:6px; }
- .unified-task-drawings .drawing-package-overview label strong { font-size:12px; }
- .unified-task-drawings .drawing-package-overview label span span { font-size:10px; }
- .unified-task-drawings .drawing-preview-heading { grid-column:2; grid-row:5; margin:0; }
- .unified-task-drawings .drawing-sheet-selector { grid-column:2; grid-row:6; margin:0; min-width:0; }
- .unified-task-drawings .drawing-sheet-selector select { display:block; width:100%; margin:4px 0 0; }
- .unified-task-drawings .drawing-sheet-canvas { grid-column:2; grid-row:7; margin:0; padding:5px; }
- .unified-task-drawings .drawing-print-notes { grid-column:2; grid-row:8; }
- .unified-task-drawings .drawing-review { grid-column:2; grid-row:9; margin:0; }
- .unified-task-drawings .drawing-settings { grid-column:1; grid-row:10; margin:0; }
- .unified-task-drawings .drawing-trace { grid-column:2; grid-row:10; margin:0; }
-}
 .unified-workspace svg[aria-label^="Interactive panel face"] g[role="button"] text { fill:#335b62; }
 .unified-workspace svg[aria-label^="Interactive panel face"] g[aria-pressed="true"] text { fill:#075b73; font-weight:700; }
 .unified-workspace svg[aria-label^="Interactive panel face"][viewBox^="0 0 520"] g[role="button"] text { font-size:17px; }
@@ -164,10 +138,6 @@ body:has(.unified-workspace) .project-dialog p { color:#4c6267; }
 body:has(.unified-workspace) .project-dialog button { min-height:40px; }
 body:has(.unified-workspace) .project-dialog button:first-child { border-color:#a6bdb7; }
 body:has(.unified-workspace) .project-dialog button:last-child { background:#116674; color:white; }
-@media(min-width:851px) {
- .unified-task-drawings [aria-label="Engineering drawings"] > [role="tabpanel"] { grid-template-columns:minmax(280px,28%) minmax(0,1fr); }
- .unified-task-drawings .drawing-settings-expanded .drawing-settings { grid-column:1/-1; }
-}
 @media(max-width:850px),(max-height:620px) {
  .unified-workspace { height:auto; min-height:100dvh; }
  .unified-session { display:block; }
@@ -175,13 +145,6 @@ body:has(.unified-workspace) .project-dialog button:last-child { background:#116
  .unified-workspace .unified-dock { max-height:none; }
 }
 /* Keep the real page in view while the narrow settings column scrolls independently. */
-@media(min-width:851px) {
- .unified-task-drawings .drawing-package-overview { max-height:calc(100cqh - 190px); overflow:auto; overscroll-behavior:contain; grid-auto-rows:max-content; }
- .unified-task-drawings [role="tabpanel"]:has(> .drawing-settings[open]) > .drawing-package-overview { display:none; }
- .unified-task-drawings .drawing-settings[open] { grid-column:1; grid-row:5/9; align-self:stretch; margin:0; min-height:0; max-height:calc(100cqh - 190px); overflow:auto; overscroll-behavior:contain; }
- .unified-task-drawings .drawing-settings-expanded .drawing-settings[open] { grid-column:1/-1; grid-row:5/11; }
- .unified-task-drawings .drawing-settings-expanded :is(.drawing-preview-heading,.drawing-sheet-selector,.drawing-sheet-canvas,.drawing-print-notes,.drawing-review,.drawing-trace) { display:none; }
-}
 .unified-workspace .workspace-dimensions input { min-height:40px; font-size:14px; }
 /* Reserve the model toolbar/canvas/footer even on short desktop work areas. */
 .unified-workspace .furniture-workspace-stage { grid-template-rows:minmax(280px,1fr) auto auto; }
@@ -200,4 +163,78 @@ body:has(.unified-workspace) .project-dialog button:last-child { background:#116
 .unified-workspace .model-tools { contain:layout paint; }
 @media(min-width:851px) and (max-width:1100px) {
  .unified-workspace .unified-task-manufacturing.unified-editor-expanded .furniture-workspace-stage { grid-template-columns:130px 250px minmax(0,1fr); }
+}
+/* UX7B.2: the CAD shell stays in view; large tasks use the native modal top layer. */
+.unified-workspace { background:#f3f6f5; padding:8px 12px 12px; overflow:hidden; height:100dvh; min-height:0; }
+.unified-workspace .unified-session { display:flex; flex:1; min-height:0; }
+.unified-workspace .furniture-workspace-stage,
+.unified-workspace .unified-task-manufacturing .furniture-workspace-stage,
+.unified-workspace .unified-task-drawings .furniture-workspace-stage { display:grid; grid-template-columns:210px minmax(0,1fr) 340px; grid-template-rows:minmax(180px,1fr) auto; grid-template-areas:"tree model inspector" "tree dock inspector"; }
+.unified-workspace .unified-task-manufacturing .furniture-workspace-stage { grid-template-columns:190px minmax(0,1fr) 400px; }
+.unified-workspace .unified-task-drawings :is(.unified-inspector,.unified-dock) { display:block; }
+.unified-workspace .unified-task-drawings [aria-label="Interactive furniture model"] { display:flex; }
+.unified-workspace .unified-dock { display:flex!important; max-height:min(260px,34cqh); }
+.unified-workspace .unified-dock.dock-maximised { height:320px; max-height:42cqh; }
+.unified-workspace .model-tools { display:none; }
+.workspace-dialog .model-tools { display:block; max-height:none; margin:0; padding:0; border:none; }
+.workspace-dialog .model-tools > summary { display:none; }
+.unified-workspace .technical-offstage { display:none; }
+.workspace-dialog .technical-surface > .technical-offstage { display:block; }
+.workspace-dialog .technical-surface > .technical-offstage > summary { display:none; }
+.technical-launchers { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.unified-workspace .unified-dock-toolbar { flex-wrap:wrap; gap:4px; padding:6px; }
+.unified-workspace .unified-dock-toolbar button { font-size:12px; }
+.unified-workspace .unified-inspector { padding:14px; }
+.unified-workspace .unified-inspector dl { margin-top:12px; font-size:14px; }
+.unified-workspace .unified-inspector dt { font-size:13px; margin-top:10px; }
+.unified-workspace .unified-tree-group button { font-size:12px; }
+.unified-workspace .unified-tree-group { font-size:14px; }
+.unified-workspace .unified-parts-tree .unified-muted { font-size:12px; }
+.unified-workspace .unified-task-bar [role=tab] { font-size:14px; }
+.unified-workspace .unified-task-bar > span { font-size:12px; }
+@media(max-width:1200px) and (min-width:761px) {
+ .unified-workspace .furniture-workspace-stage,.unified-workspace .unified-task-drawings .furniture-workspace-stage { grid-template-columns:160px minmax(0,1fr) 290px; }
+ .unified-workspace .unified-task-manufacturing .furniture-workspace-stage { grid-template-columns:145px minmax(0,1fr) 350px; }
+}
+@media(max-width:760px) {
+ .unified-workspace { height:100dvh; min-height:0; padding:6px; }
+ .unified-workspace .unified-session { display:flex; }
+ .unified-workspace .furniture-workspace-stage,.unified-workspace .unified-task-manufacturing .furniture-workspace-stage,.unified-workspace .unified-task-drawings .furniture-workspace-stage { grid-template-columns:minmax(0,1fr); grid-template-rows:minmax(130px,1fr) 46px; grid-template-areas:"model" "dock"; overflow:auto; container-type:size; }
+ .unified-workspace [aria-label="Interactive furniture model"] { height:auto; min-height:130px; }
+ .unified-workspace :is([aria-label="Furniture parameters"],.unified-inspector) { display:none; }
+ .unified-workspace .unified-task-manufacturing .furniture-workspace-stage { grid-template-rows:minmax(130px,40%) 46px minmax(0,1fr); grid-template-areas:"model" "dock" "inspector"; }
+ .unified-workspace .manufacturing-setup-zone { max-height:none; }
+ .unified-workspace .unified-dock { height:46px; max-height:46px; overflow:hidden; }
+ .unified-workspace .unified-dock-toolbar { flex-wrap:nowrap; }
+ .unified-workspace .unified-dock-toolbar > div { flex-shrink:0; }
+ .unified-workspace .unified-dock-toolbar > div:not([role=tablist]) > button:not(:first-child),.unified-workspace .unified-dock-resize,.unified-workspace .unified-dock-body { display:none; }
+ .unified-workspace .unified-dock-toolbar [role=tab] { font-size:12px; padding:6px; }
+ .unified-workspace .unified-task-bar { margin:4px 0; }
+ .unified-workspace .unified-task-bar > span { display:none; }
+}
+.model-toolbar-actions { display:flex; gap:8px; }
+.mobile-parts-launcher { display:none; }
+@media(max-width:760px) { .mobile-parts-launcher { display:inline-block; } }
+
+.unified-workspace .unified-dock.dock-collapsed { height:auto; min-height:46px; max-height:none; }
+/* UX7C: non-modal tools remain inside the same movable live-model surface. */
+.unified-workspace [aria-label="Interactive furniture model"] > .live-model-tools { display:flex; }
+.unified-workspace [aria-label="Interactive furniture model"] > .live-model-tools[hidden] { display:none; }
+.unified-workspace .unified-model-expanded .furniture-workspace-stage { grid-template-columns:minmax(0,1fr); grid-template-rows:minmax(0,1fr); grid-template-areas:"model"; }
+.unified-model-expanded .furniture-workspace-stage :is([aria-label="Furniture parameters"],.unified-inspector,.manufacturing-setup-zone):not(.workspace-dialog *) { display:none!important; }
+.unified-model-expanded .furniture-workspace-stage > .unified-dock,.unified-model-expanded .furniture-workspace-stage .unified-dock { display:none!important; }
+.unified-workspace .manufacturing-group-navigation > summary { cursor:pointer; font-size:13px; margin:8px 0; }
+.legacy-workspace .manufacturing-group-navigation > summary { display:none; }
+/* Put everyday decisions before the larger physical reference in narrow inspectors. */
+.guided-physical-navigation { display:none; }
+.unified-workspace .manufacturing-setup-zone [aria-label="Guided manufacturing proposal"] > .ui-split-grid { display:flex; flex-direction:column; }
+.unified-workspace .manufacturing-setup-zone [aria-label="Visual panel and apply scope"] { order:1; width:100%; }
+.unified-workspace .manufacturing-setup-zone [aria-label="Contextual manufacturing decisions"] { order:0; width:100%; }
+.unified-workspace .manufacturing-setup-zone .guided-physical-navigation { display:block; width:100%; }
+.unified-workspace .manufacturing-setup-zone [aria-label="Contextual manufacturing decisions"] > .ui-choice-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+.unified-workspace .manufacturing-setup-zone [aria-label="Contextual manufacturing decisions"] > .ui-choice-grid button { padding:8px; font-size:14px; }
+.unified-workspace [aria-label="3D panel canvas"],.workspace-dialog .retained-model [aria-label="3D panel canvas"] { width:100%; min-width:0; }
+@media(max-width:760px) {
+ .unified-workspace .unified-task-bar > [role=tablist] { flex:1 1 100%; width:100%; }
+ .unified-workspace .unified-task-bar [role=tab] { padding:7px 5px; font-size:12px; }
 }

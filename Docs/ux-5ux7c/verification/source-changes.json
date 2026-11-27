@@ -1,0 +1,82 @@
+[
+  {
+    "file": "src/components/presentation/WorkspaceDialog.tsx",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/presentation/workspace-dialog.css",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/furniture/FurnitureCanvas.tsx",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/furniture/PanelManufacturingEditor.tsx",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/furniture/unified-workspace.css",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/furniture/FullInspection.tsx",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/furniture/SceneTransforms.tsx",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/furniture/GuidedPanelSetup.tsx",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/furniture/FurniturePreview.tsx",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/drawings/DrawingPanel.tsx",
+    "kind": "modified"
+  },
+  {
+    "file": "scripts/check-modal-workspace.mjs",
+    "kind": "modified"
+  },
+  {
+    "file": "src/components/drawings/DrawingReviewWorkspace.tsx",
+    "kind": "added"
+  },
+  {
+    "file": "src/components/drawings/DrawingViewport.tsx",
+    "kind": "added"
+  },
+  {
+    "file": "src/components/drawings/drawing-viewer.css",
+    "kind": "added"
+  },
+  {
+    "file": "src/components/drawings/drawingView.ts",
+    "kind": "added"
+  },
+  {
+    "file": "src/components/furniture/ModelToolsPanel.tsx",
+    "kind": "added"
+  },
+  {
+    "file": "src/components/furniture/cameraFraming.ts",
+    "kind": "added"
+  },
+  {
+    "file": "src/components/furniture/model-tools.css",
+    "kind": "added"
+  },
+  {
+    "file": "scripts/check-workspace-refinement.mjs",
+    "kind": "added"
+  },
+  {
+    "file": "tests/drawingViewer.test.ts",
+    "kind": "added"
+  }
+]

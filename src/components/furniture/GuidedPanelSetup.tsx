@@ -43,14 +43,16 @@ export default function GuidedPanelSetup({ diagnostics, group, record, source, d
   useEffect(() => { onRecovery({ fields, scope, question }); }, [fields, scope, question, onRecovery]);
   useEffect(() => {
     if (!navigationIntent || handledNavigation.current === navigationIntent.serial || navigationIntent.componentId !== record.componentId || navigationIntent.engineeringRevision !== currentRevision || navigationIntent.appliedFingerprint !== fingerprint(document) || navigationIntent.sourceEvidenceFingerprint !== fingerprint(source.issues) || !sourceCurrent) return;
-    let focusFrame = 0;
     const frame = requestAnimationFrame(() => {
-      handledNavigation.current = navigationIntent.serial; const task = navigationIntent.target.category;
-      if (task !== "general") setQuestion(task);
-      focusFrame = requestAnimationFrame(() => focusManufacturingControl(navigationRoot.current, manufacturingFocusSelector(navigationIntent.target, "basic", view.face)));
+      const task = navigationIntent.target.category;
+      // Wait for the requested controls to commit, rather than assuming a second
+      // animation frame follows React's render when the browser is busy.
+      if (task !== "general" && question !== task) { setQuestion(task); return; }
+      focusManufacturingControl(navigationRoot.current, manufacturingFocusSelector(navigationIntent.target, "basic", view.face));
+      handledNavigation.current = navigationIntent.serial;
     });
-    return () => { cancelAnimationFrame(frame); cancelAnimationFrame(focusFrame); };
-  }, [navigationIntent, record.componentId, currentRevision, document, sourceCurrent, view.face, source.issues]);
+    return () => cancelAnimationFrame(frame);
+  }, [navigationIntent, record.componentId, currentRevision, document, sourceCurrent, view.face, source.issues, question]);
   const panel = source.components.find((p): p is PanelComponent => p.kind === "panel" && p.id === record.componentId)!;
   if (panel.kind !== "panel") return null;
   const topology = createPanelTopology(panel, record.orientation), display = panelFaceView(topology, view.face, view.rotation);
@@ -96,7 +98,7 @@ export default function GuidedPanelSetup({ diagnostics, group, record, source, d
   </>;
   return <section className="ui-form-surface mt-3" ref={navigationRoot} aria-label="Guided manufacturing proposal">
     <div className="ui-split-grid items-start gap-4">
-      <section aria-label="Visual panel and apply scope" className="min-w-0 rounded-xl border border-white/10 bg-slate-950/30 p-4 lg:sticky lg:top-3">
+      <section tabIndex={-1} aria-label="Visual panel and apply scope" className="min-w-0 rounded-xl border border-white/10 bg-slate-950/30 p-4 lg:sticky lg:top-3">
         <div className="flex flex-wrap items-start justify-between gap-2"><div className="min-w-0 flex-1"><h4 className="text-base font-medium">{panel.name}</h4><p className="mt-1 text-xs text-slate-400">{role.label} · {role.quantity} {role.quantity === 1 ? "occurrence" : "occurrences"} · {scope.length} targets</p></div><span className="rounded bg-blue-300/10 px-2 py-1 text-xs text-blue-100">{pendingDraft ? "Proposal · not applied" : "Applied project values"}</span></div>
         <div className="my-3 flex flex-wrap gap-2">{(["a", "b"] as const).map(f => <button type="button" key={f} data-focus-face={f} className={button} aria-pressed={view.face === f} onClick={() => onView({ ...view, face: f })}>Face {f.toUpperCase()}</button>)}<button type="button" className={button} aria-label="Rotate visual panel 90 degrees" onClick={() => onView({ ...view, rotation: ((view.rotation + 90) % 360) as PanelViewRotation })}>↻ 90°</button></div>
         {group.id === "drawer-fronts" && scopeControls}
@@ -108,7 +110,7 @@ export default function GuidedPanelSetup({ diagnostics, group, record, source, d
 
         <details className="mt-3 text-xs"><summary>Physical references and local orientation</summary><p className="mt-2 engineering-identifier">{record.componentId} · Face {display.faceId}</p>{Object.entries(display.sides).map(([name, e]) => <p key={e.key} className="mt-1 engineering-identifier">{name}: {e.id}</p>)}<p>Local frame: {orientationText(record.orientation)}</p></details>
       </section>
-      <section aria-label="Contextual manufacturing decisions" className="ui-form-surface min-w-0 space-y-3">
+      <section aria-label="Contextual manufacturing decisions" className="ui-form-surface min-w-0 space-y-3"><button type="button" className="guided-physical-navigation" onClick={()=>{const panel=navigationRoot.current?.querySelector<HTMLElement>('[aria-label="Visual panel and apply scope"]');panel?.focus();panel?.scrollIntoView({block:"start"});}}>Physical face, edge diagram & scope</button>
         <div className="ui-choice-grid gap-2">{([{ id: "material", title: "Board material", summary: draft.library?.material?.entry.name || draft.materialDescription || "Not specified" }, { id: "edge", title: "Edge banding", summary: `${side}: ${edge.kind === "none" ? "No treatment" : edge.specificationId || (edge.kind ? "Incomplete treatment" : "Not specified")}` }, { id: "face", title: "Good face, grain & finish", summary: `Face ${view.face.toUpperCase()} · ${questions.find(q => q.id === "grain")!.state}` }] as const).map(task => <button type="button" key={task.id} aria-pressed={task.id === question || task.id === "face" && ["grain", "finish"].includes(question)} className={`${button} min-w-0 text-left ${task.id === question || task.id === "face" && ["grain", "finish"].includes(question) ? "border-blue-300/60 bg-blue-300/10" : ""}`} onClick={() => setQuestion(task.id)}><span className="block font-medium">{task.title}</span><span className="mt-1 block break-words text-xs text-slate-400">{task.summary}</span></button>)}</div>
         <div className="rounded-xl border border-white/10 p-4">
           <div hidden={question !== "material"} tabIndex={-1} data-manufacturing-task="material"><h4 className="mb-3 font-medium">Choose the board product</h4>{product("material", { kind: "material" }, "material")}<details className="mt-3 text-xs"><summary>Use a provisional description instead</summary><label className="mt-2 block">Material description<input className={input} aria-label="Provisional material description" value={draft.materialDescription} maxLength={200} onChange={e => stage({ ...draft, materialDescription: e.target.value }, "material")} /></label><p className="mt-2">No grade, grain or approval is inferred.</p></details><p className="mt-3 text-xs text-slate-400">Nominal board: {panel.thickness} mm. Source stock is fixed; product selection does not resize panels.</p></div>

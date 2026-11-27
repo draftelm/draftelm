@@ -1,0 +1,18 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(panel && panel.y >= 0 && panel.y + panel.height < size.height - 20)
+
+    at file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-compact-manufacturing.mjs:40:218 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.18.0

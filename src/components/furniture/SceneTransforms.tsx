@@ -19,7 +19,7 @@ export default function SceneTransforms({ model, drawers, positions, maximumMm, 
   const panelNodes = useRef(new Map<string, Group>());
   const frame = useRef(initialVisualFrame(mode));
   const reportedBusy = useRef(false);
-  const invalidate = useThree(s => s.invalidate);
+  const invalidate = useThree(s => s.invalidate), get = useThree(s=>s.get);
   useEffect(() => { invalidate(); }, [positions, maximumMm, mode, amount, plan, visible, invalidate]);
   useFrame((_, delta) => {
     const next = advanceVisualFrame(frame.current, mode, amount, drawers, positions, maximumMm, delta);
@@ -33,6 +33,9 @@ export default function SceneTransforms({ model, drawers, positions, maximumMm, 
       const translation = offsets.panelOffsets[panel.component.id] ?? [0, 0, 0];
       panelNodes.current.get(panel.component.id)?.position.set(translation[0], translation[1], translation[2]);
     }
+    // Read-only renderer evidence, never an engineering or selection authority.
+    const canvas=get().gl.domElement, observed=JSON.stringify({drawers:Object.fromEntries([...drawerNodes.current].map(([id,node])=>[id,node.position.toArray()])),panels:Object.fromEntries([...panelNodes.current].map(([id,node])=>[id,node.position.toArray()]))});
+    if(canvas.dataset.visualTransforms!==observed)canvas.dataset.visualTransforms=observed;
     const busy = amount > 0 || next.amount > 0;
     if (reportedBusy.current !== busy) { reportedBusy.current = busy; onBusy(busy); }
     if (!visualFrameSettled(next, mode, amount, drawers, positions, maximumMm)) invalidate();

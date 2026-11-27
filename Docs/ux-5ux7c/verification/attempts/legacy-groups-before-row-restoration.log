@@ -1,0 +1,15 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Carcass panels diagram outside 1280: {"x":171.7909393310547,"y":742.4790649414062,"width":274.71498107910156,"height":153.04193115234375}
+    at file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-all-group-manufacturing.mjs:56:144 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.18.0

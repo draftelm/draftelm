@@ -1,0 +1,89 @@
+.drawing-review-dialog { width:calc(100vw - 16px); max-width:1920px; height:calc(100dvh - 16px); max-height:100dvh; border-radius:10px; }
+.drawing-review-dialog > .workspace-dialog-header,.drawing-review-dialog > .workspace-dialog-footer { padding:10px 14px; }
+.drawing-review-dialog > .workspace-dialog-header h2 { font-size:18px; }
+.drawing-review-dialog > .workspace-dialog-body { padding:10px; overflow:hidden; }
+.drawing-review-dialog > .workspace-dialog-footer { gap:8px; }
+.drawing-review-layout { height:100%; min-height:0; min-width:0; }
+.drawing-review-layout[data-model=true] { display:grid; grid-template-columns:minmax(0,1fr) 8px minmax(180px,var(--linked-model-width)); gap:6px; }
+.drawing-review-document { height:100%; min-height:0; min-width:0; }
+.drawing-review-layout[data-model=false] > .drawing-review-model { display:none; }
+.drawing-model-resize { cursor:col-resize; background:#dae5df; border-radius:5px; }
+.drawing-mobile-task { display:none; }
+.drawing-review-dialog [aria-label="Engineering drawings"] { margin:0; height:100%; }
+.drawing-review-dialog [aria-label="Engineering drawings"] > [role=tabpanel] { height:100%; min-height:0; display:grid; grid-template-columns:var(--drawing-nav-width,260px) minmax(0,1fr); grid-template-rows:auto auto minmax(0,1fr) auto; gap:8px 10px; }
+.drawing-review-dialog :is(.drawing-studio-heading,.drawing-studio-lead,.drawing-studio-status,.drawing-print-notes) { display:none; }
+.drawing-review-dialog .drawing-studio-pending { grid-column:1/-1; grid-row:1; margin:0; font-size:13px; }
+.drawing-navigation { grid-column:1; grid-row:2/-1; min-height:0; min-width:0; display:flex; flex-direction:column; position:relative; border:1px solid #d4ddd8; border-radius:8px; background:#fff; overflow:hidden; }
+.drawing-navigation-header { padding:6px; border-bottom:1px solid #d4ddd8; }
+.drawing-navigation-header button { width:100%; text-align:left; font-weight:600; }
+.drawing-navigation-body { overflow:auto; min-height:0; flex:1; padding:8px 12px 8px 8px; overscroll-behavior:contain; }
+.drawing-navigation-body[hidden] { display:none; }
+.drawing-navigation-resize { position:absolute; top:0; right:0; bottom:0; width:5px; cursor:col-resize; background:#d9e4df; }
+.drawing-review-dialog [data-navigation-open=false] .drawing-navigation-header { padding:0; border:0; }
+.drawing-review-dialog [data-navigation-open=false] .drawing-navigation-header button { writing-mode:vertical-rl; padding:12px 8px; min-height:90px; }
+.drawing-review-dialog .drawing-package-overview { display:flex; flex-direction:column; margin:0; gap:10px; }
+.drawing-review-dialog .drawing-package-overview > * { flex:none; padding:8px; }
+.drawing-review-dialog .drawing-package-overview label { padding:8px; gap:6px; }
+.drawing-review-dialog .drawing-package-overview label strong { font-size:14px; }
+.drawing-review-dialog .drawing-package-overview label span span { font-size:12px; }
+.drawing-review-dialog .drawing-package-overview > div > div > button:first-child { display:none; }
+.drawing-review-dialog .drawing-preview-heading { margin:0; font-size:14px; }
+.drawing-reader-heading { grid-column:2; grid-row:2; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 10px; min-width:0; }
+.drawing-review-dialog .drawing-sheet-selector { margin:0; display:flex; align-items:center; gap:8px; flex:1 1 240px; max-width:520px; min-width:0; }
+.drawing-review-dialog .drawing-sheet-selector select { min-width:0; margin:0; width:100%; min-height:36px; }
+.drawing-review-dialog .drawing-sheet-canvas { grid-column:2; grid-row:3; min-height:0; min-width:0; margin:0; padding:0; overflow:hidden; border:1px solid #c8d6d0; }
+.drawing-review-dialog .drawing-review-disclosure,.drawing-review-dialog .drawing-trace { margin:12px 0 0; padding:8px; border:1px solid #d4ddd8; border-radius:7px; font-size:13px; }
+.drawing-review-dialog .drawing-review { margin:0; max-height:none; overflow:visible; padding:8px 0; }
+.drawing-review-dialog .drawing-settings { display:none; }
+.drawing-review-dialog .drawing-settings[open] { display:block; margin:0; padding:8px; }
+.drawing-review-dialog .drawing-navigation-body:has(> .drawing-settings[open]) > .drawing-package-overview { display:none; }
+.drawing-review-dialog .drawing-settings .ui-form-grid { grid-template-columns:minmax(0,1fr); }
+.drawing-review-dialog .drawing-settings-expanded > [role=tabpanel] { grid-template-columns:minmax(0,1fr); }
+.drawing-review-dialog .drawing-settings-expanded .drawing-navigation { grid-column:1/-1; }
+.drawing-review-dialog .drawing-settings-expanded :is(.drawing-reader-heading,.drawing-sheet-canvas,.drawing-dialog-actions) { display:none; }
+.drawing-review-dialog .drawing-settings-expanded .drawing-settings .ui-form-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.drawing-dialog-actions { grid-column:2; grid-row:4; display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:6px; }
+.drawing-dialog-actions > span { margin-right:auto; font-size:12px; }
+.drawing-legacy-navigation,.drawing-legacy-navigation > .drawing-navigation-body { display:contents; }
+.vector-drawing-viewer { height:100%; width:100%; min-height:0; display:flex; flex-direction:column; color:#233c43; background:#e9efec; }
+.vector-view-toolbar { flex:none; display:flex; flex-wrap:wrap; align-items:center; gap:4px; padding:6px; background:#f8faf9; border-bottom:1px solid #d4ddd8; }
+.vector-view-toolbar button,.vector-view-toolbar select { min-height:32px; font-size:13px; padding:5px 8px; }
+.vector-view-toolbar select { width:auto; max-width:160px; }
+.vector-view-help { position:relative; margin-left:auto; font-size:12px; }
+.vector-view-help > p { position:absolute; right:0; top:100%; z-index:5; width:min(360px,70vw); padding:12px; background:white; border:1px solid #b9ccc2; border-radius:8px; box-shadow:0 8px 20px #203a4020; }
+.vector-drawing-stage { flex:1; min-height:0; min-width:0; position:relative; overflow:hidden; cursor:grab; touch-action:none; user-select:none; background:#e5ece8; outline-offset:-3px!important; }
+.vector-drawing-stage.is-panning { cursor:grabbing; }
+.vector-drawing-paper { position:absolute; left:0; top:0; transform-origin:0 0; background:#fff; box-shadow:0 2px 12px #24403625; user-select:none; pointer-events:none; }
+.vector-drawing-paper svg { display:block; height:100%; width:100%; }
+.vector-view-status { padding:3px 8px; font-size:11px; flex:none; background:#f8faf9; }
+@media(max-width:760px) {
+ .drawing-review-dialog { width:100vw; height:100dvh; border-radius:0; }
+ .drawing-review-dialog > .workspace-dialog-header,.drawing-review-dialog > .workspace-dialog-footer { padding:8px; }
+ .drawing-review-dialog > .workspace-dialog-footer { flex-wrap:wrap; }
+ .drawing-review-dialog > .workspace-dialog-body { padding:6px; }
+ .drawing-review-layout[data-model=true] { display:block; }
+ .drawing-review-layout[data-mobile-view=model][data-model=true] > .drawing-review-document { display:none; }
+ .drawing-review-layout[data-mobile-view=drawing] > .drawing-review-model { display:none; }
+ .drawing-review-layout[data-mobile-view=model][data-model=true] > .drawing-review-model { display:flex; height:100%; }
+ .drawing-model-resize { display:none; }
+ .drawing-mobile-task { display:inline-block; }
+ .drawing-review-dialog [aria-label="Engineering drawings"] > [role=tabpanel] { grid-template-columns:40px minmax(0,1fr); gap:6px; }
+ .drawing-review-dialog [data-navigation-open=true] > [role=tabpanel] { grid-template-columns:minmax(0,1fr); }
+ .drawing-review-dialog [data-navigation-open=true] .drawing-navigation { grid-column:1; }
+ .drawing-review-dialog [data-navigation-open=true] :is(.drawing-reader-heading,.drawing-sheet-canvas,.drawing-dialog-actions) { display:none; }
+ .drawing-reader-heading { display:block; }
+ .drawing-review-dialog .drawing-sheet-selector { display:block; max-width:none; font-size:12px; }
+ .drawing-preview-heading { font-size:12px!important; }
+ .vector-view-toolbar button,.vector-view-toolbar select { font-size:12px; padding:4px 6px; min-height:32px; }
+ .vector-view-status { font-size:10px; }
+ .drawing-review-dialog .drawing-settings-expanded .drawing-settings .ui-form-grid { grid-template-columns:minmax(0,1fr); }
+}
+.drawing-review-model [aria-label="Interactive furniture model"] > div:first-child { flex-wrap:wrap; gap:4px; padding:6px; font-size:12px; }
+.drawing-review-model [aria-label="Interactive furniture model"] > div:first-child > span { flex:1 1 100%; }
+.drawing-review-model .model-toolbar-actions { flex:1; }
+.drawing-review-model .live-model-tools > header { flex-wrap:wrap; }
+/* Preserve readable nested scope controls without widening every navigation pane. */
+.drawing-review-dialog .drawing-settings details:has(> label select[aria-label="Panel property drawing scope"]) { padding:4px; }
+@media(max-width:760px) {
+ .drawing-review-dialog .drawing-model-size-toggle { display:none; }
+}

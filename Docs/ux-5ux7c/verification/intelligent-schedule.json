@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "source": "Webpack production build artifacts",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "compact four-group/role summaries, exact quantities, 29 occurrences, ten-field detail and no horizontal table on desktop/mobile",
+    "expandable complete occurrence traceability and exact row-to-panel/shared viewer selection without group selection",
+    "material/grain/edge/face/finish issue focus in Basic/Advanced; drafts, three-target scope and valid consent retained until an explicit face flip",
+    "optional unknowns remain informational; generic source review preserves selection; stale bindings withhold rows and exact field actions without losing drafts",
+    "applied exception and pending draft remain distinct after exact schema-v1 Save/Open; matching regenerated PDF, mobile expansion and keyboard exact occurrence navigation",
+    "unchanged 16-page reference PDF vector/text streams and no browser runtime errors"
+  ],
+  "referencePages": 16,
+  "referencePdfStreamsMatched": true,
+  "recoveredDrafts": 1,
+  "projectSchema": 1,
+  "errors": []
+}

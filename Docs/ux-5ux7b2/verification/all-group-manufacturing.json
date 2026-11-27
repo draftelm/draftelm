@@ -1,0 +1,29 @@
+{
+  "result": "PASS",
+  "source": "Final Webpack production artifacts",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "four-group counts, 1500/1280 desktop preview beside controls, before/after captures and unchanged 16-page reference PDF",
+    "all structural roles use shared Basic, exact stock/thickness products, provisional custom back, excluded occurrence and persistent horizontal physical edge",
+    "role exceptions, compact destructive comparison, three retained drafts, exact version-1 Save/Open and identical regenerated multi-role PDF",
+    "older five-panel carcass draft remains intact in schema v1; explicit narrowing required before Basic review",
+    "same-role mirrored frames still block atomic group Apply; explicitly selected occurrence remains usable",
+    "dynamic five-drawer counts, side/back/bottom B/90 mapping, accessible edge selection, retained mode/workspace selection and 390px keyboard containment"
+  ],
+  "reference": {
+    "groups": [
+      4,
+      4,
+      1,
+      20
+    ],
+    "panels": 29,
+    "pdfPages": 16,
+    "referencePdfStreamsMatched": true
+  },
+  "projectSchema": 1,
+  "recoveredDrafts": 3,
+  "recoveredPins": 5,
+  "multiRolePdfPages": 16,
+  "errors": []
+}

@@ -1,0 +1,174 @@
+{
+  "method": "Actual SVG screen-transform paper rectangle intersected with the viewer; baseline mobile additionally clipped above the footer border measured in its unchanged PNG. CSS pixels at device scale 1.",
+  "baselineMobileClipping": {
+    "method": "Raster scan of the unchanged baseline PNG for the full-width #d4ddd8 dialog-footer border; SVG screen-transform paper rectangle clipped above that border.",
+    "matchingRows": [
+      780
+    ],
+    "footerTop": 780,
+    "precision": "Raster clipping boundary ±1 CSS pixel at device scale 1"
+  },
+  "measurements": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "state": "fit-page",
+      "before": {
+        "visibleWidth": 573.4343434343435,
+        "visibleHeight": 405.5,
+        "visiblePaperArea": 232527.6262626263,
+        "rawStageClippedArea": 232527.6262626263,
+        "footerRasterCorrection": false
+      },
+      "after": {
+        "visibleWidth": 871.1050844825804,
+        "visibleHeight": 615.9957383126819,
+        "visiblePaperArea": 536597.0196637783,
+        "viewerWidth": 1280,
+        "workingWidth": 1552,
+        "workingWidthFraction": 0.8247422680412371
+      },
+      "areaRatio": 2.3076699671707974
+    },
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "state": "linked-compact",
+      "before": {
+        "visibleWidth": 573.4343434343434,
+        "visibleHeight": 405.5,
+        "visiblePaperArea": 232527.62626262626,
+        "rawStageClippedArea": 232527.62626262626,
+        "footerRasterCorrection": false
+      },
+      "after": {
+        "visibleWidth": 871.1050844825804,
+        "visibleHeight": 615.9957383126819,
+        "visiblePaperArea": 536597.0196637783,
+        "viewerWidth": 1060,
+        "workingWidth": 1552,
+        "workingWidthFraction": 0.6829896907216495
+      },
+      "areaRatio": 2.307669967170798
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "state": "fit-page",
+      "before": {
+        "visibleWidth": 446.16161616161617,
+        "visibleHeight": 315.5,
+        "visiblePaperArea": 140763.9898989899,
+        "rawStageClippedArea": 140763.9898989899,
+        "footerRasterCorrection": false
+      },
+      "after": {
+        "visibleWidth": 743.8332303510979,
+        "visibleHeight": 525.9963557482764,
+        "visiblePaperArea": 391253.5684491457,
+        "viewerWidth": 1130,
+        "workingWidth": 1402,
+        "workingWidthFraction": 0.8059914407988588
+      },
+      "areaRatio": 2.779500415766158
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "state": "linked-compact",
+      "before": {
+        "visibleWidth": 417.87878787878793,
+        "visibleHeight": 295.5,
+        "visiblePaperArea": 123483.18181818184,
+        "rawStageClippedArea": 123483.18181818184,
+        "footerRasterCorrection": false
+      },
+      "after": {
+        "visibleWidth": 743.8332303510979,
+        "visibleHeight": 525.9963557482764,
+        "visiblePaperArea": 391253.5684491457,
+        "viewerWidth": 910,
+        "workingWidth": 1402,
+        "workingWidthFraction": 0.6490727532097005
+      },
+      "areaRatio": 3.168476570560291
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "state": "fit-page",
+      "before": {
+        "visibleWidth": 231.21212121212125,
+        "visibleHeight": 163.5,
+        "visiblePaperArea": 37803.18181818182,
+        "rawStageClippedArea": 37803.18181818182,
+        "footerRasterCorrection": false
+      },
+      "after": {
+        "visibleWidth": 557.1678821379319,
+        "visibleHeight": 393.9972880832518,
+        "visiblePaperArea": 219522.63456943404,
+        "viewerWidth": 714,
+        "workingWidth": 986,
+        "workingWidthFraction": 0.7241379310344828
+      },
+      "areaRatio": 5.806988301282417
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "state": "linked-compact",
+      "before": {
+        "visibleWidth": 178.18181818181813,
+        "visibleHeight": 126,
+        "visiblePaperArea": 22450.909090909085,
+        "rawStageClippedArea": 22450.909090909085,
+        "footerRasterCorrection": false
+      },
+      "after": {
+        "visibleWidth": 557.1678821379319,
+        "visibleHeight": 393.9972880832518,
+        "visiblePaperArea": 219522.63456943404,
+        "viewerWidth": 714,
+        "workingWidth": 986,
+        "workingWidthFraction": 0.7241379310344828
+      },
+      "areaRatio": 9.777895125784642
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "fit-page",
+      "before": {
+        "visibleWidth": 341.9791666666667,
+        "visibleHeight": 146.5,
+        "visiblePaperArea": 50099.94791666667,
+        "rawStageClippedArea": 82700.1806640625,
+        "footerRasterCorrection": true
+      },
+      "after": {
+        "visibleWidth": 297.9979553318117,
+        "visibleHeight": 210.72712555606682,
+        "visiblePaperArea": 62796.252548657874,
+        "viewerWidth": 330,
+        "workingWidth": 378,
+        "workingWidthFraction": 0.873015873015873
+      },
+      "areaRatio": 1.2534195175833216
+    }
+  ]
+}

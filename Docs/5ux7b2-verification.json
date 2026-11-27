@@ -1,0 +1,315 @@
+{
+  "phase": "5UX.7B.2",
+  "result": "PASS",
+  "date": "2026-11-26",
+  "timezone": "Europe/London",
+  "baseline": {
+    "commit": "5451973",
+    "workingTree": "clean",
+    "automatedTests": 1068
+  },
+  "validation": {
+    "typescript": "PASS",
+    "lint": "PASS",
+    "automatedTests": {
+      "total": 1068,
+      "passed": 1068,
+      "failed": 0
+    },
+    "webpack": "PASS",
+    "buildId": "93iQ5HvMdg3vlJSoxPJkO",
+    "browser": "158.0.8127.37",
+    "chromeCheckGroups": 75,
+    "suites": {
+      "modal": {
+        "groups": 19,
+        "result": "PASS",
+        "report": "ux-5ux7b2/verification/modal.json"
+      },
+      "furniture-workspaces": {
+        "groups": 14,
+        "result": "PASS",
+        "report": "ux-5ux7b2/verification/furniture-workspaces.json"
+      },
+      "project-recovery": {
+        "groups": 8,
+        "result": "PASS",
+        "report": "ux-5ux7b2/verification/project-recovery.json"
+      },
+      "guided-manufacturing": {
+        "groups": 8,
+        "result": "PASS",
+        "report": "ux-5ux7b2/verification/guided-manufacturing.json"
+      },
+      "compact-manufacturing": {
+        "groups": 6,
+        "result": "PASS",
+        "report": "ux-5ux7b2/verification/compact-manufacturing.json"
+      },
+      "intelligent-schedule": {
+        "groups": 6,
+        "result": "PASS",
+        "report": "ux-5ux7b2/verification/intelligent-schedule.json"
+      },
+      "all-group-manufacturing": {
+        "groups": 6,
+        "result": "PASS",
+        "report": "ux-5ux7b2/verification/all-group-manufacturing.json"
+      },
+      "drawing-packages": {
+        "groups": 8,
+        "result": "PASS",
+        "report": "ux-5ux7b2/verification/drawing-packages.json"
+      }
+    },
+    "activeWebGLContexts": 1,
+    "retries": [
+      {
+        "suite": "furniture-workspaces",
+        "initialExitCode": 1,
+        "finalExitCode": 0,
+        "reason": "Concurrent software-rendered camera image comparison exceeded its unchanged 0.015 pixel-difference threshold (observed 0.022626797601971387). The complete suite passed when rerun alone.",
+        "assertionsOrThresholdsChanged": false
+      }
+    ]
+  },
+  "outputs": {
+    "referenceSVGsByteExact": 16,
+    "referencePDFVectorTextStreamsMatched": 16,
+    "referenceCustomSheets": 16,
+    "referenceWorkshopSheets": 11,
+    "referenceEngineeringSheets": 15,
+    "baselineSVGArtifact": "/private/tmp/draftelm-5ux-baseline-sheets.json",
+    "baselinePDFArtifact": "/private/tmp/draftelm-7b1-unified/reference.pdf"
+  },
+  "invariants": {
+    "physicalPanels": 29,
+    "nominalMeasurements": 87,
+    "coreRelationships": 26,
+    "projectSchemaVersion": 1,
+    "domainEngineFilesChanged": false,
+    "manufacturingReady": false,
+    "complianceVerified": false,
+    "unverifiedHardwareApprovedPurchasingQuantity": 0,
+    "cataloguePinsAndReviewedApplyPreserved": true
+  },
+  "screenshots": [
+    {
+      "name": "main-desktop-1590",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/main-desktop-1590.png"
+    },
+    {
+      "name": "model-tools",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/model-tools.png"
+    },
+    {
+      "name": "full-bom",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/full-bom.png"
+    },
+    {
+      "name": "full-schedule",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/full-schedule.png"
+    },
+    {
+      "name": "issues",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/issues.png"
+    },
+    {
+      "name": "drawing-review",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/drawing-review.png"
+    },
+    {
+      "name": "drawing-live-model",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/drawing-live-model.png"
+    },
+    {
+      "name": "drawing-settings",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/drawing-settings.png"
+    },
+    {
+      "name": "advanced-technical",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/advanced-technical.png"
+    },
+    {
+      "name": "material-selection",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/material-selection.png"
+    },
+    {
+      "name": "material-catalogue",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/material-catalogue.png"
+    },
+    {
+      "name": "source-details",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/source-details.png"
+    },
+    {
+      "name": "library",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/library.png"
+    },
+    {
+      "name": "legacy-local-tools",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/legacy-local-tools.png"
+    },
+    {
+      "name": "structured-variant",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/structured-variant.png"
+    },
+    {
+      "name": "workspace-1590",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/workspace-1590.png"
+    },
+    {
+      "name": "full-bom-1590",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "path": "ux-5ux7b2/full-bom-1590.png"
+    },
+    {
+      "name": "workspace-1440",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "path": "ux-5ux7b2/workspace-1440.png"
+    },
+    {
+      "name": "full-bom-1440",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "path": "ux-5ux7b2/full-bom-1440.png"
+    },
+    {
+      "name": "workspace-1024",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "path": "ux-5ux7b2/workspace-1024.png"
+    },
+    {
+      "name": "full-bom-1024",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "path": "ux-5ux7b2/full-bom-1024.png"
+    },
+    {
+      "name": "workspace-390",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "path": "ux-5ux7b2/workspace-390.png"
+    },
+    {
+      "name": "mobile-dialog",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "path": "ux-5ux7b2/mobile-dialog.png"
+    },
+    {
+      "name": "mobile-model",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "path": "ux-5ux7b2/mobile-model.png"
+    },
+    {
+      "name": "mobile-drawings",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "path": "ux-5ux7b2/mobile-drawings.png"
+    },
+    {
+      "name": "mobile-parts",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "path": "ux-5ux7b2/mobile-parts.png"
+    }
+  ],
+  "limitations": [
+    "Workshop-user task observation not yet performed.",
+    "Chrome verified; Safari and Firefox not exercised.",
+    "UI layout, camera, selected sheet and unfinished product-authoring fields remain session-only.",
+    "Full table renders all occurrences; virtualisation not added."
+  ],
+  "artifacts": "/private/tmp/draftelm-7b2-accepted",
+  "committed": false,
+  "pushed": false
+}

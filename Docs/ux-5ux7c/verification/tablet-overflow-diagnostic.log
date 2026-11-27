@@ -1,0 +1,2 @@
+before {"height":897,"viewport":768,"labels":[{"text":"Drawer 1 (bottom to top) opening percent","y":895.625,"position":"absolute","offsetParent":"BODY","ancestor":""}]}
+after {"height":768,"viewport":768,"labels":[{"text":"Drawer 1 (bottom to top) opening percent","y":895.625,"position":"absolute","offsetParent":"DIV","ancestor":"live-model-tools-body"}]}

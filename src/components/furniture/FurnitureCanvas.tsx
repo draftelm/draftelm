@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { PerspectiveCamera, Mesh, MeshStandardMaterial } from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { modelFramingDistance } from "./cameraFraming";
 import SceneTransforms from "./SceneTransforms";
 import { createExplosionPlan, explosionBounds } from "./explosion";
 import type { ExplosionMode } from "./explosion";
@@ -13,16 +14,16 @@ import type { PanelRole, PreviewModel } from "./viewerGeometry";
 
 function CameraControls({ bounds, resetKey }: { bounds: NonNullable<PreviewModel["bounds"]>; resetKey: number }) {
   const { get, invalidate } = useThree();
-  const controls = useRef<OrbitControls | null>(null);
+  const controls = useRef<OrbitControls | null>(null), fittedDistance=useRef(0);
+  const size=useThree(state=>state.size);
   useEffect(() => {
     // Three owns this imperative camera; read it inside the effect, not from React render data.
     const { camera, gl, size } = get();
     const orbit = new OrbitControls(camera, gl.domElement);
     controls.current = orbit;
     const radius = Math.hypot(...bounds.size) / 2;
-    const verticalFov = camera instanceof PerspectiveCamera ? camera.fov * Math.PI / 360 : Math.PI / 8;
-    const halfFov = Math.min(verticalFov, Math.atan(Math.tan(verticalFov) * size.width / Math.max(size.height, 1)));
-    const distance = radius / Math.sin(halfFov) * 1.08;
+    const distance = modelFramingDistance(radius,camera instanceof PerspectiveCamera?camera.fov:45,size.width,size.height);
+    fittedDistance.current=distance;
     // Front is negative Z. Move the camera, never mirror/rotate furniture coordinates.
     const directionLength = Math.hypot(0.5, 0.3, 1);
     camera.position.set(bounds.center[0] + distance * 0.5 / directionLength, bounds.center[1] + distance * 0.3 / directionLength, bounds.center[2] - distance / directionLength);
@@ -33,12 +34,21 @@ function CameraControls({ bounds, resetKey }: { bounds: NonNullable<PreviewModel
     orbit.minDistance = radius * 0.15;
     orbit.maxDistance = distance * 10;
     orbit.enableDamping = true;
-    const render = () => invalidate();
+    const render = () => {
+      gl.domElement.dataset.cameraView=JSON.stringify({position:camera.position.toArray(),target:orbit.target.toArray(),relativeDistance:camera.position.distanceTo(orbit.target)/fittedDistance.current});
+      invalidate();
+    };
     orbit.addEventListener("change", render);
     orbit.update();
     invalidate();
     return () => { orbit.removeEventListener("change", render); orbit.dispose(); controls.current = null; };
   }, [bounds, get, invalidate, resetKey]);
+  useEffect(()=>{
+    const orbit=controls.current;if(!orbit||size.width<=0||size.height<=0||!fittedDistance.current)return;
+    const {camera}=get(),next=modelFramingDistance(Math.hypot(...bounds.size)/2,camera instanceof PerspectiveCamera?camera.fov:45,size.width,size.height);
+    camera.position.sub(orbit.target).multiplyScalar(next/fittedDistance.current).add(orbit.target);
+    fittedDistance.current=next;orbit.maxDistance=next*10;camera.far=Math.max(camera.far,next*30);camera.updateProjectionMatrix();orbit.update();invalidate();
+  },[size.width,size.height,bounds,get,invalidate]);
   useFrame(() => controls.current?.update());
   return null;
 }

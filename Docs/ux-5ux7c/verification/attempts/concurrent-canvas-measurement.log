@@ -1,0 +1,36 @@
+PASS: all 16 original SVGs and PDF vector/text streams unchanged, with 29/87/26 coverage retained
+PASS: actual SVG zooms near the pointer, supports captured drag and keyboard pan, and retains the same vector DOM
+PASS: navigation collapse/resizing preserves zoom and wheel scrolling in settings never zooms the drawing
+PASS: fit page/width, 100% CSS-paper semantics, reset and 25–400% manual bounds work without changing source
+PASS: sheet transitions reset deliberately to Fit page; zoom/pan leave project source, applied state, drawing settings and PDF output unchanged
+PASS: non-modal tools move actual Three.js drawer/panel groups; orbit stays available and closing retains movement state
+PASS: model tools resize/collapse/expand by keyboard and Escape returns focus without resetting viewer state
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+ExpectError: expect(received).toBeLessThan(expected)
+
+Expected: < 2
+Received:   796
+
+Call Log:
+- Timeout 5000ms exceeded while waiting on the predicate
+    at captureRawStack (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright-core/lib/coreBundle.js:9551:17)
+    at callMatcherAsStep (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13342:57)
+    at Object.toBeLessThan (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13334:23)
+    at /Users/robertadzimidaite/Desktop/draftelm/scripts/check-workspace-refinement.mjs:35:459 {
+  matcherResult: {
+    pass: false,
+    message: 'expect(received).toBeLessThan(expected)\n' +
+      '\n' +
+      'Expected: < 2\n' +
+      'Received:   796\n' +
+      '\n' +
+      'Call Log:\n' +
+      '- Timeout 5000ms exceeded while waiting on the predicate',
+    name: 'toBeLessThan'
+  }
+}
+
+Node.js v24.18.0

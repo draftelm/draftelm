@@ -1,0 +1,108 @@
+{
+  "buildId": "1uBEuAt7hsftFWepZHN5H",
+  "head": "5451973421b1be286d1b2f55b539cec4f27c164f",
+  "baselineArchiveSHA256": "32441734eba898e6248bf06ffc2419fbe4db0334c9115210625cd8244d221c71",
+  "sourceFiles": [
+    {
+      "file": "src/components/presentation/WorkspaceDialog.tsx",
+      "kind": "modified",
+      "sha256": "47d1b87cab533a1e66c4559a730b01f089fbfaf24a5d2d28b229f1081db31d7d"
+    },
+    {
+      "file": "src/components/presentation/workspace-dialog.css",
+      "kind": "modified",
+      "sha256": "8254068c8d5c8afc03d7845c5364f7417db41c49f6c58452be694b1ff1eb966c"
+    },
+    {
+      "file": "src/components/furniture/FurnitureCanvas.tsx",
+      "kind": "modified",
+      "sha256": "8ead8d97ed210f8d8109218049cf6ea7f3814e1d4f8356b9037ab8a829f343db"
+    },
+    {
+      "file": "src/components/furniture/PanelManufacturingEditor.tsx",
+      "kind": "modified",
+      "sha256": "e15b10f6ab1b3367d050d4a175ac9f1b0a0abbfd6581dc5f46451f2b9fc716cc"
+    },
+    {
+      "file": "src/components/furniture/unified-workspace.css",
+      "kind": "modified",
+      "sha256": "1b131e3708c8bdb18d0c6639ae58aea8a10ebb808fa3695c594068586e987909"
+    },
+    {
+      "file": "src/components/furniture/FullInspection.tsx",
+      "kind": "modified",
+      "sha256": "fdd42b6c23406661f6ad5742ffee316bd8aa9b276f8f00f962669771fb1b59ce"
+    },
+    {
+      "file": "src/components/furniture/SceneTransforms.tsx",
+      "kind": "modified",
+      "sha256": "c5d3a39dcbdb9430cc305209411a9c169416232c62e432a6b5294f1344a3f372"
+    },
+    {
+      "file": "src/components/furniture/GuidedPanelSetup.tsx",
+      "kind": "modified",
+      "sha256": "b92d9de16955259eb03524c887fab182e54634307947ae865580e47c00a89186"
+    },
+    {
+      "file": "src/components/furniture/FurniturePreview.tsx",
+      "kind": "modified",
+      "sha256": "47cffbc3187c1486cfe65af8d85a950c159552f4877b23f241656e3323b921f1"
+    },
+    {
+      "file": "src/components/drawings/DrawingPanel.tsx",
+      "kind": "modified",
+      "sha256": "bf74e2bfccb01cc451d788f84a87cb4d6ea74c1f225d9d1465810ebaa9af60dc"
+    },
+    {
+      "file": "scripts/check-modal-workspace.mjs",
+      "kind": "modified",
+      "sha256": "5635d0e43e46bc425f5148ae3ba4965d89c9184271102aa326e317f58ef2b8be"
+    },
+    {
+      "file": "src/components/drawings/DrawingReviewWorkspace.tsx",
+      "kind": "added",
+      "sha256": "0fc640a3ee6e7f043d449f65a2f90ac700df1c00acf85f60db715380ca984fcc"
+    },
+    {
+      "file": "src/components/drawings/DrawingViewport.tsx",
+      "kind": "added",
+      "sha256": "9a2fdf2c72412b1f00f444f59507ade41114b3a2d6a40d0e66105b75cd17abe0"
+    },
+    {
+      "file": "src/components/drawings/drawing-viewer.css",
+      "kind": "added",
+      "sha256": "7db905c6c08378ab03486a8f74ea432a27c477b0ef49a1a0c7c0af76a988d9ea"
+    },
+    {
+      "file": "src/components/drawings/drawingView.ts",
+      "kind": "added",
+      "sha256": "88194e4a3a2095af98787f77f055509c15cee23d6ba8846a52366e85f4a78fcc"
+    },
+    {
+      "file": "src/components/furniture/ModelToolsPanel.tsx",
+      "kind": "added",
+      "sha256": "de12cbb49ddc40ad26a2fa64e6c63d987e78e020e597f94621a844793daa42bb"
+    },
+    {
+      "file": "src/components/furniture/cameraFraming.ts",
+      "kind": "added",
+      "sha256": "b6c923a2ea9a93e27efef2dc0c378f66fed80f6dcb4cc67f2f847dd92b302ede"
+    },
+    {
+      "file": "src/components/furniture/model-tools.css",
+      "kind": "added",
+      "sha256": "da1681e2408d6b22db20c2a78db50201dbb6f1127272e225972899bd2f379080"
+    },
+    {
+      "file": "scripts/check-workspace-refinement.mjs",
+      "kind": "added",
+      "sha256": "2e85c9517168a8f8ba82554fa8155ce324f8ecf3dd9fb0d50ba9a328ad0da625"
+    },
+    {
+      "file": "tests/drawingViewer.test.ts",
+      "kind": "added",
+      "sha256": "0046c8d22562cc3274359430a131150872270bfe06e669977a11eaa4df610de8"
+    }
+  ],
+  "engineeringDomainFilesChanged": []
+}

@@ -1,0 +1,8 @@
+PASS: original profile remains Custom with all 16 pages and unchanged preliminary PDF vector/text streams
+PASS: Workshop 11 / Detailed Engineering 15 exact ordered sheets, exclusions, real marked PDF downloads and schema-v1 package round trips
+PASS: Custom controls retain supported preferences; old schema-v1 files keep their original output; invalid/newer files preserve current work; local preferences retain package scope
+PASS: drawing evidence links focus exact Basic grain control and actual referenced sheet, preserving Advanced draft, three-panel scope and checked review
+PASS: changed geometry withholds package, PDF and exact editor actions; safe source review and returning source preserve pending drafts
+PASS: multiple applied roles and independent package scope survive inspection, local preferences and full Save/Open; pending recovery never enters PDF or applied records
+PASS: 1500/1280/390 layouts contained, native radio keyboard switching and keyboard sheet navigation focus the real preview
+PASS: package change cancels obsolete captured export during held lazy PDF load; no mixed-revision download

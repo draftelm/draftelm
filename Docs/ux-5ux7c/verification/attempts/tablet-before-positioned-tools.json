@@ -1,0 +1,90 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "document": {
+    "width": 390,
+    "height": 844
+  },
+  "body": {
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "top": 0,
+    "right": 390,
+    "bottom": 844,
+    "left": 0
+  },
+  "overflow": [
+    {
+      "tag": "MAIN",
+      "cls": "min-h-screen bg-[#0B1120] text-white",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "top": 0,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      },
+      "scrollWidth": 390,
+      "scrollHeight": 844,
+      "overflow": "visible"
+    },
+    {
+      "tag": "DIV",
+      "cls": "unified-workspace",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "top": 0,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      },
+      "scrollWidth": 390,
+      "scrollHeight": 844,
+      "overflow": "hidden"
+    },
+    {
+      "tag": "DIV",
+      "cls": "unified-session unified-task-design",
+      "rect": {
+        "x": 6,
+        "y": 48,
+        "width": 378,
+        "height": 790,
+        "top": 48,
+        "right": 384,
+        "bottom": 838,
+        "left": 6
+      },
+      "scrollWidth": 378,
+      "scrollHeight": 790,
+      "overflow": "visible"
+    },
+    {
+      "tag": "DIV",
+      "cls": "furniture-workspace-stage",
+      "rect": {
+        "x": 6,
+        "y": 340.921875,
+        "width": 378,
+        "height": 497.078125,
+        "top": 340.921875,
+        "right": 384,
+        "bottom": 838,
+        "left": 6
+      },
+      "scrollWidth": 378,
+      "scrollHeight": 497,
+      "overflow": "auto"
+    }
+  ]
+}

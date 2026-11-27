@@ -1,0 +1,59 @@
+{
+  "buildId": "1uBEuAt7hsftFWepZHN5H",
+  "suites": [
+    {
+      "name": "furniture-workspaces",
+      "artifactName": "furniture-workspaces",
+      "exitCode": 0,
+      "buildId": "1uBEuAt7hsftFWepZHN5H"
+    },
+    {
+      "name": "modal-workspace",
+      "artifactName": "modal",
+      "exitCode": 0,
+      "buildId": "1uBEuAt7hsftFWepZHN5H"
+    },
+    {
+      "name": "workspace-refinement",
+      "artifactName": "chrome",
+      "exitCode": 0,
+      "buildId": "1uBEuAt7hsftFWepZHN5H"
+    },
+    {
+      "name": "compact-manufacturing",
+      "artifactName": "compact-manufacturing",
+      "exitCode": 0,
+      "buildId": "1uBEuAt7hsftFWepZHN5H"
+    },
+    {
+      "name": "all-group-manufacturing",
+      "artifactName": "all-group-manufacturing",
+      "exitCode": 0,
+      "buildId": "1uBEuAt7hsftFWepZHN5H"
+    },
+    {
+      "name": "project-recovery",
+      "artifactName": "project-recovery",
+      "exitCode": 0,
+      "buildId": "1uBEuAt7hsftFWepZHN5H"
+    },
+    {
+      "name": "guided-manufacturing",
+      "artifactName": "guided-manufacturing",
+      "exitCode": 0,
+      "buildId": "1uBEuAt7hsftFWepZHN5H"
+    },
+    {
+      "name": "intelligent-schedule",
+      "artifactName": "intelligent-schedule",
+      "exitCode": 0,
+      "buildId": "1uBEuAt7hsftFWepZHN5H"
+    },
+    {
+      "name": "drawing-packages",
+      "artifactName": "drawing-packages",
+      "exitCode": 0,
+      "buildId": "1uBEuAt7hsftFWepZHN5H"
+    }
+  ]
+}
