@@ -1,0 +1,359 @@
+{
+  "phase": "5UX.7C.2",
+  "result": "PASS",
+  "date": "2026-11-27",
+  "startingCommit": "08e9876a80ef0b610f0c7c38c629a2dfcb044452",
+  "finalBuildId": "BGZFcfdw00B6dAyLow6uS",
+  "validation": {
+    "typescript": "PASS",
+    "lint": "PASS · zero warnings",
+    "automatedTests": {
+      "baseline": 1075,
+      "added": 9,
+      "total": 1084,
+      "failed": 0
+    },
+    "webpackProductionBuild": "PASS",
+    "chrome": {
+      "browser": "158.0.8127.37",
+      "totalCheckGroups": 99,
+      "suites": [
+        {
+          "suite": "workspaces",
+          "groups": 14,
+          "report": "ux-5ux7c2/validation/workspaces.json",
+          "buildId": null
+        },
+        {
+          "suite": "project-recovery",
+          "groups": 8,
+          "report": "ux-5ux7c2/validation/project-recovery.json",
+          "buildId": null
+        },
+        {
+          "suite": "guided-manufacturing",
+          "groups": 8,
+          "report": "ux-5ux7c2/validation/guided-manufacturing.json",
+          "buildId": null
+        },
+        {
+          "suite": "compact-manufacturing",
+          "groups": 6,
+          "report": "ux-5ux7c2/validation/compact-manufacturing.json",
+          "buildId": null
+        },
+        {
+          "suite": "all-group-manufacturing",
+          "groups": 6,
+          "report": "ux-5ux7c2/validation/all-group-manufacturing.json",
+          "buildId": null
+        },
+        {
+          "suite": "intelligent-schedule",
+          "groups": 6,
+          "report": "ux-5ux7c2/validation/intelligent-schedule.json",
+          "buildId": null
+        },
+        {
+          "suite": "drawing-packages",
+          "groups": 8,
+          "report": "ux-5ux7c2/validation/drawing-packages.json",
+          "buildId": "HdTkAwms7zYSFNWO_9ObJ"
+        },
+        {
+          "suite": "modal",
+          "groups": 19,
+          "report": "ux-5ux7c2/validation/modal.json",
+          "buildId": "BGZFcfdw00B6dAyLow6uS"
+        },
+        {
+          "suite": "refinement",
+          "groups": 9,
+          "report": "ux-5ux7c2/validation/refinement.json",
+          "buildId": "BGZFcfdw00B6dAyLow6uS"
+        },
+        {
+          "suite": "model-workflow-corrections",
+          "groups": 15,
+          "report": "ux-5ux7c2/after/verification.json",
+          "buildId": "BGZFcfdw00B6dAyLow6uS"
+        }
+      ],
+      "finalBuildUnifiedGroups": 43,
+      "finalBuildPageErrors": 0,
+      "finalBuildConsoleErrors": 0,
+      "finalBuildNetworkErrors": 0,
+      "activeWebGLContexts": 1
+    }
+  },
+  "screenshots": {
+    "before": 40,
+    "after": 43,
+    "supporting": 5,
+    "gallery": "ux-5ux7c2/index.html",
+    "viewports": [
+      {
+        "width": 1590,
+        "height": 990
+      },
+      {
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "width": 1024,
+        "height": 768
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "visualReview": "Inspected actual desktop/laptop/tablet/mobile renders; corrected mobile Apply visibility and document overflow during review."
+  },
+  "canvasComparison": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "beforeClosed": {
+        "x": 233,
+        "y": 211.140625,
+        "width": 994,
+        "height": 536.609375
+      },
+      "beforeOpen": {
+        "x": 233,
+        "y": 211.140625,
+        "width": 994,
+        "height": 276.609375
+      },
+      "afterClosed": {
+        "x": 211,
+        "y": 211.140625,
+        "width": 1038,
+        "height": 686.609375
+      },
+      "afterOpen": {
+        "x": 211,
+        "y": 211.140625,
+        "width": 1038,
+        "height": 686.609375
+      },
+      "heightReductionAfter": 0
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "beforeClosed": {
+        "x": 233,
+        "y": 211.140625,
+        "width": 844,
+        "height": 446.609375
+      },
+      "beforeOpen": {
+        "x": 233,
+        "y": 211.140625,
+        "width": 844,
+        "height": 194.140625
+      },
+      "afterClosed": {
+        "x": 211,
+        "y": 211.140625,
+        "width": 888,
+        "height": 596.609375
+      },
+      "afterOpen": {
+        "x": 211,
+        "y": 211.140625,
+        "width": 888,
+        "height": 596.609375
+      },
+      "heightReductionAfter": 0
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "beforeClosed": {
+        "x": 183,
+        "y": 227.140625,
+        "width": 528,
+        "height": 298.609375
+      },
+      "beforeOpen": {
+        "x": 183,
+        "y": 227.140625,
+        "width": 528,
+        "height": 117.171875
+      },
+      "afterClosed": {
+        "x": 166,
+        "y": 227.140625,
+        "width": 547,
+        "height": 448.609375
+      },
+      "afterOpen": {
+        "x": 166,
+        "y": 227.140625,
+        "width": 547,
+        "height": 448.609375
+      },
+      "heightReductionAfter": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "beforeClosed": {
+        "x": 7,
+        "y": 392.0625,
+        "width": 376,
+        "height": 343.4375
+      },
+      "beforeOpen": {
+        "x": 7,
+        "y": 392.0625,
+        "width": 376,
+        "height": 132.6875
+      },
+      "afterClosed": {
+        "x": 7,
+        "y": 409.203125,
+        "width": 376,
+        "height": 332.296875
+      },
+      "afterOpen": {
+        "x": 7,
+        "y": 409.203125,
+        "width": 376,
+        "height": 332.296875
+      },
+      "heightReductionAfter": 0
+    }
+  ],
+  "workflows": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "panel": "chest/drawer-1/bottom",
+      "selectedEdge": "v-min (E3)",
+      "reviewAction": {
+        "x": 1408.265625,
+        "y": 182.09375,
+        "width": 124.734375,
+        "height": 37
+      },
+      "customDestination": "MP-001",
+      "workshopDestination": "CP-002",
+      "returnedWorkspace": "Manufacturing",
+      "activeWebGLContexts": 1
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "panel": "chest/drawer-1/bottom",
+      "selectedEdge": "v-min (E3)",
+      "reviewAction": {
+        "x": 1258.265625,
+        "y": 182.09375,
+        "width": 124.734375,
+        "height": 37
+      },
+      "customDestination": "MP-001",
+      "workshopDestination": "CP-002",
+      "returnedWorkspace": "Manufacturing",
+      "activeWebGLContexts": 1
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "panel": "chest/drawer-1/bottom",
+      "selectedEdge": "v-min (E3)",
+      "reviewAction": {
+        "x": 842.265625,
+        "y": 261.09375,
+        "width": 124.734375,
+        "height": 37
+      },
+      "customDestination": "MP-001",
+      "workshopDestination": "CP-002",
+      "returnedWorkspace": "Manufacturing",
+      "activeWebGLContexts": 1
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "panel": "chest/drawer-1/bottom",
+      "selectedEdge": "v-min (E3)",
+      "reviewAction": {
+        "x": 214.265625,
+        "y": 629.78125,
+        "width": 124.734375,
+        "height": 37
+      },
+      "customDestination": "MP-001",
+      "workshopDestination": "CP-002",
+      "returnedWorkspace": "Manufacturing",
+      "activeWebGLContexts": 1
+    }
+  ],
+  "appliedDrawing": {
+    "sheet": "MP-001",
+    "physicalOccurrence": "chest/drawer-1/bottom",
+    "physicalEdge": "v-min / E3",
+    "nominalBandingMm": 1,
+    "status": "provisional",
+    "actualGeneratedSheets": 20,
+    "pdfPages": 20,
+    "previewRetainedDuringExport": true
+  },
+  "referenceOutputs": {
+    "unchangedSVGStrings": 16,
+    "unchangedPDFDecodedVectorTextStreams": 16,
+    "referencePackageCounts": {
+      "workshop": 11,
+      "detailedEngineering": 15,
+      "custom": 16
+    },
+    "pdfCreationMetadataByteEqualityClaimed": false
+  },
+  "invariants": {
+    "physicalPanels": 29,
+    "nominalMeasurements": 87,
+    "functionalRelationships": 26,
+    "manufacturingReady": false,
+    "unverifiedHardwareApprovedPurchasingQuantity": 0,
+    "projectSchemaVersion": 1,
+    "engineeringSourceDirectoriesChanged": [],
+    "cataloguePinsAndReviewedApplyPreserved": true
+  },
+  "rawSerializedData": {
+    "normalViews": "No serialized JSON found in rendered normal views and tested disclosures",
+    "exactTechnicalIdentifiers": "Canonical values unchanged and optionally copyable"
+  },
+  "git": {
+    "committed": false,
+    "pushed": false
+  },
+  "limitations": [
+    "Workshop shared part drawings are nominal, not verified machining/cutting drawings.",
+    "A package without actual part references cannot open an exact part sheet; general assembly requires an explicit action.",
+    "Mobile manufacturing shares limited vertical space; Maximise model and Expand editor provide focused views.",
+    "Camera layout/tool positions are session-only; manual camera remains under user control.",
+    "Chrome validation reuses existing local Playwright and historical reference artifacts."
+  ]
+}

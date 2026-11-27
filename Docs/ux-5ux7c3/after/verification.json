@@ -1,0 +1,327 @@
+{
+  "result": "PASS",
+  "phase": "5UX.7C.3",
+  "baseline": false,
+  "buildId": "i5cH669rVHv6aJge2-tAn",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "1590: clean guidance, one back-panel scope and readable/copyable exact mappings through both faces and all rotations",
+    "1590: selected-front draft stays single-target through guarded review, explicit Apply and file Save",
+    "1590: visible explosion state and direct keyboard-accessible Reset preserve canvas bounds, selection and one renderer",
+    "1440: clean guidance, one back-panel scope and readable/copyable exact mappings through both faces and all rotations",
+    "1440: selected-front draft stays single-target through guarded review, explicit Apply and file Save",
+    "1440: visible explosion state and direct keyboard-accessible Reset preserve canvas bounds, selection and one renderer",
+    "1024: clean guidance, one back-panel scope and readable/copyable exact mappings through both faces and all rotations",
+    "1024: selected-front draft stays single-target through guarded review, explicit Apply and file Save",
+    "1024: visible explosion state and direct keyboard-accessible Reset preserve canvas bounds, selection and one renderer",
+    "390: clean guidance, one back-panel scope and readable/copyable exact mappings through both faces and all rotations",
+    "390: selected-front draft stays single-target through guarded review, explicit Apply and file Save",
+    "390: visible explosion state and direct keyboard-accessible Reset preserve canvas bounds, selection and one renderer",
+    "carcass and drawer-box roles retain individual choices; adding a drawer updates options to actual 5/10 counts without broadening existing targets",
+    "legacy schema-v1 recovered five-panel scope is retained exactly across Save/Open and visibly blocked until the user explicitly narrows it",
+    "Advanced exposes exact occurrence and face IDs through copy controls while ordinary Basic labels stay readable"
+  ],
+  "captures": [
+    {
+      "name": "clean-inspector",
+      "file": "1590-clean-inspector.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "back-scope",
+      "file": "1590-back-scope.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "readable-references",
+      "file": "1590-readable-references.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "draft-review-action",
+      "file": "1590-draft-review-action.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "single-panel-review",
+      "file": "1590-single-panel-review.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "exploded-indicator",
+      "file": "1590-exploded-indicator.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "reset-assembly",
+      "file": "1590-reset-assembly.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "clean-inspector",
+      "file": "1440-clean-inspector.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "back-scope",
+      "file": "1440-back-scope.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "readable-references",
+      "file": "1440-readable-references.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "draft-review-action",
+      "file": "1440-draft-review-action.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "single-panel-review",
+      "file": "1440-single-panel-review.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "exploded-indicator",
+      "file": "1440-exploded-indicator.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "reset-assembly",
+      "file": "1440-reset-assembly.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "clean-inspector",
+      "file": "1024-clean-inspector.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "back-scope",
+      "file": "1024-back-scope.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "readable-references",
+      "file": "1024-readable-references.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "draft-review-action",
+      "file": "1024-draft-review-action.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "single-panel-review",
+      "file": "1024-single-panel-review.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "exploded-indicator",
+      "file": "1024-exploded-indicator.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "reset-assembly",
+      "file": "1024-reset-assembly.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "clean-inspector",
+      "file": "390-clean-inspector.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "back-scope",
+      "file": "390-back-scope.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "readable-references",
+      "file": "390-readable-references.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "draft-review-action",
+      "file": "390-draft-review-action.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "single-panel-review",
+      "file": "390-single-panel-review.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "exploded-indicator",
+      "file": "390-exploded-indicator.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "reset-assembly",
+      "file": "390-reset-assembly.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "dynamic-role-scope",
+      "file": "1440-dynamic-role-scope.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "blocked-recovered-scope",
+      "file": "1440-blocked-recovered-scope.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "advanced-exact-reference",
+      "file": "1440-advanced-exact-reference.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "advanced-readable-review",
+      "file": "1440-advanced-readable-review.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    }
+  ],
+  "scopes": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "appliedIds": [
+        "chest/drawer-1/front"
+      ],
+      "referencePanels": 29
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appliedIds": [
+        "chest/drawer-1/front"
+      ],
+      "referencePanels": 29
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "appliedIds": [
+        "chest/drawer-1/front"
+      ],
+      "referencePanels": 29
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "appliedIds": [
+        "chest/drawer-1/front"
+      ],
+      "referencePanels": 29
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": []
+}

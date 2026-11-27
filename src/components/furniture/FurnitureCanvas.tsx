@@ -6,6 +6,10 @@ import { PerspectiveCamera, Mesh, MeshStandardMaterial } from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { modelFramingDistance } from "./cameraFraming";
 import SceneTransforms from "./SceneTransforms";
+import ModelFirstCameraControls from "./ModelFirstCameraControls";
+import type { CameraViewMode, ModelFitRequest } from "./ModelFirstCameraControls";
+import { unionViewBounds, visibleModelBounds } from "./modelFraming";
+const INITIAL_MODEL_FIT: ModelFitRequest = { serial: 0, selectionOnly: false };
 import { createExplosionPlan, explosionBounds } from "./explosion";
 import type { ExplosionMode } from "./explosion";
 import { drawerMotionBounds } from "./drawerMotion";
@@ -77,6 +81,7 @@ function RendererStatus({ onReady, selectedIds }: { onReady: (ready: boolean) =>
 }
 
 interface Props {
+  modelFirst?: boolean; fitRequest?: ModelFitRequest; onCameraModeChange?: (mode: CameraViewMode) => void;
   background?: string; model: PreviewModel;
   drawers: DrawerGroup[];
   positions: DrawerPositions;
@@ -92,10 +97,14 @@ interface Props {
   onRendererReady: (ready: boolean) => void;
 }
 
-export default function FurnitureCanvas({ background = "#101b2b", model, drawers, positions, maximumMm, visible, selectedIds, onSelect, resetKey, explosionMode, explosionAmount, explosionBusy, onExplosionBusy, onRendererReady }: Props) {
+export default function FurnitureCanvas({ modelFirst=false,fitRequest=INITIAL_MODEL_FIT,onCameraModeChange,background = "#101b2b", model, drawers, positions, maximumMm, visible, selectedIds, onSelect, resetKey, explosionMode, explosionAmount, explosionBusy, onExplosionBusy, onRendererReady }: Props) {
   const plan = useMemo(() => createExplosionPlan(model, drawers), [model, drawers]);
   const expanded = explosionAmount > 0 || explosionBusy;
   const bounds = useMemo(() => expanded ? explosionBounds(model, drawers, plan, maximumMm) : drawerMotionBounds(model, drawers, maximumMm), [expanded, model, drawers, plan, maximumMm]);
+  const displayBounds=useMemo(()=>visibleModelBounds(model,drawers,positions,maximumMm,visible,plan,explosionMode,explosionAmount)??model.bounds,[model,drawers,positions,maximumMm,visible,plan,explosionMode,explosionAmount]);
+  const closedBounds=useMemo(()=>visibleModelBounds(model,drawers,{},maximumMm,visible,plan,explosionMode,0)??model.bounds,[model,drawers,maximumMm,visible,plan,explosionMode]);
+  const viewBounds=useMemo(()=>displayBounds&&closedBounds?unionViewBounds(displayBounds,closedBounds):bounds,[displayBounds,closedBounds,bounds]);
+  const selectedBounds=useMemo(()=>visibleModelBounds(model,drawers,positions,maximumMm,visible,plan,explosionMode,explosionAmount,selectedIds),[model,drawers,positions,maximumMm,visible,plan,explosionMode,explosionAmount,selectedIds]);
   if (!bounds || !model.bounds || model.error) return <p className="p-8">{model.error || "No panels to display."}</p>;
   return (
     <Canvas
@@ -111,7 +120,7 @@ export default function FurnitureCanvas({ background = "#101b2b", model, drawers
       <ambientLight intensity={1.4} />
       <directionalLight position={[-2, 3, -4]} intensity={2.5} />
       <directionalLight position={[2, 1, 3]} intensity={1.5} />
-      <CameraControls bounds={bounds} resetKey={resetKey} />
+      {modelFirst&&viewBounds?<ModelFirstCameraControls bounds={viewBounds} selectedBounds={selectedBounds} selectedIds={selectedIds} resetKey={resetKey} fitRequest={fitRequest} onModeChange={onCameraModeChange}/>:<CameraControls bounds={bounds} resetKey={resetKey} />}
       <RendererStatus onReady={onRendererReady} selectedIds={selectedIds} />
       <SceneTransforms model={model} drawers={drawers} positions={positions} maximumMm={maximumMm} mode={explosionMode} amount={explosionAmount} plan={plan} visible={visible} selectedIds={selectedIds} onSelect={onSelect} onBusy={onExplosionBusy} />
     </Canvas>

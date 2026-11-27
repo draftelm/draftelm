@@ -6,7 +6,7 @@ import ConfirmProjectAction from "./ConfirmProjectAction";
 import type { ProjectAction } from "./ConfirmProjectAction";
 
 const button = "rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10 disabled:opacity-40";
-export default function ProjectFileControls({ identity, onName, capture, changeKey, pendingCount, initialFile, onReplace, compact = false }: { compact?: boolean;
+export default function ProjectFileControls({ onDirtyChange,identity, onName, capture, changeKey, pendingCount, initialFile, onReplace, compact = false }: { compact?: boolean; onDirtyChange?: (dirty: boolean) => void;
   identity: { id: string; name: string }; onName: (name: string) => void; capture: (includeDrafts: boolean) => ProjectContent;
   changeKey: string; pendingCount: number; initialFile?: DraftelmProjectFile; onReplace: (file: DraftelmProjectFile | null) => void;
 }) {
@@ -20,6 +20,7 @@ export default function ProjectFileControls({ identity, onName, capture, changeK
   const [reading, setReading] = useState(false);
   const [action, setAction] = useState<ProjectAction | null>(null);
   const dirty = changeKey !== savedKey;
+  useEffect(()=>{onDirtyChange?.(dirty);},[dirty,onDirtyChange]);
   useEffect(() => {
     if (!dirty) return;
     let leaving = false;

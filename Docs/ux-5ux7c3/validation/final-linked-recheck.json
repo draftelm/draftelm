@@ -1,0 +1,56 @@
+{
+  "phase": "5UX.7C.2",
+  "buildId": "i5cH669rVHv6aJge2-tAn",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "applied E3 pin regenerates the actual individual drawing and vector PDF from the saved authoritative specification; generated/exported sheet counts match",
+    "manual orbit/relative zoom and exact selection survive pane collapse/maximise/restore; explicit Fit and Reset restore automatic framing",
+    "dock expand, keyboard resize, maximise and collapse preserve model and selected occurrence",
+    "Advanced draft, single-occurrence guarded review and valid consent survive Drawing Review without stacking complex dialogs",
+    "omitting component drawings shows an explicit unavailable state; GA opens only after the user requests it",
+    "toolbar Drawing Review and full inspection close to their invoking Design/Inspect workspace",
+    "repeated drawing-linked model/tools cycles preserve a single active WebGL context and normal views contain no serialized JSON"
+  ],
+  "captures": [
+    {
+      "name": "applied-manufacturing-drawing",
+      "file": "1590-applied-manufacturing-drawing.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "advanced-review",
+      "file": "1590-advanced-review.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "unsupported-panel-destination",
+      "file": "1590-unsupported-panel-destination.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    }
+  ],
+  "measurements": [],
+  "workflow": [],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "appliedDrawing": {
+    "sheet": "MP-001",
+    "physicalOccurrence": "chest/drawer-1/bottom",
+    "physicalEdge": "v-min / E3",
+    "nominalBandingMm": 1,
+    "status": "provisional",
+    "actualGeneratedSheets": 20,
+    "pdfPages": 20,
+    "previewRetainedDuringExport": true
+  },
+  "result": "PASS"
+}

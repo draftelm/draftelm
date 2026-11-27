@@ -87,3 +87,8 @@
 @media(max-width:760px) {
  .drawing-review-dialog .drawing-model-size-toggle { display:none; }
 }
+.drawing-review-dialog .drawing-sheet-canvas { display:flex; flex-direction:column; }
+.drawing-review-dialog .drawing-sheet-canvas .vector-drawing-viewer { flex:1; min-height:0; height:auto; }
+.drawing-destination-banner { flex:none; padding:8px 10px; background:#edf6f3; color:#234a50; font-size:13px; border-bottom:1px solid #c8d6d0; }
+.drawing-destination-unavailable { grid-column:2; grid-row:2/4; padding:20px; border:1px solid #b9ccc2; border-radius:8px; background:#fff; overflow:auto; }
+@media(max-width:760px) { .drawing-review-dialog [data-navigation-open=true] .drawing-destination-unavailable { display:none; } }

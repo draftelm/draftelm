@@ -1,15 +1,18 @@
 "use client";
-import { TechnicalPayload } from "../presentation/TechnicalSourceDetails";
+import ManufacturingWorkflowBar from "./ManufacturingWorkflowBar";
+import { groupReviewChanges, panelDisplayName } from "./proposalPresentation";
+import { reviewText } from "../presentation/engineeringText";
+import { TechnicalReference, TechnicalPayload } from "../presentation/TechnicalSourceDetails";
 import { useEffect, useState, useRef } from "react";
 import type { PanelDraftRecovery, GuidedRecovery } from "../../project/projectFile";
 import type { PanelNavigationIntent } from "../../manufacturing/reviewIssues";
 import { manufacturingFocusSelector, focusManufacturingControl } from "./focusManufacturingControl";
 import type { FurnitureResult } from "../../furniture";
 import { applyReviewedPanelPropertyEdit, createPanelTopology, emptyEdgeTreatment, manufacturingFingerprint, panelFaceView, panelPropertyDraft, parseEdgeTreatmentPresets, reviewPanelPropertyEdit } from "../../manufacturing";
-import type { EdgeKey, EdgeTreatmentPreset, FaceKey, PanelEditReview, PanelManufacturingDocument, PanelManufacturingProperties, PanelPropertyDraft, PanelViewRotation } from "../../manufacturing";
+import type { EdgeKey, EdgeTreatmentPreset, FaceKey, PanelEditReview, PanelManufacturingDocument, PanelManufacturingProperties, PanelPropertyDraft, PanelProposalField, PanelViewRotation } from "../../manufacturing";
 import PanelFaceDiagram from "./PanelFaceDiagram";
 import GuidedPanelSetup from "./GuidedPanelSetup";
-import { mergePanelDraftFields } from "../../manufacturing";
+import { reviewPanelFields, PANEL_PROPOSAL_FIELDS, proposalFieldLabel, mergePanelDraftFields } from "../../manufacturing";
 import type { ManufacturingNavigationGroup, ManufacturingDiagnostic } from "../../manufacturing";
 import CataloguePresetPicker from "./CataloguePresetPicker";
 import { detachChangedCatalogueSelections, collectCatalogueReferences } from "../../manufacturing";
@@ -18,9 +21,17 @@ import type { ManufacturingCatalogue } from "../../manufacturing";
 const inputClass = "mt-1 w-full rounded-lg border border-white/20 bg-slate-900 px-3 py-2 text-sm";
 const buttonClass = "rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10 disabled:opacity-40";
 const PRESETS_KEY = "draftelm.edging-presets.v1";
-export default function PanelPropertyForm({ record, source, document, syntheticExample, mode, onSave, catalogue, onCatalogueChange, onDrawingViewChange, displayView, onDraftStatus, onRequestApply, group, currentRevision, sourceCurrent, diagnostics, recovery, onRecovery, navigationIntent }: { navigationIntent?: PanelNavigationIntent; recovery?: PanelDraftRecovery; onRecovery: (snapshot: PanelDraftRecovery, dirty: boolean) => void; diagnostics: ManufacturingDiagnostic[]; group: ManufacturingNavigationGroup; currentRevision: string; sourceCurrent: boolean; onDraftStatus: (id: string, dirty: boolean) => void; onRequestApply: (ids: string[], apply: () => void) => void; displayView: { face: FaceKey; rotation: PanelViewRotation }; catalogue: ManufacturingCatalogue; onCatalogueChange: (c: ManufacturingCatalogue) => void; onDrawingViewChange: (v: { face: FaceKey; rotation: PanelViewRotation }) => void; record: PanelManufacturingProperties; source: FurnitureResult; document: PanelManufacturingDocument; syntheticExample: boolean; mode: "basic" | "advanced"; onSave: (document: PanelManufacturingDocument, count: number, panelId: string) => void }) {
+export default function PanelPropertyForm({ unified=false,projectFileDirty=true,record, source, document, syntheticExample, mode, onSave, catalogue, onCatalogueChange, onDrawingViewChange, displayView, onDraftStatus, onRequestApply, group, currentRevision, sourceCurrent, diagnostics, recovery, onRecovery, navigationIntent }: { unified?: boolean; projectFileDirty?: boolean; navigationIntent?: PanelNavigationIntent; recovery?: PanelDraftRecovery; onRecovery: (snapshot: PanelDraftRecovery, dirty: boolean) => void; diagnostics: ManufacturingDiagnostic[]; group: ManufacturingNavigationGroup; currentRevision: string; sourceCurrent: boolean; onDraftStatus: (id: string, dirty: boolean) => void; onRequestApply: (ids: string[], apply: () => void) => void; displayView: { face: FaceKey; rotation: PanelViewRotation }; catalogue: ManufacturingCatalogue; onCatalogueChange: (c: ManufacturingCatalogue) => void; onDrawingViewChange: (v: { face: FaceKey; rotation: PanelViewRotation }) => void; record: PanelManufacturingProperties; source: FurnitureResult; document: PanelManufacturingDocument; syntheticExample: boolean; mode: "basic" | "advanced"; onSave: (document: PanelManufacturingDocument, count: number, panelId: string) => void }) {
   const form = useRef<HTMLDivElement>(null), handledNavigation = useRef<number | undefined>(undefined);
   const [guidedPending, setGuidedPending] = useState(!!recovery?.guided.fields.length), [proposalEpoch, setProposalEpoch] = useState(0);
+  const [appliedFeedback,setAppliedFeedback]=useState(false),[advancedReviewOpen,setAdvancedReviewOpen]=useState(false);
+  const advancedReviewElement=useRef<HTMLElement>(null),reviewWasOpen=useRef(false);
+  useEffect(()=>{
+    if(!unified)return;
+    if(advancedReviewOpen){reviewWasOpen.current=true;advancedReviewElement.current?.focus({preventScroll:true});}
+    else if(reviewWasOpen.current){reviewWasOpen.current=false;const action=form.current?.querySelector<HTMLButtonElement>(':scope > [aria-label="Manufacturing edit actions"] button');(action&&!action.disabled?action:form.current)?.focus({preventScroll:true});}
+  },[unified,advancedReviewOpen]);
+  const [advancedDetails,setAdvancedDetails]=useState<ReturnType<typeof reviewPanelFields>|null>(null);
   const initial = panelPropertyDraft(record);
   const fingerprint = manufacturingFingerprint(record);
   const [savedFingerprint, setSavedFingerprint] = useState(fingerprint);
@@ -32,9 +43,9 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
   // Synchronize a newly applied/loaded record while retaining face, rotation and
   // loaded presets. Mode changes do not replace the record or the pending draft.
   if (savedFingerprint !== fingerprint) {
-    setSavedFingerprint(fingerprint); setProposalEpoch(n => n + 1); setDraft(initial); setHistory([]); setScope([record.componentId]); setReview(null); setConfirmed(false); setError("");
+    setSavedFingerprint(fingerprint);setAppliedFeedback(true);setAdvancedReviewOpen(false); setProposalEpoch(n => n + 1); setDraft(initial); setHistory([]); setScope([record.componentId]); setReview(null); setConfirmed(false); setError("");
   }
-  if (review && review.documentFingerprint !== manufacturingFingerprint(document)) { setReview(null); setConfirmed(false); }
+  if (review && review.documentFingerprint !== manufacturingFingerprint(document)) { setReview(null); setConfirmed(false);setAdvancedReviewOpen(false); }
   const [guidedRecovery, setGuidedRecovery] = useState<GuidedRecovery>(recovery?.guided ?? { fields: [], scope: group.componentIds, question: "material" });
   const dirty = manufacturingFingerprint(draft) !== manufacturingFingerprint(initial) || guidedPending;
   useEffect(() => { onDraftStatus(record.componentId, dirty); }, [record.componentId, dirty, onDraftStatus]);
@@ -54,16 +65,24 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
   const topology = createPanelTopology(panel, record.orientation), view = panelFaceView(topology, face, rotation);
   const selectedSide = Object.entries(view.sides).find(([, e]) => e.key === selectedEdge)![0];
   const edge = draft.edges[selectedEdge], advanced = mode === "advanced";
+  const displayedEdge = (key: string) => Object.entries(view.sides).find(([,edge])=>edge.key===key)?.[0] ?? "physical";
+  const fieldLabel = (field: PanelProposalField) => field.startsWith("edge:") ? `${displayedEdge(field.slice(5))} edge` : proposalFieldLabel(field);
   function update(next: PanelPropertyDraft, fromLibrary = false) { if (!fromLibrary) next = detachChangedCatalogueSelections(draft, next); setHistory(h => [...h.slice(-39), draft]); setDraft(next); setReview(null); setConfirmed(false); setError(""); }
   const changeFace = (patch: Partial<PanelPropertyDraft["faces"]["a"]>) => update({ ...draft, faces: { ...draft.faces, [face]: { ...draft.faces[face], ...patch } } });
   const changeEdge = (patch: Partial<typeof edge>) => update({ ...draft, edges: { ...draft.edges, [selectedEdge]: { ...edge, ...patch } } });
   function save() {
+    if(unified&&(!review||!confirmed||review.documentFingerprint!==manufacturingFingerprint(document)||review.draftFingerprint!==manufacturingFingerprint(draft))){setError("Review the current changes and confirm the exact scope before Apply.");return;}
     onRequestApply(scope, () => {
-    try { const next = applyReviewedPanelPropertyEdit(document, source, scope, draft, review, confirmed, syntheticExample); if (scope.includes(record.componentId)) { setDraft(panelPropertyDraft(next.panels.find(p => p.componentId === record.componentId)!)); setHistory([]); } setReview(null); setConfirmed(false); setScope([record.componentId]); onSave(next, scope.length, record.componentId); }
+    try { const next = applyReviewedPanelPropertyEdit(document, source, scope, draft, review, confirmed, syntheticExample); if (scope.includes(record.componentId)) { setDraft(panelPropertyDraft(next.panels.find(p => p.componentId === record.componentId)!)); setHistory([]); } setReview(null); setConfirmed(false); setScope([record.componentId]);setAdvancedReviewOpen(false);setAppliedFeedback(true); onSave(next, scope.length, record.componentId); }
     catch (e) { setError(e instanceof Error ? e.message : "Properties could not be applied."); }
     });
   }
-  function prepareReview() { try { setReview(reviewPanelPropertyEdit(document, source, scope, draft)); setConfirmed(false); setError(""); } catch (e) { setError(e instanceof Error ? e.message : "Review failed."); } }
+  function prepareReview() { if(unified&&review&&review.documentFingerprint===manufacturingFingerprint(document)&&review.draftFingerprint===manufacturingFingerprint(draft)){setAdvancedReviewOpen(true);return;}try {
+    const nextReview=reviewPanelPropertyEdit(document,source,scope,draft);
+    // Read-only field comparisons; the existing Advanced command remains Apply authority.
+    if(unified)setAdvancedDetails(reviewPanelFields(document,source,{referenceId:record.componentId,componentIds:scope,fields:[...PANEL_PROPOSAL_FIELDS],draft},catalogue,syntheticExample));
+    setReview(nextReview);setConfirmed(false);setError("");if(unified)setAdvancedReviewOpen(true);
+  } catch(e){setError(e instanceof Error?e.message:"Review failed.");} }
   function savePreset() {
     try {
       if (syntheticExample) throw new Error("Exit the synthetic example before saving reusable presets.");
@@ -75,24 +94,25 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
     } catch (e) { setPresetMessage(e instanceof Error ? e.message : "Preset could not be saved."); }
   }
   return <div className="ui-form-surface" ref={form} tabIndex={-1} aria-label="Selected panel manufacturing review">
-    {navigationIntent && <p role="status" className="mb-2 text-xs text-blue-200">Reviewing {navigationIntent.target.category}{navigationIntent.target.face ? ` on Face ${navigationIntent.target.face.toUpperCase()}` : ""}{navigationIntent.target.edge ? ` on physical edge ${navigationIntent.target.edge}` : ""}. Applied specifications, drafts and target scope are retained.{navigationIntent.target.face && navigationIntent.target.face !== face ? ` Select Face ${navigationIntent.target.face.toUpperCase()} to inspect it; navigation does not flip the panel or invalidate a checked proposal.` : ""}</p>}
+    {navigationIntent && <p role="status" className="mb-2 text-xs text-blue-200">Reviewing {navigationIntent.target.category}{navigationIntent.target.face ? ` on Face ${navigationIntent.target.face.toUpperCase()}` : ""}{navigationIntent.target.edge ? ` on displayed ${displayedEdge(navigationIntent.target.edge)} edge` : ""}. Applied specifications, drafts and target scope are retained.{navigationIntent.target.face && navigationIntent.target.face !== face ? ` Select Face ${navigationIntent.target.face.toUpperCase()} to inspect it; navigation does not flip the panel or invalidate a checked proposal.` : ""}</p>}
     <div hidden={mode !== "basic"}>
-      <GuidedPanelSetup navigationIntent={mode === "basic" ? navigationIntent : undefined} initialRecovery={recovery?.guided} onRecovery={setGuidedRecovery} onCatalogueChange={onCatalogueChange} diagnostics={diagnostics} group={group} record={record} source={source} document={document} catalogue={catalogue} draft={draft} onStage={update} view={displayView} onView={onDrawingViewChange} selectedEdge={selectedEdge} onEdge={setSelectedEdge} onPending={setGuidedPending} epoch={proposalEpoch} currentRevision={currentRevision} sourceCurrent={sourceCurrent} syntheticExample={syntheticExample} onRequestApply={onRequestApply} onCommit={(next, fields, ids) => {
+      <GuidedPanelSetup unified={unified} appliedFeedback={appliedFeedback} projectFileDirty={projectFileDirty} navigationIntent={mode === "basic" ? navigationIntent : undefined} initialRecovery={recovery?.guided} onRecovery={setGuidedRecovery} onCatalogueChange={onCatalogueChange} diagnostics={diagnostics} group={group} record={record} source={source} document={document} catalogue={catalogue} draft={draft} onStage={update} view={displayView} onView={onDrawingViewChange} selectedEdge={selectedEdge} onEdge={setSelectedEdge} onPending={setGuidedPending} epoch={proposalEpoch} currentRevision={currentRevision} sourceCurrent={sourceCurrent} syntheticExample={syntheticExample} onRequestApply={onRequestApply} onCommit={(next, fields, ids) => {
         const applied = next.panels.find(p => p.componentId === record.componentId)!;
-        setSavedFingerprint(manufacturingFingerprint(applied));
+        setSavedFingerprint(manufacturingFingerprint(applied));if(ids.includes(record.componentId))setAppliedFeedback(true);
         // Rebase only fields actually applied to the representative; retain other Advanced edits.
         if (ids.includes(record.componentId)) setDraft(mergePanelDraftFields(draft, panelPropertyDraft(applied), fields));
         setHistory([]); setReview(null); setConfirmed(false); setProposalEpoch(n => n + 1); onSave(next, ids.length, record.componentId);
       }} />
     </div>
+    {unified&&advanced&&<ManufacturingWorkflowBar reviewing={advancedReviewOpen} pending={dirty} applied={appliedFeedback} fileDirty={projectFileDirty} reason={!sourceCurrent?"Review changed source bindings first.":!scope.length?"Choose at least one physical occurrence.":!dirty?"Choose a manufacturing property to create a draft.":null} onReview={prepareReview}/>}
     <div className="mt-4 flex flex-wrap items-center gap-3">
-      <button type="button" hidden={mode !== "advanced"} className={`${buttonClass} bg-blue-600/40`} disabled={!scope.length || scope.length > 1 && !confirmed} onClick={save}>Apply to current project</button>
+      <button type="button" hidden={mode !== "advanced"||unified} className={`${buttonClass} bg-blue-600/40`} disabled={!scope.length || scope.length > 1 && !confirmed} onClick={save}>Apply to current project</button>
       <button type="button" className={buttonClass} disabled={!history.length} onClick={() => { setDraft(history[history.length - 1]); setHistory(h => h.slice(0, -1)); setReview(null); setConfirmed(false); }}>Undo draft change</button>
       <button type="button" className={buttonClass} disabled={!dirty} onClick={() => { update(initial, true); setProposalEpoch(n => n + 1); }}>Restore applied values</button>
-      <p role="status" className="text-sm text-blue-200">{dirty ? "Pending draft — not applied. Save project can include an uncommitted recovery copy." : "Applied project values — use Save project to download the complete project."}</p>
+      <p hidden={unified} role="status" className="text-sm text-blue-200">{dirty ? "Pending draft — not applied. Save project can include an uncommitted recovery copy." : "Applied project values — use Save project to download the complete project."}</p>
     </div>
     {error && <p role="alert" className="mt-3 text-sm text-red-200">{error}</p>}
-    <div hidden={mode !== "advanced"}>
+    <div hidden={mode !== "advanced"||unified&&advancedReviewOpen}>
     <div className="mt-4 ui-split-grid gap-5">
       <div className="rounded-xl border border-white/10 p-4">
         <div className="mb-3 flex flex-wrap gap-2"><button type="button" className={buttonClass} data-focus-face={face === "a" ? "b" : "a"} onClick={() => { const next = face === "a" ? "b" : "a"; onDrawingViewChange({ face: next, rotation }); }}>Flip to face {face === "a" ? "B" : "A"}</button><button type="button" className={buttonClass} onClick={() => { const next = ((rotation + 90) % 360) as PanelViewRotation; onDrawingViewChange({ face, rotation: next }); }}>Rotate diagram 90°</button></div>
@@ -100,7 +120,7 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
         <p className="mt-3 text-sm">Viewing face <strong>{face.toUpperCase()}</strong> · {rotation}° diagram rotation</p>
         <p className="mt-2 text-xs text-slate-400">Choose an edge. Blue = selected; amber = treatment assigned; dashed = not specified; dotted = no treatment. Schematic, not a cutting template.</p>
         <p className="mt-2 text-xs text-slate-400">Top/bottom/left/right refer to this displayed face. Flipping shows the opposite face; rotation moves the labels. Your selected physical edge stays selected.</p>
-        <p className="mt-3 engineering-identifier font-mono text-xs">{record.componentId}</p>
+        <details className="mt-3"><summary>Exact physical reference</summary><TechnicalReference label="Physical occurrence" value={record.componentId}/><TechnicalReference label={`Face ${face.toUpperCase()}`} value={view.faceId}/></details>
         {advanced && <details className="mt-3 text-xs"><summary>Local orientation and stable references</summary><p className="mt-2">U {record.orientation.u.sign > 0 ? "+" : "−"}{record.orientation.u.axis.toUpperCase()} · V {record.orientation.v.sign > 0 ? "+" : "−"}{record.orientation.v.axis.toUpperCase()} · T {record.orientation.normal.sign > 0 ? "+" : "−"}{record.orientation.normal.axis.toUpperCase()}</p><p>U × V × T: {topology.frame.size.u} × {topology.frame.size.v} × {topology.frame.size.t} mm</p>{[...topology.faces, ...topology.edges].map(r => <p className="mt-2 engineering-identifier" key={r.id}>{r.id} · outward normal {r.outwardNormal.x}, {r.outwardNormal.y}, {r.outwardNormal.z}</p>)}</details>}
       </div>
       <div className="space-y-4">
@@ -124,7 +144,7 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
           <label className="mt-3 block text-sm">Reusable edging preset<select aria-label="Reusable edging preset" className={inputClass} value="" onChange={e => { const p = presets.find(p => p.id === e.target.value); if (p) changeEdge(structuredClone(p.treatment)); }}><option value="">Choose a project/company proposal</option>{presets.map(p => <option key={p.id} value={p.id}>{p.scope}: {p.name} · unverified</option>)}</select></label>
           <details className="mt-3 text-sm"><summary>Manage local edging presets</summary><p className="mt-2 text-xs text-slate-400">Reusable fields only. Company scope is a local label, not an approved company specification. Saving the same scope/name replaces that preset.</p><label className="mt-2 block">Preset name<input aria-label="Edging preset name" className={inputClass} maxLength={70} value={presetName} onChange={e => setPresetName(e.target.value)} /></label><label className="mt-2 block">Scope<select aria-label="Edging preset scope" className={inputClass} value={presetScope} onChange={e => setPresetScope(e.target.value as typeof presetScope)}><option value="project">Project</option><option value="company">Company</option></select></label><div className="mt-3 flex flex-wrap gap-2"><button type="button" className={buttonClass} disabled={!edge.kind || syntheticExample} onClick={savePreset}>Save selected treatment preset</button><button type="button" className={buttonClass} onClick={() => { try { setPresets(parseEdgeTreatmentPresets(window.localStorage.getItem(PRESETS_KEY) ?? "[]")); setPresetMessage("Saved unverified presets loaded."); } catch { setPresetMessage("Saved edging presets are invalid or unavailable."); } }}>Load saved edging presets</button></div></details>
           {presetMessage && <p role="status" className="mt-2 text-xs text-blue-200">{presetMessage}</p>}
-          {advanced && <div className="mt-3 space-y-3"><p className="engineering-identifier font-mono text-xs">Physical reference: {selectedEdge} · {view.sides[selectedSide as keyof typeof view.sides].id}</p>{edge.kind && edge.kind !== "none" && ([['thickness', 'Nominal thickness (mm)'], ['material', 'Treatment material ID'], ['appearance', 'Finished appearance'], ['process', 'Process reference']] as const).map(([field, label]) => <label key={field} className="block text-sm">{label}<input aria-label={`Selected edge ${label}`} className={inputClass} maxLength={100} value={edge[field]} placeholder="Not specified" onChange={e => changeEdge({ [field]: e.target.value })} /></label>)}</div>}
+          {advanced && <div className="mt-3 space-y-3"><details className="mt-2 text-xs"><summary>Exact selected edge reference</summary><TechnicalReference label={`${selectedSide[0].toUpperCase()+selectedSide.slice(1)} edge`} value={view.sides[selectedSide as keyof typeof view.sides].id}/></details>{edge.kind && edge.kind !== "none" && ([['thickness', 'Nominal thickness (mm)'], ['material', 'Treatment material ID'], ['appearance', 'Finished appearance'], ['process', 'Process reference']] as const).map(([field, label]) => <label key={field} className="block text-sm">{label}<input aria-label={`Selected edge ${label}`} className={inputClass} maxLength={100} value={edge[field]} placeholder="Not specified" onChange={e => changeEdge({ [field]: e.target.value })} /></label>)}</div>}
         </fieldset>
         <details className="rounded-xl border border-white/10 p-4 text-sm"><summary>Explicit grain matching requirement</summary><p className="mt-2 text-xs text-amber-200">A shared direction does not establish continuity. Enter a group and registration for each occurrence individually; matching remains unverified.</p><label className="mt-3 block">Matching state<select aria-label="Grain matching state" className={inputClass} value={draft.matching?.mode ?? ""} onChange={e => update({ ...draft, matchingEdited: true, matching: { ...draft.matching!, mode: e.target.value as "" | "independent" | "specified" } })}><option value="">Not specified</option><option value="independent">Independent — no cross-panel matching</option><option value="specified">Explicit matching requirement</option></select></label>{draft.matching?.mode === "specified" && <div className="mt-3 ui-form-grid gap-3">{([['groupId', 'Matching group ID'], ['sequence', 'Matching order'], ['originU', 'Pattern registration U (mm)'], ['originV', 'Pattern registration V (mm)']] as const).map(([key, label]) => <label key={key}>{label}<input aria-label={label} className={inputClass} maxLength={100} value={draft.matching![key]} onChange={e => update({ ...draft, matchingEdited: true, matching: { ...draft.matching!, [key]: e.target.value } })} /></label>)}<label>Matching face<select aria-label="Matching face" className={inputClass} value={draft.matching.face} onChange={e => update({ ...draft, matchingEdited: true, matching: { ...draft.matching!, face: e.target.value as FaceKey } })}><option value="a">Face A</option><option value="b">Face B</option></select></label><label>Pattern registration turn<select aria-label="Matching registration rotation" className={inputClass} value={draft.matching.rotation} onChange={e => update({ ...draft, matchingEdited: true, matching: { ...draft.matching!, rotation: e.target.value as "0" } })}><option value="">Not specified</option>{[0, 90, 180, 270].map(n => <option key={n} value={String(n)}>{n} degrees</option>)}</select></label></div>}</details>
         {advanced && <fieldset className="rounded-xl border border-white/10 p-4"><legend className="px-1 font-medium">Advanced manufacturing references</legend>
@@ -142,5 +162,6 @@ export default function PanelPropertyForm({ record, source, document, syntheticE
     </details>
     <p className="mt-4 text-xs text-amber-200">The Apply action above uses the exact selected scope. Applied values remain provisional / unverified.</p>
     </div>
+    {unified&&advanced&&advancedReviewOpen&&review&&<section ref={advancedReviewElement} tabIndex={-1} aria-label="Advanced manufacturing changes review" className="advanced-changes-review"><h3>Review changes</h3><p>Advanced applies all editable fields to the exact scope below, including unknown values. Source revision checked; no manufacturing approval.</p><p>Selected physical edge: {selectedSide} · {selectedEdge==="u-min"?"E1":selectedEdge==="u-max"?"E2":selectedEdge==="v-min"?"E3":"E4"}. Scope: {scope.map(id=>panelDisplayName(source,id)).join("; ")}</p>{advancedDetails?.issues.map((issue,i)=><p role="alert" key={i}>{panelDisplayName(source,issue.componentId)}: {issue.message}</p>)}<div className="ui-form-grid gap-3">{advancedDetails&&groupReviewChanges(advancedDetails).map((change,i)=><div key={i} className="review-field-comparison"><strong>{fieldLabel(change.field)} · {change.componentIds.length} panels</strong><p>Before: {reviewText(change.before)}</p><p>After: {reviewText(change.after)}</p></div>)}</div><label className="mt-4 flex items-center gap-2"><input type="checkbox" aria-label="Confirm reviewed Advanced changes" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/>I confirm these values for these {scope.length} physical occurrences.</label><p role="status">{advancedDetails?.issues.some(i=>i.blocking)?"Resolve the conflicts above before Apply.":!confirmed?"Confirm this exact scope to enable Apply.":"Ready for an explicit Apply to project. Save project remains separate."}</p><div className="manufacturing-review-actions"><button type="button" className="manufacturing-apply-action" onClick={save} disabled={!confirmed||!!advancedDetails?.issues.some(i=>i.blocking)}>Apply to project</button><button type="button" onClick={()=>setAdvancedReviewOpen(false)}>Back to editing</button></div></section>}
   </div>;
 }

@@ -1,0 +1,7 @@
+{
+  "src/components/furniture/GuidedPanelSetup.tsx": "0acfc056887bf5593a62ca50e37d725f30ed22c94bd6e838f33e80b420582bef",
+  "src/components/furniture/PanelPropertyForm.tsx": "30f66004478c5ad672638cebed3f2d8d237e8f4f99a1f39bdb160637b6d208cb",
+  "src/components/furniture/ManufacturingWorkflowBar.tsx": "a3e481b293f0ecfc360635e1de31eb04a9f64b49a3b9517c1b642b1db566dbe3",
+  "src/components/furniture/FurniturePreview.tsx": "425b7e171c2964220231cacccf77fe1ab8b855e220811e2cdc404adb72acacc8",
+  "src/components/furniture/unified-workspace.css": "17d397acd9e9cb3ae69a471b9b6e7eee5c97019a4e1fb4a05f5258f8a101419c"
+}

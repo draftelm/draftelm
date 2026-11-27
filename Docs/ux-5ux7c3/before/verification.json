@@ -1,0 +1,174 @@
+{
+  "result": "PASS",
+  "phase": "5UX.7C.3",
+  "baseline": true,
+  "buildId": "BGZFcfdw00B6dAyLow6uS",
+  "browser": "158.0.8127.37",
+  "checks": [],
+  "captures": [
+    {
+      "name": "clean-inspector",
+      "file": "1590-clean-inspector.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "back-scope",
+      "file": "1590-back-scope.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "readable-references",
+      "file": "1590-readable-references.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "draft-review-action",
+      "file": "1590-draft-review-action.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "exploded-indicator",
+      "file": "1590-exploded-indicator.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "clean-inspector",
+      "file": "1440-clean-inspector.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "back-scope",
+      "file": "1440-back-scope.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "readable-references",
+      "file": "1440-readable-references.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "draft-review-action",
+      "file": "1440-draft-review-action.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "exploded-indicator",
+      "file": "1440-exploded-indicator.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "clean-inspector",
+      "file": "1024-clean-inspector.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "back-scope",
+      "file": "1024-back-scope.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "readable-references",
+      "file": "1024-readable-references.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "draft-review-action",
+      "file": "1024-draft-review-action.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "exploded-indicator",
+      "file": "1024-exploded-indicator.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "clean-inspector",
+      "file": "390-clean-inspector.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "back-scope",
+      "file": "390-back-scope.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "readable-references",
+      "file": "390-readable-references.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "draft-review-action",
+      "file": "390-draft-review-action.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "exploded-indicator",
+      "file": "390-exploded-indicator.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "scopes": [],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": []
+}

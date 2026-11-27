@@ -1,0 +1,231 @@
+{
+  "phase": "5UX.7C.3",
+  "result": "PASS",
+  "date": "2026-11-27",
+  "startingState": "Inherited uncommitted Phase 5UX.7C.2 preserved",
+  "head": "08e9876a80ef0b610f0c7c38c629a2dfcb044452",
+  "finalBuildId": "i5cH669rVHv6aJge2-tAn",
+  "checks": {
+    "typescript": "PASS",
+    "lint": "PASS · zero warnings",
+    "tests": {
+      "baseline": 1084,
+      "added": 8,
+      "total": 1092,
+      "failed": 0
+    },
+    "webpackProductionBuild": "PASS",
+    "chrome": {
+      "browser": "158.0.8127.37",
+      "existingGroups": 99,
+      "newGroups": 15,
+      "totalUniqueGroups": 114,
+      "suites": [
+        {
+          "suite": "guided-manufacturing",
+          "groups": 8,
+          "buildId": null,
+          "report": "ux-5ux7c3/validation/guided-manufacturing.json"
+        },
+        {
+          "suite": "all-group-manufacturing",
+          "groups": 6,
+          "buildId": null,
+          "report": "ux-5ux7c3/validation/all-group-manufacturing.json"
+        },
+        {
+          "suite": "compact-manufacturing",
+          "groups": 6,
+          "buildId": null,
+          "report": "ux-5ux7c3/validation/compact-manufacturing.json"
+        },
+        {
+          "suite": "intelligent-schedule",
+          "groups": 6,
+          "buildId": null,
+          "report": "ux-5ux7c3/validation/intelligent-schedule.json"
+        },
+        {
+          "suite": "drawing-packages",
+          "groups": 8,
+          "buildId": "efdbJIE4-lZ5J8aFQJ3LO",
+          "report": "ux-5ux7c3/validation/drawing-packages.json"
+        },
+        {
+          "suite": "project-recovery",
+          "groups": 8,
+          "buildId": null,
+          "report": "ux-5ux7c3/validation/project-recovery.json"
+        },
+        {
+          "suite": "furniture-workspaces",
+          "groups": 14,
+          "buildId": null,
+          "report": "ux-5ux7c3/validation/furniture-workspaces.json"
+        },
+        {
+          "suite": "modal-workspace",
+          "groups": 19,
+          "buildId": "efdbJIE4-lZ5J8aFQJ3LO",
+          "report": "ux-5ux7c3/validation/modal-workspace.json"
+        },
+        {
+          "suite": "workspace-refinement",
+          "groups": 9,
+          "buildId": "efdbJIE4-lZ5J8aFQJ3LO",
+          "report": "ux-5ux7c3/validation/workspace-refinement.json"
+        },
+        {
+          "suite": "model-workflow-corrections",
+          "groups": 15,
+          "buildId": "efdbJIE4-lZ5J8aFQJ3LO",
+          "report": "ux-5ux7c3/validation/model-workflow-corrections.json"
+        }
+      ],
+      "coreReport": "ux-5ux7c3/after/verification.json",
+      "additionalFinalBuildRechecks": {
+        "overlappingExistingGroups": 7,
+        "report": "ux-5ux7c3/validation/final-linked-recheck.json"
+      },
+      "finalCorePageErrors": [],
+      "finalCoreConsoleErrors": [],
+      "finalCoreNetworkErrors": [],
+      "activeWebGLContexts": 1
+    }
+  },
+  "scope": {
+    "comparison": "Exact sets of physical occurrence IDs, order independent; no quantity/geometry/material equivalence inference",
+    "deduplicatedSingleBackChoice": true,
+    "multipleRoleChoicesPreserved": true,
+    "activeScopesNotRewritten": true,
+    "dynamicRoleOptions": "5 fronts / 10 box sides for five drawers; existing selected targets unchanged",
+    "recoveredWideScope": "Five targets retained across schema-v1 Save/Open; Basic review blocked until explicit narrowing",
+    "singleApplyEvidence": [
+      {
+        "viewport": {
+          "width": 1590,
+          "height": 990
+        },
+        "appliedIds": [
+          "chest/drawer-1/front"
+        ],
+        "referencePanels": 29
+      },
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "appliedIds": [
+          "chest/drawer-1/front"
+        ],
+        "referencePanels": 29
+      },
+      {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "appliedIds": [
+          "chest/drawer-1/front"
+        ],
+        "referencePanels": 29
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "appliedIds": [
+          "chest/drawer-1/front"
+        ],
+        "referencePanels": 29
+      }
+    ]
+  },
+  "references": {
+    "basicInitiallyCollapsed": true,
+    "ordinaryLabels": "Displayed Left/Right/Top/Bottom and Face A/B",
+    "exactIds": "Canonical values preserved; optional inspect/copy",
+    "testedFaceRotationCases": 32,
+    "advancedReviewFocusAndReturn": true,
+    "duplicateReviewActionRemoved": true
+  },
+  "model": {
+    "explosionBadge": "Visible for non-zero explosion; reassembly progress until settled",
+    "reset": "Original viewer-only explosion reset",
+    "canvasSelectionAndCameraPreserved": true,
+    "drawerTargetsNotChangedByReset": true
+  },
+  "referenceOutputs": {
+    "unchangedSVGStrings": 16,
+    "unchangedPDFVectorTextContentPages": 16,
+    "referencePackageCounts": {
+      "workshop": 11,
+      "detailedEngineering": 15,
+      "custom": 16
+    },
+    "pdfCreationMetadataByteEqualityClaimed": false
+  },
+  "invariants": {
+    "physicalReferencePanels": 29,
+    "nominalMeasurements": 87,
+    "functionalRelationships": 26,
+    "manufacturingReady": false,
+    "unverifiedHardwareApprovedPurchasingQuantity": 0,
+    "projectSchemaVersion": 1,
+    "geometryManufacturingDrawingProjectEngineChanges": []
+  },
+  "screenshots": {
+    "before": 20,
+    "after": 32,
+    "viewports": [
+      {
+        "width": 1590,
+        "height": 990
+      },
+      {
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "width": 1024,
+        "height": 768
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "gallery": "ux-5ux7c3/index.html",
+    "review": "Actual desktop/laptop/tablet/mobile screenshots inspected; Basic references, scope counts, draft guidance, exploded state, Advanced exact IDs and review readability checked."
+  },
+  "incrementalFiles": [
+    "src/components/furniture/GuidedPanelSetup.tsx",
+    "src/components/furniture/PanelPropertyForm.tsx",
+    "src/components/furniture/ManufacturingWorkflowBar.tsx",
+    "src/components/furniture/FurniturePreview.tsx",
+    "src/components/furniture/unified-workspace.css",
+    "src/components/furniture/scopeChoices.ts",
+    "tests/inspectorCleanup.test.ts",
+    "scripts/check-inspector-cleanup.mjs"
+  ],
+  "finalSourceHashes": {
+    "src/components/furniture/GuidedPanelSetup.tsx": "ab2d14bf83730242eb491f0f46d562c22a2bf3366ff6aef1d56c668b2a6445e2",
+    "src/components/furniture/PanelPropertyForm.tsx": "af799c6e82e445c6d20c550ab28e3100e5d5bf24d770ab5c7d57f64b8bc0d8e5",
+    "src/components/furniture/ManufacturingWorkflowBar.tsx": "aecd993722a9b76be333e070b803eb0a2d9d01aceaa4afcfc8aae7a7a72c82bf",
+    "src/components/furniture/FurniturePreview.tsx": "dfb410ada8c71a8d1bb139f7f9326712d7a47add32630c8db7ebddf553fb7036",
+    "src/components/furniture/unified-workspace.css": "2e83c3cda00de32df260e86714b3bf0956aac95c361c18f7f83c51a19b60fb18",
+    "src/components/furniture/scopeChoices.ts": "931146fb938620f6fe788b2bf42d571eb1139e4eb5e7502790d9727911923811",
+    "tests/inspectorCleanup.test.ts": "b21c85680d0dfdac787a8c01d8e3a4649157a6ff8d5e3c68bf9908b8b905eaae",
+    "scripts/check-inspector-cleanup.mjs": "29ca8f2ec6ebdf6b3de4dc8df3568bf9f1964b2aa2bf7d73e5c50999bed6c8eb"
+  },
+  "startingSourceHashes": "ux-5ux7c3/validation/starting-source-hashes.json",
+  "committed": false,
+  "pushed": false,
+  "limitations": [
+    "Mobile and keyboard validated in production Chrome emulation; physical-device and assistive-technology workshop testing remain recommended.",
+    "Clean scope-only view choices and layout/tool positions retain their existing session lifetime; schema-v1 recovery preserves actual pending proposal scopes.",
+    "Provisional material/hardware information and nominal drawing limitations remain unchanged."
+  ]
+}

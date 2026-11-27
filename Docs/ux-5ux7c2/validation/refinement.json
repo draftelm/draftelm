@@ -1,0 +1,650 @@
+{
+  "result": "PASS",
+  "phase": "5UX.7C",
+  "buildId": "BGZFcfdw00B6dAyLow6uS",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "all 16 original SVGs and PDF vector/text streams unchanged, with 29/87/26 coverage retained",
+    "actual SVG zooms near the pointer, supports captured drag and keyboard pan, and retains the same vector DOM",
+    "navigation collapse/resizing preserves zoom and wheel scrolling in settings never zooms the drawing",
+    "fit page/width, 100% CSS-paper semantics, reset and 25–400% manual bounds work without changing source",
+    "sheet transitions reset deliberately to Fit page; zoom/pan leave project source, applied state, drawing settings and PDF output unchanged",
+    "non-modal tools move actual Three.js drawer/panel groups; orbit stays available and closing retains movement state",
+    "model tools resize/collapse/expand by keyboard and Escape returns focus without resetting viewer state",
+    "linked model expands/compacts/hides with orbit and relative framing retained; its tools stay inside the active drawing dialog and one Canvas",
+    "matched 1590/1440/1024/390 layouts: dominant vector viewer, readable settings, full inspection, product selection and interactive model tools"
+  ],
+  "captures": [
+    {
+      "name": "functional-fit-page",
+      "file": "1590-functional-fit-page.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "functional-panned",
+      "file": "1590-functional-panned.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "design",
+      "file": "1590-design.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "manufacturing",
+      "file": "1590-manufacturing.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "bom",
+      "file": "1590-bom.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "schedule",
+      "file": "1590-schedule.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "drawing-fit-page",
+      "file": "1590-drawing-fit-page.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "drawing-detail",
+      "file": "1590-drawing-detail.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "drawing-panned",
+      "file": "1590-drawing-panned.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "linked-model",
+      "file": "1590-linked-model.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "drawing-settings",
+      "file": "1590-drawing-settings.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "model-tools",
+      "file": "1590-model-tools.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "product-selection",
+      "file": "1590-product-selection.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "design",
+      "file": "1440-design.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "manufacturing",
+      "file": "1440-manufacturing.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "bom",
+      "file": "1440-bom.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "schedule",
+      "file": "1440-schedule.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "drawing-fit-page",
+      "file": "1440-drawing-fit-page.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "drawing-detail",
+      "file": "1440-drawing-detail.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "drawing-panned",
+      "file": "1440-drawing-panned.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "linked-model",
+      "file": "1440-linked-model.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "drawing-settings",
+      "file": "1440-drawing-settings.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "model-tools",
+      "file": "1440-model-tools.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "product-selection",
+      "file": "1440-product-selection.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "design",
+      "file": "1024-design.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "manufacturing",
+      "file": "1024-manufacturing.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "bom",
+      "file": "1024-bom.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "schedule",
+      "file": "1024-schedule.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "drawing-fit-page",
+      "file": "1024-drawing-fit-page.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "drawing-detail",
+      "file": "1024-drawing-detail.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "drawing-panned",
+      "file": "1024-drawing-panned.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "linked-model",
+      "file": "1024-linked-model.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "drawing-settings",
+      "file": "1024-drawing-settings.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "model-tools",
+      "file": "1024-model-tools.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "product-selection",
+      "file": "1024-product-selection.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "design",
+      "file": "390-design.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "manufacturing",
+      "file": "390-manufacturing.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "bom",
+      "file": "390-bom.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "schedule",
+      "file": "390-schedule.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "drawing-fit-page",
+      "file": "390-drawing-fit-page.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "drawing-detail",
+      "file": "390-drawing-detail.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "drawing-panned",
+      "file": "390-drawing-panned.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "linked-model",
+      "file": "390-linked-model.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "drawing-settings",
+      "file": "390-drawing-settings.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "model-tools",
+      "file": "390-model-tools.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "product-selection",
+      "file": "390-product-selection.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "measurements": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "state": "fit-page",
+      "viewer": {
+        "x": 290,
+        "y": 192.5,
+        "width": 1280,
+        "height": 648,
+        "top": 192.5,
+        "right": 1570,
+        "bottom": 840.5,
+        "left": 290
+      },
+      "paper": {
+        "x": 494.4444580078125,
+        "y": 208.50101056132198,
+        "width": 871.1050844825804,
+        "height": 615.9957383126819
+      },
+      "visibleWidth": 871.1050844825804,
+      "visibleHeight": 615.9957383126819,
+      "visiblePaperArea": 536597.0196637783,
+      "dialog": {
+        "x": 8,
+        "y": 8,
+        "width": 1574,
+        "height": 974,
+        "top": 8,
+        "right": 1582,
+        "bottom": 982,
+        "left": 8
+      },
+      "workingWidth": 1552
+    },
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "state": "linked-compact",
+      "viewer": {
+        "x": 290,
+        "y": 192.5,
+        "width": 1060,
+        "height": 648,
+        "top": 192.5,
+        "right": 1350,
+        "bottom": 840.5,
+        "left": 290
+      },
+      "paper": {
+        "x": 384.4444580078125,
+        "y": 208.50101056132198,
+        "width": 871.1050844825804,
+        "height": 615.9957383126819
+      },
+      "visibleWidth": 871.1050844825804,
+      "visibleHeight": 615.9957383126819,
+      "visiblePaperArea": 536597.0196637783,
+      "dialog": {
+        "x": 8,
+        "y": 8,
+        "width": 1574,
+        "height": 974,
+        "top": 8,
+        "right": 1582,
+        "bottom": 982,
+        "left": 8
+      },
+      "workingWidth": 1552
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "state": "fit-page",
+      "viewer": {
+        "x": 290,
+        "y": 192.5,
+        "width": 1130,
+        "height": 558,
+        "top": 192.5,
+        "right": 1420,
+        "bottom": 750.5,
+        "left": 290
+      },
+      "paper": {
+        "x": 483.080810546875,
+        "y": 208.50086291436705,
+        "width": 743.8332303510979,
+        "height": 525.9963557482764
+      },
+      "visibleWidth": 743.8332303510979,
+      "visibleHeight": 525.9963557482764,
+      "visiblePaperArea": 391253.5684491457,
+      "dialog": {
+        "x": 8,
+        "y": 8,
+        "width": 1424,
+        "height": 884,
+        "top": 8,
+        "right": 1432,
+        "bottom": 892,
+        "left": 8
+      },
+      "workingWidth": 1402
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "state": "linked-compact",
+      "viewer": {
+        "x": 290,
+        "y": 192.5,
+        "width": 910,
+        "height": 558,
+        "top": 192.5,
+        "right": 1200,
+        "bottom": 750.5,
+        "left": 290
+      },
+      "paper": {
+        "x": 373.080810546875,
+        "y": 208.50086291436705,
+        "width": 743.8332303510979,
+        "height": 525.9963557482764
+      },
+      "visibleWidth": 743.8332303510979,
+      "visibleHeight": 525.9963557482764,
+      "visiblePaperArea": 391253.5684491457,
+      "dialog": {
+        "x": 8,
+        "y": 8,
+        "width": 1424,
+        "height": 884,
+        "top": 8,
+        "right": 1432,
+        "bottom": 892,
+        "left": 8
+      },
+      "workingWidth": 1402
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "state": "fit-page",
+      "viewer": {
+        "x": 290,
+        "y": 192.5,
+        "width": 714,
+        "height": 426,
+        "top": 192.5,
+        "right": 1004,
+        "bottom": 618.5,
+        "left": 290
+      },
+      "paper": {
+        "x": 368.41412353515625,
+        "y": 208.50064636554367,
+        "width": 557.1678821379319,
+        "height": 393.9972880832518
+      },
+      "visibleWidth": 557.1678821379319,
+      "visibleHeight": 393.9972880832518,
+      "visiblePaperArea": 219522.63456943404,
+      "dialog": {
+        "x": 8,
+        "y": 8,
+        "width": 1008,
+        "height": 752,
+        "top": 8,
+        "right": 1016,
+        "bottom": 760,
+        "left": 8
+      },
+      "workingWidth": 986
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "state": "linked-compact",
+      "viewer": {
+        "x": 70,
+        "y": 192.5,
+        "width": 714,
+        "height": 426,
+        "top": 192.5,
+        "right": 784,
+        "bottom": 618.5,
+        "left": 70
+      },
+      "paper": {
+        "x": 148.4141387939453,
+        "y": 208.50064636554367,
+        "width": 557.1678821379319,
+        "height": 393.9972880832518
+      },
+      "visibleWidth": 557.1678821379319,
+      "visibleHeight": 393.9972880832518,
+      "visiblePaperArea": 219522.63456943404,
+      "dialog": {
+        "x": 8,
+        "y": 8,
+        "width": 1008,
+        "height": 752,
+        "top": 8,
+        "right": 1016,
+        "bottom": 760,
+        "left": 8
+      },
+      "workingWidth": 986
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "fit-page",
+      "viewer": {
+        "x": 53,
+        "y": 237.78125,
+        "width": 330,
+        "height": 417.21875,
+        "top": 237.78125,
+        "right": 383,
+        "bottom": 655,
+        "left": 53
+      },
+      "paper": {
+        "x": 69,
+        "y": 340.91730737472034,
+        "width": 297.9979553318117,
+        "height": 210.72712555606682
+      },
+      "visibleWidth": 297.9979553318117,
+      "visibleHeight": 210.72712555606682,
+      "visiblePaperArea": 62796.252548657874,
+      "dialog": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "top": 0,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      },
+      "workingWidth": 378
+    }
+  ],
+  "errors": [],
+  "consoleErrors": []
+}

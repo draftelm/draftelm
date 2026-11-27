@@ -33,12 +33,25 @@ interface EditingContext { source: FurnitureResult; properties: PanelManufacturi
 
 export interface ManufacturingProjectHandle { snapshot: () => ManufacturingSessionSnapshot; area: ManufacturingArea; openArea: (area: ManufacturingArea) => void; openTechnical: () => void }
 
-export default function PanelManufacturingEditor({ selectionEvent, unified = false, drawingOpen = false, onCloseDrawing, onAreaNavigate, result, activeId, onSelect, onPendingCount, initial, ref, onSnapshotChange }: { selectionEvent?: PanelSelection; unified?: boolean; drawingOpen?: boolean; onCloseDrawing?: () => void; onAreaNavigate?: (area: ManufacturingArea) => void; initial?: ManufacturingSessionSnapshot; ref: Ref<ManufacturingProjectHandle>; onSnapshotChange: (signature: string) => void; result: FurnitureResult; activeId: string | null; onSelect: (ids: string[], activeId?: string) => void; onPendingCount: (count: number) => void }) {
+export default function PanelManufacturingEditor({ projectFileDirty=true,selectionEvent, unified = false, drawingOpen = false, onCloseDrawing, onAreaNavigate, result, activeId, onSelect, onPendingCount, initial, ref, onSnapshotChange }: { projectFileDirty?: boolean; selectionEvent?: PanelSelection; unified?: boolean; drawingOpen?: boolean; onCloseDrawing?: () => void; onAreaNavigate?: (area: ManufacturingArea) => void; initial?: ManufacturingSessionSnapshot; ref: Ref<ManufacturingProjectHandle>; onSnapshotChange: (signature: string) => void; result: FurnitureResult; activeId: string | null; onSelect: (ids: string[], activeId?: string) => void; onPendingCount: (count: number) => void }) {
   const [mode, setMode] = useState<"basic" | "advanced">(initial?.mode ?? "basic");
   const [technical, setTechnical] = useState<"advanced" | "library" | "local" | "source" | null>(unified && initial?.mode === "advanced" && initial.area === "panels" ? "advanced" : null);
   const closeTechnical = () => { setTechnical(null); setMode("basic"); };
   const [area, setArea] = useState<"panels" | "schedule" | "drawings">(initial?.area ?? "panels");
-  const chooseArea = useCallback((value: ManufacturingArea) => { setArea(value); if(unified && value !== "panels") { setTechnical(null); setMode("basic"); } onAreaNavigate?.(value); }, [onAreaNavigate, unified]);
+  const drawingReturn=useRef<{technical:typeof technical;trigger:HTMLElement|null}|null>(null);
+  const chooseArea = useCallback((value: ManufacturingArea) => {
+    if(unified && value === "drawings") {
+      drawingReturn.current={technical,trigger:window.document.activeElement instanceof HTMLElement?window.document.activeElement:null};
+      if(technical){window.document.querySelector<HTMLDialogElement>('dialog[open]:has(.technical-surface)')?.close();setTechnical(null);}
+      onAreaNavigate?.(value);return;
+    }
+    setArea(value);if(unified&&value!=="panels"){setTechnical(null);setMode("basic");}onAreaNavigate?.(value);
+  }, [onAreaNavigate, unified, technical]);
+  function closeDrawing() {
+    const origin=drawingReturn.current;drawingReturn.current=null;onCloseDrawing?.();
+    if(origin?.technical)setTechnical(origin.technical);
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{if(origin?.trigger?.isConnected&&origin.trigger.getClientRects().length)origin.trigger.focus({preventScroll:true});}));
+  }
   const [catalogue, setCatalogue] = useState<ManufacturingCatalogue>(initial?.catalogue ?? { schemaVersion: 1, id: "local-manufacturing", entries: [] });
   const [libraryMessage, setLibraryMessage] = useState("");
   const [panelViews, setPanelViews] = useState<Record<string, { face: FaceKey; rotation: PanelViewRotation }>>(initial?.panelViews ?? {});
@@ -103,12 +116,12 @@ export default function PanelManufacturingEditor({ selectionEvent, unified = fal
   function replacement(title: string, description: string, run: () => void) {
     setAction({ title, description: `${description}\n${pendingCount ? `This will discard pending drafts on ${pendingCount} panel(s): ${pendingIds.join(", ")}.` : "No pending panel property drafts will be discarded."}\nPanel-form undo history, bulk reviews and unfinished library-entry forms will also reset. Locally saved records are unchanged until you explicitly save again.`, run });
   }
-  function changed(next: PanelManufacturingDocument, count: number, id: string) {
+  function changed(next: PanelManufacturingDocument, count: number) {
     setNavigationIntent(undefined);
     if (!session?.syntheticExample && hasSyntheticCatalogue(next)) setBeforeExample(session);
     setSession({ properties: next, syntheticExample: (session?.syntheticExample ?? false) || hasSyntheticCatalogue(next) });
     setMessage(`Applied provisional properties to ${count} explicitly selected panel${count === 1 ? "" : "s"} in this project. Use Save project to download the full project.`);
-    setDrawingRequest(r => ({ panelId: id, serial: (r?.serial ?? 0) + 1 }));
+    // Applying regenerates from authoritative properties; drawing navigation stays explicit.
   }
   function example() {
     if (!properties || !panelId || stale) return;
@@ -157,7 +170,7 @@ export default function PanelManufacturingEditor({ selectionEvent, unified = fal
       {stale && <div role="alert" className="mt-4 rounded-xl border border-amber-300/30 p-4 text-sm text-amber-100"><strong>Manufacturing properties need review: the engineering model or binding changed.</strong><p className="mt-2">Applied values and pending drafts are retained against the earlier source. Drawings/export are withheld. Review surviving physical IDs and orientation; carrying applied values forward discards pending drafts after confirmation.</p><details className="mt-3"><summary>Panel IDs to review</summary><p className="mt-2 engineering-identifier text-xs">{properties?.panels.map(p => p.componentId).join(", ")}</p></details><label className="mt-3 flex gap-2"><input aria-label="Reviewed surviving panel identities and orientation" type="checkbox" checked={reviewed === result.specificationRevision} onChange={e => setReviewed(e.target.checked ? result.specificationRevision : "")} />I reviewed the surviving panel IDs and physical orientation for this engineering revision.</label><button type="button" className={`${buttonClass} mt-3`} disabled={reviewed !== result.specificationRevision || !result.geometryValid} onClick={() => replacement("Carry reviewed applied values?", "Rebind compatible applied values as provisional to the current engineering source. Pending drafts cannot be automatically transferred to changed geometry.", rebase)}>Carry reviewed edits as provisional</button></div>}
       {!panelId && result.geometryValid && !stale && <p className="mt-4 text-slate-300">Choose a physical panel above or in Design to begin.</p>}
       {editing && <div hidden={stale || !result.geometryValid} inert={stale || !result.geometryValid}>{editing.properties.panels.filter(p => visited.includes(p.componentId)).map(record => <div key={`${formEpoch}:${record.componentId}`} hidden={panelId !== record.componentId} inert={panelId !== record.componentId} data-panel-form={record.componentId}>
-        <PanelPropertyForm navigationIntent={panelId === record.componentId ? navigationIntent : undefined} recovery={formEpoch === 0 ? initial?.drafts.find(p => p.componentId === record.componentId) : undefined} onRecovery={reportRecovery} diagnostics={validation?.diagnostics ?? []} group={editingGroups.find(g => g.componentIds.includes(record.componentId))!} currentRevision={result.specificationRevision} sourceCurrent={!stale && result.geometryValid} displayView={panelViews[record.componentId] ?? { face: "a", rotation: 0 }} catalogue={catalogue} onCatalogueChange={setCatalogue} onDrawingViewChange={v => setPanelViews(old => ({ ...old, [record.componentId]: v }))} mode={mode} record={record} source={editing.source} document={editing.properties} syntheticExample={session?.syntheticExample ?? false} onDraftStatus={reportDraft} onSave={changed} onRequestApply={(ids, apply) => {
+        <PanelPropertyForm unified={unified} projectFileDirty={projectFileDirty} navigationIntent={panelId === record.componentId ? navigationIntent : undefined} recovery={formEpoch === 0 ? initial?.drafts.find(p => p.componentId === record.componentId) : undefined} onRecovery={reportRecovery} diagnostics={validation?.diagnostics ?? []} group={editingGroups.find(g => g.componentIds.includes(record.componentId))!} currentRevision={result.specificationRevision} sourceCurrent={!stale && result.geometryValid} displayView={panelViews[record.componentId] ?? { face: "a", rotation: 0 }} catalogue={catalogue} onCatalogueChange={setCatalogue} onDrawingViewChange={v => setPanelViews(old => ({ ...old, [record.componentId]: v }))} mode={mode} record={record} source={editing.source} document={editing.properties} syntheticExample={session?.syntheticExample ?? false} onDraftStatus={reportDraft} onSave={changed} onRequestApply={(ids, apply) => {
           const conflicts = ids.filter(id => id !== record.componentId && pending[id]);
           if (conflicts.length) setAction({ title: "Replace other panels' pending drafts?", description: `The reviewed bulk update also targets pending drafts on: ${conflicts.join(", ")}. Confirming replaces those drafts with the applied proposal. Other panel drafts and locally saved records are unchanged.`, run: apply });
           else apply();
@@ -177,7 +190,7 @@ export default function PanelManufacturingEditor({ selectionEvent, unified = fal
     </section>
     </div>
     <div className="legacy-manufacturing-schedule" role="tabpanel" id="manufacturing-area-panel-schedule" aria-labelledby="manufacturing-area-tab-schedule" hidden={area !== "schedule"}><ManufacturingSchedule properties={properties} source={result} syntheticExample={session?.syntheticExample ?? false} activeId={activeId} onNavigate={navigate} /></div>
-    {unified ? <DrawingReviewWorkspace open={drawingOpen} onClose={()=>onCloseDrawing?.()}><DrawingPanel dialog onNavigate={navigate} panelViews={panelViews} settings={drawing} onSettingsChange={setDrawing} result={result} manufacturingInput={input} requestedManufacturingDrawing={drawingRequest} mode="drawings" pendingCount={pendingCount} /></DrawingReviewWorkspace> : <div className="manufacturing-drawing-zone" hidden={area !== "drawings"}>
+    {unified ? <DrawingReviewWorkspace open={drawingOpen} onClose={closeDrawing}><DrawingPanel dialog onNavigate={navigate} panelViews={panelViews} settings={drawing} onSettingsChange={setDrawing} result={result} manufacturingInput={input} requestedManufacturingDrawing={drawingRequest} mode="drawings" pendingCount={pendingCount} /></DrawingReviewWorkspace> : <div className="manufacturing-drawing-zone" hidden={area !== "drawings"}>
       <DrawingPanel onNavigate={navigate} panelViews={panelViews} settings={drawing} onSettingsChange={setDrawing} result={result} manufacturingInput={input} requestedManufacturingDrawing={drawingRequest} mode="drawings" pendingCount={pendingCount} />
     </div>}
     {unified && <WorkspaceDialog open={technical !== null} size={technical === "advanced" ? "large" : "focused"} title={technical === "source" ? "Source & revision details" : technical === "library" ? "Company / project library" : technical === "local" ? "Legacy local tools" : "Advanced manufacturing settings"} description="Existing project drafts are retained on close. Apply requires the current review; closing applies nothing." onClose={closeTechnical}><RetainedSurface open={technical !== null} selector={technical === "source" ? "#workspace-source-details" : technical === "library" ? "#workspace-library-tools" : technical === "local" ? "#workspace-local-tools" : "#workspace-manufacturing-editor"} className="technical-surface" /></WorkspaceDialog>}

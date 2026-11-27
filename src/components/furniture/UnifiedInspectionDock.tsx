@@ -13,7 +13,7 @@ import WorkspaceTabs from "./WorkspaceTabs";
 import { dockHeight, unifiedInspection } from "./unifiedWorkspace";
 
 export default function UnifiedInspectionDock({selectionEvent,source,properties,activeId,syntheticExample,onSelect,onNavigate}:{selectionEvent?: PanelSelection;source:FurnitureResult;properties:PanelManufacturingDocument|null;activeId:string|null;syntheticExample:boolean;onSelect:(ids:string[])=>void;onNavigate:(request:PanelNavigationRequest)=>void}) {
-  const [tab,setTab]=useState<"bom"|"schedule"|"issues">("bom"),[full,setFull]=useState(false),[expanded,setExpanded]=useState(true),[height,setHeight]=useState(190),[maximised,setMaximised]=useState(false);
+  const [tab,setTab]=useState<"bom"|"schedule"|"issues">("bom"),[full,setFull]=useState(false),[expanded,setExpanded]=useState(false),[height,setHeight]=useState(190),[maximised,setMaximised]=useState(false);
   const {groups,schedule,review}=useMemo(()=>unifiedInspection(source,properties),[source,properties]);
   const body=useRef<HTMLDivElement>(null),drag=useRef<{y:number;height:number}|null>(null);
   useEffect(()=>{
@@ -30,7 +30,7 @@ export default function UnifiedInspectionDock({selectionEvent,source,properties,
       onPointerDown={e=>{drag.current={y:e.clientY,height};e.currentTarget.setPointerCapture(e.pointerId);}}
       onPointerMove={e=>{if(!drag.current)return;setMaximised(false);setExpanded(true);setHeight(dockHeight(drag.current.height+drag.current.y-e.clientY));}}
       onPointerUp={e=>{drag.current=null;e.currentTarget.releasePointerCapture(e.pointerId);}} onPointerCancel={()=>{drag.current=null;}} />
-    <header className="unified-dock-toolbar"><WorkspaceTabs compact id="unified-dock" label="Inspection dock views" value={tab} onChange={value=>{setTab(value);setExpanded(true);}} items={[{id:"bom",label:"BOM"},{id:"schedule",label:"Schedule"},{id:"issues",label:"Issues"}]} /><div><button type="button" onClick={()=>setFull(true)}>Open full inspection</button><button type="button" aria-expanded={expanded} aria-controls="unified-dock-body" onClick={()=>setExpanded(!expanded)}>{expanded?"Collapse dock":"Open dock"}</button><button type="button" onClick={()=>{setExpanded(true);setMaximised(!maximised);}}>{maximised?"Restore dock":"Maximise dock"}</button></div></header>
+    <header className="unified-dock-toolbar"><WorkspaceTabs compact id="unified-dock" label="Inspection dock views" value={tab} onChange={value=>{setTab(value);setExpanded(true);}} items={[{id:"bom",label:"BOM"},{id:"schedule",label:"Schedule"},{id:"issues",label:"Issues"}]} /><div><button type="button" onClick={()=>setFull(true)}>Open full inspection</button><button type="button" aria-expanded={expanded} aria-controls="unified-dock-body" onClick={()=>setExpanded(!expanded)}>{expanded?"Collapse dock":"Open dock"}</button><button type="button" className="dock-maximise-button" onClick={()=>{setExpanded(true);setMaximised(!maximised);}}>{maximised?"Restore dock":"Maximise dock"}</button></div></header>
     <div id="unified-dock-body" ref={body} hidden={!expanded} className="unified-dock-body">
       <div role="tabpanel" id="unified-dock-panel-bom" aria-labelledby="unified-dock-tab-bom" hidden={tab!=="bom"}>
       <p className="unified-muted">{source.components.filter(p=>p.kind==="panel").length} physical panels · nominal blanks (mm), not verified cutting or finished sizes. Expand groups to choose exact occurrences; summaries do not imply interchangeability.</p>
