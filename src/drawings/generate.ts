@@ -26,6 +26,8 @@ import { buildContextualSections } from "./contextualSections";
 import { createFunctionalContextPlan } from "./planning/functionalContext";
 import { buildFunctionalContextSheets, functionalContextPresentation as presentFunctionalContext } from "./functionalContext";
 
+import { drawingPurpose } from "./outputPackages";
+import { purposeComponentNotes, purposeInformationTables } from "./informationPolicy";
 import { assessComposition } from "./composition";
 
 import { buildManufacturingPanelSheets, buildCatalogueLegendSheets, manufacturingScheduleTables } from "./manufacturing";
@@ -90,12 +92,15 @@ export function generateDrawingDocument(result: FurnitureResult, configuration: 
     if (!carcassAssembly) throw new Error("Carcass assembly reference is missing.");
     const page = SHEET_FORMATS[options.format];
     const layoutPage = { ...page, height: page.height - titleBlockExtraHeight(profile.titleBlock) };
-    const gaLayout = layoutGAViews(gaPlan, layoutPage, options.projectionConvention), frames = gaLayout.frames;
-    const partsListPlan = planAssemblyPartsList(gaAnnotations, layoutPage, profile.annotations.assemblyPartsList, contents.assemblyViews.length > 0, gaLayout.partsListSlot);
+    const partsListPlan = planAssemblyPartsList(gaAnnotations, layoutPage, profile.annotations.assemblyPartsList, contents.assemblyViews.length > 0);
+    const gaLayout = layoutGAViews(gaPlan, layoutPage, options.projectionConvention, partsListPlan.onGA?.frame), frames = gaLayout.frames;
     const front = viewport("ga-front", "FRONT", "front", panels, frames.front), top = viewport("ga-top", "TOP", "top", panels, frames.top), right = viewport("ga-right", "RIGHT SIDE", "right", panels, frames.right);
     const diagnostic = gaPlan.visibility.isometricMode === "diagnostic-wireframe";
     const iso = viewport("ga-isometric", diagnostic ? "ISOMETRIC - DIAGNOSTIC WIREFRAME" : "ISOMETRIC", "isometric", panels, frames.isometric, gaPlan.visibility.isometricMode);
     iso.annotations = [diagnostic ? "DIAGNOSTIC ONLY: transparent wireframe; hidden edges not removed." : "Parallel isometric; solid panel hidden edges removed."];
+    const purpose = drawingPurpose(profile);
+    if (purpose === "workshop") iso.annotations.push("Assembly checks: see WR register. Applied materials, edges, grain and faces: MS schedule.");
+    if (purpose === "detailed") iso.annotations.push(`Engineering source: ${gaPlan.binding.resolverVersion}.`, `${panels.length} physical panels; ${functionalDimensionPlan.requests.length} functional relationships. See SC / FC and occurrence definitions.`);
     for (const view of [front, top, right, iso]) {
       const intent = gaPlan.views.find(v => v.id === view.id)!;
       view.semanticViewId = intent.id; view.role = intent.role;
@@ -107,7 +112,7 @@ export function generateDrawingDocument(result: FurnitureResult, configuration: 
     const componentDimensionPlan = createComponentDimensionPlan(result, profile);
     // Keep existing BOM ordering/pagination; identities and values come from the semantic plan.
     const componentViews = result.bom.filter(line => line.kind === "panel").map(line =>
-      componentFaceViewport(componentDimensionPlan, componentDimensionPlan.groups.find(g => g.bomId === line.id)!, contents.cuttingList.include));
+      purposeComponentNotes(profile, componentFaceViewport(componentDimensionPlan, componentDimensionPlan.groups.find(g => g.bomId === line.id)!, contents.cuttingList.include)));
     const reconciliation = reconcileDrawingParts(result, componentSchedule, componentViews);
     if (!reconciliation.valid) return { document: null, issues: reconciliation.issues.map(issue => issue.message) };
     const columns = Math.max(1, Math.min(3, Math.floor((page.width - 20) / 125)));
@@ -142,6 +147,11 @@ export function generateDrawingDocument(result: FurnitureResult, configuration: 
       sheets.push(listSheet);
     });
     sheets.push(...buildAssemblySheets(result, profile, assemblyPlan, layoutPage, sheet));
+    for (const information of purposeInformationTables(result, profile, functionalDimensionPlan, layoutPage)) {
+      const register = sheet(information.id, information.subject, 0, []);
+      register.table = information.table; register.annotations = information.annotations;
+      sheets.push(register);
+    }
     const sectionPresentation = buildContextualSections(result, profile, contextualSectionPlan, sheets, layoutPage, sheet);
     buildFunctionalContextSheets(profile, functionalContextPlan, sheets, layoutPage, sheet);
     sheets.push(...functionalDetailSheets(result, profile, functionalDimensionPlan, layoutPage, sheet));

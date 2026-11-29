@@ -1,3 +1,6 @@
+import { purposeInformationTables } from "../informationPolicy";
+import { titleBlockExtraHeight } from "../layout";
+import { PAPER_DIMENSIONS_MM } from "../presentation";
 import { validateDrawingMetadata } from "../metadataValidation";
 import type { FurnitureResult } from "../../furniture";
 import type { DrawingDocument } from "../types";
@@ -27,6 +30,10 @@ export function validateGADocument(document: DrawingDocument): string[] {
     const issues = validateGeneralAssemblyPlan(plan, source, document.profile, document.drawingAnnotations);
     if (issues.length) return issues;
     issues.push(...validateDrawingMetadata(document));
+    const page = PAPER_DIMENSIONS_MM[document.profile.sheet.format];
+    const information = purposeInformationTables(source, document.profile, document.functionalDimensionPlan, { ...page, height: page.height - titleBlockExtraHeight(document.profile.titleBlock) });
+    const printedInformation = document.sheets.filter(s => /^(WR|ED)-/.test(s.id)).map(s => ({ id: s.id, subject: s.metadata.subject, table: s.table, annotations: s.annotations }));
+    if (canonicalDrawingSnapshot(information) !== canonicalDrawingSnapshot(printedInformation)) issues.push("Purpose-specific information register differs from its source/policy.");
     issues.push(...validateCompositionReport(document));
     issues.push(...validateComponentDimensionDocument(document, source));
     issues.push(...validateManufacturingDrawings(document, source));
@@ -38,7 +45,7 @@ export function validateGADocument(document: DrawingDocument): string[] {
     const assemblyPlan = createAssemblyDrawingPlan(source, document.profile, plan.source.rootAssemblyId, plan.source.carcassAssemblyId);
     if (canonicalDrawingSnapshot(assemblyPlan) !== canonicalDrawingSnapshot(document.assemblyPlan)) issues.push("Assembly hierarchy or sheet decisions differ from the bound source/profile.");
     issues.push(...validateScopedAnnotations(source, assemblyPlan, document.profile.annotations, document.sheets));
-    const scenes = createAssemblyScenes(source, assemblyPlan);
+    const scenes = createAssemblyScenes(source, assemblyPlan, document.profile);
     const assemblySheets = document.sheets.filter(s => s.assemblyScope && s.assemblyScope.kind !== "general" && s.viewports.length);
     if (assemblySheets.length !== scenes.length) issues.push("Assembly drawing sheet coverage is missing or duplicated.");
     for (const scene of scenes) {

@@ -1,0 +1,30 @@
+{
+  "phase": "5UX.10A",
+  "scope": "motion",
+  "buildId": "63iuFzj1D_a7sNOM-19_T",
+  "browser": "158.0.8127.37",
+  "emulatedMobile": true,
+  "checks": [
+    "automatic Assembly/Individual Panels explosion, drawer suspend/restore, separate resets, real 3D picking/tree selection, layers, camera/maximise and combined Reset assembly",
+    "original workspace retains numeric inspection and camera reset without changing geometry"
+  ],
+  "captures": [
+    {
+      "file": "1590-manual-with-automatic-tools.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1440-original-workspace.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    }
+  ],
+  "measurements": [],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "PASS"
+}

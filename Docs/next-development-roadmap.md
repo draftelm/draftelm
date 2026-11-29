@@ -1,4 +1,6 @@
-# Next development roadmap — after Phase 5UX.9C
+# Next development roadmap — through Phase 5UX.10A
+
+**Current scope:** the product owner has visually accepted [5UX.9C.1 Manufacturing corrections](5ux9c1-manufacturing-drawing-corrections.md). [5UX.10A](5ux10a-manual-component-inspection.md) implements numeric, session-only component inspection. Direct draggable world-axis gizmos remain Phase 5UX.10B. This current section supersedes historical acceptance gates below.
 
 29 November 2026 · current implementation boundary and subsequent proposals. The owner separately authorised 5UX.8C.1–8C.3 and 5UX.9A–9B. No commit, push or deployment is part of these phases.
 
@@ -16,7 +18,7 @@ Advanced still uses its existing **all editable fields** review, explicitly incl
 
 Licensed verification against BS 8888:2025 and applicable referenced standards remains pending in the [standards register](standards/drawing-standard-register.md). Existing conventions are retained without a conformity claim. Do not copy protected standard text, tables, illustrations or the owner's PDF into the repository. Durable customer-review data remains D2 and needs an explicit persistence/identity/schema decision; do not add unvalidated review keys to project schema v1. The 9B preferences extension is explicit and contains no approval record.
 
-Manual movement, production cutting, machining and nesting remain future work. **Phase 5D.5** is still required before verified cutting dimensions and production nester eligibility. Exact stock/process evidence must precede a guillotine solver; no supplier or machine defaults are inferred from nominal dimensions.
+Numeric single-panel manual inspection is implemented in 10A; direct dragging and explicit group movement remain future work. Production cutting, machining and nesting remain future work. **Phase 5D.5** is still required before verified cutting dimensions and production nester eligibility. Exact stock/process evidence must precede a guillotine solver; no supplier or machine defaults are inferred from nominal dimensions.
 
 ## Ordering and dependency map
 
@@ -68,7 +70,7 @@ The map describes dependencies, not permission to perform parallel agent work. S
 | N3 Manual nesting | Select part, drag/numeric move/rotate only as allowed; undo/reset | N2 | Every move revalidates bounds/clearance/grain/stock and guillotine sequence. Invalid candidate cannot export; engineering geometry, BOM and requirements unchanged; exact occurrence labels preserved |
 | N4 Cutting PDF/list | Validated same-snapshot report and list with stock/process/cut-sequence provenance | N2; N3 if manual changes supported; export contract | All demand placed or explicit partial scope; PDF/list quantities/IDs agree; stale input/result cancels; original vector/PDF engine reused without altering manufacturing reference packages; no approval flag change |
 
-This table retains the original slice definitions. Completion is recorded above for U1, U2a, the supported U2b/U2c/U3 work D0 and the supported D1 Customer engine; the other slices remain proposals. U1 did not add a functional Sheet Nester entry, and U3 does not consolidate parts into a verified cutting list. Preserve **Phase 5D.5** as the named engineering prerequisite regardless of future UX slice numbering. S1 may proceed independently of UI relocation, but normative drawing changes require a deliberate implementation review. N0 can improve visibility of missing data while N1–N4 remain blocked on real engineering evidence.
+This table retains the original slice definitions. Completion is recorded above for U1, U2a, the supported U2b/U2c/U3 work, D0 and the supported D1 Customer engine; V1 numeric inspection is implemented by Phase 10A below. The other slices remain proposals. U1 did not add a functional Sheet Nester entry, and U3 does not consolidate parts into a verified cutting list. Preserve **Phase 5D.5** as the named engineering prerequisite regardless of future UX slice numbering. S1 may proceed independently of UI relocation, but normative drawing changes require a deliberate implementation review. N0 can improve visibility of missing data while N1–N4 remain blocked on real engineering evidence.
 
 ## Historical Phase 5UX.9C implementation slices
 
@@ -120,3 +122,26 @@ Phase 5UX.8B is complete when its seven requested documents, six original wirefr
 **Next implementation scope: Phase 5UX.10 manual XYZ component inspection, beginning with V1 numeric offsets.** Follow the existing [manual component inspection contract](manual-component-inspection-plan.md). Give one exact physical occurrence session-only world-mm X/Y/Z display offsets with finite-value validation and explicit Reset selected/all manual offsets. Derive display bounds for Fit without mutating authoritative geometry. Keep automatic explosion/drawer demonstration and manual offsets as separate transform layers. Clear offsets on New/Open/source revision, preserve one retained Canvas, selection, camera/return context and draft ownership. Drawings, source revision, BOM/variants, pins, manufacturing readiness and schema-v1 Save/Open must remain unchanged by inspection movement.
 
 Numeric V1 should precede V2 axis dragging and V3 explicitly snapshotted groups. Do not derive group membership from equal-size BOM rows or compatible-looking variants. Drag/orbit locks, Escape/cancel/host-change rollback and stale source behaviour need their own tests before gizmos are added. 9C establishes a stronger drawing invariant baseline for that work; it neither implements manual movement nor grants production engineering authority. Phase 5D.5 remains the prerequisite for verified cutting/finished-size calculations, independently of this viewer-only inspection work.
+
+## Phase 5UX.9C.1 supersedes the direct 9C → 10 handoff
+
+29 November 2026. Product-owner inspection identified reversed exploded drawer fronts, cramped root groups, awkward GA parts-list placement and insufficient audience distinction. The [correction phase](5ux9c1-manufacturing-drawing-corrections.md) is required **before Phase 5UX.10A**. Its corrected geometry-derived presentation, explicit diagnostic distinctions, reserved list placement and purpose-specific information have their own acceptance evidence. Reference packages now contain 12 Workshop / 17 Detailed / 16 Custom sheets for justified WR/ED registers; Customer Drawings remain unchanged.
+
+The historical next gate was **product-owner visual acceptance of the corrected Manufacturing drawings**, including the same logical Workshop/Detailed sheet and representative non-default projects. The owner has now confirmed that acceptance; the current 10A section below supersedes this historical gate. Do not interpret the earlier 9C readiness paragraph as approval to skip this gate. After acceptance, resume V1 numeric manual XYZ inspection under the existing movement contract; no viewer offset may enter authoritative geometry, BOM, drawings, source revision or schema-v1 save. Licensed standards verification, Phase 5D.5 production-size engineering and manufacturing release remain independent unresolved prerequisites for their respective capabilities.
+
+
+## Phase 5UX.10A and the next implementation boundary
+
+29 November 2026. The product owner confirms **visual acceptance of Phase 9C.1**. Accepted corrected Manufacturing outputs remain the drawing baseline: Workshop 12 / Detailed Engineering 17 / reference Custom 16, with three Customer types. Phase 10A changes viewer presentation only; see the [implementation and verification report](5ux10a-manual-component-inspection.md).
+
+V1 now provides a floating **Move Component** tool, one exact physical occurrence, signed finite decimal world-mm X/Y/Z offsets (±10,000 mm per axis), independent positions on multiple individually edited panels, a non-draggable labelled world-axis indicator, selected/all manual resets and combined Reset assembly. Explosion and drawer settings remain independent. Numeric offsets survive ordinary retained-surface navigation but clear on New/Open and source geometry changes. No manual state enters schema-v1 saves, dirty engineering state, drawings or BOM.
+
+**Next: Phase 5UX.10B direct draggable XYZ gizmos.** Reuse the checked exact-occurrence setter and independent per-panel transform layer. Add pointer capture, stable world-axis drag mathematics, orbit/pan locks only during drag, transition settling, Escape/pointercancel/focus-loss rollback, source/selection/host-change cancellation and keyboard/touch verification. Keep numeric entry and one Canvas. No rotation, permanent transforms or implicit multi-selection. Explicit snapshotted group movement remains V3 after its own review.
+
+### Deferred drawing presentation work — documentation only in 10A
+
+The owner's accepted 9C.1 output may later improve drawing-space utilisation by selecting the **largest suitable conventional scale** for actual geometry and drawer quantities. Account for annotations, balloons, tables and reserved zones; maximise usable space where readable while retaining truthful printed scale and aligned orthographic views. Avoid unnecessary whitespace without stretching geometry or crowding information.
+
+A future **global balloon policy** should give slightly greater outline clearance in physical paper millimetres, consider placements around each view perimeter, avoid annotation/unrelated-geometry overlaps and crossing leaders, and retain exact item identities across relevant assembly drawings. This must be geometry-dependent across configurations, not a patch for one reference cabinet. Record the policy in [drawing presentation policy](standards/draftelm-drawing-presentation-policy.md); do not implement it in 10A or change regression fixtures.
+
+Customer Drawing presentation improvements remain deferred. Licensed standards assessment, physical printed/manufacturer acceptance, verified cutting-size Phase 5D.5, production nesting and manufacturing release retain their separate prerequisites. `manufacturingReady=false` and unverified hardware purchasing exclusions remain.

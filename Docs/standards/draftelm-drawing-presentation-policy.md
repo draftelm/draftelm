@@ -71,3 +71,28 @@ Nominal carcass dimensions, actual closed physical-panel envelope, component nom
 The new print audit reports conservative page bounds, text collisions, dimension/extension crossings and dimension intrusion into the title area. Findings support inspection; they do not grant release. PDF export additionally uses actual embedded-font advances and rotated text bounds to refuse ink outside the physical page. Existing source/semantic/reconciliation validation and live-current export guards remain mandatory.
 
 Implemented/tested conventions are recorded separately from requirements awaiting licensed verification and unsupported capabilities in the standards register/checklist. There is no verified assembly sequence, production cutting, new joint/hardware machining, manual XYZ motion, nesting, CNC, DXF/DWG export or release workflow in this phase.
+
+## Phase 5UX.9C.1 amendments
+
+These original internal conventions supersede the earlier free-slot GA list placement and unconstrained exploded packing. They remain unverified against licensed BS 8888:2025/referenced standards and do not establish conformity.
+
+- Pack parallel physical panel layers from inside outward, preserving assembled order on the thickness axis. Solve projected silhouette clearance without allowing an internal front to pass through its outer decorative front. The scene is presentation-only; source coordinates, roles and balloon identities remain authoritative.
+- Root exploded groups retain physical Y order. Derive a minimum **14 mm paper annotation envelope** from fitted scale, projected geometry, heading/notes/balloon space and list reservation; recalculate when scale changes. This is a paper layout rule, not a furniture tolerance. Cross-group intersections are checked. Intentional rigid-group occlusions remain explicit, independently verified records; unintended concealment/overlap and unsatisfied paper clearance remain diagnostics.
+- Default assembly parts lists to **top-right** in the usable frame. Reserve their region before GA view layout. Reflow aligned first-/third-angle supports and select truthful conventional scales; reference supporting views become 1:20, primary isometric stays 1:10. Do not put lists into an incidental central gap. Where a readable list leaves insufficient fixed annotation envelopes, use full-width AP continuations rather than reduced lettering. Top-left requires a justified family layout; none is necessary in the reviewed cases.
+- Named Workshop sheets print their audience and practical assembly/applied-requirement notes. WR prints every required supported nominal relationship and unresolved source requirement codes. Detailed sheets print their audience, source/scope and exact occurrence definitions; ED carries existing source/functional diagnostics and auxiliary reference measurements, alongside existing SC/FC construction context and detailed physical specifications. Complete material, face, grain, edging and schedule requirements remain in both profiles.
+- Classify existing values as overall, functional assembly, component definition, construction relationship or reference. Inspection has no supported records. Equal-value register grouping requires exact numeric equality. No datum, tolerance, production cut, machining or installation information may be fabricated to distinguish purposes.
+
+[Correction report and evidence](../5ux9c1-manufacturing-drawing-corrections.md) records intentional output/count changes and remaining acceptance limits. Custom selection and Customer Drawings remain protected.
+
+
+## Accepted 9C.1 baseline and deferred owner feedback — Phase 5UX.10A
+
+29 November 2026. The product owner has **visually accepted Phase 9C.1**. Its drawing geometry, scales, balloons and package behaviour are preserved during manual inspection foundation work. Session viewer XYZ offsets have no authority over orthographics, sections, details, dimensions, deterministic exploded drawings, revision or PDF output.
+
+The following are **future refinements, not implemented in Phase 10A**:
+
+- Intelligent drawing-space utilisation: choose the largest suitable conventional scale for the actual component geometry and drawer quantity. Include annotations, balloons, tables and reserved drawing zones in the fit. Maximise usable paper space where appropriate and reduce unnecessary whitespace while preserving readability, accurate printed scale and aligned orthographic views. Never stretch geometry to fit.
+- Global balloon placement: prefer slightly greater clearance from component outlines, measured in **physical paper millimetres**, not pixels. Consider placements around the view perimeter; avoid annotations, unrelated geometry and crossing leaders. Preserve exact item identities and apply the policy across relevant assembly drawings and non-default configurations, rather than one reference cabinet.
+- Customer Drawing presentation improvements remain deferred under their own audience contract.
+
+This records accepted owner feedback without changing the 9C.1 renderer, fixtures or company convention implementation. Standards verification and manufacturing release remain separate unresolved requirements.

@@ -1,6 +1,8 @@
 import type { PanelRole, PreviewModel, SceneVector } from "./viewerGeometry";
 import type { DrawerGroup, DrawerPositions } from "./drawerMotion";
 import type { ExplosionMode, ExplosionPlan } from "./explosion";
+import { EMPTY_MANUAL_OFFSETS, manualOffsetFor, manualSceneOffset } from "./manualInspection";
+import type { ManualOffsets } from "./manualInspection";
 import { drawerOffset } from "./drawerMotion";
 import { explosionOffsets } from "./explosion";
 
@@ -30,13 +32,14 @@ export function unionViewBounds(a: ViewBounds, b: ViewBounds): ViewBounds {
 export function sameViewBounds(a: ViewBounds, b: ViewBounds) { return a.center.every((x,i)=>Math.abs(x-b.center[i])<1e-8) && a.size.every((x,i)=>Math.abs(x-b.size[i])<1e-8); }
 
 /** Existing viewer translations only; source panels and manufacturing data stay immutable. */
-export function visibleModelBounds(model: PreviewModel, drawers: DrawerGroup[], positions: DrawerPositions, maximumMm: number, visible: Record<PanelRole, boolean>, plan: ExplosionPlan, mode: ExplosionMode, amount: number, selected?: readonly string[]): ViewBounds | null {
+export function visibleModelBounds(model: PreviewModel, drawers: DrawerGroup[], positions: DrawerPositions, maximumMm: number, visible: Record<PanelRole, boolean>, plan: ExplosionPlan, mode: ExplosionMode, amount: number, selected?: readonly string[], manualOffsets: ManualOffsets = EMPTY_MANUAL_OFFSETS): ViewBounds | null {
   const parents = new Map(drawers.flatMap(d=>d.panels.map(p=>[p.component.id,d.id] as const))), offsets = explosionOffsets(plan,mode,amount);
   const min = [Infinity,Infinity,Infinity], max = [-Infinity,-Infinity,-Infinity];
   for (const panel of model.panels) {
     if (!visible[panel.role] || selected && !selected.includes(panel.component.id)) continue;
     const parent = parents.get(panel.component.id), drawer = parent ? amount > 0 ? offsets.drawerOffsets[parent] : drawerOffset(positions[parent] ?? 0,maximumMm) : [0,0,0];
-    for (let i=0;i<3;i++) { const center=panel.center[i]+(drawer?.[i]??0)+(offsets.panelOffsets[panel.component.id]?.[i]??0);min[i]=Math.min(min[i],center-panel.size[i]/2);max[i]=Math.max(max[i],center+panel.size[i]/2); }
+    const manual = manualSceneOffset(manualOffsetFor(manualOffsets, panel.component.id));
+    for (let i=0;i<3;i++) { const center=manual[i]+panel.center[i]+(drawer?.[i]??0)+(offsets.panelOffsets[panel.component.id]?.[i]??0);min[i]=Math.min(min[i],center-panel.size[i]/2);max[i]=Math.max(max[i],center+panel.size[i]/2); }
   }
   return min.every(Number.isFinite) ? {center:min.map((x,i)=>(x+max[i])/2) as SceneVector,size:min.map((x,i)=>max[i]-x) as SceneVector} : null;
 }

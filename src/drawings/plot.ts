@@ -1,4 +1,5 @@
 import type { DrawingDocument, DrawingSheet, PlotEntity, Point2 } from "./types";
+import { drawingPurpose } from "./outputPackages";
 import { FORMAL_TEMPLATE_LABEL } from "./generate";
 import { titleBlockExtraHeight, viewportNotes, viewportText, wrapDrawingText } from "./layout";
 import { clearDimensionExtensions, modelToSheet, plotDimension } from "./dimensionPlot";
@@ -34,6 +35,11 @@ export function plotSheet(document: DrawingDocument, sheet: DrawingSheet): PlotE
   rect(regions.frame.x, regions.frame.y, regions.frame.width, regions.frame.height);
   for (const e of out) if (e.kind === "line") e.strokeRole = "border";
   text(13, 17, document.manufacturing?.syntheticExample ? "SYNTHETIC EXAMPLE - unverified panel properties; not for manufacture or purchasing" : formal ? FORMAL_TEMPLATE_LABEL : "DRAFTELM - manufacturing documentation", 3, true);
+  const purpose = drawingPurpose(document.profile);
+  if (purpose !== "custom") {
+    const header = out[out.length - 1];
+    if (header.kind === "text") header.text += purpose === "workshop" ? " | WORKSHOP" : " | DETAILED ENGINEERING";
+  }
   for (const view of sheet.viewports) {
     const { heading } = viewportText(view);
     const noteView = document.manufacturing && !view.manufacturingComponentId && view.projection === "panel-face"

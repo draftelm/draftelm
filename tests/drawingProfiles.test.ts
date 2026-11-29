@@ -24,11 +24,11 @@ function texts(document: DrawingDocument) {
   return document.sheets.flatMap(s => plotSheet(document, s)).filter(e => e.kind === "text").map(e => e.text);
 }
 
-test("Panel-only profile preserves the six-sheet Phase 4B presentation and legacy options API", () => {
+test("Panel-only profile uses readable AP continuation and preserves legacy options API", () => {
   const { result, document } = generate();
   const legacy = generateDrawingDocument(result, DEFAULT_DRAWING_OPTIONS); assert(legacy.document);
   assert.equal(document.profile.schemaVersion, 3); assert.equal(document.profile.id, "furniture-workshop");
-  assert.deepEqual(document.sheets.map(s => s.id), ["GA-001", "CP-001", "CP-002", "CP-003", "CL-001", "HW-001"]);
+  assert.deepEqual(document.sheets.map(s => s.id), ["GA-001", "AP-001", "CP-001", "CP-002", "CP-003", "CL-001", "HW-001"]);
   const compatible = getDrawingProfile(); compatible.annotations.balloons = false; compatible.annotations.assemblyPartsList = false;
   assert.deepEqual(generate(compatible).document, legacy.document);
   assert.deepEqual(document.cuttingList, legacy.document.cuttingList);
@@ -153,7 +153,7 @@ test("missing, corrupted, oversized and unsupported saved preferences leave curr
   const denied: PreferenceStorage = { getItem: () => { throw new Error("denied"); }, setItem: () => { throw new Error("quota"); } };
   assert.equal(saveDrawingPreferences(denied, getDrawingProfile(), "furniture-workshop").profile, null);
   assert.equal(loadDrawingPreferences(denied).profile, null);
-  assert.equal(generate().document.sheets.length, 6);
+  assert.equal(generate().document.sheets.length, 7);
 });
 
 const invalidProfiles: [string, (p: DrawingProfile) => unknown][] = [

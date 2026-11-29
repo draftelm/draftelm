@@ -1,0 +1,98 @@
+[
+  {
+    "caption": "GA-001 — Checkpoint 4aa4da7",
+    "file": "before-reference-GA-001",
+    "sourcePDF": "before/generated/reference/manufacturing.pdf",
+    "originalPage": 1,
+    "reviewPage": 1,
+    "id": "GA-001"
+  },
+  {
+    "caption": "GA-001 — Corrected Custom",
+    "file": "after-reference-GA-001",
+    "sourcePDF": "after/generated/reference/manufacturing.pdf",
+    "originalPage": 1,
+    "reviewPage": 2,
+    "id": "GA-001"
+  },
+  {
+    "caption": "EA-001 — Checkpoint 4aa4da7",
+    "file": "before-reference-EA-001",
+    "sourcePDF": "before/generated/reference/manufacturing.pdf",
+    "originalPage": 2,
+    "reviewPage": 3,
+    "id": "EA-001"
+  },
+  {
+    "caption": "EA-001 — Corrected Custom",
+    "file": "after-reference-EA-001",
+    "sourcePDF": "after/generated/reference/manufacturing.pdf",
+    "originalPage": 2,
+    "reviewPage": 4,
+    "id": "EA-001"
+  },
+  {
+    "caption": "DS-001 — Checkpoint 4aa4da7",
+    "file": "before-reference-DS-001",
+    "sourcePDF": "before/generated/reference/manufacturing.pdf",
+    "originalPage": 3,
+    "reviewPage": 5,
+    "id": "DS-001"
+  },
+  {
+    "caption": "DS-001 — Corrected Custom",
+    "file": "after-reference-DS-001",
+    "sourcePDF": "after/generated/reference/manufacturing.pdf",
+    "originalPage": 3,
+    "reviewPage": 6,
+    "id": "DS-001"
+  },
+  {
+    "caption": "CP-002 — Workshop: same nominal dimensions; concise applied-requirement guidance",
+    "file": "after-reference-workshop-CP-002",
+    "sourcePDF": "after/generated/reference/workshop.pdf",
+    "originalPage": 7,
+    "reviewPage": 7,
+    "id": "CP-002"
+  },
+  {
+    "caption": "CP-002 — Detailed: same nominal dimensions; exact occurrence and measurement-source traceability",
+    "file": "after-reference-detailed-CP-002",
+    "sourcePDF": "after/generated/reference/detailed.pdf",
+    "originalPage": 11,
+    "reviewPage": 8,
+    "id": "CP-002"
+  },
+  {
+    "caption": "Workshop — required assembly values plus supported front-construction relationships",
+    "file": "after-reference-workshop-WR-001",
+    "sourcePDF": "after/generated/reference/workshop.pdf",
+    "originalPage": 5,
+    "reviewPage": 9,
+    "id": "WR-001"
+  },
+  {
+    "caption": "Detailed — source diagnostics and auxiliary references (page 1 of 2)",
+    "file": "after-reference-detailed-ED-001",
+    "sourcePDF": "after/generated/reference/detailed.pdf",
+    "originalPage": 5,
+    "reviewPage": 10,
+    "id": "ED-001"
+  },
+  {
+    "caption": "Three drawers — 720 × 740 × 430 mm; fitted group clearance",
+    "file": "after-three-drawers-EA-001",
+    "sourcePDF": "after/generated/three-drawers/manufacturing.pdf",
+    "originalPage": 2,
+    "reviewPage": 11,
+    "id": "EA-001"
+  },
+  {
+    "caption": "Five drawers — 1100 × 1120 × 620 mm; fitted group clearance, smaller conventional scale",
+    "file": "after-five-drawers-EA-001",
+    "sourcePDF": "after/generated/five-drawers/manufacturing.pdf",
+    "originalPage": 2,
+    "reviewPage": 12,
+    "id": "EA-001"
+  }
+]

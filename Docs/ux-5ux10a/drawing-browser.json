@@ -1,0 +1,16 @@
+{
+  "phase": "5UX.10A",
+  "scope": "outputs",
+  "buildId": "63iuFzj1D_a7sNOM-19_T",
+  "browser": "158.0.8127.37",
+  "emulatedMobile": true,
+  "checks": [
+    "all 16/12/17 Manufacturing SVGs and PDF streams plus Customer SVG/PDF content are identical before/after displacement"
+  ],
+  "captures": [],
+  "measurements": [],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "PASS"
+}

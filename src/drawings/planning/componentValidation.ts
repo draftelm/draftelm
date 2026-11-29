@@ -3,6 +3,7 @@ import type { DrawingDocument } from "../types";
 import { canonicalDrawingSnapshot } from "./gaPlan";
 import { componentFaceViewport, validateComponentDimensionPlan } from "./componentDimensions";
 import { componentDimensionCollisions, componentDimensionCoverage, fitComponentDimensions } from "../componentDimensionLayout";
+import { purposeComponentNotes } from "../informationPolicy";
 import { containsRect, overlaps } from "../annotationGeometry";
 import { reconcileDrawingParts } from "../reconcile";
 import { titleBlockExtraHeight } from "../layout";
@@ -23,7 +24,7 @@ export function validateComponentDimensionDocument(document: DrawingDocument, so
   for (const view of views) {
     const group = plan.groups.find(g => g.id === view.semanticViewId);
     if (!group) { issues.push(`Component view lacks its semantic blank group: ${view.id}.`); continue; }
-    const expected = fitComponentDimensions({ ...componentFaceViewport(plan, group, document.profile.contents.cuttingList.include), frame: view.frame });
+    const expected = fitComponentDimensions({ ...purposeComponentNotes(document.profile, componentFaceViewport(plan, group, document.profile.contents.cuttingList.include)), frame: view.frame });
     if (canonicalDrawingSnapshot(view) !== canonicalDrawingSnapshot(expected)) issues.push(`Component dimensions, geometry or placement differ from the bound source: ${view.id}.`);
     const sheet = document.sheets.find(s => s.viewports.includes(view))!;
     const extra = titleBlockExtraHeight(document.profile.titleBlock);

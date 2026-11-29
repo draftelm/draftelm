@@ -1,6 +1,6 @@
 import { itemReferenceText } from "./annotationItems";
 import type { AnyDrawingAnnotationModel, PlacedAssemblyPartsList, Rect } from "./types";
-import { wrapDrawingText } from "./layout";
+import { drawingRegion, wrapDrawingText } from "./layout";
 
 /** A presentation of validated item references, not a second BOM. Font size is fixed
  * at 2.5 paper mm; overflow moves/splits tables instead of shrinking lettering. */
@@ -44,12 +44,19 @@ export function planAssemblyPartsList(model: AnyDrawingAnnotationModel, page: { 
     model.diagnostics.push({ code: "parts-list-moved", annotationId: model.partsList.id, componentIds: [], message: "Assembly parts list moved to adjacent AP sheets to preserve the primary view, readable text and clear supporting views." });
     return { viewWidth: page.width, onGA: undefined, continuations: paginateAssemblyPartsList(model, page.width - 20, page.height - 85) };
   }
-  const tableWidth = 150, remainingWidth = page.width - 20 - tableWidth - 8, availableHeight = page.height - 85;
-  const compact = paginateAssemblyPartsList(model, tableWidth, availableHeight);
-  if (remainingWidth >= 230 && compact.length === 1) {
-    compact[0].frame.x = page.width - 10 - tableWidth;
-    return { viewWidth: remainingWidth + 20, onGA: compact[0], continuations: [] as PlacedAssemblyPartsList[] };
+  // Reserve a top-corner band before laying out any principal views. A list
+  // which consumes most of the body continues at full readable size on AP.
+  const body = drawingRegion(page), tableWidth = Math.min(154, body.width * 0.44);
+  // Two supporting rows must retain their fixed dimension/heading/balloon
+  // envelopes, even at the smallest geometry scale. Otherwise use AP pages.
+  const supportEnvelope = 2 * (25 + 16 + 7 + 13);
+  const cornerHeight = Math.min(body.height * 0.55, body.height - supportEnvelope);
+  const compact = cornerHeight >= 40 ? paginateAssemblyPartsList(model, tableWidth, cornerHeight) : [];
+  if (compact.length === 1) {
+    compact[0].frame.x = body.x + body.width - tableWidth;
+    compact[0].frame.y = body.y;
+    return { viewWidth: page.width, onGA: compact[0], continuations: [] as PlacedAssemblyPartsList[] };
   }
-  model.diagnostics.push({ code: "parts-list-moved", annotationId: model.partsList.id, componentIds: [], message: "Assembly parts list moved to adjacent AP sheets to preserve readable text and clear viewports." });
-  return { viewWidth: page.width, onGA: undefined, continuations: paginateAssemblyPartsList(model, page.width - 20, availableHeight) };
+  model.diagnostics.push({ code: "parts-list-moved", annotationId: model.partsList.id, componentIds: [], message: "Assembly parts list continues on adjacent AP sheets; a top-corner list would leave insufficient readable drawing space." });
+  return { viewWidth: page.width, onGA: undefined, continuations: paginateAssemblyPartsList(model, body.width, body.height) };
 }

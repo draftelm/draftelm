@@ -1,6 +1,6 @@
 # Manual component inspection plan — Phase 5UX.8B
 
-Future viewer-only capability · 28 November 2026 · not implemented in this documentation phase.
+Original plan: 28 November 2026. **Numeric single-panel foundation is now implemented in Phase 5UX.10A**; [current report](5ux10a-manual-component-inspection.md). The drag/group wireframe and proposals below remain future work where explicitly superseded by the implementation contract at the end.
 
 ## Purpose and scope
 
@@ -93,3 +93,18 @@ Reuse resource disposal, error boundaries, source-revision remount behavior and 
 6. New/Open/source revision change clears manual offsets as specified without discarding unrelated valid manufacturing drafts through tool navigation. Existing file replacement and engineering rebase safeguards still govern source changes.
 
 Implement numeric single movement first, then drag, then groups. Keep this phase separate from construction editing and drawing-engine changes so a viewer-only boundary can be tested directly.
+
+
+## Implemented Phase 5UX.10A contract — 29 November 2026
+
+The owner visually accepted 9C.1 before this implementation. Its outputs and all earlier drawing fixtures remain protected. Drawing-space utilisation, global paper-mm balloon clearance and Customer presentation improvements are documented future work only.
+
+`FurnitureProjectSession` owns typed `ManualInspectionState` with exact occurrence-keyed `ManualOffsets`. Values are finite millimetres, constrained to ±10,000 on each axis solely for viewer interaction. Decimal entry supports both signs and zero; **Set XYZ offsets** applies total offsets atomically, and invalid/incomplete values preserve the last valid pose. Only one physical panel can be edited at a time. The existing tree, mesh, BOM and exact chooser all use shared selection; ambiguous multi-selection requires choosing one occurrence. Independently moved panels retain their offsets.
+
+Verified axes are X right, Y up, Z rearward in project coordinates. The existing viewer uses 0.001 scene units per mm. `ManualPanel` adds exactly one checked translation beneath the existing drawer and panel-explosion groups. Current ancestors translate only, so these are world axes. Zero is the current automatic presentation base, not necessarily assembled. Entering/closing Move does not alter explosion or drawer settings. Existing animation suspends opening while exploded and restores saved openings after reassembly. The axis marker is visual feedback only, with letters and conventional colours; it cannot be dragged.
+
+Reset selected clears just that occurrence; Reset all manual clears the whole map, including hidden/unselected panels. Reset Explosion and Reset Drawers retain manual offsets. **Reset assembly now explicitly combines manual offsets, explosion and saved drawer openings**; this supersedes the earlier proposed automatic-only interpretation. Camera Reset view and Fit do not clear movement or selection. Fit uses actual visible presentation geometry; hidden panels and the indicator are excluded. Automatic framing retains its established expansion-only envelope until explicit Fit/Reset.
+
+The owner stays mounted across Design/Manufacturing, full BOM, Drawing Review, maximise and Canvas relocation. These preserve manual offsets. Save omits offsets and movement does not alter the engineering dirty key/revision. New/Open replace the session and always start with no offsets, including reopening the same project/source. Source revision changes clear all; missing physical IDs are pruned even if a caller incorrectly retains the revision. Geometry input changes explicitly clear visual state before the new preview, including invalid sources. Authoritative regeneration does not inherit offsets onto new geometry.
+
+Phase 10B must add direct draggable gizmos through the same checked setter, pointer capture and stable world-axis math, transition/selection locks, orbit interaction control, Escape/cancel rollback and cancellation before host/source/selection changes. No group translation, rotation, scaling or permanent repositioning is implemented in 10A. The original proposed group design remains V3, not a current capability. See the report for actual automated, Chrome, geometry/PDF isolation and responsive evidence.

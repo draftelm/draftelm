@@ -1,0 +1,223 @@
+{
+  "phase": "5UX.10A",
+  "date": "2026-11-29",
+  "head": "4aa4da79953f38e6bb6b0fab957b68b644dcbccf",
+  "inheritedWorkPreserved": true,
+  "committed": false,
+  "pushed": false,
+  "baseline": {
+    "tests": 1195,
+    "typeScript": "PASS",
+    "eslint": "PASS",
+    "productionWebpack": "PASS",
+    "productionChromeGroups": 6,
+    "buildId": "V0VZpHR2ySJ-gvpEcNlsL"
+  },
+  "final": {
+    "tests": 1220,
+    "addedTests": 25,
+    "failures": 0,
+    "skipped": 0,
+    "typeScript": "PASS",
+    "eslint": "PASS",
+    "eslintWarnings": 0,
+    "productionWebpack": "PASS",
+    "buildId": "63iuFzj1D_a7sNOM-19_T",
+    "chrome": "158.0.8127.37",
+    "browserGroups": 48,
+    "browserScopes": {
+      "responsive": {
+        "result": "PASS",
+        "groups": 10,
+        "captures": 30,
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "motion": {
+        "result": "PASS",
+        "groups": 2,
+        "captures": 2,
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "outputs": {
+        "result": "PASS",
+        "groups": 1,
+        "captures": 0,
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "preserved": {
+        "result": "PASS",
+        "groups": 35,
+        "captures": 125,
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      }
+    },
+    "frozenApplicationInputs": 191,
+    "buildInputDrift": []
+  },
+  "sourceIntegrity": "source-integrity.json",
+  "protectedInheritedSourcesAndFixtures": "protected-sources.json",
+  "engineeringIsolation": "engineering-isolation.json",
+  "accepted9c1ExactRawSVGAndPDFParity": "accepted-9c1-parity.json",
+  "manualSVGComparison": "Attribute order only is canonicalised; exact attribute values, text and child order retained. Every decoded PDF page content stream is exact. No fixtures changed.",
+  "reference": {
+    "physicalPanels": 29,
+    "nominalMeasurements": 87,
+    "coreFunctionalRelationships": 26,
+    "originalInventoryEntries": 116,
+    "workshopSheets": 12,
+    "detailedSheets": 17,
+    "customSheets": 16,
+    "customerTypes": 3,
+    "manufacturingReady": false,
+    "approvedUnverifiedHardwarePurchasing": 0
+  },
+  "responsiveViewports": [
+    [
+      1590,
+      990
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "responsiveCanvasMeasurements": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "closed": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 1000,
+        "height": 643.078125
+      },
+      "opened": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 1000,
+        "height": 643.078125
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "closed": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 850,
+        "height": 553.078125
+      },
+      "opened": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 850,
+        "height": 553.078125
+      }
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "closed": {
+        "x": 221,
+        "y": 289.046875,
+        "width": 502,
+        "height": 385.078125
+      },
+      "opened": {
+        "x": 221,
+        "y": 289.046875,
+        "width": 502,
+        "height": 385.078125
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "closed": {
+        "x": 7,
+        "y": 446.546875,
+        "width": 376,
+        "height": 291.703125
+      },
+      "opened": {
+        "x": 7,
+        "y": 446.546875,
+        "width": 376,
+        "height": 291.703125
+      }
+    }
+  ],
+  "mobileEvidence": "Chrome viewport emulation, not physical devices",
+  "representativeScreenshotsRetained": 15,
+  "fullLocalEvidence": "/private/tmp/draftelm-10a",
+  "logs": {
+    "full-tests.log": {
+      "path": "/private/tmp/draftelm-10a/full-tests.log",
+      "sha256": "585ec2355f043f2e9bc9d782ecef1ad0ea92eec5dce6719160efec0efd7f9c4f"
+    },
+    "typescript.log": {
+      "path": "/private/tmp/draftelm-10a/typescript.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lint.log": {
+      "path": "/private/tmp/draftelm-10a/lint.log",
+      "sha256": "856f02a706a5653d3f4c8509deee4fc9deb0dd942cb91dc7f74f1835fbc6dc86"
+    },
+    "build.log": {
+      "path": "/private/tmp/draftelm-10a/build.log",
+      "sha256": "8db782bc9d2852278c8a0935c37d13deaa0ba25e1b6d990bd986942acdb6dd98"
+    },
+    "browser.log": {
+      "path": "/private/tmp/draftelm-10a/browser.log",
+      "sha256": "0f5af679da3a78232b62fa0f79163fa5530d75dfd453c1af2e89eef8f51514ae"
+    },
+    "motion-browser.log": {
+      "path": "/private/tmp/draftelm-10a/motion-browser.log",
+      "sha256": "b10087767c54de0c1a664c2258fd6c32bbf20da9d43110834d4746b80271ea96"
+    },
+    "outputs-browser.log": {
+      "path": "/private/tmp/draftelm-10a/outputs-browser.log",
+      "sha256": "997beed249f20de8051c7692514432c51cb7e88a4a61e67c77202901d0c02ea9"
+    },
+    "regression-browser.log": {
+      "path": "/private/tmp/draftelm-10a/regression-browser.log",
+      "sha256": "7ba4ba99ddf81d84d07c8aad98650a93de3e35b3fbbc7397e752259c174a821b"
+    },
+    "engineering-audit.log": {
+      "path": "/private/tmp/draftelm-10a/engineering-audit.log",
+      "sha256": "f9e7fb3e8d7d3c2616c2dd76a430b20a33c1dc9c1ee09510e1785566f43b6da4"
+    }
+  },
+  "knownLimits": [
+    "Numeric single-panel editing; no direct draggable gizmo or group translation",
+    "Session-only offsets; New/Open/source geometry changes clear them",
+    "Small overlay hosts scroll; expand linked model or collapse/close tools for inspection",
+    "No collision/assembly-fit validation or permanent transform",
+    "Physical device, assistive technology and print/manufacturer verification not claimed"
+  ],
+  "nextPhase": "5UX.10B direct world-axis translation gizmos through the checked exact-occurrence session setter, with pointer/orbit/transition locks and rollback/cancellation tests"
+}

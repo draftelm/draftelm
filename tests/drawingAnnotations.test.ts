@@ -77,9 +77,9 @@ test("default closed assembly places only three reliable group balloons and expl
   const { document } = generated(), model = document.drawingAnnotations, ga = document.sheets[0];
   assert.equal(ga.balloons!.length, 3);
   assert.deepEqual(model.diagnostics.filter(d => d.itemKey).map(d => model.items.find(item => item.key === d.itemKey)!.number), [1, 4, 5, 7]);
-  assert(model.diagnostics.every(d => d.code === "no-visible-edge"));
+  assert(model.diagnostics.filter(d => d.itemKey).every(d => d.code === "no-visible-edge"));
   assert.equal(model.diagnostics.flatMap(d => d.componentIds).length, 21);
-  assert.equal(ga.assemblyPartsList!.rows.length, 7);
+  assert.equal(document.sheets.find(s => s.assemblyPartsList)!.assemblyPartsList!.rows.length, 7);
   assert.equal(ga.balloons!.length + model.diagnostics.filter(d => d.itemKey).length, model.balloons.length);
 });
 
@@ -149,7 +149,7 @@ for (const template of ["workshop", "engineering"] as const) for (const conventi
     assert(!overlaps(balloonBounds(all[i].center), balloonBounds(all[j].center), 0.7));
     assert(!segmentsIntersect(all[i].leaderPoints[0], all[i].leaderPoints[1], all[j].leaderPoints[0], all[j].leaderPoints[1]));
   }
-  if (format === "A3") assert(document.sheets[0].assemblyPartsList);
+  if (format === "A3") { assert(!document.sheets[0].assemblyPartsList); assert(document.sheets.some(s => s.id === "AP-001")); }
   if (format === "A4") assert(document.sheets.some(s => s.id.startsWith("AP-")));
 });
 
@@ -200,7 +200,7 @@ test("annotation reconciliation flags changed quantities, missing items, wrong b
     d => { d.drawingAnnotations.balloons[0].componentIds = ["chest/drawer-1/front"]; },
     d => { d.drawingAnnotations.anchors[0].point.x += 500; },
     d => { d.sheets[0].balloons![0].leaderPoints[1].x += 10; },
-    d => { d.sheets[0].assemblyPartsList!.rows[0].cells[2] = ["999"]; },
+    d => { d.sheets.find(s => s.assemblyPartsList)!.assemblyPartsList!.rows[0].cells[2] = ["999"]; },
   ];
   for (const tamper of cases) {
     const d = structuredClone(document); tamper(d);

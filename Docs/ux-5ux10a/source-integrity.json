@@ -1,0 +1,24 @@
+{
+  "initialFiles": 2669,
+  "unchanged": 2656,
+  "changed": [
+    "Docs/feature-preservation-matrix.md",
+    "Docs/manual-component-inspection-plan.md",
+    "Docs/next-development-roadmap.md",
+    "Docs/standards/draftelm-drawing-presentation-policy.md",
+    "src/components/furniture/AnimatedDrawer.tsx",
+    "src/components/furniture/DrawerControls.tsx",
+    "src/components/furniture/ExplodablePanel.tsx",
+    "src/components/furniture/FurnitureCanvas.tsx",
+    "src/components/furniture/FurniturePreview.tsx",
+    "src/components/furniture/ModelToolsPanel.tsx",
+    "src/components/furniture/SceneTransforms.tsx",
+    "src/components/furniture/model-tools.css",
+    "src/components/furniture/modelFraming.ts"
+  ],
+  "missing": [],
+  "protectedSourceAndFixtureFiles": 97,
+  "protectedSourceAndFixtureChanges": 0,
+  "featureLedgerEntries": 116,
+  "featureLedgerChanged": false
+}

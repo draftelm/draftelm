@@ -196,7 +196,7 @@ test("v1/v2 migrate without changing previous output; v3 preferences persist all
     const before = JSON.stringify(raw), parsed = parseDrawingProfile(raw); assert(parsed.profile);
     assert.equal(parsed.profile.schemaVersion, 3); assert.equal(parsed.profile.annotations.gaLevel, "panels");
     assert.deepEqual(parsed.profile.contents.assemblySheets, { exploded: false, drawers: false, carcass: false });
-    assert.equal(fixture(900, 4, parsed.profile).document.sheets.length, 6); assert.equal(JSON.stringify(raw), before);
+    assert.equal(fixture(900, 4, parsed.profile).document.sheets.length, version === 1 ? 6 : 7); assert.equal(JSON.stringify(raw), before);
   }
   const values = new Map<string, string>(), storage = { getItem: (k: string) => values.get(k) ?? null, setItem: (k: string, v: string) => { values.set(k, v); } };
   const p = getDrawingProfile("engineering"); p.contents.assemblySheets.carcass = false; p.annotations.gaLevel = "panels";

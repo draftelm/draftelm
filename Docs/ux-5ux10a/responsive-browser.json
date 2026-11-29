@@ -1,0 +1,279 @@
+{
+  "phase": "5UX.10A",
+  "scope": "responsive",
+  "buildId": "63iuFzj1D_a7sNOM-19_T",
+  "browser": "158.0.8127.37",
+  "emulatedMobile": true,
+  "checks": [
+    "1590: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+    "1590: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+    "exact selected-panel drawing navigation, linked-model editing and drawing return retain manual offsets and one Canvas",
+    "Open/New clear offsets, geometry regeneration clears surviving IDs, removed panels disappear and three-drawer source supports XYZ",
+    "1440: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+    "1440: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+    "1024: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+    "1024: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+    "390: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+    "390: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation"
+  ],
+  "captures": [
+    {
+      "file": "1590-assembled.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-controls.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-side-negative-XZ.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-drawer-front-negative-Z.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-top-positive-XYZ.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-multiple-positive-negative.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-reset-selected.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-orbit-displaced.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-bom-navigation.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-reset-all.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-linked-drawing-model.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-nondefault-three-drawers.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1440-assembled.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-controls.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-multiple-positive-negative.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-orbit-displaced.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-bom-navigation.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-reset-all.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1024-assembled.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-controls.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-multiple-positive-negative.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-orbit-displaced.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-bom-navigation.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-reset-all.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "390-assembled.png",
+      "width": 390,
+      "viewportWidth": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-controls.png",
+      "width": 390,
+      "viewportWidth": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-multiple-positive-negative.png",
+      "width": 390,
+      "viewportWidth": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-orbit-displaced.png",
+      "width": 390,
+      "viewportWidth": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-bom-navigation.png",
+      "width": 390,
+      "viewportWidth": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-reset-all.png",
+      "width": 390,
+      "viewportWidth": 390,
+      "contexts": 1
+    }
+  ],
+  "measurements": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "closed": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 1000,
+        "height": 643.078125
+      },
+      "opened": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 1000,
+        "height": 643.078125
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "closed": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 850,
+        "height": 553.078125
+      },
+      "opened": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 850,
+        "height": 553.078125
+      }
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "closed": {
+        "x": 221,
+        "y": 289.046875,
+        "width": 502,
+        "height": 385.078125
+      },
+      "opened": {
+        "x": 221,
+        "y": 289.046875,
+        "width": 502,
+        "height": 385.078125
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "closed": {
+        "x": 7,
+        "y": 446.546875,
+        "width": 376,
+        "height": 291.703125
+      },
+      "opened": {
+        "x": 7,
+        "y": 446.546875,
+        "width": 376,
+        "height": 291.703125
+      }
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "PASS"
+}

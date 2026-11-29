@@ -10,7 +10,7 @@ function projectedCorners(panels: PanelComponent[]) {
     x: p.position.x + (i & 1 ? p.dimensions.x : 0), y: p.position.y + (i & 2 ? p.dimensions.y : 0), z: p.position.z + (i & 4 ? p.dimensions.z : 0),
   }, "isometric")));
 }
-const projectedBounds = (panels: PanelComponent[]) => bounds2(projectedCorners(panels));
+export const projectedBounds = (panels: PanelComponent[]) => bounds2(projectedCorners(panels));
 
 /** Convex projected box silhouettes avoid the large false overlaps of AABBs. */
 function silhouette(panel: PanelComponent): Point2[] {
@@ -73,12 +73,23 @@ export function explodeDrawingPanels(panels: PanelComponent[]): { offsets: Recor
     directions[panel.id] = { ...zero(), [axis]: center < (bounds.min[axis] + bounds.max[axis]) / 2 ? -1 : 1 };
   }
   let best: { offsets: Record<string, Vector3>; score: number } | undefined;
-  for (const order of ["xyz", "xzy", "yxz", "yzx", "zxy", "zyx"]) for (const reverse of [false, true]) {
-    const sequence = [...ordered].sort((a, b) => order.indexOf(a.thicknessAxis) - order.indexOf(b.thicknessAxis) || (reverse ? -1 : 1) * (a.position[a.thicknessAxis] - b.position[b.thicknessAxis]) || a.id.localeCompare(b.id));
+  for (const order of ["xyz", "xzy", "yxz", "yzx", "zxy", "zyx"]) {
+    const sequence = [...ordered].sort((a, b) => order.indexOf(a.thicknessAxis) - order.indexOf(b.thicknessAxis) || Math.abs(a.position[a.thicknessAxis] + a.dimensions[a.thicknessAxis] / 2 - (bounds.min[a.thicknessAxis] + bounds.max[a.thicknessAxis]) / 2) - Math.abs(b.position[b.thicknessAxis] + b.dimensions[b.thicknessAxis] / 2 - (bounds.min[b.thicknessAxis] + bounds.max[b.thicknessAxis]) / 2) || a.id.localeCompare(b.id));
     const offsets: Record<string, Vector3> = {}, obstacles: Point2[][] = [];
     for (const panel of sequence) {
       const direction = directions[panel.id], projected = projectPoint(direction, "isometric");
-      const initial = Math.max(40, (bounds.max[panel.thicknessAxis] - bounds.min[panel.thicknessAxis]) * 0.06);
+      const axis = panel.thicknessAxis, sign = direction[axis];
+      let initial = Math.max(panel.thickness * 2, (bounds.max[axis] - bounds.min[axis]) * 0.06);
+      // Parallel layers must keep their source order: inner layers are packed
+      // first; an outer layer may never pass through an already placed layer.
+      // In X-right/Y-up/Z-rearward, the two fronts move towards negative Z.
+      for (const previous of sequence.slice(0, sequence.indexOf(panel))) {
+        if (previous.thicknessAxis !== axis || directions[previous.id][axis] !== sign) continue;
+        const edge = previous.position[axis] + offsets[previous.id][axis];
+        const required = sign < 0 ? panel.position[axis] + panel.dimensions[axis] - edge
+          : edge + previous.dimensions[axis] - panel.position[axis];
+        initial = Math.max(initial, required + 25);
+      }
       const start = Object.fromEntries(axes.map(a => [a, direction[a] * initial])) as unknown as Vector3;
       const poly = silhouette(translateDrawingPanels([panel], { [panel.id]: start })[0]);
       const distance = initial + clearDistance(poly, projected, obstacles, 25);
@@ -96,11 +107,12 @@ export function explodeDrawingPanels(panels: PanelComponent[]): { offsets: Recor
 /** Root view: exploded carcass on the right and rigid drawer groups on the left.
  * Vertical order follows physical Y, keeping the bottom-to-top relationships.
  * Screen-space packing is converted to a pure global translation in mm. */
-export function explodeDrawingAssembly(carcass: PanelComponent[], groups: PanelComponent[][]) {
+export function explodeDrawingAssembly(carcass: PanelComponent[], groups: PanelComponent[][], gapMm?: number) {
   const exploded = explodeDrawingPanels(carcass), offsets = { ...exploded.offsets };
   const body = projectedBounds(translateDrawingPanels(carcass, offsets));
   const sorted = [...groups].sort((a, b) => bounds3(a).min.y - bounds3(b).min.y || a[0].assemblyId.localeCompare(b[0].assemblyId));
-  const boxes = sorted.map(projectedBounds), gap = 100;
+  const boxes = sorted.map(projectedBounds);
+  const gap = gapMm ?? Math.max(body.max.x - body.min.x, ...boxes.map(b => b.max.x - b.min.x)) * 0.18;
   const height = boxes.reduce((sum, box) => sum + box.max.y - box.min.y, 0) + Math.max(0, boxes.length - 1) * gap;
   let bottom = (body.min.y + body.max.y - height) / 2;
   for (const [i, panels] of sorted.entries()) {
@@ -110,5 +122,12 @@ export function explodeDrawingAssembly(carcass: PanelComponent[], groups: PanelC
     panels.forEach(p => { offsets[p.id] = { ...shift }; });
     bottom += box.max.y - box.min.y + gap;
   }
-  return { offsets, unresolvedPairs: exploded.unresolvedPairs };
+  // A rigid group's internal occlusion is intentional; cross-group clearance
+  // is checked independently, including all carcass panels, rather than omitted.
+  const moved = translateDrawingPanels([...carcass, ...groups.flat()], offsets);
+  const cross = projectedPanelOverlaps(moved).filter(([a, b]) => {
+    const pa = moved.find(p => p.id === a)!, pb = moved.find(p => p.id === b)!;
+    return pa.assemblyId !== pb.assemblyId;
+  });
+  return { offsets, unresolvedPairs: [...exploded.unresolvedPairs, ...cross] };
 }

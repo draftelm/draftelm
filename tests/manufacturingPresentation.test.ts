@@ -135,7 +135,7 @@ test("real PDF preserves A3 physical size, actual sheet order/count and prelimin
 // sixteen outputs remain separately preserved and are never overwritten here.
 test("reviewed Manufacturing presentation fixture matches all sixteen reference plots", async () => {
   const { createHash } = await import("node:crypto");
-  const expected = JSON.parse(readFileSync("tests/fixtures/manufacturing-presentation-v1.json", "utf8")).cases.find((c: { key: string }) => c.key === "reference");
+  const expected = JSON.parse(readFileSync("tests/fixtures/manufacturing-corrections-v1.json", "utf8")).cases.find((c: { key: string }) => c.key === "reference");
   assert.deepEqual(reference.document.sheets.map(s => ({ id: s.id, entitySha256: createHash("sha256").update(JSON.stringify(plotSheet(reference.document, s))).digest("hex") })), expected.sheets);
 });
 

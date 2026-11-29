@@ -128,7 +128,7 @@ for (const template of ["furniture-workshop", "engineering"]) for (const convent
   assert.equal(front.scale, top.scale); assert.equal(front.scale, side.scale); assert.equal(front.origin.x, top.origin.x); assert.equal(front.origin.y, side.origin.y);
   assert.equal(top.frame.y > front.frame.y, convention === "first-angle"); assert.equal(side.frame.x < front.frame.x, convention === "first-angle");
   assert.deepEqual(sheet.viewports.flatMap(v => v.dimensions).map(d => [d.semanticDimensionId, d.valueMm]), dimensions(plan));
-  if (format === "A3") { assert.equal(primary.scale, 0.1); assert.equal(front.scale, 0.1); assert(sheet.assemblyPartsList); }
+  if (format === "A3") { assert.equal(primary.scale, 0.1); assert.equal(front.scale, 0.1); assert(!sheet.assemblyPartsList); assert(document.sheets.some(s => s.id === "AP-001")); }
   if (format === "A4") assert(document.sheets.some(s => s.id.startsWith("AP-")));
   for (const page of document.sheets) {
     if (page.assemblyPartsList) assert(page.viewports.every(v => !overlaps(v.frame, page.assemblyPartsList!.frame)));

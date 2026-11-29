@@ -120,7 +120,7 @@ for (const template of ["furniture-workshop", "engineering"]) for (const convent
     assert(view.entities.some(l => l.id === anchor.sourceLineId && l.references.some(r => r.componentId === anchor.reference.componentId)));
   }
   assert.deepEqual(validateGeneralAssemblyPlan(document.gaPlan, result, profile, document.drawingAnnotations), []);
-  assert.equal(document.sheets.length, 6); assert.equal(document.manufacturingReady, false);
+  assert.equal(document.sheets.length, 7); assert.equal(document.manufacturingReady, false);
   assert.deepEqual(document.hardware.allowances.map(a => a.quantity).sort((a, b) => a - b), [8, 8, 160]);
   assert(document.hardware.allowances.every(a => a.purchasingQuantity === 0));
 });
@@ -155,7 +155,7 @@ test("PDF and browser plot use the same clipped vector segments, with no image o
   const { document } = fixture(), sheet = document.sheets[0], iso = sheet.viewports.find(v => v.projection === "isometric")!;
   const primitives = plotSheet(document, sheet).filter(e => e.kind === "line" && e.role === "geometry" && e.sourceId?.startsWith("iso-visible:"));
   assert.equal(primitives.length, iso.entities.length);
-  const pdf = await PDFDocument.load(await exportDrawingPDF(document)); assert.equal(pdf.getPageCount(), 6);
+  const pdf = await PDFDocument.load(await exportDrawingPDF(document)); assert.equal(pdf.getPageCount(), 7);
   const streams = pdf.context.enumerateIndirectObjects().map(([, v]) => v).filter(v => v instanceof PDFRawStream);
   assert(!streams.some(s => s.dict.get(pdf.context.obj("Subtype"))?.toString() === "/Image"));
   const content = streams.map(s => new TextDecoder().decode(decodePDFRawStream(s).decode())).join("\n");

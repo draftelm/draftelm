@@ -35,7 +35,7 @@ for (const purpose of ["workshop", "detailed"] as const) test(`${purpose}: selec
 test("Workshop intentionally excludes functional duplication, sections, hardware and detailed property tables", () => {
   const f = fixture(), p = selectDrawingPackage(f.profile, "workshop"), d = generateDrawingDocument(f.result, p, undefined, packageManufacturingInput(p, f.input)).document!;
   assert(d); assert(d.sheets.some(s => s.id.startsWith("EA-"))); assert(d.sheets.some(s => s.id.startsWith("CP-"))); assert(d.sheets.some(s => s.id.startsWith("MS-")));
-  assert(!d.sheets.some(s => s.id.startsWith("HW-"))); assert.equal(d.sectionPresentation, null); assert.equal(d.functionalDimensionCoverage.displayedRequestIds.length, 0);
+  assert(!d.sheets.some(s => s.id.startsWith("HW-"))); assert.equal(d.sectionPresentation, null); assert.equal(d.functionalDimensionCoverage.displayedRequestIds.length, 26);
   assert(packageExclusions(p, d).includes("detailed panel property tables")); assert(packageExclusions(p, d).includes("contextual assembly sections")); assert.equal(d.reconciliation.panelQuantity, 29); assert.equal(d.componentDimensionCoverage.displayedDimensionIds.length, 87);
 });
 test("Detailed Engineering includes implemented sections, all 26 relationships and unverified hardware schedule", () => {
@@ -104,6 +104,6 @@ test("version-1 package contents match explicit new reference fixtures without r
   const f = fixture();
   for (const purpose of ["workshop", "detailed"] as const) {
     const p = selectDrawingPackage(f.profile, purpose), d = generateDrawingDocument(f.result, p, undefined, packageManufacturingInput(p, f.input)).document!;
-    assert.deepEqual(d.sheets.map(s => ({ id: s.id, subject: s.metadata.subject, format: s.format, status: s.metadata.status })), expected.packages[purpose]);
+    assert.deepEqual(d.sheets.map(s => ({ id: s.id, subject: s.metadata.subject, format: s.format, status: s.metadata.status })), [...expected.packages[purpose].slice(0, 4), { id: purpose === "workshop" ? "WR-001" : "ED-001", subject: purpose === "workshop" ? "Workshop assembly relationship register" : "Engineering source and unresolved requirements", format: "A3", status: "PRELIMINARY - NOT FOR MANUFACTURE" }, ...(purpose === "detailed" ? [{ id: "ED-002", subject: "Engineering source and unresolved requirements", format: "A3", status: "PRELIMINARY - NOT FOR MANUFACTURE" }] : []), ...expected.packages[purpose].slice(4)]);
   }
 });

@@ -2,15 +2,18 @@
 
 import { useEffect, useRef } from "react";
 import { useFrame, useThree } from "@react-three/fiber";
+import { Vector3 } from "three";
 import type { Group } from "three";
 import type { DrawerGroup, DrawerPositions } from "./drawerMotion";
 import type { PanelRole, PreviewModel } from "./viewerGeometry";
 import type { ExplosionMode, ExplosionPlan } from "./explosion";
 import { advanceVisualFrame, explosionOffsets, initialVisualFrame, visualFrameSettled } from "./explosion";
+import type { ManualOffsets } from "./manualInspection";
 import AnimatedDrawer from "./AnimatedDrawer";
 import ExplodablePanel from "./ExplodablePanel";
 
-export default function SceneTransforms({ model, drawers, positions, maximumMm, mode, amount, plan, visible, selectedIds, onSelect, onBusy }: {
+export default function SceneTransforms({ model, drawers, positions, maximumMm, mode, amount, plan, visible, selectedIds, onSelect, onBusy, manualOffsets, inspectionActive, inspectionId }: {
+  manualOffsets: ManualOffsets; inspectionActive: boolean; inspectionId: string | null;
   model: PreviewModel; drawers: DrawerGroup[]; positions: DrawerPositions; maximumMm: number;
   mode: ExplosionMode; amount: number; plan: ExplosionPlan; visible: Record<PanelRole, boolean>;
   selectedIds: string[]; onSelect: (ids: string[]) => void; onBusy: (busy: boolean) => void;
@@ -20,7 +23,7 @@ export default function SceneTransforms({ model, drawers, positions, maximumMm, 
   const frame = useRef(initialVisualFrame(mode));
   const reportedBusy = useRef(false);
   const invalidate = useThree(s => s.invalidate), get = useThree(s=>s.get);
-  useEffect(() => { invalidate(); }, [positions, maximumMm, mode, amount, plan, visible, invalidate]);
+  useEffect(() => { invalidate(); }, [positions, maximumMm, mode, amount, plan, visible, manualOffsets, inspectionActive, invalidate]);
   useFrame((_, delta) => {
     const next = advanceVisualFrame(frame.current, mode, amount, drawers, positions, maximumMm, delta);
     frame.current = next;
@@ -34,7 +37,8 @@ export default function SceneTransforms({ model, drawers, positions, maximumMm, 
       panelNodes.current.get(panel.component.id)?.position.set(translation[0], translation[1], translation[2]);
     }
     // Read-only renderer evidence, never an engineering or selection authority.
-    const canvas=get().gl.domElement, observed=JSON.stringify({drawers:Object.fromEntries([...drawerNodes.current].map(([id,node])=>[id,node.position.toArray()])),panels:Object.fromEntries([...panelNodes.current].map(([id,node])=>[id,node.position.toArray()]))});
+    get().scene.updateMatrixWorld(true);
+    const canvas=get().gl.domElement, observed=JSON.stringify({drawers:Object.fromEntries([...drawerNodes.current].map(([id,node])=>[id,node.position.toArray()])),panels:Object.fromEntries([...panelNodes.current].map(([id,node])=>[id,node.position.toArray()])),manual:Object.fromEntries(model.panels.map(p=>{const node=panelNodes.current.get(p.component.id)?.getObjectByName(`manual-inspection:${p.component.id}`);return [p.component.id,node?.position.toArray()??[0,0,0]];})),worldCenters:Object.fromEntries(model.panels.map(p=>{const node=panelNodes.current.get(p.component.id)?.getObjectByName(p.component.id);return [p.component.id,node?.getWorldPosition(new Vector3()).toArray()??null];}))});
     if(canvas.dataset.visualTransforms!==observed)canvas.dataset.visualTransforms=observed;
     const busy = amount > 0 || next.amount > 0;
     if (reportedBusy.current !== busy) { reportedBusy.current = busy; onBusy(busy); }
@@ -46,9 +50,9 @@ export default function SceneTransforms({ model, drawers, positions, maximumMm, 
   return (
     <>
       {model.panels.filter(p => !movingIds.has(p.component.id)).map(panel => (
-        <ExplodablePanel key={panel.component.id} panel={panel} visible={visible[panel.role]} selected={selectedIds.includes(panel.component.id)} register={registerPanel} onSelect={onSelect} />
+        <ExplodablePanel key={panel.component.id} panel={panel} visible={visible[panel.role]} selected={selectedIds.includes(panel.component.id)} register={registerPanel} onSelect={onSelect} manualOffsets={manualOffsets} inspectionActive={inspectionActive && inspectionId===panel.component.id} />
       ))}
-      {drawers.map(drawer => <AnimatedDrawer key={drawer.id} drawer={drawer} visible={visible} highlightedIds={selectedIds} registerDrawer={registerDrawer} registerPanel={registerPanel} onSelect={onSelect} />)}
+      {drawers.map(drawer => <AnimatedDrawer key={drawer.id} drawer={drawer} visible={visible} highlightedIds={selectedIds} registerDrawer={registerDrawer} registerPanel={registerPanel} onSelect={onSelect} manualOffsets={manualOffsets} inspectionActive={inspectionActive} inspectionId={inspectionId} />)}
     </>
   );
 }

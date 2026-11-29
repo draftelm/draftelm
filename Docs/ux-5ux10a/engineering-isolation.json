@@ -1,0 +1,49 @@
+{
+  "phase": "5UX.10A",
+  "engineeringComparisons": [
+    {
+      "width": 1590,
+      "equal": true,
+      "beforeSHA256": "7b43f6717312f36f0091d866d0454846aac04def61fa2f416984ad5025cc69b5",
+      "afterSHA256": "7b43f6717312f36f0091d866d0454846aac04def61fa2f416984ad5025cc69b5",
+      "sourceRevisionUnchanged": true,
+      "physicalPanels": 29,
+      "schemaVersion": 1
+    },
+    {
+      "width": 1440,
+      "equal": true,
+      "beforeSHA256": "87fa917cdc39ea9b355344d0ed57a20bb321a5b68748cfd53334e3d3d504618c",
+      "afterSHA256": "87fa917cdc39ea9b355344d0ed57a20bb321a5b68748cfd53334e3d3d504618c",
+      "sourceRevisionUnchanged": true,
+      "physicalPanels": 29,
+      "schemaVersion": 1
+    },
+    {
+      "width": 1024,
+      "equal": true,
+      "beforeSHA256": "9e7089b8f942d756d98622fcb67f6b3fc84f650afa289ed2f877ecb8d7e78d62",
+      "afterSHA256": "9e7089b8f942d756d98622fcb67f6b3fc84f650afa289ed2f877ecb8d7e78d62",
+      "sourceRevisionUnchanged": true,
+      "physicalPanels": 29,
+      "schemaVersion": 1
+    },
+    {
+      "width": 390,
+      "equal": true,
+      "beforeSHA256": "e16d97e0d09023d4ff07a73dc49b8d5ce028ad3af7980782159026802d3292c4",
+      "afterSHA256": "e16d97e0d09023d4ff07a73dc49b8d5ce028ad3af7980782159026802d3292c4",
+      "sourceRevisionUnchanged": true,
+      "physicalPanels": 29,
+      "schemaVersion": 1
+    }
+  ],
+  "allManufacturingSVGAndDecodedPDFStreamsEqual": true,
+  "allCustomerSVGAndDecodedPDFStreamsEqual": true,
+  "manufacturingPages": {
+    "Custom": 16,
+    "Workshop": 12,
+    "Detailed Engineering": 17
+  },
+  "customerPages": 3
+}

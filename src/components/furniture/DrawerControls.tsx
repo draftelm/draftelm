@@ -4,6 +4,7 @@ import { clampDemoTravel, MAX_DEMO_TRAVEL_MM } from "./drawerMotion";
 import type { PanelRole } from "./viewerGeometry";
 
 interface Props {
+  travelId?: string;
   compact?: boolean;
   suspended: boolean;
   drawers: DrawerGroup[];
@@ -17,7 +18,7 @@ interface Props {
   onReset: () => void;
 }
 
-export default function DrawerControls({ compact=false,suspended, drawers, positions, selectedIds, travelInput, visible, onSelect, onOpening, onTravel, onReset }: Props) {
+export default function DrawerControls({ travelId="demo-drawer-travel",compact=false,suspended, drawers, positions, selectedIds, travelInput, visible, onSelect, onOpening, onTravel, onReset }: Props) {
   const requested = travelInput.trim() === "" ? NaN : Number(travelInput);
   const effective = clampDemoTravel(requested);
   const invalidTravel = !Number.isFinite(requested) || requested < 0 || requested > MAX_DEMO_TRAVEL_MM;
@@ -27,7 +28,7 @@ export default function DrawerControls({ compact=false,suspended, drawers, posit
       {compact?<details className="tools-limits"><summary>Demo motion · limits</summary><p className="mt-2 text-sm text-amber-200">Visualisation only — demonstration travel, not verified runner movement. Multiple open drawers do not demonstrate stability or safe use.</p></details>:<p className="mt-2 text-sm text-amber-200">Visualisation only — demonstration travel, not verified runner movement. Multiple open drawers do not demonstrate stability or safe use.</p>}
       {suspended && <p className="mt-2 text-sm text-amber-200">Opening paused during explosion/reassembly. Slider values are saved; Reset Drawers clears only those saved openings.</p>}
       <div className="mt-4 flex flex-wrap items-center gap-4 text-sm">
-        <label htmlFor="demo-drawer-travel">Demo maximum travel (mm)<input id="demo-drawer-travel" type="number" min="0" max={MAX_DEMO_TRAVEL_MM} step="1" value={travelInput} aria-invalid={invalidTravel} className="ml-3 w-24 rounded-lg border border-white/20 bg-slate-900 px-3 py-2" onChange={e => onTravel(e.target.value)} /></label>
+        <label htmlFor={travelId}>Demo maximum travel (mm)<input id={travelId} type="number" min="0" max={MAX_DEMO_TRAVEL_MM} step="1" value={travelInput} aria-invalid={invalidTravel} className="ml-3 w-24 rounded-lg border border-white/20 bg-slate-900 px-3 py-2" onChange={e => onTravel(e.target.value)} /></label>
         <span className="text-slate-400" role="status">Effective demonstration limit: {effective} mm · viewer cap {MAX_DEMO_TRAVEL_MM} mm</span>
       </div>
       {invalidTravel && <p className="mt-2 text-sm text-amber-200">Enter a finite value from 0 to {MAX_DEMO_TRAVEL_MM} mm. The visual limit is clamped; a blank or non-finite value closes travel to 0 mm.</p>}

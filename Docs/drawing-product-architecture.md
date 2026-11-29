@@ -1,4 +1,6 @@
-# Drawing product architecture — after Phase 5UX.9C
+# Drawing product architecture — after Phase 5UX.9C.1
+
+**Current gate:** [5UX.9C.1 Manufacturing corrections](5ux9c1-manufacturing-drawing-corrections.md) awaits product-owner visual acceptance before Phase 5UX.10A. Historical handoffs below are superseded by the final 9C.1 section.
 
 29 November 2026. Original 8B product proposal, updated through the [5UX.9A audience foundation](5ux9a-drawing-audience-architecture.md) and implemented [5UX.9B Customer generation](5ux9b-customer-drawing-generation.md). Phase 5UX.9C deliberately improves Manufacturing presentation under the revised invariant regression policy; original outputs remain preserved as baseline evidence. Historical wireframes and review proposals below are explicitly future designs where they exceed the implemented boundary.
 
@@ -146,3 +148,11 @@ Fresh Manufacturing workflows use first-angle real view placement; saved third-a
 `metadataValidation.ts` strengthens the shared source boundary with printed project/company/fields/revision/number/total/format/status checks. `presentationValidation.ts` adds conservative print-review diagnostics and an actual-font physical PDF-page bound gate. These are presentation safeguards, not release authority. Exact current source guards, asynchronous export cancellation, package recipes and exact component navigation retain their existing owners.
 
 Customer engine/types/preferences/PDF writer, project parser, application viewers and workspace components are unchanged by 9C. Original Customer fixtures remain acceptance requirements. The original Manufacturing sheet membership/order remains 11 Workshop / 15 Detailed / 16 reference Custom; other source/paper counts are reported in the phase evidence. A4–A1 were already implemented; A0 is a dimensional architecture reference only. The [internal policy](standards/draftelm-drawing-presentation-policy.md) distinguishes implemented conventions from licensed verification still pending.
+
+## Phase 5UX.9C.1 — corrected Manufacturing presentation and information selection
+
+The [corrections report](5ux9c1-manufacturing-drawing-corrections.md) supersedes the earlier 9C handoff. Customer generation, persistence, UI and authoritative furniture/manufacturing owners remain unchanged. `planning/explosion.ts` now preserves physical parallel-layer order; root scenes reserve a fitted 14 mm paper annotation gap between rigid groups and carcass. Expected internal-group concealment remains explicitly identified and is distinct from unintended overlap or insufficient printed clearance.
+
+GA reserves its top-right list before arranging aligned supporting projections. Large lists use AP continuations, retaining readable text. Shared GA/assembly/component sheets now carry useful purpose-specific notes. `informationPolicy.ts` classifies existing numerical information and supplies a concise Workshop WR register and detailed ED source/diagnostic/auxiliary-reference register. Register content is independently reconstructed at the render/export boundary. Shared IDs/values and engineering revision remain identical; printed audience headers and bound profile IDs distinguish editions. WR/ED prefixes identify their own information purpose, while existing sequential numbering follows actual document order.
+
+Reference package counts change **11/15/16 → 12/17/16** (Workshop/Detailed/Custom), for one WR and two ED pages. Custom still uses literal selected contents and exact selected-panel navigation. Existing schedule requirements, physical maps, catalogue/variant semantics, draft isolation and readiness/purchasing exclusions remain intact. Original fixtures and 9C evidence are retained; corrected presentation gets a separate fixture and concise gallery. Owner visual acceptance of this phase precedes Phase 5UX.10A.

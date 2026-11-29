@@ -15,6 +15,9 @@ import "./contextual-inspector.css";
 import "./advanced-inspection.css";
 import "../presentation/forms.css";
 import WorkspaceDialog, { RetainedSurface } from "../presentation/WorkspaceDialog";
+import ManualMovementControls from "./ManualMovementControls";
+import { EMPTY_MANUAL_OFFSETS, manualOffsetFor, reconcileManualInspection, setManualOffset, ZERO_MANUAL_OFFSET } from "./manualInspection";
+import type { ManualInspectionState, ManualOffset } from "./manualInspection";
 import ModelToolsPanel from "./ModelToolsPanel";
 import WorkspaceNavigation from "./WorkspaceNavigation";
 import WorkspaceMenu from "./WorkspaceMenu";
@@ -28,6 +31,7 @@ import PanelManufacturingEditor from "./PanelManufacturingEditor";
 import type { ManufacturingProjectHandle } from "./PanelManufacturingEditor";
 import ProjectFileControls from "./ProjectFileControls";
 import type { DraftelmProjectFile, ManufacturingSessionSnapshot, ProjectContent } from "../../project/projectFile";
+import { panelLabel } from "../../manufacturing/schedulePresentation";
 import { manufacturingFingerprint } from "../../manufacturing";
 import WorkspaceTabs from "./WorkspaceTabs";
 import ConfirmProjectAction from "./ConfirmProjectAction";
@@ -97,6 +101,22 @@ function FurnitureProjectSession({ unified, initialFile, onReplace, onOriginal }
     const result = generateFurniture(specification);
     return { specification, result, model: createPreviewModel(result) };
   }, [inputs, sourceSpecification]);
+  const [manualState, setManualState] = useState<ManualInspectionState>(() => ({ sourceRevision: result.specificationRevision, offsets: EMPTY_MANUAL_OFFSETS }));
+  const [inspectionActive, setInspectionActive] = useState(false);
+  const [manualStatus, setManualStatus] = useState("Inspection positions only · no engineering changes.");
+  const occurrenceIds = model.panels.map(p => p.component.id);
+  const componentLabels = Object.fromEntries(model.panels.map(p => {
+    const side = ({ left: "Left", right: "Right", "box-front": "Internal front", rear: "Rear" } as Record<string, string>)[p.component.id.split("/").at(-1)!];
+    return [p.component.id, `${panelLabel(result, p.component.id)}${side ? ` · ${side}` : ""}`];
+  }));
+  const inspection = reconcileManualInspection(manualState, result.specificationRevision, occurrenceIds);
+  // Reconcile before children render, so a changed source never displays stale transforms.
+  if (inspection !== manualState) {
+    setManualState(inspection);
+    setManualStatus("Geometry changed · manual offsets cleared for changed or removed components.");
+  }
+  const manualOffsets = inspection.offsets;
+  const movedCount = Object.keys(manualOffsets).length;
   const selection = selectPanels(requestedSelection.ids, model.panels, requestedSelection.activeId);
   const drawers = useMemo(() => groupDrawerPanels(result.assemblies, model), [result.assemblies, model]);
   const positions = useMemo(() => reconcileDrawerPositions(drawers, drawerPositions), [drawers, drawerPositions]);
@@ -133,7 +153,23 @@ function FurnitureProjectSession({ unified, initialFile, onReplace, onOriginal }
     if (amount > 0) setExplosionBusy(true);
     else if (!rendererReady) setExplosionBusy(false);
   }
+  function moveSelected(value: ManualOffset) {
+    if (selection.ids.length !== 1) return;
+    setManualState({ sourceRevision: result.specificationRevision, offsets: setManualOffset(manualOffsets, selection.ids[0], value, occurrenceIds) });
+    setManualStatus(`XYZ offsets set for ${componentLabels[selection.ids[0]]} · visual inspection only.`);
+  }
+  function resetSelectedManual() {
+    if (selection.ids.length !== 1) return;
+    setManualState({ sourceRevision: result.specificationRevision, offsets: setManualOffset(manualOffsets, selection.ids[0], ZERO_MANUAL_OFFSET, occurrenceIds) });
+    setManualStatus("Selected component reset · other manual offsets, explosion and drawers retained.");
+  }
+  function resetManualOffsets() {
+    setManualState({ sourceRevision: result.specificationRevision, offsets: EMPTY_MANUAL_OFFSETS });
+    setManualStatus("All manual offsets reset · camera and selection retained.");
+  }
+  function resetAssembly() { clearVisualState(); setManualStatus("Assembly reset · manual offsets, explosion and drawer openings cleared."); }
   function clearVisualState() {
+    resetManualOffsets();
     setDrawerPositions({}); setExplosionAmount(0); setExplosionBusy(false);
   }
   function reset() {
@@ -178,15 +214,15 @@ function FurnitureProjectSession({ unified, initialFile, onReplace, onOriginal }
           {unified && <UnifiedPartsTree source={result} activeId={selection.activeId} onSelect={onSelect} />}
         </section>
         <section id="workspace-live-model" className="overflow-hidden rounded-2xl border border-white/10 bg-[#101b2b]" aria-label="Interactive furniture model">
-          <div className="model-command-bar flex items-center justify-between border-b border-white/10 px-4 py-3 text-sm"><span className="model-display-status" aria-live="polite">{model.error ? "Preview unavailable" : `${model.panels.length} physical panels${unified?" · "+(cameraMode==="automatic"?"Automatic fit":"Manual view"):""}`}</span><div className="model-toolbar-actions">
+          <div className="model-command-bar flex items-center justify-between border-b border-white/10 px-4 py-3 text-sm"><span className="model-display-status" aria-live="polite">{model.error ? "Preview unavailable" : `${model.panels.length} physical panels${inspectionActive?" · Move Component active":""}${movedCount ? ` · Inspection: ${movedCount} displaced` : ""}${unified?" · "+(cameraMode==="automatic"?"Automatic fit":"Manual view"):""}`}</span><div className="model-toolbar-actions">
             {unified && <><button type="button" className="mobile-parts-launcher" onClick={()=>setPartsOpen(true)}><WorkspaceIcon name="parts"/>Parts</button><button type="button" className="workspace-pane-toggle" aria-label={treeCollapsed?"Show parts":"Hide parts tree"} aria-expanded={!treeCollapsed} onClick={()=>setTreeCollapsed(!treeCollapsed)}><WorkspaceIcon name="parts"/>Parts</button><button type="button" className="workspace-pane-toggle" aria-label={inspectorCollapsed?"Show inspector":"Hide inspector"} aria-expanded={!inspectorCollapsed} onClick={()=>setInspectorCollapsed(!inspectorCollapsed)}><WorkspaceIcon name="inspector"/>Inspector</button><WorkspaceMenu label="Layers" icon="layers" className="model-layers-menu">{layerControls}</WorkspaceMenu><button type="button" aria-expanded={toolsOpen} aria-controls="live-model-tools" onClick={()=>setToolsOpen(!toolsOpen)}><WorkspaceIcon name="tools"/>Model tools</button></>}
-            {unified&&<button type="button" disabled={!!model.error} onClick={()=>setFitRequest(r=>({serial:r.serial+1,selectionOnly:false}))}><WorkspaceIcon name="fit"/>Fit model</button>}<button type="button" disabled={!!model.error} className="rounded border border-white/20 px-3 py-1 disabled:opacity-40" onClick={() => setResetKey(k => k + 1)}>{unified&&<WorkspaceIcon name="reset"/>}Reset view</button>
+            {!unified&&<button type="button" aria-expanded={toolsOpen} aria-controls="live-model-tools" onClick={()=>setToolsOpen(!toolsOpen)}>Model tools</button>}{unified&&<button type="button" disabled={!!model.error} onClick={()=>setFitRequest(r=>({serial:r.serial+1,selectionOnly:false}))}><WorkspaceIcon name="fit"/>Fit model</button>}<button type="button" disabled={!!model.error} className="rounded border border-white/20 px-3 py-1 disabled:opacity-40" onClick={() => setResetKey(k => k + 1)}>{unified&&<WorkspaceIcon name="reset"/>}Reset view</button>
             {unified&&<button type="button" className="workspace-model-maximise" aria-pressed={modelExpanded} onClick={()=>setModelExpanded(!modelExpanded)}><WorkspaceIcon name={modelExpanded?"restore":"maximise"}/>{modelExpanded?"Restore layout":"Maximise model"}</button>}
           </div></div>
           <div className="h-[450px] touch-none sm:h-[570px]" aria-label="3D panel canvas">
-            {model.error ? <div role="status" className="flex h-full items-center justify-center p-8 text-center text-amber-200">{model.error}</div> : <ViewerBoundary onFailure={() => rendererStatus(false)}><FurnitureCanvas modelFirst={unified} fitRequest={fitRequest} onCameraModeChange={setCameraMode} key={result.specificationRevision} model={model} drawers={drawers} positions={positions} maximumMm={maximumMm} visible={visible} background={unified ? "#f0f3f6" : undefined} selectedIds={unified ? selection.ids : motionSelection.highlightedIds} onSelect={onSelect} resetKey={resetKey} explosionMode={explosionMode} explosionAmount={explosionAmount} explosionBusy={explosionBusy} onExplosionBusy={setExplosionBusy} onRendererReady={rendererStatus} /></ViewerBoundary>}
-          {unified&&(explosionAmount>0||explosionBusy)&&<aside className="model-assembly-state" aria-label="Assembly display state"><span role="status">{explosionAmount>0?`Exploded view · ${Math.round(explosionAmount*100)}%`:"Reassembling…"}</span>{explosionAmount>0&&<button type="button" onClick={()=>{changeExplosion(0);requestAnimationFrame(()=>document.querySelector<HTMLElement>('#workspace-live-model [aria-controls="live-model-tools"]')?.focus({preventScroll:true}));}}>Reset assembly</button>}</aside>}
-          {unified && <ModelToolsPanel explosion={<ExplosionControls compact mode={explosionMode} amount={explosionAmount} disabled={!!model.error} busy={explosionAmount > 0 || explosionBusy} onMode={setExplosionMode} onAmount={changeExplosion} onReset={() => changeExplosion(0)} />} drawers={<DrawerControls compact suspended={explosionAmount > 0 || explosionBusy} drawers={drawers} positions={positions} selectedIds={motionSelection.drawerIds} travelInput={travelInput} visible={visible} onSelect={selectDrawer} onOpening={(id, value) => setDrawerPositions(current => setDrawerOpening(drawers, current, id, value))} onTravel={setTravelInput} onReset={() => setDrawerPositions(resetDrawerPositions(drawers))} />} open={toolsOpen} onClose={()=>{setToolsOpen(false);document.querySelector<HTMLElement>('#workspace-live-model [aria-controls="live-model-tools"]')?.focus();}}>      <button type="button" disabled={!selection.ids.length} onClick={()=>setFitRequest(r=>({serial:r.serial+1,selectionOnly:true}))}>Fit selected panel</button>
+            {model.error ? <div role="status" className="flex h-full items-center justify-center p-8 text-center text-amber-200">{model.error}</div> : <ViewerBoundary onFailure={() => rendererStatus(false)}><FurnitureCanvas manualOffsets={manualOffsets} inspectionActive={inspectionActive} inspectionId={selection.ids.length===1?selection.ids[0]:null} modelFirst={unified} fitRequest={fitRequest} onCameraModeChange={setCameraMode} key={result.specificationRevision} model={model} drawers={drawers} positions={positions} maximumMm={maximumMm} visible={visible} background={unified ? "#f0f3f6" : undefined} selectedIds={unified ? selection.ids : motionSelection.highlightedIds} onSelect={onSelect} resetKey={resetKey} explosionMode={explosionMode} explosionAmount={explosionAmount} explosionBusy={explosionBusy} onExplosionBusy={setExplosionBusy} onRendererReady={rendererStatus} /></ViewerBoundary>}
+          {(movedCount>0||unified&&(explosionAmount>0||explosionBusy))&&<aside className="model-assembly-state" aria-label="Assembly display state"><span role="status">{movedCount>0?`Visual inspection · ${movedCount} displaced panel${movedCount===1?"":"s"}${explosionAmount>0?" · exploded":""}`:explosionAmount>0?`Exploded view · ${Math.round(explosionAmount*100)}%`:"Reassembling…"}</span>{(explosionAmount>0||movedCount>0)&&<button type="button" onClick={()=>{resetAssembly();requestAnimationFrame(()=>document.querySelector<HTMLElement>('#workspace-live-model [aria-controls="live-model-tools"]')?.focus({preventScroll:true}));}} title="Reset manual offsets, automatic explosion and drawer openings">Reset assembly</button>}</aside>}
+          {<ModelToolsPanel onInspectionActive={setInspectionActive} movement={<ManualMovementControls key={`${result.specificationRevision}:${selection.ids.join("|")}`} panels={model.panels} labels={componentLabels} selectedIds={selection.ids} offset={selection.ids.length===1?manualOffsetFor(manualOffsets,selection.ids[0]):ZERO_MANUAL_OFFSET} movedCount={movedCount} status={manualStatus} onSelect={onSelect} onSet={moveSelected} onResetSelected={resetSelectedManual} onResetAll={resetManualOffsets}/>} explosion={<ExplosionControls compact mode={explosionMode} amount={explosionAmount} disabled={!!model.error} busy={explosionAmount > 0 || explosionBusy} onMode={setExplosionMode} onAmount={changeExplosion} onReset={() => changeExplosion(0)} />} drawers={<DrawerControls travelId="live-demo-drawer-travel" compact suspended={explosionAmount > 0 || explosionBusy} drawers={drawers} positions={positions} selectedIds={motionSelection.drawerIds} travelInput={travelInput} visible={visible} onSelect={selectDrawer} onOpening={(id, value) => setDrawerPositions(current => setDrawerOpening(drawers, current, id, value))} onTravel={setTravelInput} onReset={() => setDrawerPositions(resetDrawerPositions(drawers))} />} open={toolsOpen} onClose={()=>{setToolsOpen(false);document.querySelector<HTMLElement>('#workspace-live-model [aria-controls="live-model-tools"]')?.focus();}}>      {unified && <button type="button" disabled={!selection.ids.length} onClick={()=>setFitRequest(r=>({serial:r.serial+1,selectionOnly:true}))}>Fit selected panel</button>}
 
 </ModelToolsPanel>}
           </div>

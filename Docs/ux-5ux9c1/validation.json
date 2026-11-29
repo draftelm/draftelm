@@ -1,0 +1,753 @@
+{
+  "phase": "5UX.9C.1",
+  "checkpoint": "4aa4da79953f38e6bb6b0fab957b68b644dcbccf",
+  "cases": [
+    {
+      "key": "reference",
+      "engineeringInvariantsEqual": true,
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "coreFunctionalRelationships": 26,
+      "oldPages": 16,
+      "newPages": 16,
+      "minimumPrintedGroupClearanceMm": 13.999999999999995,
+      "unresolvedUnintendedDiagnostics": [],
+      "intentionalOcclusions": [
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-1/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-1/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-2/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-2/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-3/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-3/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-4/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-4/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        }
+      ],
+      "printFindings": [],
+      "compositionDiagnostics": [],
+      "changedSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001"
+      ],
+      "profileCounts": {
+        "old": {
+          "workshop": 11,
+          "detailed": 15,
+          "custom": 16
+        },
+        "new": {
+          "workshop": 12,
+          "detailed": 17,
+          "custom": 16
+        }
+      }
+    },
+    {
+      "key": "first-angle",
+      "engineeringInvariantsEqual": true,
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "coreFunctionalRelationships": 26,
+      "oldPages": 16,
+      "newPages": 16,
+      "minimumPrintedGroupClearanceMm": 13.999999999999995,
+      "unresolvedUnintendedDiagnostics": [],
+      "intentionalOcclusions": [
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-1/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-1/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-2/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-2/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-3/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-3/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-4/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-4/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        }
+      ],
+      "printFindings": [],
+      "compositionDiagnostics": [],
+      "changedSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001"
+      ]
+    },
+    {
+      "key": "three-drawers",
+      "engineeringInvariantsEqual": true,
+      "panels": 23,
+      "nominalMeasurements": 69,
+      "coreFunctionalRelationships": 20,
+      "oldPages": 15,
+      "newPages": 15,
+      "minimumPrintedGroupClearanceMm": 13.999999999999998,
+      "unresolvedUnintendedDiagnostics": [],
+      "intentionalOcclusions": [
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-1/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-1/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-2/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-2/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-3/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-3/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        }
+      ],
+      "printFindings": [],
+      "compositionDiagnostics": [
+        {
+          "code": "poor-utilisation",
+          "sheetId": "CS-001",
+          "viewId": "CS-001-assembled",
+          "message": "Projected envelope uses less than 14% of its allocated frame; review scale or composition."
+        }
+      ],
+      "changedSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001"
+      ]
+    },
+    {
+      "key": "five-drawers",
+      "engineeringInvariantsEqual": true,
+      "panels": 35,
+      "nominalMeasurements": 105,
+      "coreFunctionalRelationships": 32,
+      "oldPages": 16,
+      "newPages": 16,
+      "minimumPrintedGroupClearanceMm": 13.999999999999991,
+      "unresolvedUnintendedDiagnostics": [],
+      "intentionalOcclusions": [
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-1/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-1/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-2/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-2/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-3/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-3/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-4/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-4/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-5/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-5/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        }
+      ],
+      "printFindings": [],
+      "compositionDiagnostics": [],
+      "changedSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001"
+      ]
+    },
+    {
+      "key": "inset",
+      "engineeringInvariantsEqual": true,
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "coreFunctionalRelationships": 26,
+      "oldPages": 16,
+      "newPages": 16,
+      "minimumPrintedGroupClearanceMm": 13.99999999999999,
+      "unresolvedUnintendedDiagnostics": [],
+      "intentionalOcclusions": [
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-1/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-1/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-2/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-2/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-3/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-3/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-4/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-4/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        }
+      ],
+      "printFindings": [],
+      "compositionDiagnostics": [],
+      "changedSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001"
+      ]
+    },
+    {
+      "key": "a4",
+      "engineeringInvariantsEqual": true,
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "coreFunctionalRelationships": 26,
+      "oldPages": 28,
+      "newPages": 28,
+      "minimumPrintedGroupClearanceMm": 13.999999999999996,
+      "unresolvedUnintendedDiagnostics": [],
+      "intentionalOcclusions": [
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-1/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-1/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-2/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-2/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-3/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-3/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-4/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-4/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        }
+      ],
+      "printFindings": [],
+      "compositionDiagnostics": [
+        {
+          "code": "poor-utilisation",
+          "sheetId": "CS-001",
+          "viewId": "CS-001-assembled",
+          "message": "Projected envelope uses less than 14% of its allocated frame; review scale or composition."
+        },
+        {
+          "code": "poor-utilisation",
+          "sheetId": "CS-001",
+          "viewId": "CS-001-exploded",
+          "message": "Projected envelope uses less than 14% of its allocated frame; review scale or composition."
+        }
+      ],
+      "changedSheetIds": [
+        "EA-001",
+        "DS-001",
+        "CS-001"
+      ]
+    },
+    {
+      "key": "a2",
+      "engineeringInvariantsEqual": true,
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "coreFunctionalRelationships": 26,
+      "oldPages": 14,
+      "newPages": 14,
+      "minimumPrintedGroupClearanceMm": 13.999999999999995,
+      "unresolvedUnintendedDiagnostics": [],
+      "intentionalOcclusions": [
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-1/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-1/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-2/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-2/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-3/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-3/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-4/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-4/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        }
+      ],
+      "printFindings": [],
+      "compositionDiagnostics": [
+        {
+          "code": "poor-utilisation",
+          "sheetId": "DS-001",
+          "viewId": "DS-001-assembled",
+          "message": "Projected envelope uses less than 14% of its allocated frame; review scale or composition."
+        }
+      ],
+      "changedSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001"
+      ]
+    },
+    {
+      "key": "a1",
+      "engineeringInvariantsEqual": true,
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "coreFunctionalRelationships": 26,
+      "oldPages": 11,
+      "newPages": 11,
+      "minimumPrintedGroupClearanceMm": 13.999999999999979,
+      "unresolvedUnintendedDiagnostics": [],
+      "intentionalOcclusions": [
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-1/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-1/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-2/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-2/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-3/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-3/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        },
+        {
+          "code": "intentional-occlusion",
+          "componentIds": [
+            "chest/drawer-4/box-front"
+          ],
+          "message": "Intentional rigid-group occlusion: chest/drawer-4/box-front. Retained in scoped list; separated panels on drawer subassembly sheet when included."
+        }
+      ],
+      "printFindings": [],
+      "compositionDiagnostics": [],
+      "changedSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001"
+      ]
+    }
+  ],
+  "protectedPrefixesUnchanged": [
+    "src/furniture/",
+    "src/manufacturing/",
+    "src/project/",
+    "src/components/",
+    "src/drawings/customer/"
+  ],
+  "historicalFixturesUnchanged": [
+    "tests/fixtures/customer-drawings-v1.json",
+    "tests/fixtures/purpose-drawing-packages-v1.json",
+    "tests/fixtures/manufacturing-presentation-v1.json"
+  ],
+  "historical9CEvidenceUnchanged": true,
+  "artifacts": "/tmp/draftelm-9c1-validation",
+  "contextDiagnostics": [
+    {
+      "key": "reference",
+      "sectionDiagnostics": [],
+      "functionalDiagnostics": []
+    },
+    {
+      "key": "three-drawers",
+      "sectionDiagnostics": [
+        "Component label deferred: section-identification:chest/drawer-1/rear.",
+        "Component label deferred: section-identification:chest/carcass/back.",
+        "Component label deferred: section-identification:chest/carcass/base."
+      ],
+      "functionalDiagnostics": []
+    },
+    {
+      "key": "five-drawers",
+      "sectionDiagnostics": [],
+      "functionalDiagnostics": []
+    }
+  ],
+  "baselineTests": {
+    "tests": 1167,
+    "pass": 1167,
+    "fail": 0,
+    "skipped": 0
+  },
+  "finalTests": {
+    "tests": 1195,
+    "pass": 1195,
+    "fail": 0,
+    "skipped": 0,
+    "added": 28
+  },
+  "testsLog": "/private/tmp/draftelm-9c1-validation/tests.log",
+  "broadBrowser": {
+    "result": "PASS",
+    "buildId": "M7n1qAG5mzViFZMEwTScV",
+    "browser": "158.0.8127.37",
+    "checks": 35,
+    "screenshots": 125,
+    "errors": [],
+    "consoleErrors": [],
+    "networkErrors": [],
+    "receipt": "/tmp/draftelm-9c1-validation/browser/verification.json"
+  },
+  "reviewedGallery": {
+    "pages": 12,
+    "actualPDF": "review.pdf",
+    "pageMapping": "gallery-pages.json",
+    "fullEvidence": "/tmp/draftelm-9c1-validation"
+  },
+  "finalFocusedBrowser": {
+    "result": "PASS",
+    "buildId": "MElohL4b80_TWgMsVzk5z",
+    "browser": "158.0.8127.37",
+    "errors": [],
+    "consoleErrors": [],
+    "networkErrors": [],
+    "checks": 6,
+    "screenshots": 28,
+    "receipt": "/tmp/draftelm-9c1-validation/browser-focused/verification.json",
+    "actualPDFInspection": "/tmp/draftelm-9c1-validation/browser-focused/pdf-render",
+    "scope": "Final Manufacturing document, packages, projection, vector/PDF parity and viewer checks after the two final engine-only changes."
+  },
+  "checks": {
+    "typescript": "PASS",
+    "lint": "PASS, zero warnings",
+    "productionWebpack": "PASS",
+    "tests": {
+      "pass": 1195,
+      "fail": 0,
+      "skipped": 0,
+      "added": 28
+    },
+    "frozenBuildInputs": 188,
+    "buildInputDrift": []
+  },
+  "protectedSource": {
+    "allInheritedProtectedFilesMatchCheckpoint": true,
+    "protectedFiles": {
+      "src/furniture/": 9,
+      "src/manufacturing/": 18,
+      "src/project/": 1,
+      "src/components/": 76,
+      "src/drawings/customer/": 5
+    },
+    "inventoriedFeatures": 116,
+    "unchangedLedger": "Docs/ux-5ux9c/feature-coverage.json"
+  },
+  "broadToFinalBuildDelta": [
+    "src/drawings/assemblySheets.ts: only explicitly rigid drawer groups can be intentional occlusions",
+    "src/drawings/functionalDetails.ts: source-validated WR core values count as printed coverage"
+  ],
+  "actualBrowserVectorParity": {
+    "method": "Actual same-capture browser SVG line coordinates and encoded text against actual downloaded PDF; vector coordinates compared to six decimal points in PDF pt, source measurements remain exact in independent invariants",
+    "records": [
+      {
+        "id": "GA-001",
+        "page": 1,
+        "svgLinesMatched": 200,
+        "svgTextRecordsMatched": 53,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "EA-001",
+        "page": 2,
+        "svgLinesMatched": 287,
+        "svgTextRecordsMatched": 75,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "DS-001",
+        "page": 3,
+        "svgLinesMatched": 218,
+        "svgTextRecordsMatched": 78,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "CS-001",
+        "page": 4,
+        "svgLinesMatched": 194,
+        "svgTextRecordsMatched": 69,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "SC-001",
+        "page": 5,
+        "svgLinesMatched": 527,
+        "svgTextRecordsMatched": 43,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "FC-001",
+        "page": 6,
+        "svgLinesMatched": 105,
+        "svgTextRecordsMatched": 51,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "FC-002",
+        "page": 7,
+        "svgLinesMatched": 386,
+        "svgTextRecordsMatched": 41,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "CP-001",
+        "page": 8,
+        "svgLinesMatched": 50,
+        "svgTextRecordsMatched": 51,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "CP-002",
+        "page": 9,
+        "svgLinesMatched": 50,
+        "svgTextRecordsMatched": 51,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "CP-003",
+        "page": 10,
+        "svgLinesMatched": 30,
+        "svgTextRecordsMatched": 32,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "MP-001",
+        "page": 11,
+        "svgLinesMatched": 30,
+        "svgTextRecordsMatched": 50,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "MS-001",
+        "page": 12,
+        "svgLinesMatched": 380,
+        "svgTextRecordsMatched": 218,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "MS-002",
+        "page": 13,
+        "svgLinesMatched": 340,
+        "svgTextRecordsMatched": 197,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "MS-003",
+        "page": 14,
+        "svgLinesMatched": 340,
+        "svgTextRecordsMatched": 198,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "MS-004",
+        "page": 15,
+        "svgLinesMatched": 340,
+        "svgTextRecordsMatched": 197,
+        "paperMm": [
+          420,
+          297
+        ]
+      },
+      {
+        "id": "HW-001",
+        "page": 16,
+        "svgLinesMatched": 116,
+        "svgTextRecordsMatched": 97,
+        "paperMm": [
+          420,
+          297
+        ]
+      }
+    ],
+    "rasterImages": 0
+  },
+  "actualBrowserPackages": {
+    "custom": 16,
+    "workshop": 12,
+    "detailed": 17
+  },
+  "logs": {
+    "baseline-tests.log": {
+      "path": "/tmp/draftelm-9c1-validation/baseline-tests.log",
+      "sha256": "1a662d769176df22753679a354c32e6e1fd693786504b7691fd661f86960e8fa"
+    },
+    "tests.log": {
+      "path": "/tmp/draftelm-9c1-validation/tests.log",
+      "sha256": "1b241d559915fc6e042f70f2461e50ca1f3d858d354a6a35adebfd3fd0c292d3"
+    },
+    "typescript.log": {
+      "path": "/tmp/draftelm-9c1-validation/typescript.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lint.log": {
+      "path": "/tmp/draftelm-9c1-validation/lint.log",
+      "sha256": "856f02a706a5653d3f4c8509deee4fc9deb0dd942cb91dc7f74f1835fbc6dc86"
+    },
+    "build.log": {
+      "path": "/tmp/draftelm-9c1-validation/build.log",
+      "sha256": "f05f68a9a5346cfdca8e5a0b0e9aa9e29a0d6419e486edc62841972ece3794da"
+    },
+    "generation.log": {
+      "path": "/tmp/draftelm-9c1-validation/generation.log",
+      "sha256": "a107dd5b66aa18bb9254eaa39ce54232d582668b9d7b8859e038a2ea0b121154"
+    },
+    "audit.log": {
+      "path": "/tmp/draftelm-9c1-validation/audit.log",
+      "sha256": "4947f058844efa9f16eaec896f4036b6c14e45c6cdf9b3a3d3b3e21d6a9841de"
+    },
+    "browser.log": {
+      "path": "/tmp/draftelm-9c1-validation/browser.log",
+      "sha256": "7ba4ba99ddf81d84d07c8aad98650a93de3e35b3fbbc7397e752259c174a821b"
+    },
+    "browser-focused.log": {
+      "path": "/tmp/draftelm-9c1-validation/browser-focused.log",
+      "sha256": "4f51b4fef5ac77b1de85e838314f1a1534ddf2f3bf3130703bd86bf817a1df6f"
+    }
+  }
+}

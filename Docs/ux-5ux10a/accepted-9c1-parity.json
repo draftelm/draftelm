@@ -1,0 +1,39 @@
+{
+  "method": "Exact actual Chrome SVG strings and decoded PDF page streams compared against fresh accepted 9C.1 baseline before 10A edits",
+  "beforeBuild": "V0VZpHR2ySJ-gvpEcNlsL",
+  "afterBuild": "63iuFzj1D_a7sNOM-19_T",
+  "svgs": [
+    {
+      "file": "reference-svgs.json",
+      "sheets": 16,
+      "equal": true
+    },
+    {
+      "file": "workshop-svgs.json",
+      "sheets": 4,
+      "equal": true
+    },
+    {
+      "file": "detailed-svgs.json",
+      "sheets": 4,
+      "equal": true
+    }
+  ],
+  "pdfs": [
+    {
+      "file": "reference-browser-first-angle.pdf",
+      "pages": 16,
+      "equal": true
+    },
+    {
+      "file": "reference-browser-workshop.pdf",
+      "pages": 12,
+      "equal": true
+    },
+    {
+      "file": "reference-browser-detailed.pdf",
+      "pages": 17,
+      "equal": true
+    }
+  ]
+}

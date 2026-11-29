@@ -1,4 +1,4 @@
-# Feature preservation matrix — through Phase 5UX.9B
+# Feature preservation matrix — through Phase 5UX.10A
 
 Original audit: 28 November 2026, source `0af93f1`, production build `4aA6GdTNWitILiLmYpDxC`. Its original rows retain the then-proposed destinations. Implementation updates and current ledgers below record actual access through 5UX.9B and supersede historical paths where changed. No feature is authorised for removal.
 
@@ -414,3 +414,20 @@ All 116 inventoried features retain their existing state owners/access paths. No
 Current evidence: [phase report](5ux9c-manufacturing-drawing-presentation.md), [116-entry coverage ledger](ux-5ux9c/feature-coverage.json), [repository integrity](ux-5ux9c/validation/repository-integrity.json), [engineering/intentional-output comparison](ux-5ux9c/validation/output-comparison.json), [production Chrome receipt](ux-5ux9c/after/verification.json) and [actual PDF gallery](ux-5ux9c/index.html). The inherited browser preservation workflows are rerun, including exact component return, pending drafts, reviewed Apply, pins, Save/Open/recovery and one WebGL context. Optional advanced fields are not all reauthored individually; unchanged-owner/source accounting complements representative execution.
 
 Reference packages retain 11/15/16 sheets. Customer CD-001/002/003, colour/monochrome, A3/A4, metadata/preferences/selection/PDF and optional v1 settings remain protected by unchanged fixtures and browser checks. All readiness/compliance flags remain false; hardware approved purchasing remains excluded. Manual XYZ, verified cutting/finished sizes, nesting, machining and release remain separate phases.
+
+## Phase 5UX.9C.1 — engineering drawing correction boundary
+
+The [correction report](5ux9c1-manufacturing-drawing-corrections.md) preserves all **116** inventoried feature definitions and their existing owners/access paths. The historical 9C coverage ledger remains unchanged. No authoritative furniture/manufacturing, project parser, Customer engine or application component file is edited. This phase changes only Manufacturing algorithms/information selection and their tests/evidence.
+
+Front-layer ordering is corrected without changing physical IDs/BOM/assembled geometry. Root explosion gains scale-aware separation and explicit distinction between intentional occlusion and unresolved visibility/clearance. GA lists reserve the top-right region or continue on AP sheets. Named Workshop/Detailed add useful shared-sheet annotations and WR/ED information registers; reference counts become **12/17/16**, with Custom selection preserved. Customer fixtures and settings, exact panel navigation/return, reviewed Apply/draft/Undo/Restore, variants/pins, one WebGL context, false readiness and unverified purchasing exclusions retain their prior protection. The phase receipt distinguishes actual rerun tests/browser checks from inherited coverage; it does not claim all optional controls were individually reauthored.
+
+
+## Phase 5UX.10A — numeric manual inspection preservation
+
+The original **116 inventory rows and identities remain intact**, including seven contextual inspector categories, Full Advanced, Technical References, both workspaces, BOM/Schedule/Issues, Customer/Manufacturing Drawings, schema-v1 Save/Open, reviewed scope/consent and Undo/Restore. The product owner has visually accepted 9C.1; no drawing refinement or fixture replacement is part of 10A.
+
+Owner P now additionally owns a session-only exact-occurrence XYZ map. Owner V renders one independent manual group per physical panel under its existing automatic presentation transforms. No engineering/project/drawing store is added. **Model tools → Move Component** is a labelled floating entry in both workspaces; shared mesh/tree/BOM selection and an explicit exact chooser determine one panel. Signed numeric input, independently retained offsets, axis feedback and manual resets extend V02/V03/V04/V05/V06 without removing their existing commands. Combined Reset assembly explicitly resets manual, explosion and drawer display movement; Reset view remains camera-only.
+
+Retained surfaces preserve offsets and one Canvas through BOM and linked Drawing Review. New/Open/source geometry changes clear them. Manufacturing dimensions, exact IDs, BOM/variants, physical faces/edges/grain, catalogue pins, applied records, review/drafts/consent, source/drawing revisions and file dirty semantics remain in their original owners. Save omits offsets. Manufacturing readiness remains false and unverified hardware remains excluded from approved purchasing.
+
+[10A report](5ux10a-manual-component-inspection.md) records current checks and their scope; inherited feature ledgers remain historical evidence. Direct axis dragging and explicit group translation remain deferred. Owner feedback on intelligent drawing scale/space and global paper-mm balloon clearance is recorded only in the roadmap/policy; Customer presentation improvements remain deferred.

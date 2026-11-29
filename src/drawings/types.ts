@@ -110,7 +110,7 @@ export interface DrawingSheet {
   assemblyPartsList?: PlacedAssemblyPartsList;
   annotationModel?: ScopedDrawingAnnotationModel;
   assemblyScope?: { kind: "general" | "exploded" | "drawer" | "carcass"; assemblyIds: string[]; representativeId: string };
-  assemblyDiagnostics?: { code: "projected-overlap" | "concealed-panel"; componentIds: string[]; message: string }[];
+  assemblyDiagnostics?: { code: "projected-overlap" | "concealed-panel" | "intentional-occlusion" | "insufficient-clearance"; componentIds: string[]; message: string }[];
 }
 /** Copies existing BOM data; lengths are nominal blanks, without cutting allowances. */
 export interface DrawingScheduleRow {

@@ -23,3 +23,26 @@
 .live-model-tools-body label { font-size:14px; }
 .live-model-tools-body .tools-limits { margin:8px 0; font-size:13px; }
 .live-model-tools-body .tools-limits p { font-size:13px; }
+.manual-movement-controls { min-width:0; }
+.manual-movement-controls fieldset { min-width:0; margin:6px 0; }
+.manual-movement-controls legend { font-size:13px; font-weight:600; }
+.manual-axis-inputs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin:6px 0; }
+.manual-axis-inputs label { min-width:0; border-top:3px solid; padding-top:3px; }
+.manual-axis-inputs [data-axis=x] { border-color:#ba2532; }
+.manual-axis-inputs [data-axis=y] { border-color:#157341; }
+.manual-axis-inputs [data-axis=z] { border-color:#245ac5; }
+.manual-axis-inputs input { background:#fff; color:#233c43; border:1px solid #8d9fa5; border-radius:4px; padding:4px; }
+.manual-axis-inputs input:focus-visible { outline:2px solid #245b87; outline-offset:2px; }
+.manual-axis-inputs input[aria-invalid=true] { border-color:#ba2532; }
+.manual-reset-actions { display:flex; flex-wrap:wrap; align-items:center; gap:6px; font-size:12px; margin:6px 0; }
+.manual-inspection-notice { color:#344b53; }
+.manual-movement-controls [role=alert] { color:#a3202e; }
+.manual-movement-controls details { font-size:12px; margin-top:8px; }
+.legacy-workspace [aria-label="3D panel canvas"] { position:relative; }
+.live-model-tools:has(#model-motion-tab-move[aria-selected=true]) { height:400px; }
+@media(max-width:760px) { .live-model-tools:has(#model-motion-tab-move[aria-selected=true]) { max-height:92%; } }
+
+.model-display-status { min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+.live-model-tools-body > [role=tablist] { gap:6px; margin:0 0 6px; }
+.live-model-tools-body > [role=tablist] > [role=tab] { flex:0 1 auto; padding:5px 8px; white-space:nowrap; font-size:12px; }

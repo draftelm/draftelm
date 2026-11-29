@@ -32,3 +32,24 @@
 | Next phase | Manual component inspection plan and roadmap | Session-only XYZ display transform; source/BOM/drawing/persistence invariants remain mandatory |
 
 Current receipt: [Phase report](../5ux9c-manufacturing-drawing-presentation.md) · [actual validation logs](../ux-5ux9c/validation/README.md) · [visual gallery](../ux-5ux9c/index.html). Passing this checklist does not resolve tolerances, material/process evidence, verified cutting/finished sizes, hardware installation engineering or manufacturing release.
+
+## Phase 5UX.9C.1 correction gate
+
+The [current report](../5ux9c1-manufacturing-drawing-corrections.md) and [receipt](../ux-5ux9c1/validation.json) supersede the historical 9C handoff above.
+
+| Check | Required evidence |
+| --- | --- |
+| Actual checkpoint and tests | Clean initial `main` at `4aa4da7`; fresh 1,167-test baseline; final checks recorded separately |
+| Front layering | Authoritative assembled contact unchanged; decorative/internal/rear order preserved in world Z and projection; negative-Z fronts, positive-Z rear; exact source-linked balloons/quantities |
+| Root exploded spacing | Actual conservative projected bounds at actual printed scale; at least 14 mm annotation envelope in reviewed reference/three-/five-drawer cases; zero unintended intersections/concealment |
+| Four original findings | Same four internal-front IDs retained as independently established intentional occlusions; no blanket removal of diagnostics |
+| Unsupported fit | Deliberately overfull 12-drawer A4 retains explicit insufficient-clearance / balloon findings |
+| Lists | Reserved top-right GA region, readable lettering, no table/view or balloon/table intersection; AP fallback; first-/third-angle alignment retained |
+| Information purpose | Compare the same GA/DS/CP sheets between Workshop and Detailed; useful annotations/traceability differ; WR required relationships and ED existing diagnostics/reference content validated against source |
+| Numerical consistency | Same source, applied revision, 29 panels, 87 nominal measurements, 26 core relationships, complete BOM/requirements/variant semantics; no invented production/inspection/tolerance data |
+| Packages and exact navigation | Reference 12 Workshop / 17 Detailed / 16 Custom; justified extra registers; literal Custom selection and exact occurrence destinations retained |
+| Customer and workspace | Unchanged Customer fixtures/source; CD-001/002/003, A3/A4, colour/mono, metadata/persistence/PDF; pending isolation, exact return, zoom/pan, linked model and one WebGL context |
+| Real visual evidence | Fresh before/after SVG and actual PDF renders, reference packages, three-/five-drawer and supported paper/construction cases; owner acceptance remains a separate gate |
+| Evidence retention | Original checkpoint untouched; separate reviewed correction fixture; concise gallery/one representative PDF in repository; full local artifacts and regeneration commands documented |
+
+Phase 5UX.10A follows product-owner visual acceptance of these corrections. Manufacturing release, verified cutting sizes and licensed standards assessment remain unresolved.

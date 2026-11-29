@@ -120,6 +120,14 @@ export function functionalDetailSheets(result: FurnitureResult, profile: Drawing
 export function functionalDimensionCoverage(plan: FunctionalDimensionPlan, sheets: DrawingSheet[], enabled: boolean, contextual?: FunctionalContextPresentation | null): FunctionalDimensionCoverage {
   const views = sheets.flatMap(s => s.viewports).filter(v => v.functionalDimension);
   const displayed = new Set(contextual ? contextual.assignments.filter(a => a.state === "placed").map(a => a.requestId) : views.filter(v => v.functionalDimension!.status === "placed").flatMap(v => v.functionalDimension!.requestIds));
+  // A validated Workshop register is a printed presentation of the same core
+  // relationships, even when the profile omits graphical detail viewports.
+  const registerRows = sheets.filter(s => s.id.startsWith("WR-")).flatMap(s => s.table?.rows ?? []);
+  const representatives = registerRows.flatMap(row => plan.requests.filter(r => row.bomId === `register:${r.id}`));
+  for (const request of plan.requests.filter(r => r.required && r.state === "resolved")) {
+    const value = plan.dimensions.find(d => d.id === request.dimensionId)!.valueMm;
+    if (representatives.some(r => r.kind === request.kind && plan.dimensions.find(d => d.id === r.dimensionId)?.valueMm === value)) displayed.add(request.id);
+  }
   const required = plan.requests.filter(r => r.required), unsupported = required.filter(r => r.state === "unsupported" || contextual?.assignments.some(a => a.requestId === r.id && a.state === "unsupported")).map(r => r.id);
   const unplaced = required.filter(r => r.state === "resolved" && !unsupported.includes(r.id) && !displayed.has(r.id)).map(r => r.id);
   return { requiredRequestIds: required.map(r => r.id), displayedRequestIds: required.filter(r => displayed.has(r.id)).map(r => r.id), unplacedRequestIds: unplaced,
