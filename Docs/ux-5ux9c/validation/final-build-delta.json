@@ -1,0 +1,16 @@
+{
+  "broadBuild": "zJZSFPerPD3zZrjT4kLQe",
+  "finalBuild": "4LhRKjBDDpnHMzM-zwwW3",
+  "changedBuildInputs": [
+    "src/drawings/metadataValidation.ts",
+    "src/drawings/plot.ts"
+  ],
+  "reason": "Final printed-scale guard and pre-wrap bound-property note correction; full final automated suite rerun, final Manufacturing browser/export checks follow.",
+  "finalAcceptance": {
+    "buildId": "4LhRKjBDDpnHMzM-zwwW3",
+    "fullChromeGroups": 34,
+    "focusedChromeGroups": 6,
+    "result": "PASS",
+    "note": "Both suites rerun on the final frozen build; the earlier broad receipt is historical evidence only."
+  }
+}

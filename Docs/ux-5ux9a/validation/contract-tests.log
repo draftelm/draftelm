@@ -1,0 +1,18 @@
+✔ drawing audience source binds the same applied revision without geometry or presentation stores (75.010348ms)
+✔ pending properties cannot enter a captured applied drawing source; explicit Apply invalidates it (76.388601ms)
+✔ audience source rejects invalid geometry and altered physical snapshots even with an unchanged revision string (37.424408ms)
+✔ changed source evidence invalidates the shared drawing source without inventing approval (28.198198ms)
+✔ source binding rejects unsupported versions and unexpected fields rather than guessing a migration (30.198516ms)
+✔ exact applied catalogue version pins participate in drawing source identity (83.342939ms)
+✔ custom: audience provenance agrees with the unchanged generated manufacturing document (522.341258ms)
+✔ workshop: audience provenance agrees with the unchanged generated manufacturing document (339.598602ms)
+✔ detailed: audience provenance agrees with the unchanged generated manufacturing document (428.104523ms)
+✔ existing schema-v1 files retain manufacturing settings and reject audience keys added to their strict shape (112.96164ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1914.688072

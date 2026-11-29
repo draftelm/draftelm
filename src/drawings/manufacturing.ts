@@ -1,3 +1,4 @@
+import { formatManufacturingNumber } from "./presentation";
 import type { FurnitureResult } from "../furniture";
 import { compactPanelPropertyNotes, createManufacturingSchedule, createPanelManufacturingDocument, createPanelTopology, panelLocalToWorld, panelPropertyNotes, panelPresentationFingerprint, validatePanelManufacturingDocument } from "../manufacturing";
 import type { ManufacturingScheduleRow, PanelManufacturingDocument, PanelManufacturingProperties } from "../manufacturing";
@@ -42,10 +43,41 @@ export function paginateManufacturingTable(columns: { label: string; width: numb
   }
   flush(); return tables;
 }
+/** Balance only complete schedule rows across the already required page count.
+ * Dynamic programming retains contiguous occurrence order and minimises squared
+ * unused height. Fragmented long rows keep their original continuation policy. */
+export function balanceSchedulePages(tables: DrawingTable[]): DrawingTable[] {
+  if (tables.length < 2 || tables.some(t => t.rows.some(r => r.continuation))) return tables;
+  const rows = tables.flatMap(t => t.rows), n = rows.length, count = tables.length;
+  const prefix = [0]; rows.forEach(r => prefix.push(prefix[prefix.length - 1] + r.height));
+  const cost = Array.from({ length: count + 1 }, () => Array<number>(n + 1).fill(Infinity));
+  const split = Array.from({ length: count + 1 }, () => Array<number>(n + 1).fill(-1));
+  cost[0][0] = 0;
+  for (let page = 1; page <= count; page++) for (let end = page; end <= n; end++) {
+    const capacity = tables[page - 1].frame.height - tables[page - 1].headerHeight;
+    for (let start = end - 1; start >= page - 1; start--) {
+      const used = prefix[end] - prefix[start]; if (used > capacity + 1e-8) break;
+      const candidate = cost[page - 1][start] + (capacity - used) ** 2;
+      if (candidate < cost[page][end]) { cost[page][end] = candidate; split[page][end] = start; }
+    }
+  }
+  if (!Number.isFinite(cost[count][n])) return tables;
+  const output: DrawingTable[] = []; let end = n;
+  for (let page = count; page > 0; page--) { const start = split[page][end]; output.unshift({ ...tables[page - 1], rows: rows.slice(start, end) }); end = start; }
+  return output;
+}
+/** Format only the typed nominal-dimension column, leaving the bound domain row
+ * and supplied material/part identifiers untouched. This removes calculation
+ * noise without applying a locale conversion to arbitrary manufacturing text. */
+export function formatNominalScheduleCell(value: string): string {
+  const parts = value.split(" x ");
+  return parts.length === 3 && parts.every(p => /^-?\d+(?:\.\d+)?(?:e[+-]?\d+)?$/i.test(p) && Number.isFinite(Number(p)))
+    ? parts.map(p => formatManufacturingNumber(Number(p))).join(" x ") : value;
+}
 export function manufacturingScheduleTables(rows: ManufacturingScheduleRow[], page: { width: number; height: number }): DrawingTable[] {
   const labels = ["Part number", "Description / occurrence", "Qty", "L x W x T (mm)", "Material / code", "Grain direction", "Edge banding / treatments", "Finished dimensions", "Surface finish", "Manufacturing notes"];
   const fractions = [28, 65, 12, 40, 45, 28, 50, 30, 44, 58].map(w => w / 400), width = page.width - 20;
-  return paginateManufacturingTable(labels.map((label, i) => ({ label, width: width * fractions[i] })), rows, { x: 10, y: 26, width, height: page.height - 90 }, 2);
+  return balanceSchedulePages(paginateManufacturingTable(labels.map((label, i) => ({ label, width: width * fractions[i] })), rows.map(row => ({ ...row, cells: row.cells.map((cell, i) => i === 3 ? formatNominalScheduleCell(cell) : cell) })), { x: 10, y: 26, width, height: page.height - 90 }, 2));
 }
 export function plotManufacturingTable(table: DrawingTable): PlotEntity[] {
   const out: PlotEntity[] = []; let y = table.frame.y;
@@ -53,7 +85,7 @@ export function plotManufacturingTable(table: DrawingTable): PlotEntity[] {
     let x = table.frame.x;
     table.columns.forEach((c, i) => {
       const p = [{ x, y }, { x: x + c.width, y }, { x: x + c.width, y: y + height }, { x, y: y + height }];
-      p.forEach((from, j) => out.push({ kind: "line", from, to: p[(j + 1) % 4], width: 0.18, strokeRole: "table", role: "annotation", sourceId }));
+      p.forEach((from, j) => out.push({ kind: "line", from, to: p[(j + 1) % 4], width: 0.18, strokeRole: bold ? "table-header" : "table", role: "annotation", sourceId }));
       cells[i].forEach((text, j) => out.push({ kind: "text", at: { x: x + 2, y: y + 2 + table.fontSize + j * table.lineHeight }, text, size: table.fontSize, bold, sourceId })); x += c.width;
     }); y += height;
   };

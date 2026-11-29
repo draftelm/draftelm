@@ -1,0 +1,119 @@
+{
+  "phase": "5UX.8C.3",
+  "result": "PASS",
+  "date": "2026-11-28",
+  "finalBuildId": "YGxEcRJEOe2_0JM7WUtMJ",
+  "commands": {
+    "typescript": 0,
+    "lint": 0,
+    "automatedTests": {
+      "passed": 1099,
+      "failed": 0
+    },
+    "webpackBuild": 0,
+    "productionChrome": 0
+  },
+  "browser": {
+    "version": "158.0.8127.37",
+    "checkGroups": 25,
+    "captures": 119,
+    "beforeCaptures": 52,
+    "pageErrors": [],
+    "consoleErrors": [],
+    "networkErrors": []
+  },
+  "reference": {
+    "physicalPanels": 29,
+    "nominalMeasurements": 87,
+    "functionalRelationships": 26,
+    "customSvgAndPdfStreams": 16,
+    "workshopPdfStreams": 11,
+    "detailedPdfStreams": 15,
+    "manufacturingReady": false,
+    "unverifiedHardwareApprovedPurchasing": 0
+  },
+  "coverageEntries": 116,
+  "inheritedC2Families": 37,
+  "currentRelocatedOrExtendedFamilies": 34,
+  "sourceIntegrity": "repository-integrity.json",
+  "authorityChecks": "source-authority.json",
+  "measurementsBefore": [
+    {
+      "task": "material-library-grade",
+      "actions": 5,
+      "steps": [
+        "Material category",
+        "Advanced property access",
+        "Open reusable definition",
+        "Expand optional supplied fields",
+        "Enter supplied grade (uncommitted)"
+      ],
+      "scrollDistance": 390,
+      "scrollMeaning": "Absolute sum of scroll changes needed to locate the recorded controls; no timing claim"
+    },
+    {
+      "task": "grain-matching",
+      "actions": 4,
+      "steps": [
+        "Grain category",
+        "Advanced property access",
+        "Expand grain matching",
+        "Stage independent matching (not applied)"
+      ],
+      "scrollDistance": 1148,
+      "scrollMeaning": "Absolute sum of scroll changes needed to locate the recorded controls; no timing claim"
+    },
+    {
+      "task": "inspect-ten-fields",
+      "actions": 2,
+      "steps": [
+        "Open full inspection",
+        "Schedule"
+      ],
+      "scrollDistance": 962,
+      "scrollMeaning": "Horizontal table traversal needed to read all ten fields"
+    }
+  ],
+  "measurementsAfter": [
+    {
+      "task": "material-library-grade",
+      "actions": 4,
+      "steps": [
+        "Material category",
+        "Advanced property access",
+        "Open reusable definition",
+        "Enter supplied grade (uncommitted)"
+      ],
+      "scrollDistance": 386,
+      "scrollMeaning": "Absolute sum of scroll changes needed to locate the recorded controls; no timing claim"
+    },
+    {
+      "task": "grain-matching",
+      "actions": 3,
+      "steps": [
+        "Grain category",
+        "Advanced property access",
+        "Stage independent matching (not applied)"
+      ],
+      "scrollDistance": 418,
+      "scrollMeaning": "Absolute sum of scroll changes needed to locate the recorded controls; no timing claim"
+    },
+    {
+      "task": "inspect-ten-fields",
+      "actions": 2,
+      "steps": [
+        "Open full inspection",
+        "Selected component details"
+      ],
+      "scrollDistance": 0,
+      "scrollMeaning": "Horizontal table traversal needed to read all ten fields"
+    }
+  ],
+  "limitations": [
+    "Chrome mobile emulation, no physical device or full assistive-technology certification",
+    "Locally routed production client, no deployment/hosting verification",
+    "Optional engineering fields source-audited; not all authored in browser",
+    "Advanced retains explicit all-editable-fields review; Basic subset remains separate",
+    "Customer generation and durable review not implemented; licensed standards verification pending"
+  ]
+}

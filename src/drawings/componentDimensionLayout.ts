@@ -1,3 +1,4 @@
+import { MANUFACTURING_PRESENTATION as PRESENTATION } from "./presentation";
 import type { DrawingDimension, DrawingViewport, PlotEntity, Rect } from "./types";
 import type { ComponentDimensionCoverage, ComponentDimensionDiagnostic, ComponentDimensionPlan, ComponentDimensionStyle, DimensionPlacement } from "./planning/componentTypes";
 import { formatDimension, modelToSheet, plotDimension } from "./dimensionPlot";
@@ -23,8 +24,8 @@ export function componentDimensionObstacles(view: DrawingViewport): Rect[] {
   const a = modelToSheet(view, view.bounds.min), b = modelToSheet(view, view.bounds.max);
   return [
     { x: Math.min(a.x, b.x), y: Math.min(a.y, b.y), width: Math.abs(a.x - b.x), height: Math.abs(a.y - b.y) },
-    { x: f.x, y: f.y, width: f.width, height: 4 + (heading.length - 1) * 3.3 + 2 },
-    ...(notes.length ? [{ x: f.x, y: f.y + f.height - 5 - (notes.length - 1) * 2.8, width: f.width, height: 5 + (notes.length - 1) * 2.8 }] : []),
+    { x: f.x, y: f.y, width: f.width, height: 4 + (heading.length - 1) * PRESENTATION.headingPitch + 2 },
+    ...(notes.length ? [{ x: f.x, y: f.y + f.height - 5 - (notes.length - 1) * PRESENTATION.notePitch, width: f.width, height: 5 + (notes.length - 1) * PRESENTATION.notePitch }] : []),
   ];
 }
 const collision = (a: PlotEntity[], b: PlotEntity[], gap: number) => a.some(x => b.some(y => overlaps(primitiveBounds(x), primitiveBounds(y), gap)));
@@ -68,9 +69,9 @@ export function placeComponentDimensions(view: DrawingViewport, style: Component
   }
   const diagnostics: ComponentDimensionDiagnostic[] = picked.filter(d => d.placement?.status === "unplaced").map(d => ({ code: "no-readable-placement", groupId: view.semanticViewId,
     dimensionIds: [...d.equivalentDimensionIds!], message: `Required ${d.axis === "horizontal" ? "length" : "width"} dimension could not fit without collision: ${view.id}.` }));
-  const { notes, heading } = viewportText(view), noteTop = view.frame.y + view.frame.height - 5 - (notes.length - 1) * 2.8;
-  const noteBox = { x: view.frame.x + 3, y: noteTop, width: view.frame.width - 6, height: notes.length * 2.8 };
-  const noteFits = containsRect(view.frame, noteBox) && noteTop > view.frame.y + 6 + (heading.length - 1) * 3.3 && ![componentDimensionObstacles(view)[0], ...extraObstacles].some(o => overlaps(noteBox, o, style.collisionGapMm));
+  const { notes, heading } = viewportText(view), noteTop = view.frame.y + view.frame.height - 5 - (notes.length - 1) * PRESENTATION.notePitch;
+  const noteBox = { x: view.frame.x + 3, y: noteTop, width: view.frame.width - 6, height: notes.length * PRESENTATION.notePitch };
+  const noteFits = containsRect(view.frame, noteBox) && noteTop > view.frame.y + 6 + (heading.length - 1) * PRESENTATION.headingPitch && ![componentDimensionObstacles(view)[0], ...extraObstacles].some(o => overlaps(noteBox, o, style.collisionGapMm));
   if (!noteFits) diagnostics.push({ code: "no-readable-placement", groupId: view.semanticViewId, dimensionIds: [...view.thicknessDimension.equivalentDimensionIds], message: `Required linked thickness annotation could not fit its reserved note band: ${view.id}.` });
   return { ...view, dimensions: picked, thicknessDimension: { ...view.thicknessDimension, status: noteFits ? "placed" : "unplaced" },
     componentDimensionLayout: { version: "rectangular-component-placement-1", groupId: view.semanticViewId!, style: { ...style }, diagnostics } };

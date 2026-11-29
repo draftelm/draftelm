@@ -1,0 +1,200 @@
+AssertionError [ERR_ASSERTION]: disabled Apply: contrast 4.48 < 4.5
+D
+DRAFTELM
+Furniture workspace
+Project name
+
+Unsaved changes · revision 0
+
+New
+Open
+Save project
+Save options & recovery
+Design
+Manufacturing
+BOM
+Drawings
+◇
+Preliminary
+1 pending panel drafts · not applied
+Project tools
+⌄
+Construction
+Carcass width (mm)
+Carcass height (mm)
+Carcass depth (mm)
+Drawer count (drawers)
+Construction notes & reset
+Assembly
+Collapse
+
+Exact occurrences · 29 panels
+
+Drawer fronts 4
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+Carcass panels 4
+Sides 2
+Carcass / Carcass side · Left
+Carcass / Carcass side · Right
+Top & base 2
+Carcass / Carcass base
+Carcass / Carcass top
+Back panel 1
+Carcass / Inset square-cut back
+Drawer boxes 20
+Sides 8
+Drawer 1 (bottom to top) / Drawer side · Left
+Drawer 1 (bottom to top) / Drawer side · Right
+Drawer 2 (bottom to top) / Drawer side · Left
+Drawer 2 (bottom to top) / Drawer side · Right
+Drawer 3 (bottom to top) / Drawer side · Left
+Drawer 3 (bottom to top) / Drawer side · Right
+Drawer 4 (bottom to top) / Drawer side · Left
+Drawer 4 (bottom to top) / Drawer side · Right
+Fronts & rears 8
+Drawer 1 (bottom to top) / Drawer box front/rear · Front
+Drawer 1 (bottom to top) / Drawer box front/rear · Rear
+Drawer 2 (bottom to top) / Drawer box front/rear · Front
+Drawer 2 (bottom to top) / Drawer box front/rear · Rear
+Drawer 3 (bottom to top) / Drawer box front/rear · Front
+Drawer 3 (bottom to top) / Drawer box front/rear · Rear
+Drawer 4 (bottom to top) / Drawer box front/rear · Front
+Drawer 4 (bottom to top) / Drawer box front/rear · Rear
+Bottoms 4
+Drawer 1 (bottom to top) / Drawer bottom
+Drawer 2 (bottom to top) / Drawer bottom
+Drawer 3 (bottom to top) / Drawer bottom
+Drawer 4 (bottom to top) / Drawer bottom
+29 physical panels · Automatic fit
+Parts
+Inspector
+Layers
+⌄
+Model tools
+Fit model
+Reset view
+Maximise model
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+Manufacturing
+
+Selected component requirements
+
+29 panels need manufacturing informationNot approved for manufacture.
+
+1 panel draft(s) retained in this session. Drawings and schedules show applied values only.
+
+Source & revision details
+Panel setup
+Basic
+Advanced
+Change component group
+Inspect a panel from this group
+Choose a panel
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+
+Current nominal model · 896 × 209.25 × 18 mm
+
+Reviewing grain. Applied specifications, drafts and target scope are retained.
+
+Draft change — not applied
+Review changes
+
+Review the exact fields and scope, then Apply to project. Save project is a separate file download.
+
+Separate drawer front
+
+Drawer fronts · 4 occurrences · 1 targets
+
+Proposal · not applied
+Face A
+Face B
+↻ 90°
+Apply scope · 1 panel
+Selected front only
+All 4 drawer fronts
+Choose occurrences · 1 selected
+Face A
+Top
+Bottom
+Left
+Right
+Face A · 0°
+Not specified
+· 896 × 209.25 mm face · 18 mm thick
+
+Click an edge or choose below. Flipping and rotation keep the same physical edges. Grain: Non-directional.
+
+Selected physical edge
+Left · 209.25 mm · Not specified
+Right · 209.25 mm · Not specified
+Bottom · 896 mm · Not specified
+Top · 896 mm · Not specified
+Physical references and local orientation
+Physical face, edge diagram & scope
+Board material
+Not specified
+Edge banding
+bottom: Not specified
+Good face, grain & finish
+Face A · Non-directional
+Good face
+Grain
+Finish
+↔ Along displayed width
+↕ Along displayed height
+Non-directional
+Not specified
+
+The arrow follows the actual panel. Shared direction does not mean continuous grain matching. Existing direction sense is preserved; Advanced can edit it.
+
+Applied role information still needs review
+Review your proposal · 1 panel
+Grain direction
+
+Drawings and schedules use applied values. Save project downloads applied values, with optional uncommitted draft recovery.
+
+Review changes
+
+Exact fields and physical occurrences · source checked · provisional specification
+
+Close
+Review before applying · 1 panel
+Current source revision checked · provisional values
+
+Exact scope: Drawer 1 (bottom to top) / Separate drawer front
+
+Selected fields: 1 · Panels with changes: 1. Identical comparisons are shown once; every occurrence remains distinct.
+
+Grain direction · 1 panel
+
+Before: Not specified
+
+After: non-directional [P]
+
+Preserved: Board material, Face A appearance requirements, Face A finish, Face B appearance requirements, Face B finish, left edge, right edge, bottom edge, top edge; unselected occurrences, original identities, geometry/BOM, matching and other requirements.
+
+Expand occurrence details · 1 physical panels
+I confirm these fields and 1 target panel, including replacements and unresolved information.
+
+Confirm the exact fields and occurrences to enable Apply.
+
+Not specified stays unknown; explicit none is a decision. Apply updates this project only. Manufacturing approval remains unavailable.
+
+Apply to project
+Done
+Undo draft change
+Restore applied values
+View this panel's manufacturing drawing
+BOM
+Schedule
+Issues
+Open full inspection
+Open dock

@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "localMarkdownLinksChecked": 164,
+  "missingLinks": [],
+  "contractEntries": 116,
+  "uniqueContractIds": 116,
+  "matchedScreenshotPairs": 52,
+  "finalScreenshotFilesVerified": 119,
+  "noUnresolvedReportPlaceholders": true
+}

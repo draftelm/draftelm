@@ -1,0 +1,760 @@
+{
+  "phase": "5UX.8C.3",
+  "before": true,
+  "buildId": "m0KbH6UIrOsoX4p-yYqlD",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "1590: before advanced / inspection surfaces captured",
+    "1440: before advanced / inspection surfaces captured",
+    "1024: before advanced / inspection surfaces captured",
+    "390: before advanced / inspection surfaces captured",
+    "16 exact Custom SVG strings and decoded PDF streams; Workshop 11 / Detailed Engineering 15 PDF streams captured"
+  ],
+  "captures": [
+    {
+      "name": "material",
+      "file": "1590-material.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "material-advanced",
+      "file": "1590-material-advanced.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "material-advanced-fields",
+      "file": "1590-material-advanced-fields.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "edging",
+      "file": "1590-edging.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "edging-advanced",
+      "file": "1590-edging-advanced.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "edging-advanced-fields",
+      "file": "1590-edging-advanced-fields.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "full-advanced",
+      "file": "1590-full-advanced.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "technical",
+      "file": "1590-technical.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "review",
+      "file": "1590-review.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "bom",
+      "file": "1590-bom.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "schedule",
+      "file": "1590-schedule.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "issues",
+      "file": "1590-issues.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "issues-expanded",
+      "file": "1590-issues-expanded.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "material",
+      "file": "1440-material.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "material-advanced",
+      "file": "1440-material-advanced.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "material-advanced-fields",
+      "file": "1440-material-advanced-fields.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "edging",
+      "file": "1440-edging.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "edging-advanced",
+      "file": "1440-edging-advanced.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "edging-advanced-fields",
+      "file": "1440-edging-advanced-fields.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "full-advanced",
+      "file": "1440-full-advanced.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "technical",
+      "file": "1440-technical.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "review",
+      "file": "1440-review.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "bom",
+      "file": "1440-bom.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "schedule",
+      "file": "1440-schedule.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "issues",
+      "file": "1440-issues.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "issues-expanded",
+      "file": "1440-issues-expanded.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "material",
+      "file": "1024-material.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "material-advanced",
+      "file": "1024-material-advanced.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "material-advanced-fields",
+      "file": "1024-material-advanced-fields.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "edging",
+      "file": "1024-edging.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "edging-advanced",
+      "file": "1024-edging-advanced.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "edging-advanced-fields",
+      "file": "1024-edging-advanced-fields.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "full-advanced",
+      "file": "1024-full-advanced.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "technical",
+      "file": "1024-technical.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "review",
+      "file": "1024-review.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "bom",
+      "file": "1024-bom.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "schedule",
+      "file": "1024-schedule.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "issues",
+      "file": "1024-issues.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "issues-expanded",
+      "file": "1024-issues-expanded.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "material",
+      "file": "390-material.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "material-advanced",
+      "file": "390-material-advanced.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "material-advanced-fields",
+      "file": "390-material-advanced-fields.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "edging",
+      "file": "390-edging.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "edging-advanced",
+      "file": "390-edging-advanced.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "edging-advanced-fields",
+      "file": "390-edging-advanced-fields.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "full-advanced",
+      "file": "390-full-advanced.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "technical",
+      "file": "390-technical.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "review",
+      "file": "390-review.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "bom",
+      "file": "390-bom.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "schedule",
+      "file": "390-schedule.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "issues",
+      "file": "390-issues.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "issues-expanded",
+      "file": "390-issues-expanded.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    }
+  ],
+  "packages": {
+    "custom": {
+      "sheets": 16,
+      "svgStrings": 16,
+      "pdfPages": 16,
+      "streams": [
+        [
+          "64014cf50b62ea53b16728791296418800070b57f3a3618c5c079b8f993c3031"
+        ],
+        [
+          "7913de8151d95c28b29e65fddb03954c44a3b4a2dc54dbc3773d5cd39822872d"
+        ],
+        [
+          "9173b6051b8c69bf9975f9a7ac9c67327d10c5bf1c06f1d896056a219d32abae"
+        ],
+        [
+          "2ddc3c9d8506e11a48bc6ed70459c185e5bf9f5808c42fc48d8a62ca3c7c0a5b"
+        ],
+        [
+          "ee6698588ba9936e0d7b91284174823e5b4efac5b7d60a76d5bcd6cd9ffdb6ce"
+        ],
+        [
+          "69f918dcd51c1c760cb4db42f171f36874436f412fa8a608ebf5f703babadb3a"
+        ],
+        [
+          "efa207ed509a358b8130dc4ff6e05f0c881a88ed96e2515dd3325bc2c2fbde78"
+        ],
+        [
+          "2930d5a39b140d922fb57b4785224f3ddae571dce758df2363e27094aa0265d3"
+        ],
+        [
+          "32fede52e4d1a0f762e8f83c2b4967d90f77e6755d18939c59b7be95b6e5e4b3"
+        ],
+        [
+          "267c5ebf560523374b262b7a2848671a42a775c4bd47f2ab2f2c20797b4b9b0a"
+        ],
+        [
+          "9069a399d13c50b0764c4d1dc063df540756fe36fa9c731b12abfb655785f155"
+        ],
+        [
+          "2acfaeed33ae7ad072887052dc0cd3bf5c8dea59b39e6a8720284eda53072fad"
+        ],
+        [
+          "a44044abfb405a28f96acaee846fde1cbbe8d71a77514840cc8d535a20125cf7"
+        ],
+        [
+          "a74a65dc66b297e98700ac4f6fa3d8381ba51768d77604b5e3f600f1e88100c8"
+        ],
+        [
+          "f440303453671baf36286e62d607168a5a55eed6fc45c1f7c86cfee9bc9112f6"
+        ],
+        [
+          "73f788edf7c17806b1204334afe8a48e1eff72b3655211b9e1967d461c8fd668"
+        ]
+      ]
+    },
+    "workshop": {
+      "sheets": 11,
+      "pdfPages": 11
+    },
+    "detailed": {
+      "sheets": 15,
+      "pdfPages": 15
+    }
+  },
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "PASS"
+}

@@ -1,0 +1,38 @@
+{
+  "result": "PASS",
+  "initialFiles": 1211,
+  "unchangedFiles": 1200,
+  "intentionalChangedExistingFiles": [
+    "Docs/feature-preservation-matrix.md",
+    "Docs/next-development-roadmap.md",
+    "src/components/furniture/CataloguePresetPicker.tsx",
+    "src/components/furniture/FullInspection.tsx",
+    "src/components/furniture/FurniturePreview.tsx",
+    "src/components/furniture/GuidedPanelSetup.tsx",
+    "src/components/furniture/ManufacturingSchedule.tsx",
+    "src/components/furniture/PanelManufacturingEditor.tsx",
+    "src/components/furniture/PanelPropertyForm.tsx",
+    "src/components/furniture/UnifiedInspectionDock.tsx",
+    "src/components/presentation/WorkspaceDialog.tsx"
+  ],
+  "missing": [],
+  "unchangedDomainDrawingProjectFiles": 81,
+  "unchangedExistingTestFiles": 37,
+  "unchangedViewerFiles": [
+    "src/components/furniture/DrawerControls.tsx",
+    "src/components/furniture/ExplosionControls.tsx",
+    "src/components/furniture/FurnitureCanvas.tsx",
+    "src/components/furniture/ModelFirstCameraControls.tsx",
+    "src/components/furniture/ModelToolsPanel.tsx",
+    "src/components/furniture/SceneTransforms.tsx",
+    "src/components/furniture/drawerMotion.ts",
+    "src/components/furniture/explosion.ts",
+    "src/components/furniture/modelFraming.ts",
+    "src/components/furniture/viewerGeometry.ts"
+  ],
+  "buildInputsVerified": 173,
+  "buildInputDrift": [],
+  "initialHead": "0af93f1",
+  "finalBuildId": "YGxEcRJEOe2_0JM7WUtMJ",
+  "note": "Compared against actual initial working tree, preserving inherited uncommitted 8B/C1/C2 work. No reset, discard, commit or push."
+}

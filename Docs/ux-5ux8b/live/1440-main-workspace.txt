@@ -1,0 +1,109 @@
+DRAFTELM / Furniture workspace · Preliminary
+Use original workspace
+Project name
+
+Unsaved changes · revision 0
+
+New project
+Open project
+Save project
+Save options & recovery
+Design
+Manufacturing
+Inspect
+Drawings review
+0 pending panel drafts · not applied
+Maximise model
+Hide parts tree
+Hide inspector
+Design dimensions & visibility
+Assembly
+Hide parts
+
+Exact occurrences · 29 panels
+
+Drawer fronts · 4
+Drawer fronts · 4
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+Carcass panels · 4
+Sides · 2
+Carcass / Carcass side
+Carcass / Carcass side
+Top & base · 2
+Carcass / Carcass base
+Carcass / Carcass top
+Back panel · 1
+Back panel · 1
+Carcass / Inset square-cut back
+Drawer boxes · 20
+Sides · 8
+Drawer 1 (bottom to top) / Drawer side
+Drawer 1 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer side
+Fronts & rears · 8
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Drawer box front/rear
+Bottoms · 4
+Drawer 1 (bottom to top) / Drawer bottom
+Drawer 2 (bottom to top) / Drawer bottom
+Drawer 3 (bottom to top) / Drawer bottom
+Drawer 4 (bottom to top) / Drawer bottom
+29 physical panels · Automatic fit
+Model tools
+Fit model
+Reset view
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+Selected panel
+
+Applied project values · never pending drafts
+
+Drawer 1 (bottom to top) / Separate drawer front
+
+Drawer fronts · quantity 1
+
+Nominal model dimensions · X × Y × Z
+896 × 209.25 × 18 mm
+Nominal blank · L × W × T
+896 × 209.25 × 18 mm
+Board / pinned reference
+Engineering stock: demo-sheet · provisional
+Physical grain
+Not specified
+Edges · face A at 0°
+4 edges not specified
+Finish
+A: Not specified; B: Not specified
+
+14 review items affect this panel. No manufacturing approval.
+
+Edit material
+Edit edge · E1
+Edit grain
+Edit face · A
+Edit finish · A
+Review project source
+Physical identity & source
+
+Cut allowances and finished sizes are not established. Populated catalogue records do not confer approval.
+
+BOM
+Schedule
+Issues
+Open full inspection
+Open dock

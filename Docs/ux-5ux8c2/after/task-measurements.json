@@ -1,0 +1,45 @@
+{
+  "phase": "5UX.8C.2",
+  "before": false,
+  "buildId": "m0KbH6UIrOsoX4p-yYqlD",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "material: 6 observed actions",
+    "edging: 7 observed actions"
+  ],
+  "captures": [],
+  "packages": {},
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "interactionTasks": [
+    {
+      "task": "material",
+      "start": "Manufacturing, selected Drawer 1 front, Material active, role scope 4",
+      "steps": [
+        "Material category",
+        "Enter material description",
+        "Narrow to selected front",
+        "Review changes",
+        "Confirm exact fields and scope",
+        "Apply to project"
+      ],
+      "actions": 6
+    },
+    {
+      "task": "edging",
+      "start": "Manufacturing, selected Drawer 1 front, Material active, role scope 4",
+      "steps": [
+        "Edging category",
+        "Select physical left edge",
+        "Propose no treatment",
+        "Narrow to selected front",
+        "Review changes",
+        "Confirm exact fields and scope",
+        "Apply to project"
+      ],
+      "actions": 7
+    }
+  ],
+  "result": "PASS"
+}

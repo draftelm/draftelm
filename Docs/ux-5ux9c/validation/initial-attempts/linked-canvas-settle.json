@@ -1,0 +1,506 @@
+{
+  "phase": "5UX.9C",
+  "before": false,
+  "buildId": "8S42AVOhpetj-r_p58px7",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "1590: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer",
+    "1440: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer",
+    "1024: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer",
+    "390: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer",
+    "E/G/L/M: applied summaries and pending draft isolation; Customer metadata persists in explicit optional v1 fields while exact engineering draft/scope/consent are preserved before file replacement",
+    "F/H/I/J: selected-sheet PDF count and physical A4 size match actual output; unsupported PDF glyphs stay visible and block export explicitly",
+    "B/C/D: 720×740×430 / three drawers and 1100×1120×620 / five drawers generate source-bound product/interior sheets and real PDFs"
+  ],
+  "captures": [
+    {
+      "name": "manufacturing",
+      "file": "1590-manufacturing.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "customer",
+      "file": "1590-customer.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "cd-002",
+      "file": "1590-cd-002.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "cd-003",
+      "file": "1590-cd-003.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "customer-settings",
+      "file": "1590-customer-settings.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "monochrome",
+      "file": "1590-monochrome.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing",
+      "file": "1440-manufacturing.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "customer",
+      "file": "1440-customer.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "cd-002",
+      "file": "1440-cd-002.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "cd-003",
+      "file": "1440-cd-003.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "customer-settings",
+      "file": "1440-customer-settings.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "monochrome",
+      "file": "1440-monochrome.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing",
+      "file": "1024-manufacturing.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "customer",
+      "file": "1024-customer.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "cd-002",
+      "file": "1024-cd-002.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "cd-003",
+      "file": "1024-cd-003.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "customer-settings",
+      "file": "1024-customer-settings.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "monochrome",
+      "file": "1024-monochrome.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing",
+      "file": "390-manufacturing.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "customer",
+      "file": "390-customer.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "cd-002",
+      "file": "390-cd-002.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "cd-003",
+      "file": "390-cd-003.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "customer-settings",
+      "file": "390-customer-settings.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "monochrome",
+      "file": "390-monochrome.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "customer-metadata",
+      "file": "1440-customer-metadata.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "a4-preview",
+      "file": "1440-a4-preview.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "three-drawer-product",
+      "file": "1440-three-drawer-product.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "three-drawer-interior",
+      "file": "1440-three-drawer-interior.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "five-drawer-product",
+      "file": "1440-five-drawer-product.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "five-drawer-interior",
+      "file": "1440-five-drawer-interior.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    }
+  ],
+  "packages": {},
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "customerPDFs": [
+    {
+      "file": "customer-metadata-a3.pdf",
+      "pages": 3,
+      "sizes": [
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        }
+      ],
+      "title": "SYNTHETIC customer presentation - Customer Drawings"
+    },
+    {
+      "file": "customer-a4.pdf",
+      "pages": 4,
+      "sizes": [
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        },
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        },
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        },
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        }
+      ],
+      "title": "SYNTHETIC customer presentation - Customer Drawings"
+    },
+    {
+      "file": "customer-selected-arrangement.pdf",
+      "pages": 1,
+      "sizes": [
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        }
+      ],
+      "title": "SYNTHETIC customer presentation - Customer Drawings"
+    },
+    {
+      "file": "customer-three-drawers.pdf",
+      "pages": 3,
+      "sizes": [
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        }
+      ],
+      "title": "Chest of drawers - Customer Drawings"
+    },
+    {
+      "file": "customer-five-drawers.pdf",
+      "pages": 3,
+      "sizes": [
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        }
+      ],
+      "title": "Chest of drawers - Customer Drawings"
+    }
+  ],
+  "result": "FAIL",
+  "failure": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n198 !== 850\n"
+}

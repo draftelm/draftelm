@@ -6,12 +6,13 @@ import type { PanelNavigationRequest } from "../../manufacturing/reviewIssues";
 import { panelLabel } from "../../manufacturing/schedulePresentation";
 import { unifiedInspection } from "./unifiedWorkspace";
 import { useMemo } from "react";
+import WorkspaceIcon from "./WorkspaceIcon";
 export default function UnifiedInspector({source,properties,activeId,onNavigate}:{source:FurnitureResult;properties:PanelManufacturingDocument|null;activeId:string|null;onNavigate:(request:PanelNavigationRequest)=>void}) {
   const {review,groups,schedule}=useMemo(()=>unifiedInspection(source,properties),[source,properties]);
   const occurrence=schedule.flatMap(g=>g.roles.flatMap(r=>r.occurrences)).find(o=>o.row.componentId===activeId),panel=source.components.filter(p=>p.kind==="panel").find(p=>p.id===activeId);
   const role=groups.flatMap(g=>g.roles).find(r=>r.componentIds.includes(activeId??""));
   return <aside className="unified-inspector" aria-label="Selected physical panel" data-inspector-panel={panel?.id??""}>
-    <h2>Selected panel</h2><p className="unified-muted">Applied project values · never pending drafts</p>
+    <header className="context-inspector-heading"><WorkspaceIcon name="inspector"/><div><h2>Component inspector</h2><p>Applied project values · never pending drafts</p></div></header>
     {panel?<><h3>{panelLabel(source,panel.id)}</h3><p>{role?.label??"Physical occurrence"} · quantity {panel.quantity}</p><dl><dt>Nominal model dimensions · X × Y × Z</dt><dd>{panel.dimensions.x} × {panel.dimensions.y} × {panel.dimensions.z} mm</dd><dt>Nominal blank · L × W × T</dt><dd>{occurrence?.nominal??"Current manufacturing binding unavailable"}</dd><dt>Board / pinned reference</dt><dd>{occurrence?.material??"Review source and applied binding"}</dd><dt>Physical grain</dt><dd>{occurrence?.grain??"Current specification unavailable"}</dd><dt>Edges · face A at 0°</dt><dd>{occurrence?.edges??"Current specification unavailable"}</dd><dt>Finish</dt><dd>{occurrence?.finish??"Current specification unavailable"}</dd></dl>
     <p className="unified-warning">{review.current?`${review.issues.filter(i=>i.componentIds.includes(panel.id)).length} review items affect this panel. No manufacturing approval.`:"Source changed — earlier applied values require review."}</p>
     <div className="unified-edit-links">{review.current&&(["material","edge","grain","face","finish"] as const).map(category=>{const target:PanelNavigationRequest["target"]={category,...(category==="edge"?{edge:"u-min" as const}:category==="face"||category==="finish"?{face:"a" as const}:{})};return <button key={category} type="button" onClick={()=>onNavigate({...review.proof,componentId:panel.id,target})}>Edit {category}{category==="edge"?" · E1":category==="face"||category==="finish"?" · A":""}</button>;})}<button type="button" onClick={()=>onNavigate({...review.proof,target:{category:"general"}})}>Review project source</button></div>

@@ -1,0 +1,57 @@
+CUSTOMER DRAWINGS
+Chest of drawers
+CD-001 / Product presentation
+  Illustrative appearance - no supplier texture or verified colour match
+Fitted isometric presentation - not a measuring view
+4 drawers / single-column chest
+Closed envelope: 900 W x 850 H x 518 D mm
+Carcass: 900 x 850 x 500 mm (nominal)
+Design proposal - Not for manufacture
+CD-001 | Revision A | Source 13A26F3B
+MATERIALS & FINISHES
+Carcass / 4 panels
+Material: demo-sheet (provisional)
+Finish A: Not specified; B: Not specified
+Back / 1 panel
+Material: demo-plywood (provisional)
+Finish A: Not specified; B: Not specified
+Drawer boxes / 20 panels
+Material: demo-plywood (provisional)
+Finish A: Not specified; B: Not specified
+Drawer fronts / 4 panels
+Material: demo-sheet (provisional)
+Finish A: Not specified; B: Not specified
+Representative colours only. Exact product colour is not verified.
+ Appearance: representative colours; no verified product colour match.
+1 / 3
+
+CUSTOMER DRAWINGS
+Chest of drawers
+CD-002 / Overall arrangement
+PLAN / 1:20
+FRONT / 1:20
+RIGHT SIDE / 1:20
+Design proposal - Not for manufacture
+CD-002 | Revision A | Source 13A26F3B
+2 / 3
+Appearance: representative colours; no verified product colour match.
+900
+518
+Third-angle arrangement / nominal closed external dimensions in mm
+Dimensions include represented projecting fronts. No finished-size tolerance or manufacturing allowance is specified.
+                              850
+   
+CUSTOMER DRAWINGS
+Chest of drawers
+CD-003 / Interior configuration
+ 4 actual drawer boxes
+No illustrative drawer extension, runner travel or hardware is added.
+Drawer 1 (bottom to top): 838.6 x 130 x 400 mm nominal box envelope
+Drawer 2 (bottom to top): 838.6 x 130 x 400 mm nominal box envelope
+Drawer 3 (bottom to top): 838.6 x 130 x 400 mm nominal box envelope
+Drawer 4 (bottom to top): 838.6 x 130 x 400 mm nominal box envelope
+ Cutaway: top, right carcass side, decorative fronts and right drawer walls omitted. Remaining panels stay in their closed assembled positions.
+Design proposal - Not for manufacture
+CD-003 | Revision A | Source 13A26F3B
+3 / 3
+ Appearance: representative colours; no verified product colour match.

@@ -1,0 +1,1978 @@
+{
+  "key": "first-angle",
+  "sheets": [
+    {
+      "id": "GA-001",
+      "subject": "Drawer chest - General assembly",
+      "scale": "iso 1:10 primary; 1:20 orthographic",
+      "entitySha256": "5ff3f71bc7e061edc8a574a9cbd16e0b26b9d91bb4263d2afa0a6231e27de1af",
+      "svgSha256": "acd4e870e08681d60e83c81defe73566deb04bdb800bfdd59d1e1f87ffc4efc5",
+      "views": [
+        {
+          "id": "ga-front",
+          "frame": {
+            "x": 298,
+            "y": 23,
+            "width": 112,
+            "height": 105
+          },
+          "scale": 0.05,
+          "dimensions": [
+            {
+              "id": "overall-width",
+              "valueMm": 900,
+              "references": [
+                {
+                  "componentId": "chest/carcass/back",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-3"
+                },
+                {
+                  "componentId": "chest/carcass/base",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                },
+                {
+                  "componentId": "chest/carcass/left",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/carcass/right",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/carcass/top",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                },
+                {
+                  "componentId": "chest/drawer-1/bottom",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-1/box-front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-1/left",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-1/rear",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-1/right",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-2/bottom",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-2/box-front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-2/front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-2/left",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-2/rear",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-2/right",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/bottom",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-3/box-front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-3/front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-3/left",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/rear",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-3/right",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/bottom",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-4/box-front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-4/front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-4/left",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/rear",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-4/right",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                }
+              ],
+              "semanticDimensionId": "overall-width"
+            },
+            {
+              "id": "overall-height",
+              "valueMm": 850,
+              "references": [
+                {
+                  "componentId": "chest/carcass/back",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-3"
+                },
+                {
+                  "componentId": "chest/carcass/base",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                },
+                {
+                  "componentId": "chest/carcass/left",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/carcass/right",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/carcass/top",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                },
+                {
+                  "componentId": "chest/drawer-1/bottom",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-1/box-front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-1/left",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-1/rear",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-1/right",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-2/bottom",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-2/box-front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-2/front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-2/left",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-2/rear",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-2/right",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/bottom",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-3/box-front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-3/front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-3/left",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/rear",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-3/right",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/bottom",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-4/box-front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-4/front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-4/left",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/rear",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-4/right",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                }
+              ],
+              "semanticDimensionId": "overall-height"
+            }
+          ]
+        },
+        {
+          "id": "ga-top",
+          "frame": {
+            "x": 298,
+            "y": 128,
+            "width": 112,
+            "height": 105
+          },
+          "scale": 0.05,
+          "dimensions": [
+            {
+              "id": "carcass-depth",
+              "valueMm": 500,
+              "references": [
+                {
+                  "componentId": "chest/carcass/back",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-3"
+                },
+                {
+                  "componentId": "chest/carcass/base",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                },
+                {
+                  "componentId": "chest/carcass/left",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/carcass/right",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/carcass/top",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                }
+              ],
+              "semanticDimensionId": "carcass-depth"
+            }
+          ]
+        },
+        {
+          "id": "ga-right",
+          "frame": {
+            "x": 186,
+            "y": 23,
+            "width": 112,
+            "height": 105
+          },
+          "scale": 0.05,
+          "dimensions": [
+            {
+              "id": "overall-depth",
+              "valueMm": 518,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/carcass/base",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                }
+              ],
+              "semanticDimensionId": "overall-depth"
+            }
+          ]
+        },
+        {
+          "id": "ga-isometric",
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 168,
+            "height": 210
+          },
+          "scale": 0.1,
+          "dimensions": []
+        }
+      ]
+    },
+    {
+      "id": "EA-001",
+      "subject": "Exploded assembly - carcass panels and rigid drawer groups",
+      "scale": "See individual views",
+      "entitySha256": "435096b66a99abd1dbccbad5aabb6911f041548c7446f3b344b9a9e197200ed2",
+      "svgSha256": "1873e5983a5d93480245d341a50735459d687c5828d5725e9788221aa51ac240",
+      "views": [
+        {
+          "id": "EA-001-exploded",
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 240,
+            "height": 210
+          },
+          "scale": 0.05,
+          "dimensions": []
+        }
+      ]
+    },
+    {
+      "id": "DS-001",
+      "subject": "Drawer subassembly - qty 4",
+      "scale": "See individual views",
+      "entitySha256": "123eeb6aa6cbe75f490406ce2bfea6873fa7cd3d747b9017b2ba626d7b54b735",
+      "svgSha256": "0c01ccbf14ecad4f46663bb3241b308b4945bf525911d2ad0c52ef194720b8c9",
+      "views": [
+        {
+          "id": "DS-001-assembled",
+          "frame": {
+            "x": 256,
+            "y": 128.6,
+            "width": 154,
+            "height": 104.4
+          },
+          "scale": 0.1,
+          "dimensions": []
+        },
+        {
+          "id": "DS-001-exploded",
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 240,
+            "height": 210
+          },
+          "scale": 0.1,
+          "dimensions": []
+        }
+      ]
+    },
+    {
+      "id": "CS-001",
+      "subject": "Carcass subassembly - qty 1",
+      "scale": "See individual views",
+      "entitySha256": "5ef452dce6bc57165011379f0a37cc9794cf33ba7c669554d0148cff3dc85162",
+      "svgSha256": "8c1c0db7c6a3242d5313f95daf7d26626fbe0f7cf407c65bed04db45a3838dcc",
+      "views": [
+        {
+          "id": "CS-001-assembled",
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 240,
+            "height": 210
+          },
+          "scale": 0.1,
+          "dimensions": []
+        },
+        {
+          "id": "CS-001-exploded",
+          "frame": {
+            "x": 256,
+            "y": 115,
+            "width": 154,
+            "height": 118
+          },
+          "scale": 0.05,
+          "dimensions": []
+        }
+      ]
+    },
+    {
+      "id": "SC-001",
+      "subject": "SC-001 - Assembly section A-A and contextual detail",
+      "scale": "See individual views",
+      "entitySha256": "c737c57a8396ef0ee849a8864581b59905f2b38451ad2ea08b0f75e687b0e957",
+      "svgSha256": "978ad3805b244d298194a0ab6f07847370cfe7f916f0b6d822e4c73640f83d6b",
+      "views": [
+        {
+          "id": "context-section-parent",
+          "frame": {
+            "x": 186,
+            "y": 23,
+            "width": 224.00000000000003,
+            "height": 63
+          },
+          "scale": 0.05,
+          "dimensions": []
+        },
+        {
+          "id": "context-section-A-A",
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 176,
+            "height": 210
+          },
+          "scale": 0.2,
+          "dimensions": [
+            {
+              "id": "context-repeat:functional-request:chest%2Fdrawer-1%7Cchest%2Fdrawer-2:front-gap",
+              "valueMm": 3,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-2/front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-9"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fdrawer-1%2Ffront:y:max:face:chest%2Fdrawer-2%2Ffront:y:min"
+            }
+          ]
+        },
+        {
+          "id": "context-detail-B",
+          "frame": {
+            "x": 186,
+            "y": 86,
+            "width": 224.00000000000003,
+            "height": 147
+          },
+          "scale": 0.5,
+          "dimensions": [
+            {
+              "id": "context-repeat:functional-request:chest%2Fdrawer-1:drawer-back-clearance",
+              "valueMm": 84,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/rear",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/carcass/back",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-3"
+                },
+                {
+                  "componentId": "chest/drawer-2/rear",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-3/rear",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-4/rear",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-8"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fdrawer-1%2Frear:z:max:face:chest%2Fcarcass%2Fback:z:min"
+            },
+            {
+              "id": "context-repeat:functional-request:chest%2Fcarcass:back-rear-inset",
+              "valueMm": 10,
+              "references": [
+                {
+                  "componentId": "chest/carcass/back",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-3"
+                },
+                {
+                  "componentId": "chest/carcass/right",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/carcass/base",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fcarcass%2Fback:z:max:face:chest%2Fcarcass%2Fright:z:max"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FC-001",
+      "subject": "FC-001 - Contextual functional relationships",
+      "scale": "See individual views",
+      "entitySha256": "d795bd4cb83de97c84a47ff506ddea6bf309769b352ae7c072b40153df1b18a4",
+      "svgSha256": "1d61cd5933cb8f29a0cf14e2a5e1c80f0460c123d39c5e6ecf52b4f098253530",
+      "views": [
+        {
+          "id": "functional-context-front",
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 135,
+            "height": 210
+          },
+          "scale": 0.1,
+          "dimensions": []
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1%7Cchest%2Fdrawer-2:front-gap",
+          "frame": {
+            "x": 146,
+            "y": 23,
+            "width": 263,
+            "height": 93.5
+          },
+          "scale": 0.4,
+          "dimensions": [
+            {
+              "id": "context-measure:verified-group:functional-request:chest%2Fdrawer-1%7Cchest%2Fdrawer-2:front-gap",
+              "valueMm": 3,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-2/front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-3/front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-4/front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-9"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fdrawer-1%2Ffront:y:max:face:chest%2Fdrawer-2%2Ffront:y:min"
+            }
+          ]
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:front-left-reveal",
+          "frame": {
+            "x": 146,
+            "y": 117.5,
+            "width": 130.5,
+            "height": 115.5
+          },
+          "scale": 0.5,
+          "dimensions": [
+            {
+              "id": "context-measure:verified-group:functional-request:chest%2Fdrawer-1:front-left-reveal",
+              "valueMm": 2,
+              "references": [
+                {
+                  "componentId": "chest/carcass/left",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-2/front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-3/front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-4/front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-9"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fcarcass%2Fleft:x:min:face:chest%2Fdrawer-1%2Ffront:x:min"
+            },
+            {
+              "id": "context-measure:verified-group:functional-request:chest%2Fdrawer-1:front-bottom-reveal",
+              "valueMm": 2,
+              "references": [
+                {
+                  "componentId": "chest/carcass/base",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                },
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fcarcass%2Fbase:y:min:face:chest%2Fdrawer-1%2Ffront:y:min"
+            }
+          ]
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:front-right-reveal",
+          "frame": {
+            "x": 277.5,
+            "y": 117.5,
+            "width": 130.5,
+            "height": 115.5
+          },
+          "scale": 0.5,
+          "dimensions": [
+            {
+              "id": "context-measure:verified-group:functional-request:chest%2Fdrawer-1:front-right-reveal",
+              "valueMm": 2,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/carcass/right",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/drawer-2/front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-3/front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-4/front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-9"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fdrawer-4%2Ffront:x:max:face:chest%2Fcarcass%2Fright:x:max"
+            },
+            {
+              "id": "context-measure:verified-group:functional-request:chest%2Fdrawer-4:front-top-reveal",
+              "valueMm": 2,
+              "references": [
+                {
+                  "componentId": "chest/drawer-4/front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/carcass/top",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fdrawer-4%2Ffront:y:max:face:chest%2Fcarcass%2Ftop:y:max"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FC-002",
+      "subject": "FC-002 - Contextual functional relationships",
+      "scale": "See individual views",
+      "entitySha256": "9b6c99283800629b65efe064df72febe9079d0ddd2b81dba968cdf75998cb122",
+      "svgSha256": "803711dfcb7b55d2d973e8e6be028863159800af1342fbc2d6a14aae7b6d0a57",
+      "views": [
+        {
+          "id": "functional-context-section:chest/drawer-1",
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 135,
+            "height": 210
+          },
+          "scale": 0.1,
+          "dimensions": []
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:drawer-left-clearance",
+          "frame": {
+            "x": 146,
+            "y": 23,
+            "width": 131,
+            "height": 210
+          },
+          "scale": 1,
+          "dimensions": [
+            {
+              "id": "context-measure:verified-group:functional-request:chest%2Fdrawer-1:drawer-left-clearance",
+              "valueMm": 12.7,
+              "references": [
+                {
+                  "componentId": "chest/carcass/left",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/drawer-1/left",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-2/left",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/left",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/left",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fcarcass%2Fleft:x:max:face:chest%2Fdrawer-1%2Fleft:x:min"
+            }
+          ]
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:drawer-right-clearance",
+          "frame": {
+            "x": 278,
+            "y": 23,
+            "width": 131,
+            "height": 210
+          },
+          "scale": 1,
+          "dimensions": [
+            {
+              "id": "context-measure:verified-group:functional-request:chest%2Fdrawer-1:drawer-right-clearance",
+              "valueMm": 12.699999999999932,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/right",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/carcass/right",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/drawer-2/right",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/right",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/right",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                }
+              ],
+              "semanticDimensionId": "functional-dimension:face:chest%2Fdrawer-1%2Fright:x:max:face:chest%2Fcarcass%2Fright:x:min"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-001",
+      "subject": "Carcass components",
+      "scale": "See individual views",
+      "entitySha256": "6ce84872377bbc9e86e5d22b72d41ba6cbeb9b477267b507e538bd2288fa962e",
+      "svgSha256": "b38dddd61a71e128ca5eb7db84be4fb30c9377ad8dfe6f8927ee7115503ac258",
+      "views": [
+        {
+          "id": "component-bom-1",
+          "frame": {
+            "x": 10,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          },
+          "scale": 0.1,
+          "dimensions": [
+            {
+              "id": "component-dimension:chest%2Fcarcass%2Fbase:length",
+              "valueMm": 900,
+              "references": [
+                {
+                  "componentId": "chest/carcass/base",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                },
+                {
+                  "componentId": "chest/carcass/top",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fcarcass%2Fbase:length"
+            },
+            {
+              "id": "component-dimension:chest%2Fcarcass%2Fbase:width",
+              "valueMm": 500,
+              "references": [
+                {
+                  "componentId": "chest/carcass/base",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                },
+                {
+                  "componentId": "chest/carcass/top",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-1"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fcarcass%2Fbase:width"
+            }
+          ]
+        },
+        {
+          "id": "component-bom-2",
+          "frame": {
+            "x": 143.33333333333334,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          },
+          "scale": 0.1,
+          "dimensions": [
+            {
+              "id": "component-dimension:chest%2Fcarcass%2Fleft:length",
+              "valueMm": 814,
+              "references": [
+                {
+                  "componentId": "chest/carcass/left",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/carcass/right",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fcarcass%2Fleft:length"
+            },
+            {
+              "id": "component-dimension:chest%2Fcarcass%2Fleft:width",
+              "valueMm": 500,
+              "references": [
+                {
+                  "componentId": "chest/carcass/left",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                },
+                {
+                  "componentId": "chest/carcass/right",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-2"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fcarcass%2Fleft:width"
+            }
+          ]
+        },
+        {
+          "id": "component-bom-3",
+          "frame": {
+            "x": 276.6666666666667,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          },
+          "scale": 0.1,
+          "dimensions": [
+            {
+              "id": "component-dimension:chest%2Fcarcass%2Fback:length",
+              "valueMm": 864,
+              "references": [
+                {
+                  "componentId": "chest/carcass/back",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-3"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fcarcass%2Fback:length"
+            },
+            {
+              "id": "component-dimension:chest%2Fcarcass%2Fback:width",
+              "valueMm": 814,
+              "references": [
+                {
+                  "componentId": "chest/carcass/back",
+                  "assemblyId": "chest/carcass",
+                  "bomId": "bom-3"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fcarcass%2Fback:width"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-002",
+      "subject": "Panel components",
+      "scale": "See individual views",
+      "entitySha256": "ff509610b32b75fa71a86fa1d88c6a9bfa4c93fbbb3cbe18f0ea5dfd6c5a82d2",
+      "svgSha256": "03180ce7d2975fc5cffe7c2b37665681b2bf0b540b2cfd97ff59f8f40590f0ee",
+      "views": [
+        {
+          "id": "component-bom-6",
+          "frame": {
+            "x": 10,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          },
+          "scale": 0.1,
+          "dimensions": [
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Fbottom:length",
+              "valueMm": 838.6,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/bottom",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-2/bottom",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-3/bottom",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-4/bottom",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-6"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Fbottom:length"
+            },
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Fbottom:width",
+              "valueMm": 400,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/bottom",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-2/bottom",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-3/bottom",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-6"
+                },
+                {
+                  "componentId": "chest/drawer-4/bottom",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-6"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Fbottom:width"
+            }
+          ]
+        },
+        {
+          "id": "component-bom-7",
+          "frame": {
+            "x": 143.33333333333334,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          },
+          "scale": 0.2,
+          "dimensions": [
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Fleft:length",
+              "valueMm": 400,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/left",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-1/right",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-2/left",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-2/right",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/left",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/right",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/left",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/right",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Fleft:length"
+            },
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Fleft:width",
+              "valueMm": 124,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/left",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-1/right",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-2/left",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-2/right",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/left",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-3/right",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/left",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                },
+                {
+                  "componentId": "chest/drawer-4/right",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-7"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Fleft:width"
+            }
+          ]
+        },
+        {
+          "id": "component-bom-8",
+          "frame": {
+            "x": 276.6666666666667,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          },
+          "scale": 0.1,
+          "dimensions": [
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Fbox-front:length",
+              "valueMm": 814.6,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/box-front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-1/rear",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-2/box-front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-2/rear",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-3/box-front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-3/rear",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-4/box-front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-4/rear",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-8"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Fbox-front:length"
+            },
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Fbox-front:width",
+              "valueMm": 124,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/box-front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-1/rear",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-2/box-front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-2/rear",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-3/box-front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-3/rear",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-4/box-front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-8"
+                },
+                {
+                  "componentId": "chest/drawer-4/rear",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-8"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Fbox-front:width"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-003",
+      "subject": "Panel components",
+      "scale": "See individual views",
+      "entitySha256": "66473b297665b5d1fa072f890ca6ef06bfdacd085e3d7606c98559bd13c6d9fe",
+      "svgSha256": "5657da50610c76432200d1d8098250c77eb9d14c49837d0e2a9035443fad4810",
+      "views": [
+        {
+          "id": "component-bom-9",
+          "frame": {
+            "x": 10,
+            "y": 28,
+            "width": 400,
+            "height": 197
+          },
+          "scale": 0.4,
+          "dimensions": [
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Ffront:length",
+              "valueMm": 896,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-2/front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-3/front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-4/front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-9"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Ffront:length"
+            },
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Ffront:width",
+              "valueMm": 209.25,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-2/front",
+                  "assemblyId": "chest/drawer-2",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-3/front",
+                  "assemblyId": "chest/drawer-3",
+                  "bomId": "bom-9"
+                },
+                {
+                  "componentId": "chest/drawer-4/front",
+                  "assemblyId": "chest/drawer-4",
+                  "bomId": "bom-9"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Ffront:width"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MP-001",
+      "subject": "Manufacturing panel: chest/drawer-1/front",
+      "scale": "See individual views",
+      "entitySha256": "05ff4e7c64fb2f66c963e0df3311255eac42b704fa3f8a8807ba367239721ce3",
+      "svgSha256": "6d423cef3ec16db28cd1d07d6c442103d7a90aa99e0e84ce2f01f2653205dcf9",
+      "views": [
+        {
+          "id": "manufacturing-panel:chest%2Fdrawer-1%2Ffront",
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 400,
+            "height": 210
+          },
+          "scale": 0.4,
+          "dimensions": [
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Ffront:length",
+              "valueMm": 896,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Ffront:length"
+            },
+            {
+              "id": "component-dimension:chest%2Fdrawer-1%2Ffront:width",
+              "valueMm": 209.25,
+              "references": [
+                {
+                  "componentId": "chest/drawer-1/front",
+                  "assemblyId": "chest/drawer-1",
+                  "bomId": "bom-9"
+                }
+              ],
+              "semanticDimensionId": "component-dimension:chest%2Fdrawer-1%2Ffront:width"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MS-001",
+      "subject": "Panel manufacturing schedule - preliminary",
+      "scale": "Not to scale",
+      "entitySha256": "bd3c6dfd4a4a32b68ccee77951177f1b4333c975947389f5979e5905763babfb",
+      "svgSha256": "eb0da70ab9e871e131f544a9c6fa38c85f45e131a2eedd40417c08c031f217d9",
+      "views": []
+    },
+    {
+      "id": "MS-002",
+      "subject": "Panel manufacturing schedule - preliminary",
+      "scale": "Not to scale",
+      "entitySha256": "5a959526ad142a862665e8f327ce29da3f43fdc72270127dbc9c7a64386cf963",
+      "svgSha256": "81b19afd710bfbcb17372975ee9e467fbe3e5369371f1382194a51f24f0aa406",
+      "views": []
+    },
+    {
+      "id": "MS-003",
+      "subject": "Panel manufacturing schedule - preliminary",
+      "scale": "Not to scale",
+      "entitySha256": "b217b7dc65446f3d94db7ff61de1cc51582c7edf681c4e17dcbeb81fa9fe1d54",
+      "svgSha256": "c5cf4747b3dfddb1e6bc7cb2bae06ebb0f30c08fb99f3a59afcbad418a3410f5",
+      "views": []
+    },
+    {
+      "id": "MS-004",
+      "subject": "Panel manufacturing schedule - preliminary",
+      "scale": "Not to scale",
+      "entitySha256": "a1507bee616ed229510bf0a36d5eec14a3f23a06c1286753ec76089b013774ad",
+      "svgSha256": "08ce5b14a6750644f8f0b3448f109ae6ccdb58d1686a9e6565b7e05c809ea844",
+      "views": []
+    },
+    {
+      "id": "HW-001",
+      "subject": "UNVERIFIED hardware allowances",
+      "scale": "Not to scale",
+      "entitySha256": "7ed22513c028bcece861704b7a56a4a2c54c83988ee9a11190b0bada647c5227",
+      "svgSha256": "136561414310e54ba610c412e5b797a032d2bc90ed8974cea0a5289bd514face",
+      "views": []
+    }
+  ],
+  "composition": {
+    "policy": "paper-composition-v1",
+    "views": [
+      {
+        "sheetId": "GA-001",
+        "viewId": "ga-front",
+        "scale": 0.05,
+        "geometryBounds": {
+          "x": 336,
+          "y": 51.25,
+          "width": 45,
+          "height": 42.5
+        },
+        "annotationBounds": {
+          "x": 301,
+          "y": 24.4,
+          "width": 80,
+          "height": 79.85
+        },
+        "utilisation": 0.16262755102040816
+      },
+      {
+        "sheetId": "GA-001",
+        "viewId": "ga-top",
+        "scale": 0.05,
+        "geometryBounds": {
+          "x": 336,
+          "y": 164.55,
+          "width": 45,
+          "height": 25.900000000000006
+        },
+        "annotationBounds": {
+          "x": 301,
+          "y": 129.4,
+          "width": 80,
+          "height": 61.400000000000006
+        },
+        "utilisation": 0.09910714285714288
+      },
+      {
+        "sheetId": "GA-001",
+        "viewId": "ga-right",
+        "scale": 0.05,
+        "geometryBounds": {
+          "x": 233.54999999999998,
+          "y": 51.25,
+          "width": 25.900000000000006,
+          "height": 42.5
+        },
+        "annotationBounds": {
+          "x": 189,
+          "y": 24.4,
+          "width": 71.25,
+          "height": 79.85
+        },
+        "utilisation": 0.09360119047619049
+      },
+      {
+        "sheetId": "GA-001",
+        "viewId": "ga-isometric",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 43.936839891992435,
+          "y": 59.07656600382289,
+          "width": 100.12632021601513,
+          "height": 127.0468679923542
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 24.4,
+          "width": 131.06316010800757,
+          "height": 206
+        },
+        "utilisation": 0.3605650619910505
+      },
+      {
+        "sheetId": "EA-001",
+        "viewId": "EA-001-exploded",
+        "scale": 0.05,
+        "geometryBounds": {
+          "x": 69.08139498899283,
+          "y": 52.453799880392694,
+          "width": 121.83721002201435,
+          "height": 145.0924002392146
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 24.4,
+          "width": 177.91860501100717,
+          "height": 173.1462001196073
+        },
+        "utilisation": 0.3507470881060189
+      },
+      {
+        "sheetId": "DS-001",
+        "viewId": "DS-001-assembled",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 287.5577827070465,
+          "y": 145.27689994019636,
+          "width": 90.884434585907,
+          "height": 65.0462001196073
+        },
+        "annotationBounds": {
+          "x": 259,
+          "y": 130,
+          "width": 119.4422172929535,
+          "height": 80.32310005980366
+        },
+        "utilisation": 0.3676971139866812
+      },
+      {
+        "sheetId": "DS-001",
+        "viewId": "DS-001-exploded",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 61.979296784935705,
+          "y": 84.00532578191681,
+          "width": 136.04140643012857,
+          "height": 81.98934843616638
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 24.4,
+          "width": 185.0207032150643,
+          "height": 141.59467421808318
+        },
+        "utilisation": 0.22130845780845113
+      },
+      {
+        "sheetId": "CS-001",
+        "viewId": "CS-001-assembled",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 80.50252531694166,
+          "y": 61.72151497810121,
+          "width": 98.99494936611667,
+          "height": 126.55697004379756
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 24.4,
+          "width": 166.49747468305833,
+          "height": 163.87848502189877
+        },
+        "utilisation": 0.24858136590108895
+      },
+      {
+        "sheetId": "CS-001",
+        "viewId": "CS-001-exploded",
+        "scale": 0.05,
+        "geometryBounds": {
+          "x": 297.3025036354696,
+          "y": 122.41777961918037,
+          "width": 71.39499272906085,
+          "height": 97.16444076163928
+        },
+        "annotationBounds": {
+          "x": 259,
+          "y": 116.4,
+          "width": 109.69749636453042,
+          "height": 103.18222038081964
+        },
+        "utilisation": 0.3817441416300077
+      },
+      {
+        "sheetId": "SC-001",
+        "viewId": "context-section-parent",
+        "scale": 0.05,
+        "geometryBounds": {
+          "x": 281,
+          "y": 42.150000000000006,
+          "width": 45,
+          "height": 25.900000000000006
+        },
+        "annotationBounds": {
+          "x": 189,
+          "y": 24.4,
+          "width": 137,
+          "height": 59.00000000000001
+        },
+        "utilisation": 0.08258928571428573
+      },
+      {
+        "sheetId": "SC-001",
+        "viewId": "context-section-A-A",
+        "scale": 0.2,
+        "geometryBounds": {
+          "x": 51.699999999999996,
+          "y": 40.19999999999999,
+          "width": 103.60000000000002,
+          "height": 170
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 24.4,
+          "width": 155.10000000000002,
+          "height": 206
+        },
+        "utilisation": 0.4765151515151516
+      },
+      {
+        "sheetId": "SC-001",
+        "viewId": "context-detail-B",
+        "scale": 0.5,
+        "geometryBounds": {
+          "x": 263.5,
+          "y": 131.3,
+          "width": 80,
+          "height": 68
+        },
+        "annotationBounds": {
+          "x": 189,
+          "y": 87.4,
+          "width": 147.5,
+          "height": 143
+        },
+        "utilisation": 0.16520894071914477
+      },
+      {
+        "sheetId": "FC-001",
+        "viewId": "functional-context-front",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 38,
+          "y": 83.69999999999999,
+          "width": 90,
+          "height": 85
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 24.4,
+          "width": 124.80000000000001,
+          "height": 206
+        },
+        "utilisation": 0.2698412698412698
+      },
+      {
+        "sheetId": "FC-001",
+        "viewId": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1%7Cchest%2Fdrawer-2:front-gap",
+        "scale": 0.4,
+        "geometryBounds": {
+          "x": 261,
+          "y": 60.55,
+          "width": 44,
+          "height": 30
+        },
+        "annotationBounds": {
+          "x": 149,
+          "y": 24.4,
+          "width": 156,
+          "height": 89.5
+        },
+        "utilisation": 0.05367926638335943
+      },
+      {
+        "sheetId": "FC-001",
+        "viewId": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:front-left-reveal",
+        "scale": 0.5,
+        "geometryBounds": {
+          "x": 189.25,
+          "y": 154.05,
+          "width": 55,
+          "height": 54
+        },
+        "annotationBounds": {
+          "x": 149,
+          "y": 118.9,
+          "width": 95.25,
+          "height": 111.5
+        },
+        "utilisation": 0.19704433497536947
+      },
+      {
+        "sheetId": "FC-001",
+        "viewId": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:front-right-reveal",
+        "scale": 0.5,
+        "geometryBounds": {
+          "x": 320.75,
+          "y": 153.54999999999995,
+          "width": 55,
+          "height": 55
+        },
+        "annotationBounds": {
+          "x": 280.5,
+          "y": 118.9,
+          "width": 95.75,
+          "height": 111.5
+        },
+        "utilisation": 0.20069330414158001
+      },
+      {
+        "sheetId": "FC-002",
+        "viewId": "functional-context-section:chest/drawer-1",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 38,
+          "y": 100.30000000000001,
+          "width": 90,
+          "height": 51.80000000000001
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 24.4,
+          "width": 124.80000000000001,
+          "height": 206
+        },
+        "utilisation": 0.16444444444444448
+      },
+      {
+        "sheetId": "FC-002",
+        "viewId": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:drawer-left-clearance",
+        "scale": 1,
+        "geometryBounds": {
+          "x": 174.65,
+          "y": 94.80000000000001,
+          "width": 84.70000000000002,
+          "height": 78
+        },
+        "annotationBounds": {
+          "x": 149,
+          "y": 24.4,
+          "width": 110.35000000000002,
+          "height": 206
+        },
+        "utilisation": 0.24015267175572524
+      },
+      {
+        "sheetId": "FC-002",
+        "viewId": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:drawer-right-clearance",
+        "scale": 1,
+        "geometryBounds": {
+          "x": 306.65,
+          "y": 94.80000000000001,
+          "width": 84.69999999999993,
+          "height": 78
+        },
+        "annotationBounds": {
+          "x": 281,
+          "y": 24.4,
+          "width": 109.19999999999999,
+          "height": 206
+        },
+        "utilisation": 0.240152671755725
+      },
+      {
+        "sheetId": "CP-001",
+        "viewId": "component-bom-1",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 40.16666666666667,
+          "y": 90.5,
+          "width": 90.00000000000001,
+          "height": 50
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 29.4,
+          "width": 117.16666666666669,
+          "height": 193
+        },
+        "utilisation": 0.17131979695431473
+      },
+      {
+        "sheetId": "CP-001",
+        "viewId": "component-bom-2",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 177.8,
+          "y": 90.5,
+          "width": 81.40000000000003,
+          "height": 50
+        },
+        "annotationBounds": {
+          "x": 146.33333333333334,
+          "y": 29.4,
+          "width": 112.8666666666667,
+          "height": 193
+        },
+        "utilisation": 0.15494923857868026
+      },
+      {
+        "sheetId": "CP-001",
+        "viewId": "component-bom-3",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 308.6333333333334,
+          "y": 74.79999999999998,
+          "width": 86.40000000000003,
+          "height": 81.4
+        },
+        "annotationBounds": {
+          "x": 279.6666666666667,
+          "y": 29.4,
+          "width": 115.36666666666673,
+          "height": 193
+        },
+        "utilisation": 0.26775228426395953
+      },
+      {
+        "sheetId": "CP-002",
+        "viewId": "component-bom-6",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 43.236666666666665,
+          "y": 95.5,
+          "width": 83.86000000000001,
+          "height": 40
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 29.4,
+          "width": 114.09666666666668,
+          "height": 193
+        },
+        "utilisation": 0.1277055837563452
+      },
+      {
+        "sheetId": "CP-002",
+        "viewId": "component-bom-7",
+        "scale": 0.2,
+        "geometryBounds": {
+          "x": 178.5,
+          "y": 103.10000000000001,
+          "width": 80,
+          "height": 24.799999999999997
+        },
+        "annotationBounds": {
+          "x": 146.33333333333334,
+          "y": 29.4,
+          "width": 112.16666666666666,
+          "height": 193
+        },
+        "utilisation": 0.07553299492385786
+      },
+      {
+        "sheetId": "CP-002",
+        "viewId": "component-bom-8",
+        "scale": 0.1,
+        "geometryBounds": {
+          "x": 311.10333333333335,
+          "y": 109.3,
+          "width": 81.46000000000004,
+          "height": 12.400000000000006
+        },
+        "annotationBounds": {
+          "x": 279.6666666666667,
+          "y": 29.4,
+          "width": 112.8966666666667,
+          "height": 193
+        },
+        "utilisation": 0.03845573604060917
+      },
+      {
+        "sheetId": "CP-003",
+        "viewId": "component-bom-9",
+        "scale": 0.4,
+        "geometryBounds": {
+          "x": 39.29999999999998,
+          "y": 73.64999999999999,
+          "width": 358.4000000000001,
+          "height": 83.7
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 29.4,
+          "width": 384.70000000000005,
+          "height": 193
+        },
+        "utilisation": 0.38068629441624374
+      },
+      {
+        "sheetId": "MP-001",
+        "viewId": "manufacturing-panel:chest%2Fdrawer-1%2Ffront",
+        "scale": 0.4,
+        "geometryBounds": {
+          "x": 39.29999999999998,
+          "y": 59.749999999999986,
+          "width": 358.4000000000001,
+          "height": 83.7
+        },
+        "annotationBounds": {
+          "x": 13,
+          "y": 24.4,
+          "width": 384.70000000000005,
+          "height": 206
+        },
+        "utilisation": 0.3571200000000001
+      }
+    ],
+    "diagnostics": []
+  },
+  "panels": 29,
+  "invariantsSha256": "f2b8fc00cdb9712a3aacb6a84bdc4183560942702ad6e8e94d3cd4de107d35fb"
+}

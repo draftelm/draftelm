@@ -1,0 +1,122 @@
+# Next development roadmap — after Phase 5UX.9C
+
+29 November 2026 · current implementation boundary and subsequent proposals. The owner separately authorised 5UX.8C.1–8C.3 and 5UX.9A–9B. No commit, push or deployment is part of these phases.
+
+## Completed consolidation and next milestone
+
+U1 is implemented by [5UX.8C.1](5ux8c1-professional-workspace-shell.md); U2a by [5UX.8C.2](5ux8c2-contextual-component-inspector.md). [5UX.8C.3](5ux8c3-advanced-and-inspection-consolidation.md) implements the supported U2b/U2c presentation consolidation and extends U3: related Advanced property groups, spacious reusable-definition dialogs, applied component inspection, table focus, filtered corrective navigation and exact drawing return. Original local tools, full Advanced, all ten schedule fields and the compact dock remain available. The 116-entry inventory and inherited 37-family C2 contract are retained.
+
+Advanced still uses its existing **all editable fields** review, explicitly including pending fields outside the visible category. Basic retains its separate field-specific command. Changing that policy, adding new additional-requirements authoring, authenticated approval or inheritance rules requires a distinct domain phase. The original workspace and supported compatibility tools remain available; no local-data migration has occurred.
+
+**D0 is implemented by [5UX.9A](5ux9a-drawing-audience-architecture.md).** Drawing Review separates Customer and Manufacturing audiences while retaining Manufacturing packages, exact component requests and their return context. Audience remains session-only and separate from release.
+
+**D1 is implemented by [5UX.9B](5ux9b-customer-drawing-generation.md) for the supported chest.** Three original Customer sheet families generate actual SVG and colour/monochrome PDF: product presentation, overall arrangement and a closed-position cutaway interior. A3/A4, selected sheets, bounded text branding/customer metadata/notes, illustrative role colours, continuation pages and applied material/finish summaries work. Explicit optional versioned preferences extend the v1 drawing-settings parser; the new reader opens old files, while earlier binaries may reject new Customer-bearing files. Geometry, drafts and formal review are not stored in the extension. Source/configuration/output guards and exact original Manufacturing references remain protected.
+
+**Historical 9B handoff, now implemented below: Phase 5UX.9C Manufacturing Drawing presentation.** Begin with the 16 unchanged reference vector/text outputs and explicit owner/engineering acceptance for each intentional presentation change. Reuse existing engines and apply a narrow original layout/style policy; preserve dimensions, physical identities, package scope, exact mapping, source invalidation and reviewed engineering commands. Licensed verification remains a prerequisite for claiming any verified standard requirement. Customer review/signatures, supplier appearance, logo assets, broader PDF fonts and extra products remain separately scoped work, not implied by 9B completion.
+
+Licensed verification against BS 8888:2025 and applicable referenced standards remains pending in the [standards register](standards/drawing-standard-register.md). Existing conventions are retained without a conformity claim. Do not copy protected standard text, tables, illustrations or the owner's PDF into the repository. Durable customer-review data remains D2 and needs an explicit persistence/identity/schema decision; do not add unvalidated review keys to project schema v1. The 9B preferences extension is explicit and contains no approval record.
+
+Manual movement, production cutting, machining and nesting remain future work. **Phase 5D.5** is still required before verified cutting dimensions and production nester eligibility. Exact stock/process evidence must precede a guillotine solver; no supplier or machine defaults are inferred from nominal dimensions.
+
+## Ordering and dependency map
+
+```text
+5UX.8B audit (complete)
+  └─ U1 shell / direct workspace navigation
+       ├─ U2 contextual requirement editing
+       ├─ U3 dedicated BOM / schedule / issue workspace
+       ├─ V1 numeric viewer offsets → V2 axis dragging → V3 explicit groups
+       ├─ D0 drawing audience shell (9A complete; manufacturing unchanged)
+       │    └─ D1 Customer drawing engine (9B complete)
+       │         ├─ 9C scoped Manufacturing presentation / licensed assessment
+       │         └─ D2 durable customer review (separate contract)
+       └─ N0 nesting eligibility workspace (no job layout calculation)
+
+Licensed standards access → S1 standards assessment → scoped drawing convention changes
+Engineering review → Phase 5D.5 verified cutting-size rules + invalidation
+  └─ N1 exact stock / process evidence → N2 guillotine solver
+       └─ N3 validated manual layout → N4 PDF / cutting-list exports
+
+Later independent gates: verified hardware/machining, CNC, inventory/offcuts,
+continuous grain feasibility, authenticated manufacturing release.
+```
+
+The map describes dependencies, not permission to perform parallel agent work. Sequence implementation review one small slice at a time. No duration estimate is asserted without assessing engineering/licensing inputs.
+
+## Small implementation phases
+
+| Slice | Concrete outcome | Prerequisites | Acceptance criteria / stop condition |
+| --- | --- | --- | --- |
+| U0 Baseline contract capture | Freeze current source/build fixture identity and agree preservation inventory | This audit; existing fixture artifacts | All 1,098 baseline tests pass; capture exact original reference IDs/quantities/pins/schema-v1 cases, sixteen SVG + decoded PDF streams and current package counts. Record existing limitations; do not update fixtures to mask regressions |
+| U1 Main workspace shell | Stable project toolbar, Design/BOM/Sheet Nester/Drawings entries, direct construction fields and contextual inspector launchers | U0 | New/Open/Save/recovery/dirty guard unchanged; no extra manufacturing owner; exact selection/camera/drafts retained when switching. New unavailable capabilities labelled honestly. Responsive/focus review at 1440×900, 1024×768, 390×844. All drawing reference vectors unchanged |
+| U2a Inspector property entry points | Board/Edges/Faces/Grain/Finish open selected component's existing editor directly | U1 | Shared per-panel draft preserved; exact physical edge survives A/B/rotation; appropriate direct action focus; Basic/Advanced still accessible; no implicit Apply or scope expansion |
+| U2b Contextual advanced details | Related codes/process/sense/matching/evidence beside property; flatten disclosure chains | U2a; explicit Apply semantics decision | Preserve guided field subset vs Advanced all-fields including unknowns, bulk scope, review invalidation and pins. Tests show unrelated pending Advanced field is not applied by guided operation. Remove global mode switch only after equivalent complete path is proven |
+| U2c Compatibility tool consolidation | Library/local saves/presets/examples reachable through Project/property context | U2b | No deletion of local data; immutable catalogue versions distinct from replaceable simple presets; imports/merges/pins and synthetic restore unchanged; migration optional and explicit if later added |
+| U3 Dedicated BOM inspection | Full table with schedule/issues and optional linked model; compact dock retained | U1 | Every occurrence and all ten schedule fields available; filters/external selection/reveal work; grouped nominal BOM and variant grouping distinct; exact source proof rechecked before issue navigation; zero approved purchase quantity for unverified hardware; one active WebGL context |
+| V1 Numeric manual inspection | Single exact panel gets session-only world-mm offsets and reset controls | U1; [movement contract](manual-component-inspection-plan.md) | Known XYZ offsets visible; reject nonfinite values; separate transform layer; source/BOM/variants/pins/drawings/PDF/schema-v1 save unchanged; automatic explosion preserved; New/Open/source revision clears offsets |
+| V2 Axis gizmo dragging | Pointer movement along labelled world axes in same canvas | V1 | Drag delta matches numeric state; orbit suspended only during drag; Escape/cancel/host change rolls back; no animation writes to manual owner; fit uses display bounds; no second context |
+| V3 Explicit group movement | Same delta for snapshotted exact selection | V2 | No BOM/variant-derived implicit membership; preserve member-relative offsets; mixed values labelled; Reset selected/all manual distinct from automatic explosion/drawer reset; hidden/deleted selections handled |
+| D0 Audience navigation shell | Customer/Manufacturing categories, existing path under Manufacturing | U1; [drawing architecture](drawing-product-architecture.md) | Existing Manufacturing recipes/settings preserved; Customer clearly unavailable until D1; all sixteen original reference outputs identical; no unsupported persisted audience keys in schema v1 |
+| S1 Licensed standards assessment | Requirements register with authorised access, scope, applicable editions and original decisions | Owner/engineering arrange permitted access; [register](standards/drawing-standard-register.md) | All eleven topic areas assessed or explicitly pending/deviated; no copied standards artifacts; no invented clauses. Technical conventions remain unverified until assessed. A metadata check is not conformity |
+| D1 Customer presentation engine | Original colour front/side/plan/interior and optional 3D, clear overall dimensions/status | D0; source-bound view plan; relevant S1 findings | Same authoritative revision/applied snapshot as Manufacturing; no draft or viewer-offset leakage; customer colour indicative; meaningful envelope dimensions; customer review distinct from release. Manufacturing fixtures unchanged unless a separately reviewed engine change is intended |
+| D2 Durable customer review | Source-bound review status/comments with explicit scope and history | D1; authorised persistence/identity/schema decision | No silent extra keys in strict v1; old v1 projects still open; source change makes review historic; actor/time/scope/evidence recorded; design review cannot set manufacturing readiness |
+| D3 Scoped drawing convention changes | Apply specifically verified original border/line/text/projection/dimension conventions | S1; deliberate engine phase | Link each change to assessed requirement, original synthetic test and print review. Review intentional vector/PDF fixture changes separately; preserve compatibility path/evidence. No broad BS 8888 conformity claim from partial completion |
+| N0 Nester eligibility screen | Show exact groups/parts and missing verified cutting/stock/process inputs | U1; [nesting architecture](sheet-nester-architecture.md) | Current nominal job cannot be solved/exported as production; no fabricated board/kerf values. Any demo uses separate synthetic input, persistent label and no production project handoff |
+| Phase 5D.5 | Verified nominal→finished→cutting semantics, engineering/process rules and evidence | Competent manufacturing/quality review of actual construction/material/process | Rules cover relevant physical edges/faces/allowances with authorised evidence; missing/conflicting fields block; source/process/evidence changes invalidate. Verified cuts are separate from approval and original nominal CP/BOM data |
+| N1 Exact stock/process configuration | Versioned sheets and explicit kerf/trims/spacing/grain/process scope | Phase 5D.5 | No equal-name/thickness auto-pooling; exact pinned board grouping; fields have units/provenance; unknown never becomes zero; supplied conflicts block validation; no invented supplier/machine parameters |
+| N2 Guillotine solver | Verified rectangular candidate sheets plus feasible cut tree | N1 | Original verified fixtures: no overlaps/bounds/grain/kerf violations; quantity/area reconciliation; honest unplaced/timeout/cancel/infeasible results; stale worker result rejected; best-found rather than unproven optimum; no CNC claim |
+| N3 Manual nesting | Select part, drag/numeric move/rotate only as allowed; undo/reset | N2 | Every move revalidates bounds/clearance/grain/stock and guillotine sequence. Invalid candidate cannot export; engineering geometry, BOM and requirements unchanged; exact occurrence labels preserved |
+| N4 Cutting PDF/list | Validated same-snapshot report and list with stock/process/cut-sequence provenance | N2; N3 if manual changes supported; export contract | All demand placed or explicit partial scope; PDF/list quantities/IDs agree; stale input/result cancels; original vector/PDF engine reused without altering manufacturing reference packages; no approval flag change |
+
+This table retains the original slice definitions. Completion is recorded above for U1, U2a, the supported U2b/U2c/U3 work D0 and the supported D1 Customer engine; the other slices remain proposals. U1 did not add a functional Sheet Nester entry, and U3 does not consolidate parts into a verified cutting list. Preserve **Phase 5D.5** as the named engineering prerequisite regardless of future UX slice numbering. S1 may proceed independently of UI relocation, but normative drawing changes require a deliberate implementation review. N0 can improve visibility of missing data while N1–N4 remain blocked on real engineering evidence.
+
+## Historical Phase 5UX.9C implementation slices
+
+| Slice | Concrete outcome | Acceptance boundary |
+| --- | --- | --- |
+| 9C.1 Audit and print requirements | Review all current Manufacturing families, original 16 outputs, packages, metadata and print readability | Retain old evidence, determine intentional changes, distinguish licensed verified requirements from company conventions and pending items |
+| 9C.2 Original technical presentation | Scoped title-block/text/line/layout refinements supported by that audit | Geometry, exact identities, nominal dimension meaning, component mapping and source guards unchanged; original references preserved as historical comparison; every changed vector/text output explained |
+| 9C.3 Print and workflow acceptance | Inspect actual vector SVG/PDF on supported paper and representative configurations | Full tests/build/production browser, A3/A4 and other existing Manufacturing sizes, exact component returns, drafts, single WebGL, Customer fixtures and old/new project compatibility |
+
+The implemented results and current evidence are recorded in the 9C handoff below. 9C does not grant cutting, finished-size, datum/tolerance, hardware-machining or production release authority. Any such value requires its own verified domain/evidence contract. Logo assets and authenticated Customer review are not prerequisites for this scoped presentation phase.
+
+## Risks and mitigations
+
+| Risk | Practical mitigation / evidence |
+| --- | --- |
+| Clean shell unmounts keyed forms and loses scope/drafts | Move retained surfaces first; verify round-trip navigation, mode/dialog close, recovered scopes/physical edge, valid review consent and optional Save/Open recovery |
+| Basic and Advanced look equivalent but apply different data | Preserve commands and explicit field masks; show before/after and unknown fields; do not merge Apply paths as a styling change |
+| New inspector accidentally owns copied applied data | Keep M/E authority; use derived read-only summaries and existing commit commands; no second project store |
+| 3D gizmo fights explosion animation | Independent transform layer and drag locks; preserve current automatic plan and interlocks; explicit reset naming |
+| Workspace mounts additional WebGL context | Reuse retained canvas; use 2D SVG/canvas for nesting and existing vector drawing viewport; inspect active-context count through transitions |
+| Legacy Custom output changes with selection | Preserve existing profile IDs/scope behavior and explicit source scope; no automatic recipe migration; panel shortcut does not silently expand package |
+| New drawing categories imply manufacturing/customer approval | Separate audience/review/release concepts, immutable captured revision, clear preliminary status; durable review is a separate schema/service phase |
+| 29/87/26 becomes a superficial count-only test | Preserve exact IDs, dimensions/relationships/meaning, BOM/variant membership, vectors and PDF streams; counts apply to reference source, not every package |
+| Nominal size is mistaken for cutting authority | Phase 5D.5 gate on production solver and export; unresolved evidence visible per occurrence; synthetic examples separate |
+| Rectangle packing is mistaken for a panel-saw or CNC process | Validate guillotine cut sequence; CNC requires its own machining/process/postprocessor phases |
+| Stock/kerf/trim values look plausible but lack source | Explicit supplied records/units/version/evidence; no defaults invented from conventional sheet sizes or competitor screenshots |
+| Standards-looking output gets marketed as compliant | Register licensed verification and deviations, keep compliance unverified; no automatic stamp or protected-content reproduction |
+| Mobile icon palette hides capabilities | Visible labels, accessible names, keyboard/numeric paths, direct property actions and clear responsive workspace switches; manufacturer usability sessions |
+| Save appears to include new viewer/nesting/review data | Keep viewer-only state session-local; explicitly design durable schemas/migrations for new project data; preserve v1 compatibility and truthful save status |
+
+## Validation scope and review checkpoints
+
+For every future source slice, run applicable TypeScript/lint/build checks, the existing automated suite and focused browser scenarios for the affected behaviors. Do not add tests that merely assert CSS/text implementation. Add behavioral coverage for new state/identity/revision boundaries and solver mathematics. Reuse existing 8A physical traceability, modal, inspector and model workflow suites with fresh artifact directories, preserving historical evidence.
+
+Presentation-only source phases must retain and compare the original sixteen reference SVG strings and decoded PDF vector/text streams, not just sheet counts or PDF bytes with timestamps. For expressly authorised engine redesigns such as 9C, record intentional visual differences and preserve exact engineering invariants instead of requiring byte-identical visual output. Confirm 11 Workshop / 15 Detailed Engineering / 16 Custom for the reference package membership. Exercise other valid drawer counts and invalid inputs so the reference does not mask unsupported scope. Source readiness false, hardware purchase exclusions, pin immutability and schema-v1 round trips remain mandatory.
+
+Run responsive/keyboard checks for main Design, exact inspector, full BOM/schedule/issues, drawing package/scope/settings and traceability. Include one active WebGL context across all retained-surface moves, focus return/escape in nested dialogs and selection/camera preservation. Physical devices, assistive technology and manufacturer workflows need human validation beyond emulated Chrome.
+
+Owner/manufacturer walkthrough checkpoints should measure selection→property edit→review→Apply and part→manufacturing sheet tasks, ability to find technical evidence, correct interpretation of nominal vs cutting sizes and customer review vs release. Frequency estimates remain hypotheses until observed. Set success targets with the owner after baseline observation, rather than inventing performance metrics.
+
+## Historical 5UX.8B completion boundary
+
+Phase 5UX.8B is complete when its seven requested documents, six original wireframes, current feature inventory/state map, fresh live screenshots and evidence index are present and documentation integrity is checked. Record new test results separately from historical milestone claims. Verify tracked application/source/configuration files are unchanged, no existing work was discarded, and no commit/push occurred. Implementation starts only in a subsequent authorised task.
+
+## Phase 5UX.9C implementation and 5UX.10 handoff
+
+29 November 2026. [9C Manufacturing presentation](5ux9c-manufacturing-drawing-presentation.md) implements the original physical presentation policy, shared title block/projection schematic, readable lettering, deliberate line hierarchy, dimension text clearance, balanced complete schedule rows and stronger printed-identity/physical-PDF validation. Original sixteen outputs remain available as historical baseline evidence; exact engineering invariants replace byte identity for this expressly authorised redesign. Licensed technical standards verification, physical print/manufacturer review and manufacturing release remain unresolved. A4–A1 remain supported; A0 generation is not implemented.
+
+**Next implementation scope: Phase 5UX.10 manual XYZ component inspection, beginning with V1 numeric offsets.** Follow the existing [manual component inspection contract](manual-component-inspection-plan.md). Give one exact physical occurrence session-only world-mm X/Y/Z display offsets with finite-value validation and explicit Reset selected/all manual offsets. Derive display bounds for Fit without mutating authoritative geometry. Keep automatic explosion/drawer demonstration and manual offsets as separate transform layers. Clear offsets on New/Open/source revision, preserve one retained Canvas, selection, camera/return context and draft ownership. Drawings, source revision, BOM/variants, pins, manufacturing readiness and schema-v1 Save/Open must remain unchanged by inspection movement.
+
+Numeric V1 should precede V2 axis dragging and V3 explicitly snapshotted groups. Do not derive group membership from equal-size BOM rows or compatible-looking variants. Drag/orbit locks, Escape/cancel/host-change rollback and stale source behaviour need their own tests before gizmos are added. 9C establishes a stronger drawing invariant baseline for that work; it neither implements manual movement nor grants production engineering authority. Phase 5D.5 remains the prerequisite for verified cutting/finished-size calculations, independently of this viewer-only inspection work.

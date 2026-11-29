@@ -1,0 +1,24 @@
+.drawing-audience-navigation { flex:none; padding:6px 0; }
+.drawing-audience-navigation [role="tablist"] { gap:8px; }
+.drawing-audience-navigation [role="tab"] { min-height:38px; border-radius:6px; }
+.drawing-audience-navigation [aria-selected="true"] { color:#175b64; background:#e7f2f3; border-color:#25818c; }
+.drawing-audience-shell > [hidden] { display:none!important; }
+.drawing-review-dialog .drawing-audience-shell { display:flex; flex-direction:column; min-height:0; gap:6px; }
+.drawing-review-dialog .drawing-audience-shell > [role="tabpanel"] { flex:1; height:auto; min-height:0; }
+.drawing-review-dialog .drawing-audience-shell > [role="tabpanel"].customer-drawing-foundation { display:block; overflow:auto; }
+.customer-drawing-foundation { padding:20px; color:#243447; background:#f5f8f9; border:1px solid #ccd9df; border-radius:8px; }
+.customer-drawing-introduction { max-width:850px; margin-bottom:20px; }
+.drawing-availability { display:inline-block; padding:5px 9px; font-size:12px; border:1px solid #b4cfd2; border-radius:5px; color:#175b64; background:#e7f2f3; }
+.customer-drawing-foundation h3 { font-size:22px; line-height:1.3; font-weight:600; margin:12px 0; }
+.customer-drawing-foundation h4 { font-size:16px; font-weight:600; margin-bottom:12px; }
+.customer-drawing-foundation p,.customer-drawing-foundation li,.customer-drawing-foundation dd { font-size:14px; line-height:1.6; overflow-wrap:anywhere; }
+.customer-drawing-foundation p { margin:10px 0; }
+.customer-foundation-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.customer-foundation-grid > section { min-width:0; padding:16px; background:white; border:1px solid #ccd9df; border-radius:7px; }
+.customer-foundation-grid dt { margin-top:10px; color:#526276; font-size:12px; font-weight:600; }
+.customer-foundation-grid dd { margin-top:3px; }
+.customer-foundation-grid ul { padding-left:18px; list-style:disc; }
+.customer-foundation-grid li { margin-bottom:8px; }
+.customer-source-references { margin-top:18px; padding:12px; background:white; border:1px solid #ccd9df; border-radius:7px; }
+@media(max-width:1100px) { .customer-foundation-grid { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:760px) { .drawing-audience-navigation [role="tab"] { padding:8px; font-size:13px; flex:1; } .customer-drawing-foundation { padding:12px; } .customer-drawing-foundation h3 { font-size:19px; } }

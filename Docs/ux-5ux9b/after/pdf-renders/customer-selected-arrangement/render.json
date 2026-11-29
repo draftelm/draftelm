@@ -1,0 +1,13 @@
+{
+  "pages" : [
+    {
+      "dpi" : 144,
+      "heightPt" : 595.27559055118115,
+      "heightPx" : 1191,
+      "page" : 1,
+      "widthPt" : 841.8897637795277,
+      "widthPx" : 1684
+    }
+  ],
+  "renderer" : "macOS CoreGraphics CGPDFDocument \/ PDFKit"
+}

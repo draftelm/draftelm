@@ -1,0 +1,34 @@
+# Manufacturing drawing validation checklist
+
+29 November 2026 · original internal checklist · Phase 5UX.9C. A software pass is not engineering release or standards conformity.
+
+| Check | Implementation/evidence | Acceptance boundary |
+| --- | --- | --- |
+| Repository baseline | `ux-5ux9c/validation/initial-git-status.txt`, initial file hashes and baseline log | 1,135 actual baseline tests; inherited work retained; no reset/commit/push |
+| Preserve original drawings | `ux-5ux9c/before/reference-svgs.json`, decoded streams, three actual package PDFs, rendered pages | Sixteen original reference sheets retained as historical evidence; deliberate redesign need not be byte-identical |
+| Explicit before audit | `ux-5ux9c/before/audit.md` | Every reference sheet inspected; existing correct geometry not presumed defective |
+| Paper, frame and usable space | `presentation.ts`, new physical-region tests, actual PDF media boxes | A3 priority; existing A4–A1 supported; A0 architecture reference only |
+| Title block | `titleBlock.ts`, metadata validation, A4 long-field test and PDF inspection | Genuine metadata only; preliminary status; unknown issue/approval identified; no fabricated signatures |
+| Printed identity | `metadataValidation.ts`, altered revision/number/status/paper tests | Bound profile/project/revision/number/total/format cannot be silently changed at export |
+| Projection | First-/third-angle orientation tests, original schematic and actual Chrome view positions | Same named source bases; convention moves views and schematic together; individually labelled sections/details |
+| Scale | Existing model-to-paper maths, conventional-fit tests and PDF vectors | Printed per-view and GA summary scales must match the actual paper/model transform; altered scale labels are rejected. Actual size / 100% printing; browser zoom does not establish print scale |
+| Line categories | Central semantic styles, SVG/PDF parity and style tests | Visible, internal, section, hidden, centre, cutting-plane, dimension, extension, leader, hatch, table/header, grain and treatment roles remain distinct |
+| Lettering | 3 mm headings, 2.5 mm notes/dimensions/schedules; actual font metrics in PDF bounds | No text shrink to force fit; existing standard-font glyph limits remain explicit |
+| Decimal policy | `formatManufacturingNumber`, fine-precision/noise tests | Decimal point internal policy; no application input locale change; source doubles unchanged; licensed current-edition requirement unresolved |
+| Dimension placement | Existing side/lane/scale placement, semantic stroke checks and witness-line clearance | Exact anchors/values/requirements retained; no essential dimension deletion to cure collisions |
+| Collision evidence | `assessManufacturingPresentation`, actual per-sheet manifests, SVG/PDF inspection | Conservative text/bounds/crossing findings, separate from actual-font physical page export gate; not an exhaustive proof of all possible collisions |
+| GA | Reference and non-default source/closed-envelope comparisons | Carcass and closed physical-panel envelope distinguished; drawer count/configuration derived from source |
+| Exploded/subassembly | Existing presentation-only offsets, stable scoped items/lists and scene validation | No authoritative coordinate/BOM/revision change; unresolved visibility diagnostics retained; no claimed assembly sequence |
+| Components / physical requirements | Existing 87 linked measures, exact MP occurrence and face/edge/grain tests | Nominal grouping does not imply finished manufacturing interchangeability; handed/mirrored requirements stay separate |
+| Sections/details | Existing intersection/hatch/reference validation; actual SC/FC PDF inspection | Real cut geometry only; A-A/B/C-C and D/E/F/I/J references remain traceable; no invented machining |
+| Schedules | New balanced-row/continuation tests, ten-column review and actual MS/HW PDFs | Exact order/IDs/quantities retained; unknown finished sizes stay unknown; unverified hardware excluded from approved totals |
+| Packages and order | Reference before/after membership and actual PDF counts | Workshop 11, Detailed 15, Custom 16; non-default/paper counts reported separately; legacy A4 isolated detail continuations explicit |
+| Engineering invariants | Eight before/after source manifests and new exact source tests | Whole source, applied properties, source revision, BOM/schedule, 87 nominal records and 26 required relationships; catalogue protections through existing suite/browser |
+| Applied revision / drafts | Existing source guard tests, new printed-identity guards, production pending/stale/export scenarios | Pending drafts do not enter output; source/configuration/audience changes cancel obsolete export |
+| Customer protection | Original seven Customer fixtures and 26 cases; complete retained browser protection suite | CD-001/002/003, A3/A4, colour/mono, metadata, settings, selected pages, PDF and schema-v1 remain protected |
+| Workspace | Production Chrome at 1590x990, 1440x900, 1024x768 and 390x844 | Exact drawing destination/return, non-modal tools, zoom 25–400%, Fit page/width, pointer/keyboard pan and one retained WebGL context |
+| Visual review | Sixteen actual revised reference PDF renders + contact sheets; non-default extracted pages with original page mapping; production screenshots | Review geometry proportions, lettering, frame, title block, dimensions, hatching, schedule and preliminary status. Screen/PDF review only; physical printer and owner acceptance not asserted |
+| Standards | Updated standards register and presentation policy | Implemented/tested internal conventions separated from pending licensed requirements and unsupported capabilities |
+| Next phase | Manual component inspection plan and roadmap | Session-only XYZ display transform; source/BOM/drawing/persistence invariants remain mandatory |
+
+Current receipt: [Phase report](../5ux9c-manufacturing-drawing-presentation.md) · [actual validation logs](../ux-5ux9c/validation/README.md) · [visual gallery](../ux-5ux9c/index.html). Passing this checklist does not resolve tolerances, material/process evidence, verified cutting/finished sizes, hardware installation engineering or manufacturing release.

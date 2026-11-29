@@ -1,0 +1,55 @@
+/* Contextual projections of the retained editor and applied inspection owners. */
+.advanced-context-navigation { padding:12px; margin-bottom:12px; background:var(--ws-surface); border:1px solid var(--ws-border); border-radius:7px; }
+.advanced-context-navigation > div { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
+.advanced-context-navigation p { font-size:12px; color:var(--ws-muted); margin-top:8px; }
+.advanced-command-policy { padding:10px 12px; margin:8px 0; border:1px solid var(--ws-warning-border); background:var(--ws-warning-surface); color:var(--ws-warning); font-size:13px; line-height:1.5; border-radius:7px; }
+.contextual-advanced-dialog .context-inspector-heading,.contextual-advanced-dialog [aria-label="Manufacturing editor mode"] { display:none; }
+.advanced-editor-groups [hidden] { display:none!important; }
+.advanced-editor-groups:not([data-advanced-category="all"]) { display:grid; grid-template-columns:minmax(200px,280px) minmax(0,1fr); align-items:start; }
+.advanced-editor-groups[data-advanced-category="material"] { grid-template-columns:minmax(0,1fr); }
+.advanced-property-group { padding:14px; border:1px solid var(--ws-border); border-radius:7px; background:var(--ws-surface); }
+.advanced-property-group h3 { font-size:16px; font-weight:600; margin-bottom:12px; }
+.advanced-editor-groups .advanced-orientation { position:sticky; top:90px; }
+.advanced-editor-groups .ui-form-grid:has(> [hidden]):not(:has(> label:not([hidden])+label:not([hidden]))) { grid-template-columns:minmax(0,1fr); }
+.contextual-advanced-dialog .manufacturing-workflow-bar { top:0; }
+.inspection-purpose { font-size:13px; line-height:1.4; color:var(--ws-muted); }
+.inspection-view-actions { display:flex; flex-wrap:wrap; gap:8px; }
+.inspection-filter-toggle { display:none; }
+.inspection-layout[data-model-visible="false"] { grid-template-columns:minmax(0,1fr); }
+.inspection-layout[data-model-visible="false"] > .retained-model { display:none; }
+.inspection-layout [hidden] { display:none!important; }
+.inspection-table td { overflow-wrap:anywhere; white-space:pre-line; }
+.inspection-table th:first-child,.inspection-table td:first-child { position:sticky; left:0; background:var(--ws-surface); z-index:1; }
+.inspection-table th:first-child { z-index:3; background:var(--ws-surface-muted); }
+.inspection-table tr[aria-selected=true] td:first-child { background:#e1efeb; }
+.inspection-table td:first-child { min-width:190px; max-width:250px; }
+.inspection-table th,.inspection-table td { padding:9px 12px; }
+.inspection-table .inspection-details-action { display:block; margin-top:6px; padding:4px 8px; min-height:30px; font-size:12px; }
+.inspection-occurrence { padding:16px; }
+.inspection-occurrence h3 { font-size:18px; font-weight:600; margin-bottom:8px; }
+.inspection-occurrence h4 { font-size:15px; font-weight:600; margin:18px 0 8px; }
+.inspection-occurrence p { font-size:13px; line-height:1.5; margin:8px 0; }
+.inspection-corrective-actions { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0; }
+.inspection-ten-fields,.inspection-requirements { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.inspection-ten-fields > div,.inspection-requirements > div { min-width:0; border:1px solid var(--ws-border); border-radius:6px; padding:10px; }
+.inspection-ten-fields dt,.inspection-requirements dt { font-size:12px; font-weight:600; color:var(--ws-muted); }
+.inspection-ten-fields dd,.inspection-requirements dd { margin:6px 0 0; white-space:pre-line; overflow-wrap:anywhere; font-size:13px; line-height:1.5; }
+.inspection-revision { flex:none; font-size:12px; }
+.inspection-exact-source { margin-top:16px; }
+@media(max-width:760px) {
+ .advanced-editor-groups:not([data-advanced-category="all"]) { grid-template-columns:minmax(0,1fr); }
+ .advanced-editor-groups .advanced-orientation { position:static; max-width:320px; }
+ .advanced-context-navigation { padding:8px; }
+ .advanced-context-navigation button { font-size:12px; padding:6px 8px; }
+ .inspection-ten-fields,.inspection-requirements { grid-template-columns:minmax(0,1fr); }
+ .inspection-occurrence { padding:12px; }
+ .inspection-view-actions button { flex:1 1 140px; font-size:12px; }
+ .inspection-layout[data-mobile-view="model"] .retained-model { display:flex; }
+ .inspection-filters { gap:6px; }
+ .inspection-filters label { flex-basis:110px; }
+ .inspection-filters label:first-child { flex-basis:100%; }
+ .inspection-view-actions .inspection-filter-toggle { display:block; }
+ .inspection-filter-controls[data-filters-open="false"] { display:none; }
+}
+@media(max-width:760px) { .inspection-view-actions > button:first-child { display:none; } }
+.contextual-advanced-dialog .advanced-context-navigation button[aria-pressed="true"] { background:var(--ws-manufacturing-tint); border-color:var(--ws-manufacturing); color:#563785; }

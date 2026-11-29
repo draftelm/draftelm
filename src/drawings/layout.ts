@@ -1,3 +1,5 @@
+import { MANUFACTURING_PRESENTATION as PRESENTATION, manufacturingSheetRegions } from "./presentation";
+import { DRAWING_TEXT } from "./style";
 import type { ComponentReference, DrawingScheduleRow, DrawingTable, DrawingTableRow, DrawingViewport, SheetMetadata } from "./types";
 import { formatDimension } from "./dimensionPlot";
 
@@ -33,12 +35,17 @@ export function viewportNotes(view: DrawingViewport): { text: string; sourceId?:
     ...(view.functionalDimension?.status === "placed" && view.functionalDimension.valueMm === 0 ? [{ text: "Measured 0 mm (coincident reference planes)", sourceId: view.functionalDimension.representativeDimensionId, references: view.references }] : []),
     ...(thickness ? [{ text: `Thickness ${formatDimension(thickness.valueMm)} mm (normal to face)`, sourceId: thickness.id, references: thickness.references }] : []),
     ...view.annotations.map(text => ({ text })),
-  ].flatMap(note => wrapDrawingText(note.text, view.frame.width - 6, view.noteTextSizeMm ?? 2).map(text => ({ ...note, text })));
+  ].flatMap(note => wrapDrawingText(note.text, view.frame.width - 6, view.noteTextSizeMm ?? DRAWING_TEXT.note).map(text => ({ ...note, text })));
 }
 
 export function viewportText(view: DrawingViewport) {
+  const heading = wrapDrawingText(`${view.label} | ${view.scaleLabel}`, view.frame.width - 6, DRAWING_TEXT.heading);
+  if (heading.length > 1 && heading[heading.length - 1] === view.scaleLabel) {
+    heading[heading.length - 2] = heading[heading.length - 2].replace(/\s*\|$/, "");
+    heading[heading.length - 1] = `SCALE ${view.scaleLabel}`;
+  }
   return {
-    heading: wrapDrawingText(`${view.label} | ${view.scaleLabel}`, view.frame.width - 6, 2.6),
+    heading,
     notes: viewportNotes(view).map(note => note.text),
   };
 }
@@ -46,17 +53,17 @@ export function viewportText(view: DrawingViewport) {
 export function viewportPadding(view: DrawingViewport) {
   const { heading, notes } = viewportText(view);
   const contextTop = view.functionalContext ? view.functionalContext.kind === "detail" ? 28 : 10 : 0;
-  return { left: Math.max(view.projection === "isometric" && !view.dimensions.length ? 8 : 25, view.balloonMargin ?? 0), right: Math.max(view.sectionData || view.functionalContext ? 14 : 8, view.balloonMargin ?? 0), top: 7 + (heading.length - 1) * 3.3 + (view.functionalDimension ? 5 : 0) + contextTop + (view.sectionData?.kind === "detail" ? 28 : view.sectionData?.kind === "parent" ? 12 : view.sectionData ? 8 : 0),
-    bottom: notes.length ? 15 + notes.length * 2.8 : 13 };
+  return { left: Math.max(view.projection === "isometric" && !view.dimensions.length ? 8 : 25, view.balloonMargin ?? 0), right: Math.max(view.sectionData || view.functionalContext ? 14 : 8, view.balloonMargin ?? 0), top: 7 + (heading.length - 1) * PRESENTATION.headingPitch + (view.functionalDimension ? 5 : 0) + contextTop + (view.sectionData?.kind === "detail" ? 28 : view.sectionData?.kind === "parent" ? 12 : view.sectionData ? 8 : 0),
+    bottom: notes.length ? 15 + notes.length * PRESENTATION.notePitch : 13 };
 }
 
 /** Page height already excludes optional title-block rows. All composers share
  * the header, border, two sheet-note lines and title-block clearance. */
 export function drawingRegion(page: { width: number; height: number }) {
-  return { x: 10, y: 23, width: page.width - 20, height: page.height - 87 };
+  return manufacturingSheetRegions(page).drawing;
 }
 
-const numberText = (n: number) => Number(n.toFixed(6)).toString();
+const numberText = formatDimension;
 /** The logical rows stay complete; physical rows can continue onto further sheets.
  * Quantities are printed once per BOM line so continuation pages cannot double them. */
 export function paginateSchedule(schedule: DrawingScheduleRow[], page: { width: number; height: number }): DrawingTable[] {
@@ -64,12 +71,12 @@ export function paginateSchedule(schedule: DrawingScheduleRow[], page: { width: 
   const hardware = schedule.length > 0 && schedule.every(row => row.kind === "hardware");
   const fixedWidth = hardware ? 104 : 94;
   const columns = [
-    { label: hardware ? "BOM / kind" : "Item / BOM", width: 27 }, { label: "Description", width: (width - fixedWidth) * 0.28 },
-    { label: "Unique part IDs", width: (width - fixedWidth) * 0.44 }, { label: hardware ? "Allowance qty" : "Qty", width: hardware ? 22 : 12 },
-    { label: "Cut L x W x T (mm)", width: 55 }, { label: "Material / item ID", width: (width - fixedWidth) * 0.28 },
+    { label: hardware ? "BOM / kind" : "Item / BOM", width: 27 }, { label: "Description", width: (width - fixedWidth) * 0.25 },
+    { label: "Unique part IDs", width: (width - fixedWidth) * 0.5 }, { label: hardware ? "Allowance qty" : "Qty", width: hardware ? 22 : 12 },
+    { label: hardware ? "Size (unverified)" : "Nominal L x W x T (mm)", width: 55 }, { label: "Material / item ID", width: (width - fixedWidth) * 0.25 },
   ];
   const frame = { x: 10, y: 26, width, height: page.height - 88 };
-  const fontSize = 2, lineHeight = 2.8, headerHeight = 11;
+  const fontSize = 2.5, lineHeight = 3.2, headerHeight = 11;
   const maxLines = Math.floor((frame.height - headerHeight - 4) / lineHeight);
   const tables: DrawingTable[] = [];
   let rows: DrawingTableRow[] = [], used = headerHeight;

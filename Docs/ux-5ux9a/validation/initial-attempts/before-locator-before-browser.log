@@ -1,0 +1,16 @@
+Captured 1590-custom.png
+Captured 1590-workshop-controls.png
+Captured 1590-workshop.png
+Captured 1590-detailed-controls.png
+Captured 1590-detailed.png
+Captured 1590-zoomed.png
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('region', { name: 'Guided manufacturing proposal', exact: true }).getByRole('button', { name: 'View this panel\'s manufacturing drawing', exact: true })[22m
+
+    at /Users/robertadzimidaite/Desktop/draftelm/scripts/check-drawing-audiences.mjs:31:482 {
+  log: [
+    "  - waiting for getByRole('region', { name: 'Guided manufacturing proposal', exact: true }).getByRole('button', { name: 'View this panel\\'s manufacturing drawing', exact: true })"
+  ],
+  name: 'TimeoutError'
+}

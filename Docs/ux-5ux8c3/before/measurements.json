@@ -1,0 +1,54 @@
+{
+  "phase": "5UX.8C.3",
+  "before": true,
+  "buildId": "7RxHLXwwvNu3eiiHjLw9B",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "material-library-grade: 5 actions / 390 px",
+    "grain-matching: 4 actions / 1148 px",
+    "inspect-ten-fields: 2 actions / 962 px"
+  ],
+  "captures": [],
+  "packages": {},
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "measurements": [
+    {
+      "task": "material-library-grade",
+      "actions": 5,
+      "steps": [
+        "Material category",
+        "Advanced property access",
+        "Open reusable definition",
+        "Expand optional supplied fields",
+        "Enter supplied grade (uncommitted)"
+      ],
+      "scrollDistance": 390,
+      "scrollMeaning": "Absolute sum of scroll changes needed to locate the recorded controls; no timing claim"
+    },
+    {
+      "task": "grain-matching",
+      "actions": 4,
+      "steps": [
+        "Grain category",
+        "Advanced property access",
+        "Expand grain matching",
+        "Stage independent matching (not applied)"
+      ],
+      "scrollDistance": 1148,
+      "scrollMeaning": "Absolute sum of scroll changes needed to locate the recorded controls; no timing claim"
+    },
+    {
+      "task": "inspect-ten-fields",
+      "actions": 2,
+      "steps": [
+        "Open full inspection",
+        "Schedule"
+      ],
+      "scrollDistance": 962,
+      "scrollMeaning": "Horizontal table traversal needed to read all ten fields"
+    }
+  ],
+  "result": "PASS"
+}

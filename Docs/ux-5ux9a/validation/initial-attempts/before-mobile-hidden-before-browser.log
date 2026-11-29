@@ -1,0 +1,69 @@
+Captured 1590-custom.png
+Captured 1590-workshop-controls.png
+Captured 1590-workshop.png
+Captured 1590-detailed-controls.png
+Captured 1590-detailed.png
+Captured 1590-zoomed.png
+Captured 1590-selected-panel.png
+PASS: 1590: actual manufacturing packages / zoom / exact selected-panel captured
+Captured 1440-custom.png
+Captured 1440-workshop-controls.png
+Captured 1440-workshop.png
+Captured 1440-detailed-controls.png
+Captured 1440-detailed.png
+Captured 1440-zoomed.png
+Captured 1440-selected-panel.png
+PASS: 1440: actual manufacturing packages / zoom / exact selected-panel captured
+Captured 1024-custom.png
+Captured 1024-workshop-controls.png
+Captured 1024-workshop.png
+Captured 1024-detailed-controls.png
+Captured 1024-detailed.png
+Captured 1024-zoomed.png
+Captured 1024-selected-panel.png
+PASS: 1024: actual manufacturing packages / zoom / exact selected-panel captured
+Captured 390-custom.png
+ExpectError: expect(locator).toHaveCount(expected) failed
+
+Locator:  getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option')
+Expected: 11
+Received: 0
+Timeout:  5000ms
+
+Call log:
+  - Expect "toHaveCount" getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option') with timeout 5000ms
+  - waiting for getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option')
+    13 × locator resolved to 0 elements
+       - unexpected value "0"
+
+    at captureRawStack (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright-core/lib/coreBundle.js:9551:17)
+    at callMatcherAsStep (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13342:57)
+    at Object.toHaveCount (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13334:23)
+    at /Users/robertadzimidaite/Desktop/draftelm/scripts/check-drawing-audiences.mjs:30:275 {
+  matcherResult: {
+    actual: 0,
+    expected: 11,
+    message: 'expect(locator).toHaveCount(expected) failed\n' +
+      '\n' +
+      "Locator:  getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option')\n" +
+      'Expected: 11\n' +
+      'Received: 0\n' +
+      'Timeout:  5000ms\n' +
+      '\n' +
+      'Call log:\n' +
+      `  - Expect "toHaveCount" getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option') with timeout 5000ms\n` +
+      "  - waiting for getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option')\n" +
+      '    13 × locator resolved to 0 elements\n' +
+      '       - unexpected value "0"\n',
+    name: 'toHaveCount',
+    pass: false,
+    log: [
+      `  - Expect "toHaveCount" getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option') with timeout 5000ms`,
+      "  - waiting for getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option')",
+      '    13 × locator resolved to 0 elements',
+      '       - unexpected value "0"'
+    ],
+    timeout: 5000,
+    ariaSnapshot: undefined
+  }
+}

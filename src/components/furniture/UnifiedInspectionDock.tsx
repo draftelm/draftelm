@@ -1,8 +1,8 @@
 "use client";
 import { TechnicalReference } from "../presentation/TechnicalSourceDetails";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useImperativeHandle, useMemo, useRef, useState } from "react";
 import type { PanelSelection } from "./viewerGeometry";
-import type { CSSProperties } from "react";
+import type { CSSProperties, Ref } from "react";
 import type { FurnitureResult } from "../../furniture";
 import type { PanelManufacturingDocument } from "../../manufacturing";
 import type { PanelNavigationRequest } from "../../manufacturing/reviewIssues";
@@ -11,9 +11,13 @@ import ManufacturingSchedule from "./ManufacturingSchedule";
 import FullInspection from "./FullInspection";
 import WorkspaceTabs from "./WorkspaceTabs";
 import { dockHeight, unifiedInspection } from "./unifiedWorkspace";
+import type { InspectionTab } from "./FullInspection";
 
-export default function UnifiedInspectionDock({selectionEvent,source,properties,activeId,syntheticExample,onSelect,onNavigate}:{selectionEvent?: PanelSelection;source:FurnitureResult;properties:PanelManufacturingDocument|null;activeId:string|null;syntheticExample:boolean;onSelect:(ids:string[])=>void;onNavigate:(request:PanelNavigationRequest)=>void}) {
+export interface InspectionHandle { open: (tab?: InspectionTab) => void }
+
+export default function UnifiedInspectionDock({onPanelDrawing,ref,selectionEvent,source,properties,activeId,syntheticExample,onSelect,onNavigate}:{onPanelDrawing?: (id:string,resume:()=>void)=>void; ref?:Ref<InspectionHandle>;selectionEvent?: PanelSelection;source:FurnitureResult;properties:PanelManufacturingDocument|null;activeId:string|null;syntheticExample:boolean;onSelect:(ids:string[])=>void;onNavigate:(request:PanelNavigationRequest)=>void}) {
   const [tab,setTab]=useState<"bom"|"schedule"|"issues">("bom"),[full,setFull]=useState(false),[expanded,setExpanded]=useState(false),[height,setHeight]=useState(190),[maximised,setMaximised]=useState(false);
+  useImperativeHandle(ref, () => ({open: requestedTab => { if (requestedTab) setTab(requestedTab); setFull(true); }}), []);
   const {groups,schedule,review}=useMemo(()=>unifiedInspection(source,properties),[source,properties]);
   const body=useRef<HTMLDivElement>(null),drag=useRef<{y:number;height:number}|null>(null);
   useEffect(()=>{
@@ -45,5 +49,5 @@ export default function UnifiedInspectionDock({selectionEvent,source,properties,
       <div role="tabpanel" id="unified-dock-panel-schedule" aria-labelledby="unified-dock-tab-schedule" hidden={tab!=="schedule"}><ManufacturingSchedule properties={properties} source={source} syntheticExample={syntheticExample} activeId={activeId} onNavigate={onNavigate}/></div>
       <div role="tabpanel" id="unified-dock-panel-issues" aria-labelledby="unified-dock-tab-issues" hidden={tab!=="issues"}><ManufacturingSchedule view="issues" properties={properties} source={source} syntheticExample={syntheticExample} activeId={activeId} onNavigate={onNavigate}/></div>
     </div>
-  </section><FullInspection selectionEvent={selectionEvent} open={full} tab={tab} onTab={setTab} onClose={()=>setFull(false)} source={source} properties={properties} activeId={activeId} syntheticExample={syntheticExample} onSelect={onSelect} onNavigate={onNavigate} /></>;
+  </section><FullInspection onPanelDrawing={onPanelDrawing ? (id,resume)=>onPanelDrawing(id,()=>{resume();setFull(true);}) : undefined} selectionEvent={selectionEvent} open={full} tab={tab} onTab={setTab} onClose={()=>setFull(false)} source={source} properties={properties} activeId={activeId} syntheticExample={syntheticExample} onSelect={onSelect} onNavigate={onNavigate} /></>;
 }

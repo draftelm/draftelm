@@ -1,0 +1,28 @@
+.drawing-review-dialog .drawing-audience-shell > [role=tabpanel].customer-drawing-workspace { display:grid; grid-template-columns:280px minmax(0,1fr); grid-template-rows:auto minmax(0,1fr) auto; gap:8px 12px; overflow:hidden; }
+.customer-workspace-header { grid-column:1/-1; display:flex; align-items:center; gap:12px; min-width:0; font-size:12px; color:#526276; }
+.customer-workspace-header > button { display:none; }
+.customer-drawing-settings { grid-row:2/4; min-height:0; min-width:0; overflow:auto; padding:14px; background:white; border:1px solid #ccd8df; border-radius:7px; }
+.customer-drawing-settings h3 { font-size:16px; font-weight:600; margin-bottom:12px; }.customer-drawing-settings h4 { font-size:14px; font-weight:600; margin:16px 0 8px; }
+.customer-drawing-settings legend { font-weight:600; font-size:13px; }.customer-drawing-settings label { display:block; margin:10px 0; font-size:13px; }
+.customer-drawing-settings input:not([type=checkbox]),.customer-drawing-settings select,.customer-drawing-settings textarea { display:block; margin-top:5px; min-height:36px; width:100%; min-width:0; border:1px solid #b9c8d2; border-radius:5px; background:white; color:#243447; padding:7px; font-size:14px; }
+.customer-drawing-settings input[type=color] { height:36px; padding:3px; }.customer-drawing-settings label.customer-sheet-choice { display:flex; align-items:flex-start; gap:8px; line-height:1.5; }
+.customer-drawing-settings p { font-size:12px; line-height:1.5; margin:10px 0; white-space:pre-line; overflow-wrap:anywhere; }.customer-drawing-settings details { margin:14px 0; font-size:13px; }
+.customer-drawing-reader { grid-column:2; grid-row:2; display:flex; flex-direction:column; gap:8px; min-height:0; min-width:0; }
+.customer-page-selector { flex:none; min-width:0; font-size:13px; }.customer-page-selector label { display:flex; gap:8px; align-items:center; }.customer-page-selector select { flex:1; min-width:0; max-width:100%; min-height:34px; padding:6px; border:1px solid #bccbd5; border-radius:5px; background:white; color:#243447; }.customer-page-selector >span { display:block; font-size:12px; color:#526276; margin-top:5px; }
+.customer-drawing-reader .vector-drawing-viewer { flex:1; min-height:0; height:auto; border:1px solid #c6d4d5; border-radius:7px; overflow:hidden; }
+.customer-drawing-actions { grid-column:2; grid-row:3; display:flex; flex-wrap:wrap; justify-content:flex-end; align-items:center; gap:6px; }.customer-drawing-actions span { margin-right:auto; font-size:12px; }.customer-drawing-actions button { min-height:34px; font-size:12px; }
+.customer-generation-status { padding:24px; font-size:14px; line-height:1.6; border:1px solid #c7d5de; border-radius:7px; }.customer-generation-warning { padding:8px; background:#fff7e8; color:#784600; border:1px solid #e2bb79; font-size:12px; }
+.legacy-workspace .customer-drawing-workspace { display:grid; grid-template-columns:280px minmax(0,1fr); grid-template-rows:auto minmax(500px,70vh) auto; gap:12px; background:#f5f8f9; padding:12px; color:#243447; }
+@media(max-width:1100px) {
+ .drawing-review-dialog .drawing-audience-shell > [role=tabpanel].customer-drawing-workspace { grid-template-columns:minmax(0,1fr); }
+ .customer-workspace-header >button { display:block; flex:none; }.customer-drawing-workspace[data-customer-settings=false] .customer-drawing-settings { display:none; }
+ .customer-drawing-workspace[data-customer-settings=true] .customer-drawing-settings { grid-column:1; grid-row:2/4; }.customer-drawing-workspace[data-customer-settings=true] .customer-drawing-reader,.customer-drawing-workspace[data-customer-settings=true] .customer-drawing-actions { display:none; }
+ .customer-drawing-reader,.customer-drawing-actions { grid-column:1; }
+}
+/* Keep the compact linked viewer's toolbar within its actual width. */
+.drawing-review-dialog .drawing-review-model #workspace-live-model > .model-command-bar { min-width:0; flex-wrap:nowrap; }
+.drawing-review-dialog .drawing-review-model .model-display-status { flex:none; min-width:0; overflow-wrap:anywhere; }
+.drawing-review-dialog .drawing-review-model .model-toolbar-actions { flex:none; min-width:0; width:100%; }
+.drawing-review-model > #workspace-live-model { overflow:clip; }
+.drawing-review-model .live-model-tools { max-width:calc(100% - 16px); }
+@media(max-width:760px) { .customer-workspace-header { align-items:flex-start; gap:8px; }.customer-workspace-header span { font-size:11px; }.customer-drawing-actions >span { flex-basis:100%; }.customer-drawing-settings { padding:12px; } }

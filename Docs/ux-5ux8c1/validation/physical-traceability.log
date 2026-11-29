@@ -1,0 +1,15 @@
+PASS: 1590: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape
+PASS: 1590: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog
+PASS: 1590: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied
+PASS: 1440: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape
+PASS: 1440: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog
+PASS: 1440: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied
+PASS: 1024: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape
+PASS: 1024: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog
+PASS: 1024: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied
+PASS: 390: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape
+PASS: 390: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog
+PASS: 390: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied
+PASS: mirrored signed frame imported through schema v1 keeps exact edge identity through both faces and all four rotations
+PASS: denied clipboard access reports accurate guidance and a successful retry copies the unchanged exact reference
+PASS: 14 groups; 18 screenshots

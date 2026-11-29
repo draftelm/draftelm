@@ -1,0 +1,58 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   height: 317.703125,
+-   height: 367.703125,
+    width: 376,
+    x: 7,
+    y: 420.546875
+  }
+
+Project name
+
+Unsaved changes · revision 0
+
+New
+Open
+Save project
+Save options & recovery
+Design
+Manufacturing
+BOM
+Drawings
+◇
+Preliminary
+Project tools
+⌄
+Model
+Component
+29 physical panels · Automatic fit
+Parts
+Layers
+⌄
+Model tools
+Fit model
+Reset view
+Maximise model
+Model tools
+Collapse controls
+Close
+Fit selected panel
+Explosion
+Drawers
+Exploded View
+Reset Explosion
+Mode
+Assembly
+Individual Panels
+Explosion
+0%
+Viewer-only motion · limits
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+BOM
+Schedule
+Issues
+Open full inspection

@@ -1,0 +1,20 @@
+PASS: direct construction controls, flattened exact tree, tab keyboard navigation and visible focus
+PASS: Project tools exposes real library/source/local commands, dismissal and stable dialog return focus
+PASS: top-level BOM, real raycast/table/tree selection, hidden-filter reveal, ten fields and hardware purchasing exclusion
+PASS: camera direction/zoom, pane collapse/maximise, floating tool move/resize, explosion interlock and drawer movement preserved
+Captured 1440-workflow-reviewed-scope.png
+PASS: guided field/single-occurrence scope, reviewed consent across dialogs, schema-v1 draft recovery, reset consent on Open and explicit Apply
+Captured 1440-workflow-advanced-retained.png
+PASS: Advanced Undo/Restore, exact seven-reference clipboard, nested Escape, exact panel drawing and return-to-Advanced consent/draft preservation
+PASS: provisional product Cancel/create/stage/review/Apply and immutable v1 catalogue pins survive library save/load
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('dialog').getByRole('button', { name: 'Cancel', exact: true })[22m
+
+    at verifyWorkspaceInteractions (/Users/robertadzimidaite/Desktop/draftelm/scripts/verify-workspace-interactions.mjs:55:519)
+    at async file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-professional-shell.mjs:32:12 {
+  log: [
+    "  - waiting for getByRole('dialog').getByRole('button', { name: 'Cancel', exact: true })"
+  ],
+  name: 'TimeoutError'
+}

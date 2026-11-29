@@ -1,0 +1,133 @@
+{
+  "pages" : [
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 1,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 2,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 3,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 4,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 5,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 6,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 7,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 8,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 9,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 10,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 11,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 12,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 13,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 14,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 15,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 16,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    }
+  ],
+  "renderer" : "macOS CoreGraphics CGPDFDocument \/ PDFKit"
+}

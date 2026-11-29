@@ -1,0 +1,339 @@
+DRAFTELM / Furniture workspace · Preliminary
+Use original workspace
+Project name
+
+Unsaved changes · revision 0
+
+New project
+Open project
+Save project
+Save options & recovery
+Design
+Manufacturing
+Inspect
+Drawings review
+0 pending panel drafts · not applied
+Maximise model
+Hide parts tree
+Hide inspector
+Expand editor
+Design dimensions & visibility
+Assembly
+Hide parts
+
+Exact occurrences · 29 panels
+
+Drawer fronts · 4
+Drawer fronts · 4
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+Carcass panels · 4
+Sides · 2
+Carcass / Carcass side
+Carcass / Carcass side
+Top & base · 2
+Carcass / Carcass base
+Carcass / Carcass top
+Back panel · 1
+Back panel · 1
+Carcass / Inset square-cut back
+Drawer boxes · 20
+Sides · 8
+Drawer 1 (bottom to top) / Drawer side
+Drawer 1 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer side
+Fronts & rears · 8
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Drawer box front/rear
+Bottoms · 4
+Drawer 1 (bottom to top) / Drawer bottom
+Drawer 2 (bottom to top) / Drawer bottom
+Drawer 3 (bottom to top) / Drawer bottom
+Drawer 4 (bottom to top) / Drawer bottom
+29 physical panels · Automatic fit
+Model tools
+Fit model
+Reset view
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+29 panels need manufacturing informationNot approved for manufacture.Source & revision details
+Panel setup
+Basic
+Advanced
+Change component group
+Inspect a panel from this group
+Choose a panel
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+
+Current nominal model · 896 × 209.25 × 18 mm
+
+Applied specification
+
+Choose a manufacturing property to create a draft.
+
+Separate drawer front
+
+Drawer fronts · 4 occurrences · 4 targets
+
+Applied project values
+Face A
+Face B
+↻ 90°
+Apply scope · 4 panels
+Selected front only
+All 4 drawer fronts
+Choose occurrences · 4 selected
+Face A
+Top
+Bottom
+Left
+Right
+Face A · 0°
+Not specified
+· 896 × 209.25 mm face · 18 mm thick
+
+Click an edge or choose below. Flipping and rotation keep the same physical edges. Grain: Not specified.
+
+Selected physical edge
+Left · 209.25 mm · Not specified
+Right · 209.25 mm · Not specified
+Bottom · 896 mm · Not specified
+Top · 896 mm · Not specified
+Physical references and local orientation
+Face A
+Top
+Bottom
+Left
+Right
+
+Face A · 0°
+
+Good face: Not specified
+
+Left edge
+209.25 mm
+Right edge
+209.25 mm
+Bottom edge
+896 mm
+Top edge
+896 mm
+Technical references
+Physical face, edge diagram & scope
+Board material
+Not specified
+Edge banding
+bottom: Not specified
+Good face, grain & finish
+Face A · Not specified
+Choose the board product
+
+No board catalogue records loaded. Continue unresolved or supply a provisional product. No company approval is assumed.
+
+Browse board products (0)
+Add provisional board
+Use a provisional description instead
+
+Nominal board: 18 mm. Source stock is fixed; product selection does not resize panels.
+
+Applied role information still needs review
+Review your proposal · 4 panels
+
+No fields selected. Choose a product or a visual requirement; skipping never clears values.
+
+Drawings and schedules use applied values. Save project downloads applied values, with optional uncommitted draft recovery.
+
+Undo draft change
+Restore applied values
+View this panel's manufacturing drawing
+Company / project library
+Legacy local tools
+Drawing review
+
+Preliminary · applied project values
+
+Close
+Package & sheets
+Drawing settings & local preferences
+Return to package and contents
+
+Customise retains existing values. Changing settings marks the package Custom; selecting a named package reapplies its versioned content choices. Original profile defaults remain available below.
+
+Drawing Settings
+Expand drawing settings
+Reset to profile defaults
+Save preferences locally
+Load saved preferences
+Drawing profile
+Furniture Workshop
+Engineering — compliance not yet verified
+Drawing template
+Furniture Workshop
+BS 8888 / ISO-style — compliance not yet verified
+Sheet size
+A4 landscape
+A3 landscape
+A2 landscape
+A1 landscape
+Projection convention
+Third-angle
+First-angle
+Assembly annotations
+Component balloons
+Compact assembly parts list
+GA callouts
+Top-level assemblies
+Panel BOM groups
+Balloon display
+One representative per item
+Each visible occurrence
+Item labels
+1, 2, 3…
+P1, P2, P3…
+Assembly sheets
+Functional presentation
+Contextual assembly details
+Isolated edges (diagnostic)
+Contextual sections and detail
+Functional dimension details
+Exploded assembly sheet
+Drawer subassembly sheets
+Carcass subassembly sheet
+Assembly views
+Front
+Top
+Right side
+Isometric
+Drawing diagnostics
+Component drawings
+Cutting list
+Unverified hardware schedule
+Cutting list placement
+After component drawings
+Before component drawings
+Panel property output
+Title block and numbering
+
+Active settings: Detailed Engineering package v1. Changes update the preview and PDF immediately. Save/Load uses this browser only. Reset restores the selected profile; it does not erase saved preferences.
+
+Review issues & sheet links
+Engineering checks & source traceability · 29 panels · 87 component measurements · 26 core relationships
+Sheet preview · 1 of 15 · Drawer chest - General assembly
+Drawing sheet
+1/15 · Drawer chest - General assembly
+2/15 · Exploded assembly - carcass panels and rigid drawer groups
+3/15 · Drawer subassembly - qty 4
+4/15 · Carcass subassembly - qty 1
+5/15 · SC-001 - Assembly section A-A and contextual detail
+6/15 · FC-001 - Contextual functional relationships
+7/15 · FC-002 - Contextual functional relationships
+8/15 · Carcass components
+9/15 · Panel components
+10/15 · Panel components
+11/15 · Panel manufacturing schedule - preliminary
+12/15 · Panel manufacturing schedule - preliminary
+13/15 · Panel manufacturing schedule - preliminary
+14/15 · Panel manufacturing schedule - preliminary
+15/15 · UNVERIFIED hardware allowances
+−
+Drawing zoom
+Fit page · 47%
+Fit width
+25%
+47%
+50%
+75%
+100%
+125%
+150%
+200%
+300%
+400%
++
+Fit page
+Fit width
+100%
+Reset view
+View help
+Furniture Workshop - preliminary drawing
+FRONT | 1:20
+900
+850
+TOP | 1:20
+Carcass 500
+RIGHT SIDE | 1:20
+Overall 518
+ISOMETRIC | 1:10
+Parallel isometric; solid panel hidden edges removed.
+1
+2
+Assembly parts list - scoped quantities
+Item
+Description
+Qty
+BOM / size /
+material
+1
+Carcass assembly
+Sheet CS-001
+1
+Assembly (5
+panels each)
+2
+Drawer assembly
+Sheet DS-001
+4
+Assembly (6
+panels each)
+Nominal closed geometry only. No tolerances or manufacturing instructions supplied.
+PROJECT
+DRAFTELM
+ASSEMBLY / COMPONENT
+Drawer chest - General assembly
+DRAWING NUMBER
+DRF-CD-GA-001
+REVISION
+A
+UNITS
+mm
+SCALE
+iso 1:10 primary; 1:20 orthographic
+PROJECTION
+THIRD-ANGLE
+SHEET
+1/15
+FORMAT
+A3 landscape
+PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+
+47% · A3 · 420 × 297 mm paper · viewer zoom does not change printed scale
+
+Page 1 of 15 · Preliminary
+Previous sheet
+Next sheet
+Download draft PDF
+Inspect in 3D
+Done
+BOM
+Schedule
+Issues
+Open full inspection
+Open dock

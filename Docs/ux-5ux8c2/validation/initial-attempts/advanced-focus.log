@@ -1,0 +1,54 @@
+Captured 1590-default-inspector.png
+Captured 1590-size.png
+Captured 1590-material.png
+Captured 1590-edging.png
+Captured 1590-grain.png
+Captured 1590-faces.png
+Captured 1590-finish.png
+Captured 1590-details.png
+Captured 1590-technical-details.png
+ExpectError: expect(locator).toBeFocused() failed
+
+Locator:  getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true })
+Expected: focused
+Received: inactive
+Timeout:  5000ms
+
+Call log:
+  - Expect "toBeFocused" getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true }) with timeout 5000ms
+  - waiting for getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true })
+    13 × locator resolved to <button type="button" aria-haspopup="dialog" class="technical-references-action">Technical references</button>
+       - unexpected value "inactive"
+
+    at captureRawStack (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright-core/lib/coreBundle.js:9551:17)
+    at callMatcherAsStep (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13342:57)
+    at Object.toBeFocused (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13334:23)
+    at verifyContextualInspector (/Users/robertadzimidaite/Desktop/draftelm/scripts/verify-contextual-inspector.mjs:30:189)
+    at async file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-contextual-inspector.mjs:25:15 {
+  matcherResult: {
+    message: 'expect(locator).toBeFocused() failed\n' +
+      '\n' +
+      "Locator:  getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true })\n" +
+      'Expected: focused\n' +
+      'Received: inactive\n' +
+      'Timeout:  5000ms\n' +
+      '\n' +
+      'Call log:\n' +
+      `  - Expect "toBeFocused" getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true }) with timeout 5000ms\n` +
+      "  - waiting for getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true })\n" +
+      '    13 × locator resolved to <button type="button" aria-haspopup="dialog" class="technical-references-action">Technical references</button>\n' +
+      '       - unexpected value "inactive"\n',
+    pass: false,
+    actual: 'inactive',
+    name: 'toBeFocused',
+    expected: 'focused',
+    log: [
+      `  - Expect "toBeFocused" getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true }) with timeout 5000ms`,
+      "  - waiting for getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true })",
+      '    13 × locator resolved to <button type="button" aria-haspopup="dialog" class="technical-references-action">Technical references</button>',
+      '       - unexpected value "inactive"'
+    ],
+    timeout: 5000,
+    ariaSnapshot: '- button "Technical references"'
+  }
+}

@@ -1,0 +1,104 @@
+DRAFTELM
+Use original workspace
+Project name
+
+Unsaved changes · revision 0
+
+New project
+Open project
+Save project
+Save options & recovery
+Design
+Manufacturing
+Inspect
+Drawings review
+Maximise model
+Expand editor
+29 physical panels · Automatic fit
+Parts
+Model tools
+Fit model
+Reset view
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+29 panels need manufacturing informationNot approved for manufacture.Source & revision details
+Panel setup
+Basic
+Advanced
+Change component group
+Inspect a panel from this group
+Choose a panel
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+
+Current nominal model · 896 × 209.25 × 18 mm
+
+Applied specification
+
+Choose a manufacturing property to create a draft.
+
+Separate drawer front
+
+Drawer fronts · 4 occurrences · 4 targets
+
+Applied project values
+Face A
+Face B
+↻ 90°
+Apply scope · 4 panels
+Selected front only
+All 4 drawer fronts
+Choose occurrences · 4 selected
+Face A
+Top
+Bottom
+Left
+Right
+Face A · 0°
+Not specified
+· 896 × 209.25 mm face · 18 mm thick
+
+Click an edge or choose below. Flipping and rotation keep the same physical edges. Grain: Not specified.
+
+Selected physical edge
+Left · 209.25 mm · Not specified
+Right · 209.25 mm · Not specified
+Bottom · 896 mm · Not specified
+Top · 896 mm · Not specified
+Physical references and local orientation
+Physical face, edge diagram & scope
+Board material
+Not specified
+Edge banding
+bottom: Not specified
+Good face, grain & finish
+Face A · Not specified
+Choose the board product
+
+No board catalogue records loaded. Continue unresolved or supply a provisional product. No company approval is assumed.
+
+Browse board products (0)
+Add provisional board
+Use a provisional description instead
+
+Nominal board: 18 mm. Source stock is fixed; product selection does not resize panels.
+
+Applied role information still needs review
+Review your proposal · 4 panels
+
+No fields selected. Choose a product or a visual requirement; skipping never clears values.
+
+Drawings and schedules use applied values. Save project downloads applied values, with optional uncommitted draft recovery.
+
+Undo draft change
+Restore applied values
+View this panel's manufacturing drawing
+Company / project library
+Legacy local tools
+BOM
+Schedule
+Issues
+Open full inspection

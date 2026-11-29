@@ -1,0 +1,2792 @@
+{
+  "phase": "5UX.9A",
+  "contractEntries": 116,
+  "priorPhaseEvidenceBase": "../ux-5ux8c3/",
+  "audienceAffectedPaths": 27,
+  "entries": [
+    {
+      "id": "P01",
+      "feature": "Light/original workspace choice",
+      "previousLocation": "Project tools \u2192 Use original workspace; Try light workspace; ?workspace=legacy",
+      "previousSteps": "Project tools \u2192 Use original workspace; Try light workspace; ?workspace=legacy",
+      "stateOwner": "P",
+      "dependencies": "Same session",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Project tools / explicit compatibility URL",
+      "accessPath": "Project tools \u2192 Use original workspace; Try light workspace; ?workspace=legacy",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Feature bar",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P02",
+      "feature": "Project naming",
+      "previousLocation": "Project name field",
+      "previousSteps": "Project name field",
+      "stateOwner": "P/F",
+      "dependencies": "J for save",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Application project toolbar",
+      "accessPath": "Project name field",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P03",
+      "feature": "New reference project",
+      "previousLocation": "New (accessible name New project)",
+      "previousSteps": "New (accessible name New project)",
+      "stateOwner": "F/P",
+      "dependencies": "Replacement safeguards",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Application project toolbar",
+      "accessPath": "New (accessible name New project)",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P04",
+      "feature": "Open project",
+      "previousLocation": "Open (accessible name Open project) \u2192 file review/Replace",
+      "previousSteps": "Open (accessible name Open project) \u2192 file review/Replace",
+      "stateOwner": "F/P/M",
+      "dependencies": "J,G,B,K",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Application project toolbar",
+      "accessPath": "Open (accessible name Open project) \u2192 file review/Replace",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P05",
+      "feature": "Save applied project",
+      "previousLocation": "Save project \u2192 actual downloaded file",
+      "previousSteps": "Save project \u2192 actual downloaded file",
+      "stateOwner": "F/P/M",
+      "dependencies": "J,G,B,K",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Application project toolbar",
+      "accessPath": "Save project \u2192 actual downloaded file",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P06",
+      "feature": "Include pending draft recovery",
+      "previousLocation": "Save options & recovery \u2192 Include pending panel drafts",
+      "previousSteps": "Save options & recovery \u2192 Include pending panel drafts",
+      "stateOwner": "F/M/E",
+      "dependencies": "J,Q; no implicit Apply",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Application project toolbar / recovery disclosure",
+      "accessPath": "Save options & recovery \u2192 Include pending panel drafts",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Save options & recovery",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P07",
+      "feature": "File status/revision/messages",
+      "previousLocation": "Read file revision, unsaved/current state and messages",
+      "previousSteps": "Read file revision, unsaved/current state and messages",
+      "stateOwner": "F",
+      "dependencies": "Captured change key,J",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Application project toolbar status",
+      "accessPath": "Read file revision, unsaved/current state and messages",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P08",
+      "feature": "Leave/replace protection",
+      "previousLocation": "Existing New/Open/leave confirmations; original brand navigation guard",
+      "previousSteps": "Existing New/Open/leave confirmations; original brand navigation guard",
+      "stateOwner": "F",
+      "dependencies": "Dirty state, drafts",
+      "frequency": "R",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Links, browser exit, New/Open dialogs",
+      "accessPath": "Existing New/Open/leave confirmations; original brand navigation guard",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Links, browser exit, New/Open dialogs",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P09",
+      "feature": "Design/Manufacturing/Inspect/Drawings navigation",
+      "previousLocation": "Design / Manufacturing tabs; BOM / inspection and Drawings dialog commands",
+      "previousSteps": "Design / Manufacturing tabs; BOM / inspection and Drawings dialog commands",
+      "stateOwner": "P/M",
+      "dependencies": "Retained selection/session",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Same workspace navigation and Drawing Review entry; explicit audience choices inside Drawing Review",
+      "accessPath": "Same workspace navigation and Drawing Review entry; explicit audience choices inside Drawing Review",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Unified project views; Original has nested workspace/area tabs",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "P10",
+      "feature": "Layout show/hide/maximise",
+      "previousLocation": "Parts / Inspector; Maximise model / Restore layout; Advanced opens the retained large editor",
+      "previousSteps": "Parts / Inspector; Maximise model / Restore layout; Advanced opens the retained large editor",
+      "stateOwner": "P + tree local state",
+      "dependencies": "W, retained state",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Model toolbar; Manufacturing Advanced",
+      "accessPath": "Parts / Inspector; Maximise model / Restore layout; Advanced opens the retained large editor",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Task bar and tree",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P11",
+      "feature": "Cabinet width/height/depth",
+      "previousLocation": "Direct width/height/depth inputs",
+      "previousSteps": "Direct width/height/depth inputs",
+      "stateOwner": "P",
+      "dependencies": "G,engine validation",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Left Construction; mobile Parts dialog",
+      "accessPath": "Direct width/height/depth inputs",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Left Design dimensions & visibility",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P12",
+      "feature": "Drawer count",
+      "previousLocation": "Direct Drawer count input",
+      "previousSteps": "Direct Drawer count input",
+      "stateOwner": "P",
+      "dependencies": "G,existing construction rules",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Left Construction; mobile Parts dialog",
+      "accessPath": "Direct Drawer count input",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Same disclosure",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P13",
+      "feature": "Reset reference design",
+      "previousLocation": "Construction notes & reset \u2192 Reset design to reference",
+      "previousSteps": "Construction notes & reset \u2192 Reset design to reference",
+      "stateOwner": "P",
+      "dependencies": "Preserve M/E; source becomes stale as needed",
+      "frequency": "R",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Left Construction notes & reset",
+      "accessPath": "Construction notes & reset \u2192 Reset design to reference",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Same disclosure",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P14",
+      "feature": "Panel visibility by role",
+      "previousLocation": "Layers \u2192 four role checkboxes",
+      "previousSteps": "Layers \u2192 four role checkboxes",
+      "stateOwner": "P",
+      "dependencies": "G; display only",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Model toolbar Layers surface",
+      "accessPath": "Layers \u2192 four role checkboxes",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Dimensions > Panel visibility",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P15",
+      "feature": "Exact assembly tree",
+      "previousLocation": "Direct occurrences; meaningful role groups; no repeated single-role wrapper",
+      "previousSteps": "Direct occurrences; meaningful role groups; no repeated single-role wrapper",
+      "stateOwner": "P + tree local state",
+      "dependencies": "G,S",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Left Assembly; mobile Parts dialog",
+      "accessPath": "Direct occurrences; meaningful role groups; no repeated single-role wrapper",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Left Assembly",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P16",
+      "feature": "Geometry errors",
+      "previousLocation": "Construction input errors and bounded validation alert; correct the direct Design inputs",
+      "previousSteps": "Construction input errors and bounded validation alert; correct the direct Design inputs",
+      "stateOwner": "P/engine",
+      "dependencies": "G validation",
+      "frequency": "R",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Parameter alert above stage",
+      "accessPath": "Construction input errors and bounded validation alert; correct the direct Design inputs",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Parameter alert above stage",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P17",
+      "feature": "Assumptions and limits",
+      "previousLocation": "BOM / inspection \u2192 Issues \u2192 Unverified / provisional source; Project tools \u2192 Source & revision details; original Engineering assumptions",
+      "previousSteps": "BOM / inspection \u2192 Issues \u2192 Unverified / provisional source; Project tools \u2192 Source & revision details; original Engineering assumptions",
+      "stateOwner": "P/M",
+      "dependencies": "Engine issues,B",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Engineering assumptions disclosure; manufacturing status",
+      "accessPath": "BOM / inspection \u2192 Issues \u2192 Unverified / provisional source; Project tools \u2192 Source & revision details; original Engineering assumptions",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Engineering assumptions disclosure; manufacturing status",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P18",
+      "feature": "Pending draft count",
+      "previousLocation": "Pending panel drafts, visible on mobile when pending",
+      "previousSteps": "Pending panel drafts, visible on mobile when pending",
+      "stateOwner": "M/E, reported to P/F",
+      "dependencies": "Q",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Navigation draft status / existing file recovery",
+      "accessPath": "Pending panel drafts, visible on mobile when pending",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Task bar/file messages",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V01",
+      "feature": "Orbit/pan/zoom",
+      "previousLocation": "Central model / Model tools \u2192 Central model",
+      "previousSteps": "Central model / Model tools \u2192 Central model",
+      "stateOwner": "V",
+      "dependencies": "G,W",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Central model",
+      "accessPath": "Central model / Model tools \u2192 Central model",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Central model",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V02",
+      "feature": "Click exact panel",
+      "previousLocation": "Central model / Model tools \u2192 Model mesh",
+      "previousSteps": "Central model / Model tools \u2192 Model mesh",
+      "stateOwner": "P/V",
+      "dependencies": "G,S,W",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Model mesh",
+      "accessPath": "Central model / Model tools \u2192 Model mesh",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Model mesh",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V03",
+      "feature": "Selection summaries",
+      "previousLocation": "Select physical part \u2192 applied summary / existing Edit actions",
+      "previousSteps": "Select physical part \u2192 applied summary / existing Edit actions",
+      "stateOwner": "P/I",
+      "dependencies": "G,S,B for applied values",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Contextual Component inspector",
+      "accessPath": "Select physical part \u2192 applied summary / existing Edit actions",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Design right inspector; Original ComponentInspector",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V04",
+      "feature": "Fit model/reset camera",
+      "previousLocation": "Fit model / Reset view",
+      "previousSteps": "Fit model / Reset view",
+      "stateOwner": "P/V",
+      "dependencies": "G,W, current display bounds",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Model toolbar",
+      "accessPath": "Fit model / Reset view",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Model header",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V05",
+      "feature": "Fit selected panel",
+      "previousLocation": "Central model / Model tools \u2192 Model tools",
+      "previousSteps": "Central model / Model tools \u2192 Model tools",
+      "stateOwner": "P/V",
+      "dependencies": "S,W",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Model tools",
+      "accessPath": "Central model / Model tools \u2192 Model tools",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Model tools",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V06",
+      "feature": "Model tools overlay layout",
+      "previousLocation": "Model tools \u2192 move/resize/collapse/close; Explosion / Drawers",
+      "previousSteps": "Model tools \u2192 move/resize/collapse/close; Explosion / Drawers",
+      "stateOwner": "V/tools local",
+      "dependencies": "W; contained viewport",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Model toolbar \u2192 existing floating palette",
+      "accessPath": "Model tools \u2192 move/resize/collapse/close; Explosion / Drawers",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Model tools",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V07",
+      "feature": "Automatic assembly/panel explosion",
+      "previousLocation": "Central model / Model tools \u2192 Model tools > Explosion",
+      "previousSteps": "Central model / Model tools \u2192 Model tools > Explosion",
+      "stateOwner": "P/V",
+      "dependencies": "G,W; existing explosion plan",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Model tools > Explosion",
+      "accessPath": "Central model / Model tools \u2192 Model tools > Explosion",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Model tools > Explosion",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V08",
+      "feature": "Reset automatic explosion",
+      "previousLocation": "Central model / Model tools \u2192 Explosion or assembly badge",
+      "previousSteps": "Central model / Model tools \u2192 Explosion or assembly badge",
+      "stateOwner": "P/V",
+      "dependencies": "Existing animation settled state",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Explosion or assembly badge",
+      "accessPath": "Central model / Model tools \u2192 Explosion or assembly badge",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Explosion or assembly badge",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V09",
+      "feature": "Drawer group selection",
+      "previousLocation": "Central model / Model tools \u2192 Model tools > Drawers",
+      "previousSteps": "Central model / Model tools \u2192 Model tools > Drawers",
+      "stateOwner": "P",
+      "dependencies": "G,S",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Model tools > Drawers",
+      "accessPath": "Central model / Model tools \u2192 Model tools > Drawers",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Model tools > Drawers",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V10",
+      "feature": "Drawer opening",
+      "previousLocation": "Central model / Model tools \u2192 Drawers",
+      "previousSteps": "Central model / Model tools \u2192 Drawers",
+      "stateOwner": "P/V",
+      "dependencies": "W, demo motion limit, explosion interlock",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Drawers",
+      "accessPath": "Central model / Model tools \u2192 Drawers",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawers",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V11",
+      "feature": "Demo travel cap and drawer reset",
+      "previousLocation": "Central model / Model tools \u2192 Drawers",
+      "previousSteps": "Central model / Model tools \u2192 Drawers",
+      "stateOwner": "P/V",
+      "dependencies": "Finite viewer-only cap",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Drawers",
+      "accessPath": "Central model / Model tools \u2192 Drawers",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawers",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V12",
+      "feature": "Motion axes/help/status",
+      "previousLocation": "Model tools \u2192 motion limits; Project tools \u2192 Use original workspace \u2192 model footer for signed world axes",
+      "previousSteps": "Model tools \u2192 motion limits; Project tools \u2192 Use original workspace \u2192 model footer for signed world axes",
+      "stateOwner": "V/P",
+      "dependencies": "No verified runner/stability claim",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Model footer and tool limit disclosures",
+      "accessPath": "Model tools \u2192 motion limits; Project tools \u2192 Use original workspace \u2192 model footer for signed world axes",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Model footer and tool limit disclosures",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V13",
+      "feature": "Renderer failure",
+      "previousLocation": "Central model / Model tools \u2192 ViewerBoundary",
+      "previousSteps": "Central model / Model tools \u2192 ViewerBoundary",
+      "stateOwner": "V boundary",
+      "dependencies": "W/G",
+      "frequency": "R",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "ViewerBoundary",
+      "accessPath": "Central model / Model tools \u2192 ViewerBoundary",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "ViewerBoundary",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "M01",
+      "feature": "Group/role/occurrence navigation",
+      "previousLocation": "Header \u2192 Choose component \u2192 group / role / exact occurrence; model / left tree / BOM remain equivalent entry points",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Manufacturing inspector",
+      "stateOwner": "M/P",
+      "dependencies": "G,S,B",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Header \u2192 Choose component \u2192 group / role / exact occurrence; model / left tree / BOM remain equivalent entry points",
+      "accessPath": "Header \u2192 Choose component \u2192 group / role / exact occurrence; model / left tree / BOM remain equivalent entry points",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Manufacturing inspector",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Contextual selector dialog"
+    },
+    {
+      "id": "M02",
+      "feature": "Basic field task navigation",
+      "previousLocation": "Manufacturing \u2192 Size / Material / Edging / Grain / Faces / Finish / Details",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided manufacturing proposal",
+      "stateOwner": "M presentation; E draft",
+      "dependencies": "S,B,Q",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Manufacturing \u2192 Size / Material / Edging / Grain / Faces / Finish / Details",
+      "accessPath": "Manufacturing \u2192 Size / Material / Edging / Grain / Faces / Finish / Details",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Guided manufacturing proposal",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Direct category tabs"
+    },
+    {
+      "id": "M03",
+      "feature": "Interactive physical face/edges",
+      "previousLocation": "Edging / Grain / Faces / Finish \u2192 physical diagram \u2192 A/B / Rotate / clickable or keyboard edge; Edging \u2192 Physical edge list",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided or Advanced diagram",
+      "stateOwner": "E/M",
+      "dependencies": "S,topology/local frame; stable edge key",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Edging / Grain / Faces / Finish \u2192 physical diagram \u2192 A/B / Rotate / clickable or keyboard edge; Edging \u2192 Physical edge list",
+      "accessPath": "Edging / Grain / Faces / Finish \u2192 physical diagram \u2192 A/B / Rotate / clickable or keyboard edge; Edging \u2192 Physical edge list",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Guided or Advanced diagram",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Contextual; direct diagram"
+    },
+    {
+      "id": "M04",
+      "feature": "Compact physical orientation",
+      "previousLocation": "Details \u2192 inline read-only physical orientation, good-face requirement and all four edge dimensions",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided Physical references and local orientation",
+      "stateOwner": "T/E",
+      "dependencies": "S; requirement draft vs topology clearly distinct",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Details \u2192 inline read-only physical orientation, good-face requirement and all four edge dimensions",
+      "accessPath": "Details \u2192 inline read-only physical orientation, good-face requirement and all four edge dimensions",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Guided Physical references and local orientation",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Contextual, directly visible"
+    },
+    {
+      "id": "M05",
+      "feature": "Seven exact technical references/copy",
+      "previousLocation": "Details \u2192 Technical references \u2192 seven original values / Copy / Copy all; Advanced \u2192 same action",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Physical references \u2192 Technical references",
+      "stateOwner": "T",
+      "dependencies": "S,CB; exact original strings",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Details \u2192 Technical references \u2192 seven original values / Copy / Copy all; Advanced \u2192 same action",
+      "accessPath": "Details \u2192 Technical references \u2192 seven original values / Copy / Copy all; Advanced \u2192 same action",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Physical references \u2192 Technical references",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Focused dialog"
+    },
+    {
+      "id": "M06",
+      "feature": "Signed axes/U-V-T/normals",
+      "previousLocation": "Details \u2192 Technical references \u2192 Local frame and outward normals",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Technical traceability > local-frame detail",
+      "stateOwner": "T",
+      "dependencies": "S,topology",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Details \u2192 Technical references \u2192 Local frame and outward normals",
+      "accessPath": "Details \u2192 Technical references \u2192 Local frame and outward normals",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Technical traceability > local-frame detail",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Technical disclosure in focused dialog"
+    },
+    {
+      "id": "M07",
+      "feature": "Board material proposal",
+      "previousLocation": "Material \u2192 Advanced editor \u00b7 Material details \u2192 description / manufacturer codes / existing library target",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Board / Advanced material description",
+      "stateOwner": "E/L",
+      "dependencies": "B,Q,K; stock/thickness compatibility",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Material \u2192 Advanced editor \u00b7 Material details \u2192 description / manufacturer codes / existing library target",
+      "accessPath": "Material \u2192 Advanced editor \u00b7 Material details \u2192 description / manufacturer codes / existing library target",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Basic Board / Advanced material description",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M08",
+      "feature": "Face appearance and quality",
+      "previousLocation": "Faces \u2192 Advanced editor \u00b7 Faces details \u2192 A/B, exact role and good-face requirements",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Good face or Advanced face fields",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Faces \u2192 Advanced editor \u00b7 Faces details \u2192 A/B, exact role and good-face requirements",
+      "accessPath": "Faces \u2192 Advanced editor \u00b7 Faces details \u2192 A/B, exact role and good-face requirements",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Basic Good face or Advanced face fields",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M09",
+      "feature": "Grain direction",
+      "previousLocation": "Grain \u2192 existing Basic choices; Grain \u2192 Advanced properties \u2192 same direction editor",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Grain / Advanced Grain direction",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q,physical frame",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Grain \u2192 existing Basic choices; Grain \u2192 Advanced properties \u2192 same direction editor",
+      "accessPath": "Grain \u2192 existing Basic choices; Grain \u2192 Advanced properties \u2192 same direction editor",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Basic Grain / Advanced Grain direction",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M10",
+      "feature": "Grain sense",
+      "previousLocation": "Grain \u2192 Advanced properties \u2192 direction sense (when directional)",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced material/grain fields",
+      "stateOwner": "E",
+      "dependencies": "M09,B,Q",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Grain \u2192 Advanced properties \u2192 direction sense (when directional)",
+      "accessPath": "Grain \u2192 Advanced properties \u2192 direction sense (when directional)",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced material/grain fields",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M11",
+      "feature": "Explicit cross-part grain requirement",
+      "previousLocation": "Grain \u2192 Advanced properties \u2192 open matching requirements / registration fields; continuity unverified",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced Explicit grain matching requirement",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q; remains unverified",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Grain \u2192 Advanced properties \u2192 open matching requirements / registration fields; continuity unverified",
+      "accessPath": "Grain \u2192 Advanced properties \u2192 open matching requirements / registration fields; continuity unverified",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced Explicit grain matching requirement",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M12",
+      "feature": "Face finish",
+      "previousLocation": "Finish \u2192 Advanced properties \u2192 existing physical-face finish / reference / versioned definition",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Finish / Advanced surface finish",
+      "stateOwner": "E/L",
+      "dependencies": "S,B,Q,K",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Finish \u2192 Advanced properties \u2192 existing physical-face finish / reference / versioned definition",
+      "accessPath": "Finish \u2192 Advanced properties \u2192 existing physical-face finish / reference / versioned definition",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Basic Finish / Advanced surface finish",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M13",
+      "feature": "Edge treatment and no-treatment distinction",
+      "previousLocation": "Edging \u2192 Advanced properties \u2192 exact edge state / kind / code",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Edge banding / Advanced selected edge",
+      "stateOwner": "E/L",
+      "dependencies": "S,B,Q",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Edging \u2192 Advanced properties \u2192 exact edge state / kind / code",
+      "accessPath": "Edging \u2192 Advanced properties \u2192 exact edge state / kind / code",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Basic Edge banding / Advanced selected edge",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M14",
+      "feature": "Edge detailed process requirements",
+      "previousLocation": "Edging \u2192 Advanced properties \u2192 nominal treatment thickness / material / appearance / process beside treatment",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced selected edge details",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q; no allowance calculation",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Edging \u2192 Advanced properties \u2192 nominal treatment thickness / material / appearance / process beside treatment",
+      "accessPath": "Edging \u2192 Advanced properties \u2192 nominal treatment thickness / material / appearance / process beside treatment",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced selected edge details",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M15",
+      "feature": "Manufacturer material codes",
+      "previousLocation": "Material \u2192 Advanced properties \u2192 manufacturer material codes before reusable-definition tools",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced material details",
+      "stateOwner": "E",
+      "dependencies": "B,Q",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Material \u2192 Advanced properties \u2192 manufacturer material codes before reusable-definition tools",
+      "accessPath": "Material \u2192 Advanced properties \u2192 manufacturer material codes before reusable-definition tools",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced material details",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M16",
+      "feature": "Read-only supplied engineering fields",
+      "previousLocation": "Details \u2192 Advanced properties \u2192 source-bound additional requirements / retained exact supplied evidence",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced Supplied grades, matching, process and verification details",
+      "stateOwner": "E/T",
+      "dependencies": "B,K,source evidence",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Details \u2192 Advanced properties \u2192 source-bound additional requirements / retained exact supplied evidence",
+      "accessPath": "Details \u2192 Advanced properties \u2192 source-bound additional requirements / retained exact supplied evidence",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced Supplied grades, matching, process and verification details",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M17",
+      "feature": "Undo draft change",
+      "previousLocation": "Same retained Undo draft change in Basic / focused properties / full Advanced",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Shared form actions",
+      "stateOwner": "E",
+      "dependencies": "Retained per-panel draft/history",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Same retained Undo draft change in Basic / focused properties / full Advanced",
+      "accessPath": "Same retained Undo draft change in Basic / focused properties / full Advanced",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Shared form actions",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M18",
+      "feature": "Restore applied values",
+      "previousLocation": "Same retained Restore applied values in Basic / focused properties / full Advanced",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Shared form actions",
+      "stateOwner": "E",
+      "dependencies": "Current applied baseline",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Same retained Restore applied values in Basic / focused properties / full Advanced",
+      "accessPath": "Same retained Restore applied values in Basic / focused properties / full Advanced",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Shared form actions",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M19",
+      "feature": "Guided exact scope",
+      "previousLocation": "Basic Scope & fields unchanged; Advanced exact target count and existing wider scope selector retained",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided Proposal scope",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q,role scope guard",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Basic Scope & fields unchanged; Advanced exact target count and existing wider scope selector retained",
+      "accessPath": "Basic Scope & fields unchanged; Advanced exact target count and existing wider scope selector retained",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Guided Proposal scope",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M20",
+      "feature": "Guided fields to apply",
+      "previousLocation": "Basic explicit field mask unchanged; Advanced warns that all editable fields enter review",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided Fields to apply",
+      "stateOwner": "E",
+      "dependencies": "B,Q",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Basic explicit field mask unchanged; Advanced warns that all editable fields enter review",
+      "accessPath": "Basic explicit field mask unchanged; Advanced warns that all editable fields enter review",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Guided Fields to apply",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M21",
+      "feature": "Guided review/Apply",
+      "previousLocation": "Original Basic field-specific Review \u2192 consent \u2192 Apply; no command substitution",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Manufacturing edit actions",
+      "stateOwner": "E/M",
+      "dependencies": "B,Q,K; changed context invalidates consent",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Original Basic field-specific Review \u2192 consent \u2192 Apply; no command substitution",
+      "accessPath": "Original Basic field-specific Review \u2192 consent \u2192 Apply; no command substitution",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Manufacturing edit actions",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M22",
+      "feature": "Advanced edit entry",
+      "previousLocation": "Each supported inspector category \u2192 focused property dialog \u2192 Full Advanced editor for comprehensive settings",
+      "previousSteps": "Manufacturing \u2192 Advanced; same retained large editor as former Expand editor",
+      "stateOwner": "M/E",
+      "dependencies": "Shared per-panel draft",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Each supported inspector category \u2192 focused property dialog \u2192 Full Advanced editor for comprehensive settings",
+      "accessPath": "Each supported inspector category \u2192 focused property dialog \u2192 Full Advanced editor for comprehensive settings",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Basic/Advanced or Expand editor",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M23",
+      "feature": "Advanced exact bulk scope",
+      "previousLocation": "Focused or full Advanced \u2192 Apply to several panels \u2192 exact original occurrence checkbox set",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced Apply to several panels",
+      "stateOwner": "E",
+      "dependencies": "B,Q; no size-inferred grouping",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Focused or full Advanced \u2192 Apply to several panels \u2192 exact original occurrence checkbox set",
+      "accessPath": "Focused or full Advanced \u2192 Apply to several panels \u2192 exact original occurrence checkbox set",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced Apply to several panels",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M24",
+      "feature": "Advanced review/Apply",
+      "previousLocation": "Focused or full Advanced \u2192 existing all-editable-fields Review \u2192 explicit confirmation \u2192 Apply",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced edit action bar",
+      "stateOwner": "E/M",
+      "dependencies": "B,Q; semantic difference from guided field subset",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Focused or full Advanced \u2192 existing all-editable-fields Review \u2192 explicit confirmation \u2192 Apply",
+      "accessPath": "Focused or full Advanced \u2192 existing all-editable-fields Review \u2192 explicit confirmation \u2192 Apply",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced edit action bar",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M25",
+      "feature": "Draft retention across navigation",
+      "previousLocation": "Same keyed PanelPropertyForm and retained Basic surface; focused groups remain mounted; catalogue creators remain local owners",
+      "previousSteps": "Navigate workspaces/dialogs; mobile Model / Component",
+      "stateOwner": "M/E/L",
+      "dependencies": "Stable IDs,source bindings",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Same keyed PanelPropertyForm and retained Basic surface; focused groups remain mounted; catalogue creators remain local owners",
+      "accessPath": "Same keyed PanelPropertyForm and retained Basic surface; focused groups remain mounted; catalogue creators remain local owners",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Keyed retained forms, snapshots/recovery",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M26",
+      "feature": "Applied/draft/file-save distinction",
+      "previousLocation": "Same draft / blocked / reviewed / applied-unsaved states; Advanced includes exact occurrence count and all-fields warning",
+      "previousSteps": "Read Draft / Applied / file status; explicit Review then Apply then Save",
+      "stateOwner": "E/M/F",
+      "dependencies": "Applied fingerprint,dirty state",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Same draft / blocked / reviewed / applied-unsaved states; Advanced includes exact occurrence count and all-fields warning",
+      "accessPath": "Same draft / blocked / reviewed / applied-unsaved states; Advanced includes exact occurrence count and all-fields warning",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Workflow bar + inspector/file status",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "M27",
+      "feature": "Source-change review/rebase",
+      "previousLocation": "Existing stale banner \u2192 original binding review / explicit carry / confirmation; new categories remain inert while stale",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Manufacturing stale alert",
+      "stateOwner": "M",
+      "dependencies": "G,B; pending draft loss explained before carry",
+      "frequency": "R",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Existing stale banner \u2192 original binding review / explicit carry / confirmation; new categories remain inert while stale",
+      "accessPath": "Existing stale banner \u2192 original binding review / explicit carry / confirmation; new categories remain inert while stale",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Manufacturing stale alert",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Contextual blocker unchanged"
+    },
+    {
+      "id": "M28",
+      "feature": "Panel manufacturing drawing shortcut",
+      "previousLocation": "Existing editor shortcut retained; full inspection \u2192 Selected component details \u2192 View manufacturing drawing \u2192 same inspection context",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Panel setup bottom",
+      "stateOwner": "M/D",
+      "dependencies": "S,B,O; scope not silently expanded",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Existing exact panel shortcut \u2192 Manufacturing audience automatically \u2192 original individual/grouped/unavailable destination \u2192 same editor or inspection origin",
+      "accessPath": "Existing exact panel shortcut \u2192 Manufacturing audience automatically \u2192 original individual/grouped/unavailable destination \u2192 same editor or inspection origin",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Panel setup bottom",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "M29",
+      "feature": "Read-only applied requirements summary",
+      "previousLocation": "Design \u2192 original applied summary / Edit property \u2192 corresponding Manufacturing category",
+      "previousSteps": "Design \u2192 selected physical component \u2192 applied fields / Edit",
+      "stateOwner": "I/M",
+      "dependencies": "S,B; always applied values",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Design \u2192 original applied summary / Edit property \u2192 corresponding Manufacturing category",
+      "accessPath": "Design \u2192 original applied summary / Edit property \u2192 corresponding Manufacturing category",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Design right inspector",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Applied read-only inspector preserved"
+    },
+    {
+      "id": "M30",
+      "feature": "Manufacturing status/source diagnostics",
+      "previousLocation": "Details \u2192 Source & revision details; Project tools \u2192 same dialog; source/stale status remains visible",
+      "previousSteps": "Project tools \u2192 Source & revision details",
+      "stateOwner": "M/T",
+      "dependencies": "B,source revision,fingerprints",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Details \u2192 Source & revision details; Project tools \u2192 same dialog; source/stale status remains visible",
+      "accessPath": "Details \u2192 Source & revision details; Project tools \u2192 same dialog; source/stale status remains visible",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Manufacturing information status",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Contextual direct action / focused dialog"
+    },
+    {
+      "id": "L01",
+      "feature": "Product browse/search/version choice",
+      "previousLocation": "Material / Edging / Finish \u2192 existing Browse products \u2192 search \u2192 explicit version \u2192 stage",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Board/edging/finish chooser",
+      "stateOwner": "L/E",
+      "dependencies": "K,B,Q; no automatic latest-version replacement",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Material / Edging / Finish \u2192 existing Browse products \u2192 search \u2192 explicit version \u2192 stage",
+      "accessPath": "Material / Edging / Finish \u2192 existing Browse products \u2192 search \u2192 explicit version \u2192 stage",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Board/edging/finish chooser",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Contextual focused picker"
+    },
+    {
+      "id": "L02",
+      "feature": "Pinned definition/evidence inspection",
+      "previousLocation": "Selected product \u2192 persistent manufacturer / product / range / type / decor / nominal thickness / SKU / version / source status \u2192 More details \u2192 exact evidence",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Chooser selected product, schedule pin detail",
+      "stateOwner": "L/T",
+      "dependencies": "K",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Selected product \u2192 persistent manufacturer / product / range / type / decor / nominal thickness / SKU / version / source status \u2192 More details \u2192 exact evidence",
+      "accessPath": "Selected product \u2192 persistent manufacturer / product / range / type / decor / nominal thickness / SKU / version / source status \u2192 More details \u2192 exact evidence",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Chooser selected product, schedule pin detail",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Persistent facts; focused technical evidence"
+    },
+    {
+      "id": "L03",
+      "feature": "Add structured provisional product",
+      "previousLocation": "Material / Edging / Finish \u2192 Add provisional product \u2192 existing retained known-fact fields \u2192 Use custom in proposal",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Chooser Add provisional board/edging/finish",
+      "stateOwner": "L/E/M",
+      "dependencies": "B,K,Q; unfinished form remains session-only",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Material / Edging / Finish \u2192 Add provisional product \u2192 existing retained known-fact fields \u2192 Use custom in proposal",
+      "accessPath": "Material / Edging / Finish \u2192 Add provisional product \u2192 existing retained known-fact fields \u2192 Use custom in proposal",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Chooser Add provisional board/edging/finish",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Focused dialog; staging only"
+    },
+    {
+      "id": "L04",
+      "feature": "Create reusable versions",
+      "previousLocation": "Related Advanced category \u2192 Create reusable proposal \u2192 focused immutable-version dialog",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced catalogue preset picker",
+      "stateOwner": "L/M/E",
+      "dependencies": "K,Q; old pins immutable",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Related Advanced category \u2192 Create reusable proposal \u2192 focused immutable-version dialog",
+      "accessPath": "Related Advanced category \u2192 Create reusable proposal \u2192 focused immutable-version dialog",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced catalogue preset picker",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "L05",
+      "feature": "Optional supplied library attributes",
+      "previousLocation": "Same definition dialog \u2192 directly visible supplied grade / appearance / maker / supplier / stock orientation or process fields",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced catalogue creator",
+      "stateOwner": "L",
+      "dependencies": "K,B; no invented supplier facts",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Same definition dialog \u2192 directly visible supplied grade / appearance / maker / supplier / stock orientation or process fields",
+      "accessPath": "Same definition dialog \u2192 directly visible supplied grade / appearance / maker / supplier / stock orientation or process fields",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced catalogue creator",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "L06",
+      "feature": "Legacy version preset staging",
+      "previousLocation": "Related Advanced category \u2192 existing explicit version selector / target review / Use reviewed preset (staging only)",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced preset selector",
+      "stateOwner": "L/E",
+      "dependencies": "K,Q",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Related Advanced category \u2192 existing explicit version selector / target review / Use reviewed preset (staging only)",
+      "accessPath": "Related Advanced category \u2192 existing explicit version selector / target review / Use reviewed preset (staging only)",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced preset selector",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "L07",
+      "feature": "Company/project library local Save/Load",
+      "previousLocation": "Company / project library \u2192 Save libraries locally / Load libraries",
+      "previousSteps": "Company / project library \u2192 Save libraries locally / Load libraries",
+      "stateOwner": "M",
+      "dependencies": "LS,K",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Project tools \u2192 existing library dialog",
+      "accessPath": "Company / project library \u2192 Save libraries locally / Load libraries",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Company / project library dialog",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "L08",
+      "feature": "Legacy simple edging presets",
+      "previousLocation": "Edging \u2192 Advanced properties \u2192 existing local simple edging presets / save / load; separate from versioned catalogue",
+      "previousSteps": "Manufacturing \u2192 Advanced \u2192 selected edge \u2192 Manage local edging presets",
+      "stateOwner": "E",
+      "dependencies": "LS; distinct from immutable catalogue",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Edging \u2192 Advanced properties \u2192 existing local simple edging presets / save / load; separate from versioned catalogue",
+      "accessPath": "Edging \u2192 Advanced properties \u2192 existing local simple edging presets / save / load; separate from versioned catalogue",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Advanced selected edge > Manage local edging presets",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "L09",
+      "feature": "Separate applied-property local save/load",
+      "previousLocation": "Legacy local tools \u2192 Save applied properties locally / Load saved properties",
+      "previousSteps": "Legacy local tools \u2192 Save applied properties locally / Load saved properties",
+      "stateOwner": "M",
+      "dependencies": "LS,B; pending save blocker",
+      "frequency": "L/R",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Project tools \u2192 existing local compatibility dialog",
+      "accessPath": "Legacy local tools \u2192 Save applied properties locally / Load saved properties",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Legacy local tools dialog",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "L10",
+      "feature": "Reset all panel properties",
+      "previousLocation": "Legacy local tools \u2192 Reset all panel properties",
+      "previousSteps": "Legacy local tools \u2192 Reset all panel properties",
+      "stateOwner": "M",
+      "dependencies": "B; explicit draft clearing",
+      "frequency": "R",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Project tools \u2192 existing local compatibility dialog",
+      "accessPath": "Legacy local tools \u2192 Reset all panel properties",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Legacy local tools",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "L11",
+      "feature": "Synthetic example and restore",
+      "previousLocation": "Legacy local tools \u2192 Try synthetic example / Exit and restore when active",
+      "previousSteps": "Legacy local tools \u2192 Try synthetic example / Exit and restore when active",
+      "stateOwner": "M",
+      "dependencies": "S,B,K; labelled synthetic throughout",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Project tools \u2192 existing local compatibility dialog",
+      "accessPath": "Legacy local tools \u2192 Try synthetic example / Exit and restore when active",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Legacy local tools",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I01",
+      "feature": "Compact BOM dock",
+      "previousLocation": "Bottom quick dock \u2192 BOM \u2192 exact group/role occurrence",
+      "previousSteps": "Bottom quick dock \u2192 BOM \u2192 exact group/role occurrence",
+      "stateOwner": "I/P",
+      "dependencies": "G,S,B for applied variant",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Bottom dock > BOM",
+      "accessPath": "Bottom quick dock \u2192 BOM \u2192 exact group/role occurrence",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Bottom dock > BOM",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I02",
+      "feature": "Dock resize/collapse/maximise",
+      "previousLocation": "Bottom quick dock \u2192 Open dock / resize / Maximise / Collapse",
+      "previousSteps": "Bottom quick dock \u2192 Open dock / resize / Maximise / Collapse",
+      "stateOwner": "I",
+      "dependencies": "Retained live model",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Dock toolbar/separator",
+      "accessPath": "Bottom quick dock \u2192 Open dock / resize / Maximise / Collapse",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Dock toolbar/separator",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I03",
+      "feature": "Full inspection workspace",
+      "previousLocation": "Top BOM / inspection \u2192 same spacious dialog \u2192 BOM / Schedule / Issues; selected component specifications in place",
+      "previousSteps": "BOM \u2192 full BOM / Schedule / Issues; compact dock retained",
+      "stateOwner": "I/V",
+      "dependencies": "G,B,W",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Top BOM / inspection \u2192 same spacious dialog \u2192 BOM / Schedule / Issues; selected component specifications in place",
+      "accessPath": "Top BOM / inspection \u2192 same spacious dialog \u2192 BOM / Schedule / Issues; selected component specifications in place",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Open full inspection",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "I04",
+      "feature": "Search and group/role filters",
+      "previousLocation": "Same search/group/role filters; external physical selection reveals filtered rows; issue lists obey the physical filter",
+      "previousSteps": "BOM / inspection \u2192 Full inspection",
+      "stateOwner": "I",
+      "dependencies": "Derived occurrence table,S",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Same search/group/role filters; external physical selection reveals filtered rows; issue lists obey the physical filter",
+      "accessPath": "Same search/group/role filters; external physical selection reveals filtered rows; issue lists obey the physical filter",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Full inspection",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "I05",
+      "feature": "Schedule ten manufacturing fields",
+      "previousLocation": "Schedule \u2192 all original ten-column fields; Selected component details \u2192 ten-field cards plus face / edge / additional requirements",
+      "previousSteps": "BOM / inspection \u2192 Dock Schedule/full Schedule/Original Schedule",
+      "stateOwner": "I/M",
+      "dependencies": "B,manufacturing schedule projection",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Schedule \u2192 all original ten-column fields; Selected component details \u2192 ten-field cards plus face / edge / additional requirements",
+      "accessPath": "Schedule \u2192 all original ten-column fields; Selected component details \u2192 ten-field cards plus face / edge / additional requirements",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Dock Schedule/full Schedule/Original Schedule",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "I06",
+      "feature": "Group/variant expansion",
+      "previousLocation": "Same group/role and variant semantics; each physical occurrence remains separate; no cutting consolidation",
+      "previousSteps": "BOM / inspection \u2192 Schedule and BOM",
+      "stateOwner": "I/domain",
+      "dependencies": "G,B; no interchangeability assertion",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Same group/role and variant semantics; each physical occurrence remains separate; no cutting consolidation",
+      "accessPath": "Same group/role and variant semantics; each physical occurrence remains separate; no cutting consolidation",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Schedule and BOM",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "I07",
+      "feature": "Physical/BOM/variant/payload traceability",
+      "previousLocation": "Selected component details \u2192 existing seven-reference traceability; exact BOM / variant / evidence in one optional section",
+      "previousSteps": "BOM / inspection \u2192 Dock occurrence detail/full table Identity & source/schedule details",
+      "stateOwner": "I/T",
+      "dependencies": "S,B,K",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Selected component details \u2192 existing seven-reference traceability; exact BOM / variant / evidence in one optional section",
+      "accessPath": "Selected component details \u2192 existing seven-reference traceability; exact BOM / variant / evidence in one optional section",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Dock occurrence detail/full table Identity & source/schedule details",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "I08",
+      "feature": "Issues by category and exact target",
+      "previousLocation": "Issues \u2192 actual categories \u2192 already open relevant diagnostics \u2192 exact supported corrective control; generic limitations explicit",
+      "previousSteps": "BOM / inspection \u2192 Issues view",
+      "stateOwner": "I/M/E",
+      "dependencies": "B,S,review proof",
+      "frequency": "H",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Issues \u2192 actual categories \u2192 already open relevant diagnostics \u2192 exact supported corrective control; generic limitations explicit",
+      "accessPath": "Issues \u2192 actual categories \u2192 already open relevant diagnostics \u2192 exact supported corrective control; generic limitations explicit",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Issues view",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "I09",
+      "feature": "Drawing-linked issue review",
+      "previousLocation": "BOM / inspection \u2192 Drawing review items",
+      "previousSteps": "BOM / inspection \u2192 Drawing review items",
+      "stateOwner": "D/I",
+      "dependencies": "B,O,proof; no guessed sheet link",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Drawing review items",
+      "accessPath": "BOM / inspection \u2192 Drawing review items",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing review items",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I10",
+      "feature": "Unverified hardware allowances",
+      "previousLocation": "Same unverified hardware disclosure and explicit approved purchasing quantity 0 in inspection / dock",
+      "previousSteps": "BOM / inspection \u2192 BOM/full inspection/Original table",
+      "stateOwner": "I/domain",
+      "dependencies": "G,hardware verification",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Same unverified hardware disclosure and explicit approved purchasing quantity 0 in inspection / dock",
+      "accessPath": "Same unverified hardware disclosure and explicit approved purchasing quantity 0 in inspection / dock",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "BOM/full inspection/Original table",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "I11",
+      "feature": "Engineering grouped BOM selection",
+      "previousLocation": "Project tools \u2192 Use original workspace \u2192 Manufacturing \u2192 Engineering components & nominal BOM",
+      "previousSteps": "Project tools \u2192 Use original workspace \u2192 Manufacturing \u2192 Engineering components & nominal BOM",
+      "stateOwner": "P",
+      "dependencies": "G,S; nominal grouping only",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Original > Engineering components & nominal BOM",
+      "accessPath": "Project tools \u2192 Use original workspace \u2192 Manufacturing \u2192 Engineering components & nominal BOM",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Original > Engineering components & nominal BOM",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I12",
+      "feature": "Mobile inspection table/model switch",
+      "previousLocation": "Same phone Table & issues / Live 3D model; desktop Focus table / Show linked model moves the one retained canvas",
+      "previousSteps": "BOM \u2192 Table & issues / Live 3D model",
+      "stateOwner": "I/V",
+      "dependencies": "W,same canvas",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Same phone Table & issues / Live 3D model; desktop Focus table / Show linked model moves the one retained canvas",
+      "accessPath": "Same phone Table & issues / Live 3D model; desktop Focus table / Show linked model moves the one retained canvas",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Full inspection mobile controls",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "I13",
+      "feature": "Schedule revision/evidence",
+      "previousLocation": "Full inspection Source & revision status; existing grouped schedule source details retained",
+      "previousSteps": "BOM / inspection \u2192 Schedule \u2192 Schedule revision and applied source",
+      "stateOwner": "I/T",
+      "dependencies": "B,revision/fingerprints",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Full inspection Source & revision status; existing grouped schedule source details retained",
+      "accessPath": "Full inspection Source & revision status; existing grouped schedule source details retained",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Schedule revision and applied source",
+      "priorPhaseVerification": {
+        "result": "PRESERVED",
+        "method": "Complete control-family source audit and actual production representative tasks; optional supplied data fields not all individually edited.",
+        "evidence": "after/verification.json; advanced-control-inventory.json; validation/source-authority.json"
+      },
+      "visibility": "Contextual related property or focused inspection; full/technical routes retained"
+    },
+    {
+      "id": "D01",
+      "feature": "Drawing review entry/exit",
+      "previousLocation": "Drawings \u2192 same Drawing Review; Done returns to origin",
+      "previousSteps": "Drawings \u2192 same Drawing Review; Done returns to origin",
+      "stateOwner": "P/M/D",
+      "dependencies": "B,O",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Top Drawings \u2192 retained Drawing Review \u2192 Customer / Manufacturing audience tabs \u2192 Close / Done / Escape returns to origin",
+      "accessPath": "Top Drawings \u2192 retained Drawing Review \u2192 Customer / Manufacturing audience tabs \u2192 Close / Done / Escape returns to origin",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawings review task",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D02",
+      "feature": "Workshop/Detailed Engineering/Custom",
+      "previousLocation": "Drawings \u2192 Drawing package navigation",
+      "previousSteps": "Drawings \u2192 Drawing package navigation",
+      "stateOwner": "M/D",
+      "dependencies": "B,O,versioned recipe",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing package navigation",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing package navigation",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing package navigation",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D03",
+      "feature": "Package included/excluded/source summary",
+      "previousLocation": "Drawings \u2192 Package & sheets",
+      "previousSteps": "Drawings \u2192 Package & sheets",
+      "stateOwner": "D",
+      "dependencies": "O,B,K",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Package & sheets",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Package & sheets",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Package & sheets",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D04",
+      "feature": "Sheet selection/navigation resizing",
+      "previousLocation": "Drawings \u2192 Package & sheets and preview/footer",
+      "previousSteps": "Drawings \u2192 Package & sheets and preview/footer",
+      "stateOwner": "D",
+      "dependencies": "O,exact sheet IDs",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Package & sheets and preview/footer",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Package & sheets and preview/footer",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Package & sheets and preview/footer",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D05",
+      "feature": "GA/parallel projections and isometric",
+      "previousLocation": "Drawings \u2192 GA sheet",
+      "previousSteps": "Drawings \u2192 GA sheet",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "G,O; four nominal GA envelope dimensions",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 GA sheet",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 GA sheet",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "GA sheet",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D06",
+      "feature": "Root/subassembly assembled/exploded sheets",
+      "previousLocation": "Drawings \u2192 EA/DS/CS sheets",
+      "previousSteps": "Drawings \u2192 EA/DS/CS sheets",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "G,O,assembly hierarchy",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 EA/DS/CS sheets",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 EA/DS/CS sheets",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "EA/DS/CS sheets",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D07",
+      "feature": "All nominal component dimensions",
+      "previousLocation": "Drawings \u2192 CP sheets",
+      "previousSteps": "Drawings \u2192 CP sheets",
+      "stateOwner": "Drawing planners/D",
+      "dependencies": "G,O; 87 reference occurrence measurements",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 CP sheets",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 CP sheets",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "CP sheets",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D08",
+      "feature": "Functional details and sections",
+      "previousLocation": "Drawings \u2192 FD/contextual section sheets",
+      "previousSteps": "Drawings \u2192 FD/contextual section sheets",
+      "stateOwner": "Drawing planners/D",
+      "dependencies": "G,O; 26 core source relationships",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 FD/contextual section sheets",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 FD/contextual section sheets",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "FD/contextual section sheets",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D09",
+      "feature": "Physical manufacturing panel maps/notes",
+      "previousLocation": "Drawings \u2192 MP/MN sheets",
+      "previousSteps": "Drawings \u2192 MP/MN sheets",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "S,B,O,K,face/rotation scope",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 MP/MN sheets",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 MP/MN sheets",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "MP/MN sheets",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D10",
+      "feature": "Printed schedule/nominal list/library legend/hardware",
+      "previousLocation": "Drawings \u2192 MS/CL/LC/HW where configured",
+      "previousSteps": "Drawings \u2192 MS/CL/LC/HW where configured",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "G,B,O,K",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 MS/CL/LC/HW where configured",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 MS/CL/LC/HW where configured",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "MS/CL/LC/HW where configured",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D11",
+      "feature": "Vector pan/zoom/fit/help",
+      "previousLocation": "Drawings \u2192 Interactive vector drawing toolbar/stage",
+      "previousSteps": "Drawings \u2192 Interactive vector drawing toolbar/stage",
+      "stateOwner": "D viewport",
+      "dependencies": "O; display transform only",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Interactive vector drawing toolbar/stage",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Interactive vector drawing toolbar/stage",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Interactive vector drawing toolbar/stage",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D12",
+      "feature": "Linked model and responsive sizing",
+      "previousLocation": "Inspect in 3D / Hide model; existing size controls remain",
+      "previousSteps": "Inspect in 3D / Hide model; existing size controls remain",
+      "stateOwner": "D/V",
+      "dependencies": "W,RetainedSurface; one active context",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawing Review, either audience \u2192 Inspect in 3D \u2192 existing compact/expanded linked model and non-modal tools",
+      "accessPath": "Drawing Review, either audience \u2192 Inspect in 3D \u2192 existing compact/expanded linked model and non-modal tools",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing review footer",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D13",
+      "feature": "Generate draft vector PDF",
+      "previousLocation": "Drawings \u2192 Drawing footer; package action also exists in source",
+      "previousSteps": "Drawings \u2192 Drawing footer; package action also exists in source",
+      "stateOwner": "D/PDF engine",
+      "dependencies": "B,O,K; change-during-export cancel, supported text",
+      "frequency": "H",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing footer; package action also exists in source",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing footer; package action also exists in source",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing footer; package action also exists in source",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D14",
+      "feature": "Advanced drawing settings access",
+      "previousLocation": "Drawings \u2192 Customise / Advanced",
+      "previousSteps": "Drawings \u2192 Customise / Advanced",
+      "stateOwner": "D",
+      "dependencies": "Existing settings owner M",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Customise / Advanced",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Customise / Advanced",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Customise / Advanced",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D15",
+      "feature": "Drawing profile and template",
+      "previousLocation": "Drawings \u2192 Drawing Settings",
+      "previousSteps": "Drawings \u2192 Drawing Settings",
+      "stateOwner": "M/D",
+      "dependencies": "O,profile parsing",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing Settings",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D16",
+      "feature": "Paper and projection convention",
+      "previousLocation": "Drawings \u2192 Drawing Settings",
+      "previousSteps": "Drawings \u2192 Drawing Settings",
+      "stateOwner": "M/D",
+      "dependencies": "O",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing Settings",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D17",
+      "feature": "Balloons/parts lists/labels",
+      "previousLocation": "Drawings \u2192 Drawing Settings",
+      "previousSteps": "Drawings \u2192 Drawing Settings",
+      "stateOwner": "M/D",
+      "dependencies": "O,annotation plan",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing Settings",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D18",
+      "feature": "Sheet content/view inclusion",
+      "previousLocation": "Drawings \u2192 Drawing Settings",
+      "previousSteps": "Drawings \u2192 Drawing Settings",
+      "stateOwner": "M/D",
+      "dependencies": "O; omitted content remains traceable",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing Settings",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D19",
+      "feature": "Diagnostic functional/wireframe display",
+      "previousLocation": "Drawings \u2192 Drawing Settings > diagnostics",
+      "previousSteps": "Drawings \u2192 Drawing Settings > diagnostics",
+      "stateOwner": "M/D",
+      "dependencies": "O; diagnostic label retained",
+      "frequency": "L",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings > diagnostics",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing Settings > diagnostics",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing Settings > diagnostics",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D20",
+      "feature": "Manufacturing property output and scope",
+      "previousLocation": "Drawings \u2192 Settings > Panel property output",
+      "previousSteps": "Drawings \u2192 Settings > Panel property output",
+      "stateOwner": "M/D",
+      "dependencies": "B,O,K; legacy scope semantics preserved",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Settings > Panel property output",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Settings > Panel property output",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Settings > Panel property output",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D21",
+      "feature": "Title/project/company/numbering/revision metadata",
+      "previousLocation": "Drawings \u2192 Settings > Title block and numbering",
+      "previousSteps": "Drawings \u2192 Settings > Title block and numbering",
+      "stateOwner": "M/D",
+      "dependencies": "O,profile validation",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Settings > Title block and numbering",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Settings > Title block and numbering",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Settings > Title block and numbering",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D22",
+      "feature": "Save/load/reset drawing preferences",
+      "previousLocation": "Drawings \u2192 Settings buttons",
+      "previousSteps": "Drawings \u2192 Settings buttons",
+      "stateOwner": "M/D",
+      "dependencies": "LS,O,profile migration",
+      "frequency": "L",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Settings buttons",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Settings buttons",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Settings buttons",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D23",
+      "feature": "Engineering reconciliation and coverage",
+      "previousLocation": "Drawings \u2192 Engineering checks & source traceability",
+      "previousSteps": "Drawings \u2192 Engineering checks & source traceability",
+      "stateOwner": "D",
+      "dependencies": "O,G,B; reference 29/87/26 not automatic approval",
+      "frequency": "M",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Engineering checks & source traceability",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Engineering checks & source traceability",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Engineering checks & source traceability",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D24",
+      "feature": "Layout/annotation/visibility diagnostics",
+      "previousLocation": "Drawings \u2192 Same source traceability detail",
+      "previousSteps": "Drawings \u2192 Same source traceability detail",
+      "stateOwner": "D",
+      "dependencies": "O,semantic plans",
+      "frequency": "L",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Same source traceability detail",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Same source traceability detail",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Same source traceability detail",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "D25",
+      "feature": "Preliminary/status/Unicode/stale protection",
+      "previousLocation": "Drawings \u2192 Drawing header/export error/review",
+      "previousSteps": "Drawings \u2192 Drawing header/export error/review",
+      "stateOwner": "D/M",
+      "dependencies": "B,O,K; `manufacturingReady=false`",
+      "frequency": "H/R",
+      "disposition": "Audience access architecture; same source/engineering owners retained",
+      "newLocation": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing header/export error/review",
+      "accessPath": "Drawings \u2192 Manufacturing Drawings \u2192 Drawings \u2192 Drawing header/export error/review",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Drawing header/export error/review",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Manufacturing audience context; original controls and settings retained"
+    },
+    {
+      "id": "H01",
+      "feature": "Mechanical request entry",
+      "previousLocation": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "previousSteps": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "stateOwner": "H",
+      "dependencies": "Independent intent/conversation engine",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Home `/`",
+      "accessPath": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Home `/`",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H02",
+      "feature": "Question answers/request summary",
+      "previousLocation": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "previousSteps": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "stateOwner": "H",
+      "dependencies": "Separate ProjectContext specification",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Home DesignChat",
+      "accessPath": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Home DesignChat",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H03",
+      "feature": "Blueprint facts/confidence/validation/recommendations/missing questions",
+      "previousLocation": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "previousSteps": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "stateOwner": "H",
+      "dependencies": "Mechanical rule engines; no furniture geometry",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Home EngineeringBlueprint",
+      "accessPath": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Home EngineeringBlueprint",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H04",
+      "feature": "Furniture link/brand navigation",
+      "previousLocation": "/ \u2192 Furniture preview \u2192 professional /furniture; original brand navigation guard retained",
+      "previousSteps": "/ \u2192 Furniture preview \u2192 professional /furniture; original brand navigation guard retained",
+      "stateOwner": "H/P/F",
+      "dependencies": "Routing/dirty protection",
+      "frequency": "M",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Home Navbar",
+      "accessPath": "/ \u2192 Furniture preview \u2192 professional /furniture; original brand navigation guard retained",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Home Navbar",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H05",
+      "feature": "Inactive product affordances",
+      "previousLocation": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "previousSteps": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "stateOwner": "H",
+      "dependencies": "No working account/CAD export service",
+      "frequency": "N/A",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "Home Navbar/Hero/complete questionnaire",
+      "accessPath": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "Home Navbar/Hero/complete questionnaire",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H06",
+      "feature": "Original workspace alternative",
+      "previousLocation": "Project tools \u2192 Use original workspace \u2192 original Design/Manufacturing areas",
+      "previousSteps": "Project tools \u2192 Use original workspace \u2192 original Design/Manufacturing areas",
+      "stateOwner": "P/M/E/D",
+      "dependencies": "Same domain/session as unified",
+      "frequency": "L",
+      "disposition": "Prior access retained; unaffected source/command audit and shared-workflow regression",
+      "newLocation": "`/furniture` original presentation",
+      "accessPath": "Project tools \u2192 Use original workspace \u2192 original Design/Manufacturing areas",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Complete source/path audit; production representative audience/package/viewer/draft/Save/Open scenarios plus preserved inspector regression. Optional individual settings not all reauthored.",
+        "evidence": "after/verification.json; validation/repository-integrity.json; validation/source-authority.json"
+      },
+      "auditLocation": "`/furniture` original presentation",
+      "priorPhaseVerification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Unchanged path/source; affected shared workflows additionally exercised in the current production suite. Historical 8C.2 evidence is retained separately.",
+        "evidence": "validation/repository-integrity.json; after/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    }
+  ]
+}

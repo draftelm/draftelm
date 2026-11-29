@@ -16,7 +16,8 @@ export function plotDrawingAnnotations(model: AnyDrawingAnnotationModel, sheet: 
   }
   const table = sheet.assemblyPartsList;
   if (table) {
-    const line = (from: Point2, to: Point2) => out.push({ kind: "line", from, to, width: 0.2, role: "annotation", strokeRole: "table", sourceId: table.annotationId });
+    let header = true;
+    const line = (from: Point2, to: Point2) => out.push({ kind: "line", from, to, width: 0.2, role: "annotation", strokeRole: header ? "table-header" : "table", sourceId: table.annotationId });
     const title = model.groupingPolicy === "assembly-scope-v1" ? "Assembly parts list - scoped quantities" : sheet.id.startsWith("AP-") ? "Assembly panel parts list" : "Assembly parts list (panels)";
     out.push({ kind: "text", at: { x: table.frame.x + 2, y: table.frame.y + 4 }, text: title, size: 2.6, bold: true, sourceId: table.annotationId });
     let y = table.frame.y + table.titleHeight;
@@ -32,6 +33,7 @@ export function plotDrawingAnnotations(model: AnyDrawingAnnotationModel, sheet: 
       }); y += height;
     };
     row(table.columns.map(c => wrapDrawingText(c.label, c.width - 4, table.fontSize)), table.headerHeight, true);
+    header = false;
     table.rows.forEach(fragment => row(fragment.cells, fragment.height, false, fragment.itemKey));
   }
   return out;

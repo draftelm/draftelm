@@ -6,5 +6,5 @@ export function manufacturingOutput(profile: DrawingProfile) {
 }
 /** Application defaults; old saved profiles retain their existing output choices. */
 export function manufacturingWorkflowProfile(profile: DrawingProfile): DrawingProfile {
-  return { ...profile, contents: { ...profile.contents, manufacturingOutput: { ...COMPACT_MANUFACTURING_OUTPUT } } };
+  return { ...profile, sheet: { ...profile.sheet, projectionConvention: "first-angle" }, contents: { ...profile.contents, manufacturingOutput: { ...COMPACT_MANUFACTURING_OUTPUT } } };
 }

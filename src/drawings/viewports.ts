@@ -1,3 +1,4 @@
+import { MANUFACTURING_PRESENTATION as PRESENTATION } from "./presentation";
 import type { Bounds2, DrawingViewport, Rect } from "./types";
 import { viewportPadding, viewportText } from "./layout";
 import { modelToSheet, plotDimension } from "./dimensionPlot";
@@ -32,7 +33,7 @@ export function positionViewport(view: DrawingViewport, scale = fitScale(view.bo
   ];
   if (!ink.length) return placed;
   const { heading, notes } = viewportText(placed);
-  const region = { x: f.x + 2, y: f.y + 7 + (heading.length - 1) * 3.3, width: f.width - 4, height: f.height - 9 - (heading.length - 1) * 3.3 - (notes.length ? 7 + notes.length * 2.8 : 0) };
+  const region = { x: f.x + 2, y: f.y + 7 + (heading.length - 1) * PRESENTATION.headingPitch, width: f.width - 4, height: f.height - 9 - (heading.length - 1) * PRESENTATION.headingPitch - (notes.length ? 7 + notes.length * PRESENTATION.notePitch : 0) };
   const x = Math.min(...ink.map(r => r.x)), y = Math.min(...ink.map(r => r.y));
   const width = Math.max(...ink.map(r => r.x + r.width)) - x, height = Math.max(...ink.map(r => r.y + r.height)) - y;
   if (width > region.width + 1e-6 || height > region.height + 1e-6) {

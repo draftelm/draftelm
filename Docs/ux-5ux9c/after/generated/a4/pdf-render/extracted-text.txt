@@ -1,0 +1,207 @@
+ DRAFTELM - manufacturing documentation
+ISOMETRIC | 1:20
+RIGHT SIDE | 1:25
+FRONT | 1:25
+               Carcass 500 850
+         900
+     Parallel isometric; solid panel hidden edges removed.
+2
+Nominal closed geometry only. No tolerances or manufacturing instructions supplied. Compact assembly parts list: see adjacent AP sheets.
+1
+Overall 518
+TOP | 1:25
+  PROJECT
+DRAFTELM
+DRAWING TITLE
+Drawer chest - General assembly
+ DRAWING NUMBER
+DRF-CD-GA-001
+REVISION
+A
+  UNITS
+mm
+ SCALE
+iso 1:20 primary; 1:25 orthographic
+PROJECTION / GA
+FIRST-ANGLE
+   SHEET
+1/28
+FORMAT
+A4 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+APPROVAL: Not recorded
+Nominal only; finished/cutting sizes unverified.
+ISSUE DATE: Not recorded
+    
+ DRAFTELM - manufacturing documentation
+EXPLODED ISOMETRIC | 1:50
+Assembly parts list - scoped quantities
+         6
+4
+2
+1
+Drawer assembly Sheet DS-001
+4
+Assembly (6 panels each)
+        2
+Inset square-cut back - rear
+1
+bom-3
+864 x 814 x 6 mm demo-plywood
+        3
+Carcass base - bottom
+1
+bom-1
+900 x 500 x 18 mm demo-sheet
+            4
+Carcass side - left
+1
+bom-2
+814 x 500 x 18 mm demo-sheet
+       Presentation offsets only; 0 balloons unplaced; 4 unresolved visibility/overlap diagnostics. Existing panel geometry only; no joint, fixing or assembly-process specification.
+1
+3
+5
+Item
+5
+Description
+Carcass side - right
+Qty
+1
+BOM / size / material
+ bom-2
+814 x 500 x 18 mm demo-sheet
+     6
+Carcass top - top
+1
+bom-1
+900 x 500 x 18 mm demo-sheet
+    PROJECT
+DRAFTELM
+DRAWING TITLE
+Exploded assembly - carcass panels and rigid drawer groups
+DRAWING NUMBER
+DRF-CD-EA-001
+     REVISION
+A
+UNITS
+mm
+SCALE
+See individual views
+PROJECTION / GA
+FIRST-ANGLE
+SHEET
+3/28
+FORMAT
+A4 landscape
+  PRELIMINARY - NOT FOR MANUFACTURE
+APPROVAL: Not recorded
+Nominal only; finished/cutting sizes unverified.
+ISSUE DATE: Not recorded
+    
+ DRAFTELM - manufacturing documentation
+ASSEMBLED ISOMETRIC | 1:50
+Assembly parts list - scoped quantities
+    Item
+Description
+Inset square-cut back - rear
+Qty
+BOM / size / material
+           EXPLODED ISOMETRIC | 1:50
+    5
+3
+1
+24
+1
+3
+Carcass side - left
+1
+1
+bom-3
+864 x 814 x 6 mm demo-plywood
+      2
+Carcass base - bottom
+1
+bom-1
+900 x 500 x 18 mm demo-sheet
+  bom-2
+814 x 500 x 18 mm demo-sheet
+      4
+Carcass side - right
+1
+bom-2
+814 x 500 x 18 mm demo-sheet
+           5
+Carcass top - top
+1
+bom-1
+900 x 500 x 18 mm demo-sheet
+  Presentation offsets only; 0 balloons unplaced; 0 unresolved visibility/overlap diagnostics. Existing panel geometry; section A-A / detail B: SC-001 / SC-002. No fixing specifications.
+   PROJECT
+DRAFTELM
+DRAWING TITLE
+Carcass subassembly - qty 1
+DRAWING NUMBER
+DRF-CD-CS-001
+     REVISION
+A
+UNITS
+mm
+SCALE
+See individual views
+PROJECTION / GA
+FIRST-ANGLE
+SHEET
+5/28
+FORMAT
+A4 landscape
+  PRELIMINARY - NOT FOR MANUFACTURE
+APPROVAL: Not recorded
+Nominal only; finished/cutting sizes unverified.
+ISSUE DATE: Not recorded
+    
+ DRAFTELM - manufacturing documentation
+UNVERIFIED hardware allowances
+ BOM / kind
+  Description
+  Unique part IDs
+  Allowan ce qty
+  Size (unverified)
+  Material / item ID
+   bom-4 hardware
+ Carcass joint screws (unverified selection) /
+Back bracket screws / Drawer box screws / Drawer front attachment screws / Runner mounting screws
+chest/carcass/joint-screws chest/carcass/back-screws-1 chest/carcass/back-screws-2 chest/carcass/back-screws-3 chest/carcass/back-screws-4 chest/carcass/back-screws-5 chest/carcass/back-screws-6 chest/carcass/back-screws-7 chest/carcass/back-screws-8 chest/drawer-1/box-screws chest/drawer-1/front-screws chest/drawer-1/runner-screws chest/drawer-2/box-screws chest/drawer-2/front-screws chest/drawer-2/runner-screws chest/drawer-3/box-screws chest/drawer-3/front-screws chest/drawer-3/runner-screws chest/drawer-4/box-screws chest/drawer-4/front-screws chest/drawer-4/runner-screws
+    160
+Not specified
+   generic-unverif ied-screw
+ bom-5 hardware
+ Back surface bracket (unverified fixing allowance)
+ chest/carcass/back-bracket-1 chest/carcass/back-bracket-2 chest/carcass/back-bracket-3 chest/carcass/back-bracket-4 chest/carcass/back-bracket-5 chest/carcass/back-bracket-6 chest/carcass/back-bracket-7 chest/carcass/back-bracket-8
+   8
+ Not specified
+   generic-unverif ied-back-bracke t
+UNVERIFIED demonstration allowances. Excluded from purchasing totals; no approved hardware quantities.
+  PROJECT
+DRAFTELM
+DRAWING TITLE
+UNVERIFIED hardware allowances
+ DRAWING NUMBER
+DRF-CD-HW-001
+REVISION
+A
+  UNITS
+mm
+ SCALE
+Not to scale
+PROJECTION / GA
+FIRST-ANGLE
+   SHEET
+27/28
+FORMAT
+A4 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+APPROVAL: Not recorded
+Nominal only; finished/cutting sizes unverified.
+ISSUE DATE: Not recorded
+    

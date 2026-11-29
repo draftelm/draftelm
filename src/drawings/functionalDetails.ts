@@ -1,9 +1,10 @@
+import { MANUFACTURING_PRESENTATION as PRESENTATION } from "./presentation";
 import type { FunctionalContextPresentation } from "./planning/functionalContextTypes";
 import type { FurnitureResult } from "../furniture";
 import type { Bounds2, DrawingDimension, DrawingLine, DrawingProfile, DrawingSheet, DrawingViewport, Rect } from "./types";
 import type { FunctionalDimensionCoverage, FunctionalDimensionPlan, FunctionalDisplayGroup } from "./planning/functionalTypes";
 import { DEFAULT_COMPONENT_DIMENSION_STYLE as STYLE } from "./componentDimensionLayout";
-import { modelToSheet, plotDimension } from "./dimensionPlot";
+import { formatDimension, modelToSheet, plotDimension } from "./dimensionPlot";
 import { containsRect, overlaps, primitiveBounds } from "./annotationGeometry";
 import { viewportPadding, viewportText } from "./layout";
 import { positionViewport } from "./viewports";
@@ -17,8 +18,8 @@ function clipEdge(line: DrawingLine, bounds: Bounds2): DrawingLine | null {
 }
 function reservedBands(view: DrawingViewport): Rect[] {
   const { heading, notes } = viewportText(view), f = view.frame;
-  return [{ x: f.x, y: f.y, width: f.width, height: 6 + (heading.length - 1) * 3.3 },
-    { x: f.x, y: f.y + f.height - 5 - Math.max(0, notes.length - 1) * 2.8, width: f.width, height: 5 + Math.max(0, notes.length - 1) * 2.8 }];
+  return [{ x: f.x, y: f.y, width: f.width, height: 6 + (heading.length - 1) * PRESENTATION.headingPitch },
+    { x: f.x, y: f.y + f.height - 5 - Math.max(0, notes.length - 1) * PRESENTATION.notePitch, width: f.width, height: 5 + Math.max(0, notes.length - 1) * PRESENTATION.notePitch }];
 }
 function imageBounds(view: DrawingViewport): Rect {
   const a = modelToSheet(view, view.bounds.min), b = modelToSheet(view, view.bounds.max);
@@ -32,9 +33,9 @@ export function functionalDetailCollisions(view: DrawingViewport, extraReserved:
   if (labels.some(box => !containsRect(view.frame, box) || bands.some(b => overlaps(box, b, 0.4)))) issues.push(`Functional reference labels clip or overlap reserved text: ${view.id}.`);
   for (const d of view.dimensions) {
     const entities = plotDimension(view, d);
-    entities.forEach((e, i) => {
+    entities.forEach(e => {
       const box = primitiveBounds(e);
-      if (!containsRect(view.frame, box) || [...bands, ...labels].some(b => overlaps(box, b, 0.4)) || (i >= 2 && overlaps(box, body, 0.4))) issues.push(`Functional dimension clips or overlaps image/labels: ${d.id}.`);
+      if (!containsRect(view.frame, box) || [...bands, ...labels].some(b => overlaps(box, b, 0.4)) || (!(e.kind === "line" && e.strokeRole === "extension") && overlaps(box, body, 0.4))) issues.push(`Functional dimension clips or overlaps image/labels: ${d.id}.`);
     });
   }
   return issues;
@@ -59,7 +60,7 @@ export function functionalDetailView(result: FurnitureResult, plan: FunctionalDi
   };
   const intent = request.intent;
   const intentNote = intent.status === "not-directly-specified" ? "Measured geometry; intent not directly specified." :
-    `Source ${intent.comparison === "minimum" ? "minimum" : "exact"} ${Number(intent.valueMm.toFixed(6))} mm; ${intent.status === "violated" ? "CONTRADICTS geometry" : "geometry consistent"}.`;
+    `Source ${intent.comparison === "minimum" ? "minimum" : "exact"} ${formatDimension(intent.valueMm)} mm; ${intent.status === "violated" ? "CONTRADICTS geometry" : "geometry consistent"}.`;
   const view: DrawingViewport = { id: group.id, semanticViewId: group.id, label: group.label, projection: d.projection, frame,
     entities, dimensions: [], bounds, origin: { x: 0, y: 0 }, scale: 1, scaleLabel: "1:1", references: d.references,
     annotations: [`Isolated ${d.projection.toUpperCase()} edges; context outside crop omitted.`, `R1: ${faceLabel(d.measurement.fromFaceId)}`, `R2: ${faceLabel(d.measurement.toFaceId)}`,
@@ -85,7 +86,7 @@ export function functionalDetailView(result: FurnitureResult, plan: FunctionalDi
   if (extraReserved.some(region => reservedBands(placed).some(band => overlaps(region, band, 0.4)))) return deferred("Reserved regions overlap functional reference labels or notes.");
   if (d.valueMm === 0) return functionalDetailCollisions(placed, extraReserved).length ? deferred("Coincident-face reference annotation cannot fit reliably.") : placed; // linked note, never a fake edge dimension
   const a = modelToSheet(placed, from), b = modelToSheet(placed, to);
-  const span = Math.hypot(a.x - b.x, a.y - b.y), labelSize = String(Number(d.valueMm.toFixed(6))).length * STYLE.textSizeMm;
+  const span = Math.hypot(a.x - b.x, a.y - b.y), labelSize = formatDimension(d.valueMm).length * STYLE.textSizeMm;
   const arrows = span < labelSize + 2 * STYLE.arrowLengthMm + 1 ? "outside" : "inside";
   const sides = axis === "horizontal" ? ["bottom", "top"] as const : ["left", "right"] as const;
   for (const side of sides) for (const lane of [0, 3, 6]) {
@@ -100,7 +101,8 @@ export function functionalDetailView(result: FurnitureResult, plan: FunctionalDi
 
 export function functionalDetailFrames(page: { width: number; height: number }): Rect[] {
   const columns = Math.max(1, Math.min(3, Math.floor((page.width - 20) / 130)));
-  return Array.from({ length: columns * 2 }, (_, index) => ({ x: 10 + index % columns * (page.width - 20) / columns, y: 23 + Math.floor(index / columns) * (page.height - 87) / 2, width: (page.width - 20) / columns, height: (page.height - 87) / 2 }));
+  const rows = page.width < 350 ? 1 : 2;
+  return Array.from({ length: columns * rows }, (_, index) => ({ x: 10 + index % columns * (page.width - 20) / columns, y: 23 + Math.floor(index / columns) * (page.height - 87) / rows, width: (page.width - 20) / columns, height: (page.height - 87) / rows }));
 }
 
 export function functionalDetailSheets(result: FurnitureResult, profile: DrawingProfile, plan: FunctionalDimensionPlan, page: { width: number; height: number },

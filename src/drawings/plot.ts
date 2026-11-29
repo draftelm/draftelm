@@ -1,11 +1,13 @@
 import type { DrawingDocument, DrawingSheet, PlotEntity, Point2 } from "./types";
 import { FORMAL_TEMPLATE_LABEL } from "./generate";
-import { titleBlockExtraHeight, titleBlockFields, viewportNotes, viewportText, wrapDrawingText } from "./layout";
-import { modelToSheet, plotDimension } from "./dimensionPlot";
+import { titleBlockExtraHeight, viewportNotes, viewportText, wrapDrawingText } from "./layout";
+import { clearDimensionExtensions, modelToSheet, plotDimension } from "./dimensionPlot";
 import { plotDrawingAnnotations } from "./annotationPlot";
 import { assertGADocument } from "./planning/gaValidation";
 import { canonicalDrawingSnapshot } from "./planning/gaPlan";
 import { plotSectionHatches, plotSectionMarkers } from "./sectionPlot";
+import { MANUFACTURING_PRESENTATION as PRESENTATION, manufacturingSheetRegions } from "./presentation";
+import { plotManufacturingTitleBlock } from "./titleBlock";
 import { DRAWING_TEXT, resolveDrawingStyle, stylePlot } from "./style";
 import { plotManufacturingTable } from "./manufacturing";
 export { modelToSheet, plotDimension, formatDimension } from "./dimensionPlot";
@@ -28,12 +30,16 @@ export function plotSheet(document: DrawingDocument, sheet: DrawingSheet): PlotE
     line({ x, y }, { x: x + w, y }); line({ x: x + w, y }, { x: x + w, y: y + h }); line({ x: x + w, y: y + h }, { x, y: y + h }); line({ x, y: y + h }, { x, y });
   };
   const text = (x: number, y: number, value: string, size = 2.5, bold = false) => out.push({ kind: "text", at: { x, y }, text: value, size, bold });
-  rect(10, 10, sheet.widthMm - 20, sheet.heightMm - 20);
+  const regions = manufacturingSheetRegions({ width: sheet.widthMm, height: sheet.heightMm }, extraHeight);
+  rect(regions.frame.x, regions.frame.y, regions.frame.width, regions.frame.height);
   for (const e of out) if (e.kind === "line") e.strokeRole = "border";
-  text(13, 17, document.manufacturing?.syntheticExample ? "SYNTHETIC EXAMPLE - unverified panel properties; not for manufacture or purchasing" : formal ? FORMAL_TEMPLATE_LABEL : "Furniture Workshop - preliminary drawing", 3, true);
+  text(13, 17, document.manufacturing?.syntheticExample ? "SYNTHETIC EXAMPLE - unverified panel properties; not for manufacture or purchasing" : formal ? FORMAL_TEMPLATE_LABEL : "DRAFTELM - manufacturing documentation", 3, true);
   for (const view of sheet.viewports) {
-    const { heading } = viewportText(view), notes = viewportNotes(view);
-    heading.forEach((value, i) => text(view.frame.x + 3, view.frame.y + 4 + i * 3.3, value, DRAWING_TEXT.heading, true));
+    const { heading } = viewportText(view);
+    const noteView = document.manufacturing && !view.manufacturingComponentId && view.projection === "panel-face"
+      ? { ...view, annotations: view.annotations.map(note => note === "Nominal blank; grain and edge treatment unspecified." ? "Nominal blank; bound panel properties are separate." : note) } : view;
+    const notes = viewportNotes(noteView);
+    heading.forEach((value, i) => text(view.frame.x + 3, view.frame.y + 4 + i * PRESENTATION.headingPitch, value, DRAWING_TEXT.heading, true));
     out.push(...plotSectionHatches(view, view.functionalContext ? document.functionalContextPlan?.sections.find(s => s.definition.id === view.functionalContext!.sectionId)?.geometry.cutFaces ?? [] : document.contextualSectionPlan.geometry?.cutFaces ?? []));
     for (const e of view.entities) out.push({ kind: "line", from: modelToSheet(view, e.from), to: modelToSheet(view, e.to), role: "geometry", strokeRole: e.strokeRole ?? (e.sectionRole === "cut" ? "section-cut" : e.sectionRole === "projected" ? "visible-internal" : "visible-outline"), width: 0.3, sourceId: e.id, references: e.references });
     out.push(...plotSectionMarkers(view));
@@ -41,7 +47,7 @@ export function plotSheet(document: DrawingDocument, sheet: DrawingSheet): PlotE
     for (const d of view.dimensions) out.push(...plotDimension(view, d));
     for (const label of view.referenceLabels ?? []) out.push({ kind: "text", size: 2.5, ...label });
     // Reserved note bands participate in geometry fitting; no text is truncated.
-    notes.forEach((note, i) => out.push({ kind: "text", at: { x: view.frame.x + 3, y: view.frame.y + view.frame.height - 3 - (notes.length - 1 - i) * 2.8 }, size: view.noteTextSizeMm ?? DRAWING_TEXT.note, ...note, ...(document.manufacturing && !view.manufacturingComponentId && view.projection === "panel-face" && note.text === "Nominal blank; grain and edge treatment unspecified." ? { text: "Nominal blank; bound panel properties are separate." } : {}) }));
+    notes.forEach((note, i) => out.push({ kind: "text", at: { x: view.frame.x + 3, y: view.frame.y + view.frame.height - 3 - (notes.length - 1 - i) * PRESENTATION.notePitch }, size: view.noteTextSizeMm ?? DRAWING_TEXT.note, ...note }));
   }
   if (sheet.manufacturingTable) out.push(...plotManufacturingTable(sheet.manufacturingTable));
   if (sheet.table) {
@@ -51,6 +57,7 @@ export function plotSheet(document: DrawingDocument, sheet: DrawingSheet): PlotE
     let y = table.frame.y;
     const row = (cells: string[][], height: number, bold: boolean, sourceId?: string) => {
       sheetSourceId = sourceId;
+      sheetRole = bold ? "table-header" : "table";
       let x = table.frame.x;
       table.columns.forEach((column, i) => {
         rect(x, y, column.width, height);
@@ -68,31 +75,11 @@ export function plotSheet(document: DrawingDocument, sheet: DrawingSheet): PlotE
     sheetRole = "title-block";
   }
   out.push(...plotDrawingAnnotations(sheet.annotationModel ?? document.drawingAnnotations, sheet));
-  sheet.annotations.flatMap(note => wrapDrawingText(note, sheet.widthMm - 26, 2.2)).forEach((note, i) => text(13, sheet.heightMm - 56 - extraHeight + i * 3, note, 2.2));
-  const x = 10, y = sheet.heightMm - 47 - extraHeight, width = sheet.widthMm - 20;
-  rect(x, y, width, 37 + extraHeight);
-  line({ x, y: y + 12 }, { x: x + width, y: y + 12 }); line({ x, y: y + 24 }, { x: x + width, y: y + 24 });
-  const fields = (offset: number, entries: [string, string, number][], height = 12) => {
-    let left = x;
-    for (const [label, value, fraction] of entries) {
-      const w = width * fraction;
-      if (left > x) line({ x: left, y: y + offset }, { x: left, y: y + offset + height });
-      text(left + 2, y + offset + 3.5, label, 1.8);
-      // Conservative maximum glyph advance (one em), shared by SVG/PDF output.
-      const max = Math.max(3, Math.floor((w - 4) / 2.4));
-      text(left + 2, y + offset + 9, value.length > max ? `${value.slice(0, max - 3)}...` : value, 2.4, true);
-      left += w;
-    }
-  };
-  const m = sheet.metadata;
-  fields(0, [["PROJECT", m.projectName, 0.3], ["ASSEMBLY / COMPONENT", m.subject, 0.35], ["DRAWING NUMBER", m.drawingNumber, 0.35]]);
-  fields(12, [["REVISION", m.revision, 0.1], ["UNITS", m.units, 0.08], ["SCALE", m.scale, 0.27], ["PROJECTION", document.projectionConvention === "first-angle" ? "FIRST-ANGLE" : "THIRD-ANGLE", 0.28], ["SHEET", `${m.number}/${m.total}`, 0.12], ["FORMAT", `${sheet.format} landscape`, 0.15]]);
-  const additional = titleBlockFields(m);
-  for (let i = 0; i < additional.length; i += 2) {
-    fields(24 + i / 2 * 10, additional.slice(i, i + 2).map(f => [f.label, f.value, 0.5]), 10);
-    line({ x, y: y + 34 + i / 2 * 10 }, { x: x + width, y: y + 34 + i / 2 * 10 });
-  }
-  text(13, y + 29 + extraHeight, m.status, 2.8, true);
-  text(13, y + 34 + extraHeight, formal ? "BS 8888:2025 candidate. Licensed requirements have not been individually verified." : "Nominal design geometry only. Materials, hardware and manufacturing details unverified.", 2.1);
-  return stylePlot(out, resolveDrawingStyle(document.profile));
+  const sheetNotes = sheet.annotations.flatMap(note => wrapDrawingText(note, sheet.widthMm - 26, PRESENTATION.sheetNoteSize));
+  const noteStart = Math.min(regions.notesY, regions.title.y - 3 - (sheetNotes.length - 1) * PRESENTATION.notePitch);
+  sheetNotes.forEach((note, i) => text(13, noteStart + i * PRESENTATION.notePitch, note, PRESENTATION.sheetNoteSize));
+  out.push(...plotManufacturingTitleBlock(document, sheet));
+  const dimensionIds = new Set(sheet.viewports.flatMap(v => v.dimensions.map(d => d.id)));
+  const dimensionLabels = out.filter(e => e.kind === "text" && e.sourceId && dimensionIds.has(e.sourceId));
+  return stylePlot(clearDimensionExtensions(out, dimensionLabels), resolveDrawingStyle(document.profile));
 }

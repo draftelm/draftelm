@@ -1,0 +1,9 @@
+?? Docs/5ux8b-product-architecture-consolidation.md
+?? Docs/drawing-product-architecture.md
+?? Docs/feature-preservation-matrix.md
+?? Docs/manual-component-inspection-plan.md
+?? Docs/next-development-roadmap.md
+?? Docs/sheet-nester-architecture.md
+?? Docs/standards/
+?? Docs/ux-5ux8b/
+?? Docs/ux-5ux8c1/

@@ -1,0 +1,26 @@
+# Manufacturing before-state audit — 29 November 2026
+
+Fresh baseline: 1,135 tests pass. Existing production build hpKMHOAebclzIcii_aj-q was captured independently through Chrome. All sixteen actual Custom PDF pages were rendered by CoreGraphics at 144 dpi and inspected before implementation. SVG strings and decoded PDF streams, Workshop 11 / Detailed 15 / Custom 16 PDFs, source snapshots and non-default case outputs are preserved here. Source and numerical correctness were assessed against the current engine contracts, not inferred from visual appearance. No formal drawing-standard assessment is claimed.
+
+Common findings: A3 landscape, 10 mm margins, source-linked vector geometry, source guards, fixed dimension lettering at 2.5 mm and meaningful semantic strokes already exist. First-/third-angle named-view plans are implemented; the fresh default is third-angle. Tables already wrap/paginate. All sheets print preliminary status. There is no real approval or issue-date record. The 37 mm full-width title block abbreviates subjects and uses 1.8 mm captions / 2.4 mm values. Notes are often 2 mm. The header repeats a generic template name. No evidence justifies changing source dimensions, tolerance assumptions, machining or assembly sequence.
+
+| Page / sheet | Observed geometry, arrangement and content | Presentation findings / action |
+| --- | --- | --- |
+| 1 GA-001 | Closed opaque isometric 1:10; third-angle supports 1:20; 900 width, 850 height, carcass depth 500 and separate closed envelope 518; scoped assembly list | Correct distinctions and view identities. Small supports relative to available area; investigate a narrower primary allocation allowing larger orthographics. Preserve all four requirements |
+| 2 EA-001 | Carcass panels separated with four rigid drawer groups; stable scoped item labels/list | Subject truncated in title block. Four explicitly reported visibility/overlap diagnostics; no validated assembly sequence. Preserve diagnostics and identities |
+| 3 DS-001 | Assembled/exploded representative drawer; six scoped panel items, quantities per drawer | Balanced views and clear balloons; preserve. Decimal dimensions retained in list. Improve common frame/lettering |
+| 4 CS-001 | Assembled/exploded carcass, five exact panel items, A-A/B sheet reference | Clear geometry/balloons and useful assembled context; preserve. Improve common presentation |
+| 5 SC-001 | Hatched A-A, actual cutting plane and enlarged B, reference dimensions 3/84/10 | Correct linked identifiers, actual section geometry and distinct cut/projected strokes. Small REF 3 uses outside arrows; retain semantic/collision rules. No grooves or fixings fabricated |
+| 6 FC-001 | Closed front, C-C and D/E/F detail references; actual measured reveals/gaps | Good use of enlarged contexts; notes small, thin geometry distinguishable. Preserve all functional mappings |
+| 7 FC-002 | C-C plan section and I/J side clearances 12.7 | Genuine source geometry, readable hatch contrast; large unused upper region reflects conventional scale. Keep accurate scale rather than stretch |
+| 8 CP-001 | Grouped nominal carcass panels, L/W plus linked thickness, quantities and BOM references | All three controlling nominal measurements per occurrence retained. Large space between geometry and notes; note lettering small. Grouping denotes nominal blanks, not finished interchangeability |
+| 9 CP-002 | Bottom/side/box front-rear nominal views; values 838.6, 814.6, 124 etc. | Dimensions outside outlines, different truthful view scales. Preserve dimensions and source occurrence mapping |
+| 10 CP-003 | Large decorative-front nominal view, 896 x 209.25 x 18, qty 4 | Readable geometry and dimensions. Improve small notes and common title block |
+| 11 MP-001 | Exact drawer-1/front, Face A / 0 degrees; E1–E4, REF values and full compact property notes | Fixed 2.5 mm notes already readable. Do not shrink or alter physical mapping. Exact component identity must remain |
+| 12 MS-001 | Ten columns, occurrence rows 1–9, nominal dimensions and unknown finished sizes | Complete readable 2.5 mm rows; repeated cell borders visually heavy. Improve header hierarchy and balanced page filling |
+| 13 MS-002 | Continuation occurrence rows 10–18 | Same complete ten-field content; keep order and quantities |
+| 14 MS-003 | Continuation occurrence rows 19–27 | Same content and readable text; retain |
+| 15 MS-004 | Remaining two occurrence rows | Sparse final schedule page. Rebalance existing four pages deterministically without adding/removing rows or changing totals |
+| 16 HW-001 | Unverified allowances / exact IDs, purchasing exclusion | Correctly separate from approved purchasing. 2 mm text and misleading generic empty size-column caption 'Cut L x W x T'; improve lettering/caption without changing quantities or unknown sizes |
+
+No visually established essential dimension, source geometry error, text clipping at the physical page edge or missing reference component was found in this reference package. Existing diagnostics remain evidence, not an automatic claim that every annotation is acceptable. Full physical printer/manufacturer acceptance and licensed standards review remain outstanding. Non-default/A4–A1 machine evidence is recorded separately; reference counts do not apply universally.

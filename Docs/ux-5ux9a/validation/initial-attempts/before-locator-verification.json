@@ -1,0 +1,93 @@
+{
+  "phase": "5UX.9A",
+  "before": true,
+  "buildId": "YGxEcRJEOe2_0JM7WUtMJ",
+  "browser": "158.0.8127.37",
+  "checks": [],
+  "captures": [
+    {
+      "name": "custom",
+      "file": "1590-custom.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "workshop-controls",
+      "file": "1590-workshop-controls.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "workshop",
+      "file": "1590-workshop.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "detailed-controls",
+      "file": "1590-detailed-controls.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "detailed",
+      "file": "1590-detailed.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "zoomed",
+      "file": "1590-zoomed.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    }
+  ],
+  "packages": {},
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "FAIL",
+  "failure": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: 'Guided manufacturing proposal', exact: true }).getByRole('button', { name: 'View this panel\\'s manufacturing drawing', exact: true })\u001b[22m\n"
+}

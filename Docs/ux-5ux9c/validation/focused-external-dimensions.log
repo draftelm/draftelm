@@ -1,0 +1,1669 @@
+✖ A-A intersects real required solids at their common width midpoint and accounts for every occurrence (373.11233ms)
+✔ cut and retained visible edges are distinguished; hatching belongs only to actual cut material (323.611629ms)
+✔ detail is a true crop with surrounding solids and no invented closing edges (279.632655ms)
+✔ context dimensions reuse functional IDs/values with explicit real-face or coplanar-envelope anchors (266.492082ms)
+✔ cutting arrows and detail references share stable labels and real model coordinates (193.913603ms)
+✖ 900 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (105.677162ms)
+✖ 900 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (143.534328ms)
+✖ 900 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (155.118302ms)
+✖ 900 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (228.126379ms)
+✖ 1000 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (107.13362ms)
+✖ 1000 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (136.368053ms)
+✖ 1000 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (144.861503ms)
+✖ 1000 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (239.04132ms)
+✖ 1100 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (110.905854ms)
+✖ 1100 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (118.72186ms)
+✖ 1100 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (142.054381ms)
+✖ 1100 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (256.395736ms)
+✔ height, depth, rear inset, drawer depth and gaps regenerate geometry and reuse source measurements (138.61602ms)
+✔ furniture-workshop / first-angle / A4: readable composition, immutable GA and sheet/reference validity (405.300241ms)
+✔ furniture-workshop / first-angle / A3: readable composition, immutable GA and sheet/reference validity (350.371396ms)
+✔ furniture-workshop / first-angle / A1: readable composition, immutable GA and sheet/reference validity (326.42649ms)
+✔ furniture-workshop / third-angle / A4: readable composition, immutable GA and sheet/reference validity (396.028293ms)
+✔ furniture-workshop / third-angle / A3: readable composition, immutable GA and sheet/reference validity (314.094671ms)
+✔ furniture-workshop / third-angle / A1: readable composition, immutable GA and sheet/reference validity (292.478906ms)
+✔ engineering / first-angle / A4: readable composition, immutable GA and sheet/reference validity (381.849858ms)
+✔ engineering / first-angle / A3: readable composition, immutable GA and sheet/reference validity (326.46604ms)
+✔ engineering / first-angle / A1: readable composition, immutable GA and sheet/reference validity (296.843551ms)
+✔ engineering / third-angle / A4: readable composition, immutable GA and sheet/reference validity (371.596253ms)
+✔ engineering / third-angle / A3: readable composition, immutable GA and sheet/reference validity (320.964967ms)
+✔ engineering / third-angle / A1: readable composition, immutable GA and sheet/reference validity (306.40875ms)
+✔ stable IDs survive geometry and revision changes; stale plan or presentation is rejected (2465.442657ms)
+✔ over-constrained viewports explicitly defer measurements and labels with diagnostics (131.939536ms)
+✖ profiles persist optional sections; absent older flags stay off and subsets keep legacy coverage (555.941896ms)
+✔ right: reusable half-space intersections, cut face areas and tangent material (1.048769ms)
+✔ top: reusable half-space intersections, cut face areas and tangent material (0.34274ms)
+✔ front: reusable half-space intersections, cut face areas and tangent material (0.321342ms)
+✔ retained opaque panels behind a cut face are occluded; removed/tangent-removed solids are unhatchable (0.607024ms)
+✖ unsupported source adapters and coincident contextual references are explicit, preserving all functional data (273.833675ms)
+✔ furniture-workshop / first-angle: section/browser/PDF vector parity, cut weight, hatches and references (1263.84907ms)
+✔ furniture-workshop / third-angle: section/browser/PDF vector parity, cut weight, hatches and references (1150.276962ms)
+✔ engineering / first-angle: section/browser/PDF vector parity, cut weight, hatches and references (1192.637977ms)
+✔ engineering / third-angle: section/browser/PDF vector parity, cut weight, hatches and references (1045.457786ms)
+✔ section identities and exact intersections are independent of source array ordering (253.148889ms)
+✖ expanded title blocks preserve section frames, labels and mandatory functional coverage (115.971567ms)
+✔ section depth visibility retains the exposed part of an uncut panel behind the cut face (0.322512ms)
+✖ furniture-workshop/first-angle/900: composed A3 view families, physical bounds, balloons and conserved source (520.230297ms)
+✖ furniture-workshop/first-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (428.346176ms)
+✖ furniture-workshop/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (374.733295ms)
+✖ furniture-workshop/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (251.633608ms)
+✖ furniture-workshop/third-angle/900: composed A3 view families, physical bounds, balloons and conserved source (244.671322ms)
+✖ furniture-workshop/third-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (222.04847ms)
+✖ furniture-workshop/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (229.386133ms)
+✖ furniture-workshop/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (212.974038ms)
+✖ engineering/first-angle/900: composed A3 view families, physical bounds, balloons and conserved source (240.81759ms)
+✖ engineering/first-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (206.168008ms)
+✖ engineering/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (214.952844ms)
+✖ engineering/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (229.140056ms)
+✖ engineering/third-angle/900: composed A3 view families, physical bounds, balloons and conserved source (219.097378ms)
+✖ engineering/third-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (200.423903ms)
+✖ engineering/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (226.866625ms)
+✖ engineering/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (202.739389ms)
+✖ 900/600/450/1: parameter range retains fitted geometry and functional coverage (136.760652ms)
+✖ 1000/600/450/1: parameter range retains fitted geometry and functional coverage (117.668624ms)
+✖ 1100/600/450/1: parameter range retains fitted geometry and functional coverage (118.755484ms)
+✖ 1200/600/450/1: parameter range retains fitted geometry and functional coverage (126.379765ms)
+✖ 900/1000/550/3: parameter range retains fitted geometry and functional coverage (185.346358ms)
+✖ 1000/1000/550/3: parameter range retains fitted geometry and functional coverage (182.013565ms)
+✖ 1100/1000/550/3: parameter range retains fitted geometry and functional coverage (161.446811ms)
+✖ 1200/1000/550/3: parameter range retains fitted geometry and functional coverage (164.096778ms)
+✖ 900/1600/600/8: parameter range retains fitted geometry and functional coverage (275.163273ms)
+✖ 1000/1600/600/8: parameter range retains fitted geometry and functional coverage (280.914342ms)
+✖ 1100/1600/600/8: parameter range retains fitted geometry and functional coverage (281.474854ms)
+✖ 1200/1600/600/8: parameter range retains fitted geometry and functional coverage (268.894424ms)
+✖ 900/2200/650/12: parameter range retains fitted geometry and functional coverage (374.840865ms)
+✖ 1000/2200/650/12: parameter range retains fitted geometry and functional coverage (373.881965ms)
+✖ 1100/2200/650/12: parameter range retains fitted geometry and functional coverage (380.653129ms)
+✖ 1200/2200/650/12: parameter range retains fitted geometry and functional coverage (352.88524ms)
+✖ composition diagnostics detect disturbed fitting, border margins, crossings and low utilisation without changing engineering coverage (280.878058ms)
+✔ conventional fitting chooses a uniform largest supported scale and larger context insets (186.064971ms)
+✔ company style overrides round trip, reject unsafe values, retain old selections and preserve engineering meaning (487.91643ms)
+✔ furniture-workshop/first-angle: printed stroke, dash, text and vector PDF parity across view scales (3152.566572ms)
+✔ furniture-workshop/third-angle: printed stroke, dash, text and vector PDF parity across view scales (2837.373641ms)
+✔ engineering/first-angle: printed stroke, dash, text and vector PDF parity across view scales (2469.978196ms)
+✔ engineering/third-angle: printed stroke, dash, text and vector PDF parity across view scales (2789.355997ms)
+✔ every physical panel has one grouped drawing and cutting-list entry, including all six parts of every drawer (155.414524ms)
+✔ complete schedule is an immutable BOM projection with explicit materials and unresolved hardware quantities (97.959174ms)
+✔ reconciliation flags missing decorative front BOM link and withholds the entire drawing package (3.035494ms)
+✔ reconciliation flags missing physical drawer rear and withholds the entire drawing package (2.096248ms)
+✔ reconciliation flags duplicate ID within BOM group and withholds the entire drawing package (1.81128ms)
+✔ reconciliation flags duplicate BOM line and withholds the entire drawing package (2.499127ms)
+✔ reconciliation flags duplicate engineering component and withholds the entire drawing package (2.045593ms)
+✔ reconciliation flags extra BOM part ID and withholds the entire drawing package (1.304939ms)
+✔ reconciliation flags wrong group quantity and withholds the entire drawing package (2.150648ms)
+✔ reconciliation flags wrong material on nonrepresentative member and withholds the entire drawing package (2.243195ms)
+✔ reconciliation flags wrong cut dimension on nonrepresentative member and withholds the entire drawing package (2.118921ms)
+✔ reconciliation flags wrong thickness axis dimension and withholds the entire drawing package (1.637301ms)
+✔ reconciliation flags wrong BOM cut size and withholds the entire drawing package (1.241559ms)
+✔ reconciliation flags missing BOM cut size and withholds the entire drawing package (2.051824ms)
+✔ reconciliation flags wrong BOM kind and withholds the entire drawing package (1.798381ms)
+✔ reconciliation flags wrong BOM description and withholds the entire drawing package (1.97055ms)
+✔ reconciliation flags wrong hardware quantity and withholds the entire drawing package (2.011762ms)
+✔ reconciliation flags missing hardware line and withholds the entire drawing package (1.541681ms)
+✔ drawing schedule and component views are checked independently against the source BOM (81.806847ms)
+✔ 1 drawers: every updated engine dimension and ID is traced with no stale parts (46.410392ms)
+✔ 3 drawers: every updated engine dimension and ID is traced with no stale parts (57.875896ms)
+✔ 8 drawers: every updated engine dimension and ID is traced with no stale parts (206.920961ms)
+✔ 64 drawers: every updated engine dimension and ID is traced with no stale parts (1587.671822ms)
+✔ all panel drawings and schedule sizes follow changed engine dimensions, thicknesses and nominal back gap (312.010957ms)
+✔ drawing groups stay linked when engine BOM combines the same blank across component roles (141.176816ms)
+✔ multiple BOM faults report all implicated IDs instead of only the first error (1.442458ms)
+✔ A4 workshop: full text and dimension extents fit reserved bands and schedule cells (1444.3798ms)
+✔ A4 engineering: full text and dimension extents fit reserved bands and schedule cells (1371.689427ms)
+✔ A3 workshop: full text and dimension extents fit reserved bands and schedule cells (924.313213ms)
+✔ A3 engineering: full text and dimension extents fit reserved bands and schedule cells (854.528203ms)
+✔ A2 workshop: full text and dimension extents fit reserved bands and schedule cells (668.153119ms)
+✔ A2 engineering: full text and dimension extents fit reserved bands and schedule cells (623.703073ms)
+✔ A1 workshop: full text and dimension extents fit reserved bands and schedule cells (625.013449ms)
+✔ A1 engineering: full text and dimension extents fit reserved bands and schedule cells (723.037287ms)
+✔ long material identifiers continue without losing characters or creating duplicate quantities (59.670648ms)
+✔ A3 package retains general assembly and carcass sheets alongside all panel details and schedules (180.774336ms)
+✔ GA dimensions distinguish 518 mm overall depth from the 500 mm carcass (93.837638ms)
+✔ asymmetric coordinate markers preserve front, top and right orientation (0.298397ms)
+✔ isometric is linear, parallel and equally foreshortens all three axes (86.10274ms)
+✔ first-angle named views are correctly placed and aligned without mirroring geometry (223.819359ms)
+✔ third-angle named views are correctly placed and aligned without mirroring geometry (180.479281ms)
+✔ orthographic occlusion omits fully hidden outlines and clips partially hidden segments (1.186012ms)
+✔ carcass sheet uses BOM identities, exact panel blanks and quantities (101.89875ms)
+✔ A4 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (604.358219ms)
+✔ A4 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (446.329118ms)
+✔ A3 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (342.568382ms)
+✔ A3 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (305.17008ms)
+✔ A2 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (322.283357ms)
+✔ A2 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (295.930781ms)
+✔ A1 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (292.900382ms)
+✔ A1 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (288.385043ms)
+✔ dimension lines, two extension lines and vector arrowheads share exact source references (56.188976ms)
+✔ dimensions and fitting follow engine changes {"width":1100} (68.445825ms)
+✔ dimensions and fitting follow engine changes {"height":1000} (61.259134ms)
+✔ dimensions and fitting follow engine changes {"depth":600} (53.601256ms)
+✔ templates never change engineering projections or imply standards compliance (148.60927ms)
+✔ generation is immutable and missing BOM links/invalid inputs withhold drawings (111.414311ms)
+✔ vector PDF preserves every A3 sheet and exact plotted line coordinates without screenshots (436.284448ms)
+✔ overall depth extension lines originate on actual front and rear component corners (55.921014ms)
+✔ long project metadata wraps intact and oversized revision labels remain explicitly abbreviated (108.97239ms)
+✔ BOM/component disagreement cannot produce misleading component drawings (76.244666ms)
+✖ reference chest resolves real gaps/reveals/spaces and preserves every physical panel and existing component dimension (350.001058ms)
+✔ all face/edge references resolve to physical panel geometry with stable orientation and source BOM identity (296.061766ms)
+✔ actual clearances are distinct from nominal exact/minimum intent and source assumptions never become supplier specifications (255.583053ms)
+✖ 900 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (135.865381ms)
+✖ 900 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (227.973367ms)
+✖ 900 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (174.744222ms)
+✖ 900 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (216.350172ms)
+✖ 1000 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (110.475719ms)
+✖ 1000 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (121.337078ms)
+✖ 1000 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (142.208052ms)
+✖ 1000 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (217.618931ms)
+✖ 1100 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (93.316492ms)
+✖ 1100 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (115.468628ms)
+✖ 1100 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (136.596061ms)
+✖ 1100 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (226.782505ms)
+✔ changed source overlay/gaps/inset/clearance/setback are measured without substituting nominal edge-gap inputs (263.288755ms)
+✔ shared physical face pairs have one measurement with separate intent checks, not contradictory duplicate dimensions (139.891299ms)
+✔ reordered source arrays preserve the complete plan; changed transient BOM IDs preserve geometric identities (322.216427ms)
+✔ source intent contradictions and missing review evidence remain explicit even with a claimed-valid engineering result (143.859357ms)
+✔ negative, nonparallel, nonoverlapping and unsupported camera relationships produce no invented values (138.892077ms)
+✔ unknown engineering adapters are explicitly unsupported, including functional-only export selection (159.647556ms)
+✔ reference preferences change view/station selection only and proposed overrides cannot become implicit datums (131.734477ms)
+✔ unsupported construction contracts and error-bearing geometry results do not gain inferred functional values (124.996005ms)
+✔ plans and geometry are immutable and changed model/profile/revision inputs invalidate cached relationships (290.738846ms)
+✖ furniture-workshop / first-angle / A4: true reference-edge projections, readable placements and no clipping (126.462848ms)
+✖ furniture-workshop / first-angle / A3: true reference-edge projections, readable placements and no clipping (133.868838ms)
+✔ furniture-workshop / first-angle / A2: true reference-edge projections, readable placements and no clipping (263.687711ms)
+✔ furniture-workshop / first-angle / A1: true reference-edge projections, readable placements and no clipping (218.123854ms)
+✖ furniture-workshop / third-angle / A4: true reference-edge projections, readable placements and no clipping (107.12804ms)
+✖ furniture-workshop / third-angle / A3: true reference-edge projections, readable placements and no clipping (117.933887ms)
+✔ furniture-workshop / third-angle / A2: true reference-edge projections, readable placements and no clipping (251.779431ms)
+✔ furniture-workshop / third-angle / A1: true reference-edge projections, readable placements and no clipping (244.165505ms)
+✖ engineering / first-angle / A4: true reference-edge projections, readable placements and no clipping (117.582695ms)
+✖ engineering / first-angle / A3: true reference-edge projections, readable placements and no clipping (127.538348ms)
+✔ engineering / first-angle / A2: true reference-edge projections, readable placements and no clipping (243.000643ms)
+✔ engineering / first-angle / A1: true reference-edge projections, readable placements and no clipping (220.718972ms)
+✖ engineering / third-angle / A4: true reference-edge projections, readable placements and no clipping (109.524533ms)
+✖ engineering / third-angle / A3: true reference-edge projections, readable placements and no clipping (109.248894ms)
+✔ engineering / third-angle / A2: true reference-edge projections, readable placements and no clipping (254.191962ms)
+✔ engineering / third-angle / A1: true reference-edge projections, readable placements and no clipping (243.079154ms)
+✔ zero separation is a linked coincident-face note and never a fake zero-length dimension (294.458354ms)
+✔ an over-constrained detail reports deferred placement with every required occurrence still traceable (121.840109ms)
+✔ optional functional sheets persist safely and old profiles retain their earlier output (320.896755ms)
+✔ by-sheet-kind: functional-only subset retains source data and correct unique numbering (31.910175ms)
+✔ sequential: functional-only subset retains source data and correct unique numbering (29.853793ms)
+✔ render/PDF boundaries reject altered references, values, source intent, crops, placements and missing coverage (1535.658316ms)
+✔ furniture-workshop / first-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (1265.412477ms)
+✔ furniture-workshop / third-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (1066.30981ms)
+✔ engineering / first-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (1044.798283ms)
+✔ engineering / third-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (1062.70326ms)
+ℹ tests 195
+ℹ suites 0
+ℹ pass 125
+ℹ fail 70
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20468.653244
+
+✖ failing tests:
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:31:25
+✖ A-A intersects real required solids at their common width midpoint and accounts for every occurrence (373.11233ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:51:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.start (node:internal/test_runner/test:1191:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 900 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (105.677162ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 900 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (143.534328ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  3 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 3,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 900 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (155.118302ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 900 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (228.126379ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  8 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 8,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 1000 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (107.13362ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 1000 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (136.368053ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  3 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 3,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 1000 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (144.861503ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 1000 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (239.04132ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  8 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 8,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 1100 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (110.905854ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 1100 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (118.72186ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  3 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 3,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 1100 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (142.054381ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:164:33
+✖ 1100 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (256.395736ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  8 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:171:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 8,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:252:25
+✖ profiles persist optional sections; absent older flags stay off and subsets keep legacy coverage (555.941896ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:267:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:307:25
+✖ unsupported source adapters and coincident contextual references are explicit, preserving all functional data (273.833675ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:317:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:358:25
+✖ expanded title blocks preserve section frames, labels and mandatory functional coverage (115.971567ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:366:26)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/first-angle/900: composed A3 view families, physical bounds, balloons and conserved source (520.230297ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.start (node:internal/test_runner/test:1191:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/first-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (428.346176ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (374.733295ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (251.633608ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/third-angle/900: composed A3 view families, physical bounds, balloons and conserved source (244.671322ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/third-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (222.04847ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (229.386133ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (212.974038ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ engineering/first-angle/900: composed A3 view families, physical bounds, balloons and conserved source (240.81759ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ engineering/first-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (206.168008ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ engineering/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (214.952844ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ engineering/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (229.140056ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ engineering/third-angle/900: composed A3 view families, physical bounds, balloons and conserved source (219.097378ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ engineering/third-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (200.423903ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ engineering/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (226.866625ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:31:37
+✖ engineering/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (202.739389ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:39:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 900/600/450/1: parameter range retains fitted geometry and functional coverage (136.760652ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1000/600/450/1: parameter range retains fitted geometry and functional coverage (117.668624ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1100/600/450/1: parameter range retains fitted geometry and functional coverage (118.755484ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1200/600/450/1: parameter range retains fitted geometry and functional coverage (126.379765ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 900/1000/550/3: parameter range retains fitted geometry and functional coverage (185.346358ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1000/1000/550/3: parameter range retains fitted geometry and functional coverage (182.013565ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1100/1000/550/3: parameter range retains fitted geometry and functional coverage (161.446811ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1200/1000/550/3: parameter range retains fitted geometry and functional coverage (164.096778ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 900/1600/600/8: parameter range retains fitted geometry and functional coverage (275.163273ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1000/1600/600/8: parameter range retains fitted geometry and functional coverage (280.914342ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1100/1600/600/8: parameter range retains fitted geometry and functional coverage (281.474854ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1200/1600/600/8: parameter range retains fitted geometry and functional coverage (268.894424ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 900/2200/650/12: parameter range retains fitted geometry and functional coverage (374.840865ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1000/2200/650/12: parameter range retains fitted geometry and functional coverage (373.881965ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1100/2200/650/12: parameter range retains fitted geometry and functional coverage (380.653129ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:68:33
+✖ 1200/2200/650/12: parameter range retains fitted geometry and functional coverage (352.88524ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (d.functionalContextPresentation.assignments.every(a => a.state === "placed"))
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:72:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:75:25
+✖ composition diagnostics detect disturbed fitting, border margins, crossings and low utilisation without changing engineering coverage (280.878058ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/drawingComposition.test.js:88:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:29:25
+✖ reference chest resolves real gaps/reveals/spaces and preserves every physical panel and existing component dimension (350.001058ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:53:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.start (node:internal/test_runner/test:1191:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 900 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (135.865381ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 900 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (227.973367ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  3 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 3,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 900 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (174.744222ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 900 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (216.350172ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  8 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 8,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 1000 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (110.475719ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 1000 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (121.337078ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  3 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 3,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 1000 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (142.208052ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 1000 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (217.618931ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  8 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 8,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 1100 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (93.316492ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  1 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 1100 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (115.468628ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  3 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 3,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 1100 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (136.596061ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:117:33
+✖ 1100 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (226.782505ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  8 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:121:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 8,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ furniture-workshop / first-angle / A4: true reference-edge projections, readable placements and no clipping (126.462848ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ furniture-workshop / first-angle / A3: true reference-edge projections, readable placements and no clipping (133.868838ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ furniture-workshop / third-angle / A4: true reference-edge projections, readable placements and no clipping (107.12804ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ furniture-workshop / third-angle / A3: true reference-edge projections, readable placements and no clipping (117.933887ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ engineering / first-angle / A4: true reference-edge projections, readable placements and no clipping (117.582695ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ engineering / first-angle / A3: true reference-edge projections, readable placements and no clipping (127.538348ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ engineering / third-angle / A4: true reference-edge projections, readable placements and no clipping (109.524533ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ engineering / third-angle / A3: true reference-edge projections, readable placements and no clipping (109.248894ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

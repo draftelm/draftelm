@@ -1,0 +1,6 @@
+{
+  "sourceFilesVerified": 170,
+  "isolatedDirectory": "/private/tmp/draftelm-8c3-baseline",
+  "result": "PASS",
+  "note": "Exact pre-change application inputs; shared repository never reset. Used only for measured before interactions/scroll."
+}

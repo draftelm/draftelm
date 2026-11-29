@@ -1,3 +1,5 @@
+import { DRAWING_TEXT } from "./style";
+import { MANUFACTURING_PRESENTATION as PRESENTATION } from "./presentation";
 import type { DrawingDocument, DrawingSheet, DrawingViewport, PlotEntity, Rect } from "./types";
 import { balloonBounds, containsRect, convexHull, insideConvexHull, overlaps, primitiveBounds, segmentHitsRect, segmentsIntersect } from "./annotationGeometry";
 import { modelToSheet, plotDimension } from "./dimensionPlot";
@@ -24,8 +26,8 @@ export function viewportInk(view: DrawingViewport): PlotEntity[] {
   return [
     ...view.entities.map(e => ({ kind: "line" as const, from: modelToSheet(view, e.from), to: modelToSheet(view, e.to), width: 0, role: "geometry" as const })),
     ...view.dimensions.flatMap(d => plotDimension(view, d)), ...plotSectionMarkers(view), ...(view.manufacturingInk ?? []),
-    ...heading.map((text, i) => ({ kind: "text" as const, text, at: { x: f.x + 3, y: f.y + 4 + i * 3.3 }, size: 2.6 })),
-    ...notes.map((n, i) => ({ kind: "text" as const, text: n.text, at: { x: f.x + 3, y: f.y + f.height - 3 - (notes.length - 1 - i) * 2.8 }, size: 2 })),
+    ...heading.map((text, i) => ({ kind: "text" as const, text, at: { x: f.x + 3, y: f.y + 4 + i * PRESENTATION.headingPitch }, size: DRAWING_TEXT.heading })),
+    ...notes.map((n, i) => ({ kind: "text" as const, text: n.text, at: { x: f.x + 3, y: f.y + f.height - 3 - (notes.length - 1 - i) * PRESENTATION.notePitch }, size: view.noteTextSizeMm ?? DRAWING_TEXT.note })),
     ...(view.referenceLabels ?? []).map(l => ({ kind: "text" as const, ...l, size: 2.5 })),
   ];
 }

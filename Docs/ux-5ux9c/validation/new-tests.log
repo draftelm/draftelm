@@ -1,0 +1,48 @@
+✔ A4: physical frame, drawing and title regions are disjoint and bounded (1.503438ms)
+✔ A3: physical frame, drawing and title regions are disjoint and bounded (0.15969ms)
+✔ A2: physical frame, drawing and title regions are disjoint and bounded (0.10935ms)
+✔ A1: physical frame, drawing and title regions are disjoint and bounded (0.135677ms)
+✔ A0 architecture dimensions do not imply implemented profile support (1.196319ms)
+✔ first-angle: actual view placement and named asymmetric geometry agree (601.844758ms)
+✔ third-angle: actual view placement and named asymmetric geometry agree (378.774652ms)
+✔ fresh UK Manufacturing defaults do not reinterpret a saved third-angle profile (0.280885ms)
+✔ line hierarchy, hidden/centre dashes and physical dimensions remain distinct (0.202773ms)
+✔ ordinary exploded titles are complete, approval/issue fields truthful, and notes remain legible (121.588913ms)
+✔ decimal policy preserves fine engineering values, removes only computation noise and never changes input numbers (0.446302ms)
+✔ finer nominal dimension values stay linked to their exact source and printed value (1392.861168ms)
+✔ reference schedule pages conserve exact ordered rows, ten fields and quantities while balancing whitespace (0.39847ms)
+✔ long table fragments preserve continuation text and print quantity once (0.373821ms)
+✔ 3 drawers: new presentation preserves historical exact engineering records (197.008524ms)
+✔ 4 drawers: new presentation preserves historical exact engineering records (3.425199ms)
+✔ 5 drawers: new presentation preserves historical exact engineering records (273.430148ms)
+✔ altered printed revision cannot export as the bound document (355.892764ms)
+✔ altered printed number cannot export as the bound document (362.570435ms)
+✔ altered printed status cannot export as the bound document (365.699006ms)
+✔ altered printed paper cannot export as the bound document (433.255239ms)
+✔ print audit detects text collisions and dimension crossings instead of hiding essential dimensions (0.620768ms)
+✔ actual font advances and rotated text are bounded at the physical PDF page (0.475362ms)
+✔ real PDF preserves A3 physical size, actual sheet order/count and preliminary identity (2169.59875ms)
+✖ reviewed Manufacturing presentation fixture matches all sixteen reference plots (3.682904ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 24
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7460.078285
+
+✖ failing tests:
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/manufacturingPresentation.test.js:209:25
+✖ reviewed Manufacturing presentation fixture matches all sixteen reference plots (3.682904ms)
+  Error: ENOENT: no such file or directory, open 'tests/fixtures/manufacturing-presentation-v1.json'
+      at readFileSync (node:fs:441:20)
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/manufacturingPresentation.test.js:211:60)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    errno: -2,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'tests/fixtures/manufacturing-presentation-v1.json'
+  }

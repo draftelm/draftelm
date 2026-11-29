@@ -1,0 +1,18 @@
+CUSTOMER DRAWINGS
+SYNTHETIC customer presentation
+SYNTHETIC company - test only
+Customer: SYNTHETIC customer - test only Project reference: SYNTHETIC-REF
+CD-002 / Overall arrangement
+PLAN / 1:25
+FRONT / 1:25
+RIGHT SIDE / 1:25
+Design proposal - Not for manufacture
+CD-002 | Revision B | Source 13A26F3B
+1 / 1
+Appearance: representative colours; no verified product colour match.
+900
+518
+Third-angle arrangement / nominal closed external dimensions in mm
+Dimensions include represented projecting fronts. No finished-size tolerance or manufacturing allowance is specified.
+                              850
+   

@@ -1,0 +1,29 @@
+{
+  "pages" : [
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 1,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 2,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    },
+    {
+      "dpi" : 144,
+      "heightPt" : 841.8897637795277,
+      "heightPx" : 1684,
+      "page" : 3,
+      "widthPt" : 1190.5511811023623,
+      "widthPx" : 2382
+    }
+  ],
+  "renderer" : "macOS CoreGraphics CGPDFDocument \/ PDFKit"
+}

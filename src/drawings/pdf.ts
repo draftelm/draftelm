@@ -1,3 +1,4 @@
+import { assertPlotInsidePage } from "./presentationValidation";
 import { PDFDocument, StandardFonts, degrees, rgb } from "pdf-lib";
 import type { DrawingDocument } from "./types";
 import { plotSheet } from "./plot";
@@ -20,6 +21,9 @@ export async function exportDrawingPDF(document: DrawingDocument): Promise<Uint8
     const y = (value: number) => (sheet.heightMm - value) * MM_TO_PT;
     const ink = rgb(0.08, 0.08, 0.08);
     for (const entity of plotSheet(document, sheet)) {
+      if (entity.kind === "text" && document.manufacturing && pdfText(entity.text) !== entity.text) throw new Error("Manufacturing PDF requires text supported by the current vector font. Unsupported characters remain unchanged in the browser; use supported text before export.");
+      const advanceMm = entity.kind === "text" ? (entity.bold ? bold : regular).widthOfTextAtSize(pdfText(entity.text), entity.size) : undefined;
+      assertPlotInsidePage(sheet, entity, advanceMm);
       if (entity.kind === "line") page.drawLine({ start: { x: entity.from.x * MM_TO_PT, y: y(entity.from.y) }, end: { x: entity.to.x * MM_TO_PT, y: y(entity.to.y) }, thickness: entity.width * MM_TO_PT, dashArray: entity.dash?.map(n => n * MM_TO_PT), color: ink });
       else if (entity.kind === "polygon") {
         const path = entity.points.map((p, i) => `${i ? "L" : "M"} ${p.x * MM_TO_PT} ${p.y * MM_TO_PT}`).join(" ") + " Z";

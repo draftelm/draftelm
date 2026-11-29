@@ -1,0 +1,134 @@
+{
+  "result": "PASS",
+  "buildId": "hpKMHOAebclzIcii_aj-q",
+  "pdfs": [
+    {
+      "file": "customer-metadata-a3.pdf",
+      "pages": 3,
+      "sizes": [
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        }
+      ],
+      "title": "SYNTHETIC customer presentation - Customer Drawings",
+      "sha256": "6152e2bdea6c110cc5f2fabd56505f40e6922ec6b97f93e279319356917b3821",
+      "renderDirectory": "Docs/ux-5ux9b/after/pdf-renders/customer-metadata-a3",
+      "renderer": "macOS CoreGraphics CGPDFDocument / PDFKit"
+    },
+    {
+      "file": "customer-a4.pdf",
+      "pages": 4,
+      "sizes": [
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        },
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        },
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        },
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        }
+      ],
+      "title": "SYNTHETIC customer presentation - Customer Drawings",
+      "sha256": "267399d5bda1da8c86984f5fb2240900e3ea7d6faacc712bd334247b8fcac2a1",
+      "renderDirectory": "Docs/ux-5ux9b/after/pdf-renders/customer-a4",
+      "renderer": "macOS CoreGraphics CGPDFDocument / PDFKit"
+    },
+    {
+      "file": "customer-selected-arrangement.pdf",
+      "pages": 1,
+      "sizes": [
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        }
+      ],
+      "title": "SYNTHETIC customer presentation - Customer Drawings",
+      "sha256": "5c3682616a2ce59a8f692d7b8019a1957c7951983d6126e9d4567d299d748918",
+      "renderDirectory": "Docs/ux-5ux9b/after/pdf-renders/customer-selected-arrangement",
+      "renderer": "macOS CoreGraphics CGPDFDocument / PDFKit"
+    },
+    {
+      "file": "customer-three-drawers.pdf",
+      "pages": 3,
+      "sizes": [
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        }
+      ],
+      "title": "Chest of drawers - Customer Drawings",
+      "sha256": "6813f60eae5d6c416724bfdde34497ff8b4f944ab918a7196e06de08f7062147",
+      "renderDirectory": "Docs/ux-5ux9b/after/pdf-renders/customer-three-drawers",
+      "renderer": "macOS CoreGraphics CGPDFDocument / PDFKit"
+    },
+    {
+      "file": "customer-five-drawers.pdf",
+      "pages": 3,
+      "sizes": [
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        },
+        {
+          "width": 1190.5511811023623,
+          "height": 841.8897637795277
+        }
+      ],
+      "title": "Chest of drawers - Customer Drawings",
+      "sha256": "80e14e3931ff9aedbe88e0eef21782df71a0992106dabe5cfb905bd9ce953f02",
+      "renderDirectory": "Docs/ux-5ux9b/after/pdf-renders/customer-five-drawers",
+      "renderer": "macOS CoreGraphics CGPDFDocument / PDFKit"
+    },
+    {
+      "file": "customer-applied-colour-a4.pdf",
+      "pages": 3,
+      "sizes": [
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        },
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        },
+        {
+          "width": 841.8897637795277,
+          "height": 595.2755905511812
+        }
+      ],
+      "title": "Chest of drawers - Customer Drawings",
+      "sha256": "76720d850cfa133a916fc849e23a4d05a3ca794b38e53d27954dd09e72baa387",
+      "renderDirectory": "Docs/ux-5ux9b/after/pdf-renders/customer-applied-colour-a4",
+      "renderer": "macOS CoreGraphics CGPDFDocument / PDFKit"
+    }
+  ]
+}

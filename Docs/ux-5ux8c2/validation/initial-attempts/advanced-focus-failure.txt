@@ -1,0 +1,187 @@
+Error: expect(locator).toBeFocused() failed
+
+Locator:  getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true })
+Expected: focused
+Received: inactive
+Timeout:  5000ms
+
+Call log:
+  - Expect "toBeFocused" getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true }) with timeout 5000ms
+  - waiting for getByRole('dialog', { name: 'Advanced manufacturing settings', exact: true }).getByRole('button', { name: 'Technical references', exact: true })
+    13 × locator resolved to <button type="button" aria-haspopup="dialog" class="technical-references-action">Technical references</button>
+       - unexpected value "inactive"
+
+D
+DRAFTELM
+Furniture workspace
+Project name
+
+Unsaved changes · revision 0
+
+New
+Open
+Save project
+Save options & recovery
+Design
+Manufacturing
+BOM
+Drawings
+◇
+Preliminary
+0 pending panel drafts · not applied
+Project tools
+⌄
+Construction
+Carcass width (mm)
+Carcass height (mm)
+Carcass depth (mm)
+Drawer count (drawers)
+Construction notes & reset
+Assembly
+Collapse
+
+Exact occurrences · 29 panels
+
+Drawer fronts 4
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+Carcass panels 4
+Sides 2
+Carcass / Carcass side · Left
+Carcass / Carcass side · Right
+Top & base 2
+Carcass / Carcass base
+Carcass / Carcass top
+Back panel 1
+Carcass / Inset square-cut back
+Drawer boxes 20
+Sides 8
+Drawer 1 (bottom to top) / Drawer side · Left
+Drawer 1 (bottom to top) / Drawer side · Right
+Drawer 2 (bottom to top) / Drawer side · Left
+Drawer 2 (bottom to top) / Drawer side · Right
+Drawer 3 (bottom to top) / Drawer side · Left
+Drawer 3 (bottom to top) / Drawer side · Right
+Drawer 4 (bottom to top) / Drawer side · Left
+Drawer 4 (bottom to top) / Drawer side · Right
+Fronts & rears 8
+Drawer 1 (bottom to top) / Drawer box front/rear · Front
+Drawer 1 (bottom to top) / Drawer box front/rear · Rear
+Drawer 2 (bottom to top) / Drawer box front/rear · Front
+Drawer 2 (bottom to top) / Drawer box front/rear · Rear
+Drawer 3 (bottom to top) / Drawer box front/rear · Front
+Drawer 3 (bottom to top) / Drawer box front/rear · Rear
+Drawer 4 (bottom to top) / Drawer box front/rear · Front
+Drawer 4 (bottom to top) / Drawer box front/rear · Rear
+Bottoms 4
+Drawer 1 (bottom to top) / Drawer bottom
+Drawer 2 (bottom to top) / Drawer bottom
+Drawer 3 (bottom to top) / Drawer bottom
+Drawer 4 (bottom to top) / Drawer bottom
+29 physical panels · Automatic fit
+Parts
+Inspector
+Layers
+⌄
+Model tools
+Fit model
+Reset view
+Maximise model
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+Advanced manufacturing settings
+
+Existing project drafts are retained on close. Apply requires the current review; closing applies nothing.
+
+Close
+Manufacturing
+
+Selected component requirements
+
+Choose component
+29 panels need manufacturing informationNot approved for manufacture.
+Panel setup
+Basic
+Advanced
+Applied specification
+
+Choose a manufacturing property to create a draft.
+
+Undo draft change
+Restore applied values
+Flip to face B
+Rotate diagram 90°
+Face A
+Top
+Bottom
+Left
+Right
+
+Viewing face A · 0° diagram rotation
+
+Choose an edge. Blue = selected; amber = treatment assigned; dashed = not specified; dotted = no treatment. Schematic, not a cutting template.
+
+Top/bottom/left/right refer to this displayed face. Flipping shows the opposite face; rotation moves the labels. Your selected physical edge stays selected.
+
+Technical references
+Material description
+Engineering stock: demo-sheet (provisional for demo stock). Description refines this stock; replacing it requires an engineering change.
+Grain direction
+Not specified
+Along displayed width
+Along displayed height
+Non-directional
+Arrows follow the physical panel when you flip/rotate. No continuous grain matching is assumed.
+Material library
+Choose a versioned proposal
+Create a reusable material proposal
+Face A · currently displayed
+Visible / decorative face
+Not specified
+Decorative; visible in use
+Decorative; visibility not required
+Reverse; visibility not required
+Reverse; visible in use
+Visible; no decorative/reverse role
+No decorative/reverse/visibility requirement
+Good-face requirements
+Required appearance is separate from whether the 3D camera can see this face.
+Surface finish
+Not specified
+No applied finish — explicit proposal
+Specify finish
+Face A finish library
+Choose a versioned proposal
+Create a reusable finish proposal
+Bottom edge · face A
+Add edge banding
+896 mm physical edge
+Treatment state
+Not specified
+No treatment
+Specified treatment
+Selected edge library
+Choose a versioned proposal
+Create a reusable edging proposal
+Reusable edging preset
+Choose a project/company proposal
+Manage local edging presets
+Explicit grain matching requirement
+Advanced manufacturing references
+Manufacturer material codes
+One manufacturer=code per line. Engineering stock identity and supplied grade are preserved.
+Supplied grades, matching, process and verification details (read only)
+Apply to several panels · 1 selected
+
+The Apply action above uses the exact selected scope. Applied values remain provisional / unverified.
+
+View this panel's manufacturing drawing
+Done
+BOM
+Schedule
+Issues
+Open full inspection
+Open dock

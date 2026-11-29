@@ -1,3 +1,4 @@
+import { PAPER_DIMENSIONS_MM } from "./presentation";
 import { fitScale, positionViewport, scaleLabel } from "./viewports";
 export { fitScale, positionViewport, scaleLabel, VIEW_PADDING } from "./viewports";
 import type { FurnitureResult, PanelComponent } from "../furniture";
@@ -32,8 +33,8 @@ import type { ManufacturingDrawingInput } from "./manufacturing";
 import { createManufacturingSchedule, resolvePanelManufacturing } from "../manufacturing";
 import { manufacturingOutput } from "./manufacturingOutput";
 
-export const FORMAL_TEMPLATE_LABEL = "BS 8888 / ISO-style — compliance not yet verified";
-export const SHEET_FORMATS: Record<SheetFormat, { width: number; height: number }> = { A4: { width: 297, height: 210 }, A3: { width: 420, height: 297 }, A2: { width: 594, height: 420 }, A1: { width: 841, height: 594 } };
+export const FORMAL_TEMPLATE_LABEL = "DRAFTELM - engineering documentation; compliance not yet verified";
+export const SHEET_FORMATS: Record<SheetFormat, { width: number; height: number }> = { A4: PAPER_DIMENSIONS_MM.A4, A3: PAPER_DIMENSIONS_MM.A3, A2: PAPER_DIMENSIONS_MM.A2, A1: PAPER_DIMENSIONS_MM.A1 };
 export const DEFAULT_DRAWING_OPTIONS: DrawingOptions = { template: "workshop", projectionConvention: "third-angle", format: "A3", projectName: "DRAFTELM", drawingPrefix: "DRF-CD", revision: "A" };
 
 export function gaFrames(width: number, height: number, convention: ProjectionConvention): Record<Projection, Rect> {
@@ -100,7 +101,7 @@ export function generateDrawingDocument(result: FurnitureResult, configuration: 
       view.semanticViewId = intent.id; view.role = intent.role;
       view.dimensions = presentGADimensions(gaPlan, intent.projection);
     }
-    if (profile.annotations.balloons) for (const view of [front, top, right, iso]) view.balloonMargin = 16;
+    if (profile.annotations.balloons) for (const view of [front, top, right, iso]) view.balloonMargin = view.projection === "isometric" ? 16 : 8;
     const mainScale = Math.min(...[front, top, right].map(v => fitScale(v.bounds, v.frame, viewportPadding(v))));
     const views = [front, top, right].map(v => positionViewport(v, mainScale)); views.push(positionViewport(iso));
     const componentDimensionPlan = createComponentDimensionPlan(result, profile);

@@ -1,0 +1,39 @@
+ M eslint.config.mjs
+ M src/components/furniture/FurniturePreview.tsx
+ M src/components/furniture/GuidedPanelSetup.tsx
+ M src/components/furniture/ManufacturingProductChooser.tsx
+ M src/components/furniture/ManufacturingWorkflowBar.tsx
+ M src/components/furniture/PanelManufacturingEditor.tsx
+ M src/components/furniture/PanelPropertyForm.tsx
+ M src/components/furniture/PhysicalReferences.tsx
+ M src/components/furniture/ProjectFileControls.tsx
+ M src/components/furniture/UnifiedInspectionDock.tsx
+ M src/components/furniture/UnifiedInspector.tsx
+ M src/components/furniture/UnifiedPartsTree.tsx
+ M src/components/furniture/WorkspaceTabs.tsx
+ M src/components/furniture/unifiedWorkspace.ts
+ M tests/unifiedWorkspace.test.ts
+?? Docs/5ux8b-product-architecture-consolidation.md
+?? Docs/5ux8c1-professional-workspace-shell.md
+?? Docs/5ux8c2-contextual-component-inspector.md
+?? Docs/drawing-product-architecture.md
+?? Docs/feature-preservation-matrix.md
+?? Docs/manual-component-inspection-plan.md
+?? Docs/next-development-roadmap.md
+?? Docs/sheet-nester-architecture.md
+?? Docs/standards/
+?? Docs/ux-5ux8b/
+?? Docs/ux-5ux8c1/
+?? Docs/ux-5ux8c2/
+?? scripts/check-contextual-inspector.mjs
+?? scripts/check-professional-shell.mjs
+?? scripts/measure-inspector-tasks.mjs
+?? scripts/verify-contextual-inspector.mjs
+?? scripts/verify-workspace-interactions.mjs
+?? src/components/furniture/InspectorCategories.tsx
+?? src/components/furniture/WorkspaceIcon.tsx
+?? src/components/furniture/WorkspaceMenu.tsx
+?? src/components/furniture/WorkspaceNavigation.tsx
+?? src/components/furniture/contextual-inspector.css
+?? src/components/furniture/professional-workspace.css
+?? src/components/furniture/workspace-tokens.css

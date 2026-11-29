@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-29",
+  "phase": "5UX.9C",
+  "buildId": "4LhRKjBDDpnHMzM-zwwW3",
+  "baselineTests": 1135,
+  "finalTests": {
+    "passed": 1167,
+    "failed": 0,
+    "skipped": 0
+  },
+  "typescript": "PASS",
+  "lint": "PASS",
+  "webpackBuild": "PASS",
+  "fullChrome": {
+    "groups": 34,
+    "screenshots": 123,
+    "errors": 0
+  },
+  "focusedChrome": {
+    "groups": 6,
+    "screenshots": 26,
+    "errors": 0
+  },
+  "controlledAPIInvariantCases": 8,
+  "sameCaptureBrowserSVGAndPDFPages": 16,
+  "actualPackagePages": {
+    "custom": 16,
+    "workshop": 11,
+    "detailed": 15
+  },
+  "buildInputDrift": 0,
+  "missingInheritedFiles": 0,
+  "physicalPrintOrOwnerAcceptance": false,
+  "licensedStandardsConformityVerified": false,
+  "manufacturingReady": false,
+  "committed": false,
+  "pushed": false
+}

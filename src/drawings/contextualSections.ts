@@ -1,3 +1,4 @@
+import { MANUFACTURING_PRESENTATION as PRESENTATION } from "./presentation";
 import type { FurnitureResult } from "../furniture";
 import type { Bounds2, DrawingDimension, DrawingProfile, DrawingSheet, DrawingViewport, Rect } from "./types";
 import type { ContextualSectionPlan, SectionPresentation } from "./planning/sectionTypes";
@@ -16,13 +17,13 @@ import { viewportText } from "./layout";
  * meet source edges. Independent lanes are checked against earlier dimensions. */
 export function contextualViewCollisions(view: DrawingViewport): string[] {
   const issues = functionalDetailCollisions(view), f = view.frame, { heading, notes } = viewportText(view);
-  const bands = [{ x: f.x, y: f.y, width: f.width, height: 6 + (heading.length - 1) * 3.3 },
-    { x: f.x, y: f.y + f.height - 5 - Math.max(0, notes.length - 1) * 2.8, width: f.width, height: 5 + Math.max(0, notes.length - 1) * 2.8 }];
+  const bands = [{ x: f.x, y: f.y, width: f.width, height: 6 + (heading.length - 1) * PRESENTATION.headingPitch },
+    { x: f.x, y: f.y + f.height - 5 - Math.max(0, notes.length - 1) * PRESENTATION.notePitch, width: f.width, height: 5 + Math.max(0, notes.length - 1) * PRESENTATION.notePitch }];
   const marker = plotSectionMarkers(view);
   if (marker.some(e => { const box = primitiveBounds(e); return !containsRect(f, box) || bands.some(b => overlaps(box, b, 0.3)); })) issues.push(`Section reference clips or overlaps reserved text: ${view.id}.`);
   const lines = view.entities.map(e => [modelToSheet(view, e.from), modelToSheet(view, e.to)]);
   if (lines.flat().some(p => !containsRect(f, { ...p, width: 0, height: 0 }))) issues.push(`Section geometry clips the viewport: ${view.id}.`);
-  const dimensionInk = view.dimensions.map(d => plotDimension(view, d).slice(2).map(primitiveBounds));
+  const dimensionInk = view.dimensions.map(d => plotDimension(view, d).filter(e => !(e.kind === "line" && e.strokeRole === "extension")).map(primitiveBounds));
   for (let i = 0; i < dimensionInk.length; i++) {
     if (dimensionInk[i].some(a => marker.some(e => overlaps(a, primitiveBounds(e), 0.3)))) issues.push(`Section dimension overlaps a reference marker: ${view.dimensions[i].id}.`);
     for (let j = 0; j < i; j++) if (dimensionInk[i].some(a => dimensionInk[j].some(b => overlaps(a, b, 0.5)))) issues.push(`Contextual dimension lanes collide: ${view.dimensions[i].id}.`);

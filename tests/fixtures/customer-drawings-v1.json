@@ -1,0 +1,348 @@
+{
+  "recipeVersion": "customer-presentation-1",
+  "cases": [
+    {
+      "key": "reference-a3",
+      "preferences": {
+        "schemaVersion": 1,
+        "selectedSheets": [
+          "CD-001",
+          "CD-002",
+          "CD-003"
+        ],
+        "paper": "A3",
+        "colourMode": "colour",
+        "metadata": {
+          "title": "",
+          "company": "",
+          "customer": "",
+          "reference": "",
+          "revision": "A",
+          "notes": ""
+        },
+        "colours": {}
+      },
+      "envelope": {
+        "width": 900,
+        "height": 850,
+        "depth": 518,
+        "units": "mm",
+        "status": "nominal-closed-panel-envelope"
+      },
+      "carcass": {
+        "width": 900,
+        "height": 850,
+        "depth": 500
+      },
+      "drawerCount": 4,
+      "sheets": [
+        {
+          "id": "CD-001",
+          "entitySha256": "09dc5e38030e0b055c55ca15e4a1149f7193aece3b97ac571ecd646422bae71e"
+        },
+        {
+          "id": "CD-002",
+          "entitySha256": "754595248ee4347c569d3edd49b22f6382eacdd3dafbe289c8c4160c5e566414"
+        },
+        {
+          "id": "CD-003",
+          "entitySha256": "6962711f5abb928979c625a8410cdd2190e0534144afd6a9b017c05af9c276e1"
+        }
+      ]
+    },
+    {
+      "key": "reference-a4",
+      "preferences": {
+        "schemaVersion": 1,
+        "selectedSheets": [
+          "CD-001",
+          "CD-002",
+          "CD-003"
+        ],
+        "paper": "A4",
+        "colourMode": "colour",
+        "metadata": {
+          "title": "",
+          "company": "",
+          "customer": "",
+          "reference": "",
+          "revision": "A",
+          "notes": ""
+        },
+        "colours": {}
+      },
+      "envelope": {
+        "width": 900,
+        "height": 850,
+        "depth": 518,
+        "units": "mm",
+        "status": "nominal-closed-panel-envelope"
+      },
+      "carcass": {
+        "width": 900,
+        "height": 850,
+        "depth": 500
+      },
+      "drawerCount": 4,
+      "sheets": [
+        {
+          "id": "CD-001",
+          "entitySha256": "5fef50edf7f5a255b63fe0ab6d21cbef0dc791da3521fcaf6960f6798766c24c"
+        },
+        {
+          "id": "CD-002",
+          "entitySha256": "bb97917617e62971f09e03512e8716747f13e704b81f88e03cd070bcaf945a79"
+        },
+        {
+          "id": "CD-003",
+          "entitySha256": "2726ebadc5bea5a6d593dfd5f892616332c87b470aabf0a3fde92706549ffde5"
+        }
+      ]
+    },
+    {
+      "key": "three-drawers",
+      "preferences": {
+        "schemaVersion": 1,
+        "selectedSheets": [
+          "CD-001",
+          "CD-002",
+          "CD-003"
+        ],
+        "paper": "A3",
+        "colourMode": "colour",
+        "metadata": {
+          "title": "",
+          "company": "",
+          "customer": "",
+          "reference": "",
+          "revision": "A",
+          "notes": ""
+        },
+        "colours": {}
+      },
+      "envelope": {
+        "width": 720,
+        "height": 740,
+        "depth": 448,
+        "units": "mm",
+        "status": "nominal-closed-panel-envelope"
+      },
+      "carcass": {
+        "width": 720,
+        "height": 740,
+        "depth": 430
+      },
+      "drawerCount": 3,
+      "sheets": [
+        {
+          "id": "CD-001",
+          "entitySha256": "03127cc9e916e8e4454b552a174d0d89d6a3222db7deb8552181c14ace9608e1"
+        },
+        {
+          "id": "CD-002",
+          "entitySha256": "1d803263958c78c30497e1a7aaa419c50681a30e3fbf948b02ac923784ef2ec1"
+        },
+        {
+          "id": "CD-003",
+          "entitySha256": "628711d4a011be5eafd9ae5bacd95371c3f1d9a9fbf8e91162e92fd20d63985f"
+        }
+      ]
+    },
+    {
+      "key": "five-drawers",
+      "preferences": {
+        "schemaVersion": 1,
+        "selectedSheets": [
+          "CD-001",
+          "CD-002",
+          "CD-003"
+        ],
+        "paper": "A3",
+        "colourMode": "colour",
+        "metadata": {
+          "title": "",
+          "company": "",
+          "customer": "",
+          "reference": "",
+          "revision": "A",
+          "notes": ""
+        },
+        "colours": {}
+      },
+      "envelope": {
+        "width": 1100,
+        "height": 1120,
+        "depth": 638,
+        "units": "mm",
+        "status": "nominal-closed-panel-envelope"
+      },
+      "carcass": {
+        "width": 1100,
+        "height": 1120,
+        "depth": 620
+      },
+      "drawerCount": 5,
+      "sheets": [
+        {
+          "id": "CD-001",
+          "entitySha256": "67ff323d8dff234dbcc851fe9262a6a4362694bee060acb1a78d2439291167a6"
+        },
+        {
+          "id": "CD-002",
+          "entitySha256": "dd5f33ed4d7cce60b425e0599f4b02ec36779e1b3f33d1d8da81e60f281711ac"
+        },
+        {
+          "id": "CD-003",
+          "entitySha256": "1135d961e3b796fc75dea0c50dc6b6c1d82b1fbdc210b42198df2fe5a3ec3e6b"
+        }
+      ]
+    },
+    {
+      "key": "monochrome",
+      "preferences": {
+        "schemaVersion": 1,
+        "selectedSheets": [
+          "CD-001",
+          "CD-002",
+          "CD-003"
+        ],
+        "paper": "A3",
+        "colourMode": "monochrome",
+        "metadata": {
+          "title": "",
+          "company": "",
+          "customer": "",
+          "reference": "",
+          "revision": "A",
+          "notes": ""
+        },
+        "colours": {}
+      },
+      "envelope": {
+        "width": 900,
+        "height": 850,
+        "depth": 518,
+        "units": "mm",
+        "status": "nominal-closed-panel-envelope"
+      },
+      "carcass": {
+        "width": 900,
+        "height": 850,
+        "depth": 500
+      },
+      "drawerCount": 4,
+      "sheets": [
+        {
+          "id": "CD-001",
+          "entitySha256": "f7bc56a469de496b992678b6186f95a0ad036a26246d22c62ed96bf40ffb1d0c"
+        },
+        {
+          "id": "CD-002",
+          "entitySha256": "05309bc6677a5ecc010c3d8c3831b5644373c5a893416642e1dc5aa951b84d6b"
+        },
+        {
+          "id": "CD-003",
+          "entitySha256": "44640b789d1f04086d5f910fd23ff2017039c7c7649d6d9a8b5a094d9dc9b899"
+        }
+      ]
+    },
+    {
+      "key": "metadata",
+      "preferences": {
+        "schemaVersion": 1,
+        "selectedSheets": [
+          "CD-001",
+          "CD-002",
+          "CD-003"
+        ],
+        "paper": "A3",
+        "colourMode": "colour",
+        "metadata": {
+          "title": "SYNTHETIC project presentation",
+          "company": "SYNTHETIC maker - test only",
+          "customer": "SYNTHETIC customer - test only",
+          "reference": "SYNTHETIC-REF-001",
+          "revision": "B",
+          "notes": "SYNTHETIC presentation note. Confirm indicative appearance against the actual material sample. No approval is recorded."
+        },
+        "colours": {}
+      },
+      "envelope": {
+        "width": 900,
+        "height": 850,
+        "depth": 518,
+        "units": "mm",
+        "status": "nominal-closed-panel-envelope"
+      },
+      "carcass": {
+        "width": 900,
+        "height": 850,
+        "depth": 500
+      },
+      "drawerCount": 4,
+      "sheets": [
+        {
+          "id": "CD-001",
+          "entitySha256": "050b0f98417002944a1d8a85dfdf56c40d443df292d8ac1a65814105d385a764"
+        },
+        {
+          "id": "CD-002",
+          "entitySha256": "c2cedf66e8157f16e2253f53f43bc68911258d1a815034c9a32e2ac70dee244d"
+        },
+        {
+          "id": "CD-003",
+          "entitySha256": "5a0e111d8cc642d9b2c7efda973953c08e3ab6572f1ce2346d6f8b098a643409"
+        }
+      ]
+    },
+    {
+      "key": "applied-material",
+      "preferences": {
+        "schemaVersion": 1,
+        "selectedSheets": [
+          "CD-001",
+          "CD-002",
+          "CD-003"
+        ],
+        "paper": "A3",
+        "colourMode": "colour",
+        "metadata": {
+          "title": "",
+          "company": "",
+          "customer": "",
+          "reference": "",
+          "revision": "A",
+          "notes": ""
+        },
+        "colours": {}
+      },
+      "envelope": {
+        "width": 900,
+        "height": 850,
+        "depth": 518,
+        "units": "mm",
+        "status": "nominal-closed-panel-envelope"
+      },
+      "carcass": {
+        "width": 900,
+        "height": 850,
+        "depth": 500
+      },
+      "drawerCount": 4,
+      "sheets": [
+        {
+          "id": "CD-001",
+          "entitySha256": "f0f4eb69f43dfb90200f8ab6045ce51575951ec089a1cd269c5becaca5d74a2a"
+        },
+        {
+          "id": "CD-002",
+          "entitySha256": "7e61d82e650f366041cc68be6f1f475a6301794926a03decc2a6558df2b1b6ef"
+        },
+        {
+          "id": "CD-003",
+          "entitySha256": "36369c6bb1bfef4e125f551799293baea7a7825486ebc819181fd16f9cb487c6"
+        }
+      ]
+    }
+  ]
+}

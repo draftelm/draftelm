@@ -1,0 +1,263 @@
+Error: expect(locator).toHaveCount(expected) failed
+
+Locator:  getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]')
+Expected: 4
+Received: 12
+Timeout:  5000ms
+
+Call log:
+  - Expect "toHaveCount" getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]') with timeout 5000ms
+  - waiting for getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]')
+    14 × locator resolved to 12 elements
+       - unexpected value "12"
+
+Project name
+
+Unsaved changes · revision 0
+
+New
+Open
+Save project
+Save options & recovery
+Design
+Manufacturing
+BOM
+Drawings
+◇
+Preliminary
+1 pending panel drafts · not applied
+Project tools
+⌄
+Model
+Component
+Manufacturing
+Choose component
+29 panels need reviewNot approved for manufacture.
+
+1 panel draft(s) retained in this session. Drawings and schedules show applied values only.
+
+Panel setup
+Drawer 1 / Drawer front
+
+896 × 209.25 × 18 mm nominal panel
+
+Pending draft
+Size
+Material
+Edging
+Grain
+Faces
+Finish
+Details
+Face A
+Face B
+↻ 90°
+0° · Not specified
+Face A
+Top
+Bottom
+Left
+Right
+
+Face A · 896 × 209.25 mm · schematic, not a cutting template
+
+Physical edge
+Left · 209.25 mm · Not specified
+Right · 209.25 mm · Not specified
+Bottom · 896 mm · Incomplete treatment
+Top · 896 mm · Not specified
+What belongs on the bottom edge?
+
+No edging catalogue records loaded. Continue unresolved or supply a provisional product. No company approval is assumed.
+
+Browse edging products (0)
+Add provisional edging
+No treatment
+Not specified
+Propose generic banding
+
+edge-band: Code not specified · Thickness not specified No banding allowance or compatibility is calculated.
+
+More details about this edge
+Advanced editor · Edging details
+Selected front only
+All 4 drawer fronts
+Scope & fields · 1 panel · 1 fields
+Reviewed proposal — not applied
+Review changes
+
+Review the exact fields and scope, then Apply to project. Save project is a separate file download.
+
+Undo draft change
+Restore applied values
+View this panel's manufacturing drawing
+Full manufacturing inspection
+
+Applied specifications · nominal blanks · Preliminary / not approved for manufacture
+
+Close
+Table & issues
+Live 3D model
+BOM
+Schedule
+Issues
+
+Components, quantities, material and variant summaries. Group membership is not interchangeability.
+
+Hide filters · 12/29
+Selected component details
+Search physical parts
+Group
+All groups
+Drawer fronts · 4
+Carcass panels · 4
+Back panel · 1
+Drawer boxes · 20
+Role
+All roles
+Drawer fronts · 4
+Sides · 2
+Top & base · 2
+Back panel · 1
+Sides · 8
+Fronts & rears · 8
+Bottoms · 4
+
+12 of 29 physical occurrences · quantities and variant identities retained. Group membership does not establish interchangeability.
+
+Exact physical BOM occurrences
+Physical occurrence	Qty / nominal L × W × T	Applied material & variant	Grain / edges / finish
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer fronts / Drawer fronts
+Specifications
+	1
+896 × 209.25 × 18 mm
+	Engineering stock: demo-sheet · provisional
+Manufacturing variant · 55DFD5AC
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer fronts / Drawer fronts
+Specifications
+	1
+896 × 209.25 × 18 mm
+	Engineering stock: demo-sheet · provisional
+Manufacturing variant · 0C6EFF65
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer fronts / Drawer fronts
+Specifications
+	1
+896 × 209.25 × 18 mm
+	Engineering stock: demo-sheet · provisional
+Manufacturing variant · 93BFFADE
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 4 (bottom to top) / Separate drawer front
+Drawer fronts / Drawer fronts
+Specifications
+	1
+896 × 209.25 × 18 mm
+	Engineering stock: demo-sheet · provisional
+Manufacturing variant · 6DB54547
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 1 (bottom to top) / Drawer box front/rear · Front
+Drawer boxes / Fronts & rears
+Specifications
+	1
+814.6 × 124 × 12 mm
+	Engineering stock: demo-plywood · provisional
+Manufacturing variant · 3F1B6F90
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 1 (bottom to top) / Drawer box front/rear · Rear
+Drawer boxes / Fronts & rears
+Specifications
+	1
+814.6 × 124 × 12 mm
+	Engineering stock: demo-plywood · provisional
+Manufacturing variant · 4725987D
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 2 (bottom to top) / Drawer box front/rear · Front
+Drawer boxes / Fronts & rears
+Specifications
+	1
+814.6 × 124 × 12 mm
+	Engineering stock: demo-plywood · provisional
+Manufacturing variant · 7642C40D
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 2 (bottom to top) / Drawer box front/rear · Rear
+Drawer boxes / Fronts & rears
+Specifications
+	1
+814.6 × 124 × 12 mm
+	Engineering stock: demo-plywood · provisional
+Manufacturing variant · A2DD1D26
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 3 (bottom to top) / Drawer box front/rear · Front
+Drawer boxes / Fronts & rears
+Specifications
+	1
+814.6 × 124 × 12 mm
+	Engineering stock: demo-plywood · provisional
+Manufacturing variant · A14A894A
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 3 (bottom to top) / Drawer box front/rear · Rear
+Drawer boxes / Fronts & rears
+Specifications
+	1
+814.6 × 124 × 12 mm
+	Engineering stock: demo-plywood · provisional
+Manufacturing variant · 22D75CE3
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 4 (bottom to top) / Drawer box front/rear · Front
+Drawer boxes / Fronts & rears
+Specifications
+	1
+814.6 × 124 × 12 mm
+	Engineering stock: demo-plywood · provisional
+Manufacturing variant · A3B36CDF
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+
+Drawer 4 (bottom to top) / Drawer box front/rear · Rear
+Drawer boxes / Fronts & rears
+Specifications
+	1
+814.6 × 124 × 12 mm
+	Engineering stock: demo-plywood · provisional
+Manufacturing variant · 21C40CAC
+	Not specified
+4 edges not specified
+A: Not specified; B: Not specified
+Unverified hardware · excluded from approved purchasing
+Source & revision status
+Done

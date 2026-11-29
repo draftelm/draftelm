@@ -1,0 +1,166 @@
+Captured 1590-manufacturing.png
+Captured 1590-customer.png
+Captured 1590-cd-002.png
+Captured 1590-cd-003.png
+Captured 1590-customer-settings.png
+Captured 1590-monochrome.png
+PASS: 1590: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer
+Captured 1440-manufacturing.png
+Captured 1440-customer.png
+Captured 1440-cd-002.png
+Captured 1440-cd-003.png
+Captured 1440-customer-settings.png
+Captured 1440-monochrome.png
+PASS: 1440: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer
+Captured 1024-manufacturing.png
+Captured 1024-customer.png
+Captured 1024-cd-002.png
+Captured 1024-cd-003.png
+Captured 1024-customer-settings.png
+Captured 1024-monochrome.png
+PASS: 1024: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer
+Captured 390-manufacturing.png
+Captured 390-customer.png
+Captured 390-cd-002.png
+Captured 390-cd-003.png
+Captured 390-customer-settings.png
+Captured 390-monochrome.png
+PASS: 390: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer
+Captured 1440-customer-metadata.png
+PASS: E/G/L/M: applied summaries and pending draft isolation; Customer metadata persists in explicit optional v1 fields while exact engineering draft/scope/consent are preserved before file replacement
+Captured 1440-a4-preview.png
+PASS: F/H/I/J: selected-sheet PDF count and physical A4 size match actual output; unsupported PDF glyphs stay visible and block export explicitly
+Captured 1440-three-drawer-product.png
+Captured 1440-three-drawer-interior.png
+Captured 1440-five-drawer-product.png
+Captured 1440-five-drawer-interior.png
+PASS: B/C/D: 720×740×430 / three drawers and 1100×1120×620 / five drawers generate source-bound product/interior sheets and real PDFs
+Captured 1440-customer-linked-model-tools.png
+PASS: N/Q/R: audience changes retain Customer vectors; explosion is viewer-only; linked Model Tools remain non-modal, contained and independent of Canvas dimensions
+Captured 1440-stale-customer-source.png
+PASS: K: changed source/applied binding withholds Customer export and preview; restored valid source regenerates current output
+PASS: K/N: delayed Customer PDF cancels after metadata or audience-intent changes; zero stale downloads
+Captured 1590-preserved-default-inspector.png
+Captured 1590-preserved-size.png
+Captured 1590-preserved-material.png
+Captured 1590-preserved-edging.png
+Captured 1590-preserved-grain.png
+Captured 1590-preserved-faces.png
+Captured 1590-preserved-finish.png
+Captured 1590-preserved-details.png
+Captured 1590-preserved-technical-details.png
+Captured 1590-preserved-full-advanced.png
+Captured 1590-preserved-draft-review.png
+Captured 1590-preserved-group-scope.png
+Captured 1590-preserved-material-editor.png
+Captured 1590-preserved-edging-editor.png
+PASS: 1590: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 1440-preserved-default-inspector.png
+Captured 1440-preserved-size.png
+Captured 1440-preserved-material.png
+Captured 1440-preserved-edging.png
+Captured 1440-preserved-grain.png
+Captured 1440-preserved-faces.png
+Captured 1440-preserved-finish.png
+Captured 1440-preserved-details.png
+Captured 1440-preserved-technical-details.png
+Captured 1440-preserved-full-advanced.png
+Captured 1440-preserved-draft-review.png
+Captured 1440-preserved-group-scope.png
+Captured 1440-preserved-material-editor.png
+Captured 1440-preserved-edging-editor.png
+PASS: 1440: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 1024-preserved-default-inspector.png
+Captured 1024-preserved-size.png
+Captured 1024-preserved-material.png
+Captured 1024-preserved-edging.png
+Captured 1024-preserved-grain.png
+Captured 1024-preserved-faces.png
+Captured 1024-preserved-finish.png
+Captured 1024-preserved-details.png
+Captured 1024-preserved-technical-details.png
+Captured 1024-preserved-full-advanced.png
+Captured 1024-preserved-draft-review.png
+Captured 1024-preserved-group-scope.png
+Captured 1024-preserved-material-editor.png
+Captured 1024-preserved-edging-editor.png
+PASS: 1024: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 390-preserved-default-inspector.png
+Captured 390-preserved-size.png
+Captured 390-preserved-material.png
+Captured 390-preserved-edging.png
+Captured 390-preserved-grain.png
+Captured 390-preserved-faces.png
+Captured 390-preserved-finish.png
+Captured 390-preserved-details.png
+Captured 390-preserved-technical-details.png
+Captured 390-preserved-full-advanced.png
+Captured 390-preserved-draft-review.png
+Captured 390-preserved-group-scope.png
+Captured 390-preserved-material-editor.png
+Captured 390-preserved-edging-editor.png
+Captured 390-preserved-mobile-model-tools.png
+PASS: 390: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 1440-preserved-carcass-edging.png
+PASS: A–D: front→carcass side→drawer bottom preserves compatible category; provisional edging and Material/Finish drafts remain separate from applied values
+PASS: E/I: exact trace clipboard/category navigation preserve valid consent; individual edge Apply leaves other fields, occurrences and unrelated pending drafts unchanged
+PASS: K: schema-v1 Save/Open restores exact applied pin and optional unrelated pending fields, without restoring consent
+PASS: H: all eight physical face/rotation views retain the same selected edge ID and applied treatment
+PASS: I/J: Advanced Undo/history and nested trace survive; exact selected-panel drawing returns to Advanced or contextual category without changing the draft
+PASS: F/G: reviewed compatible four-front scope applies only grain and preserves the individual Face A exception
+Captured 1440-preserved-material-product.png
+PASS: Material/L: all seven product facts remain visible; unfinished custom fields survive category and original/professional workspace changes; immutable applied v1 pins survive library Save/Load
+PASS: M: exact assembly-tree selection synchronises with the inspector; BOM/Schedule/Issues remain accessible with 29 panels and 290 cells
+PASS: M/N: real raycast↔BOM selection, hidden-filter reveal, hardware purchasing zero, proof-checked Issues→Grain focus, non-modal tools, explosion/drawer movement and source dialog retained
+Captured 1440-preserved-mirrored-trace.png
+PASS: H: imported mirrored signed frame, keyboard physical-edge selection and trace identity agree through both faces / four rotations
+Captured 1440-preserved-blocked-recovered-scope.png
+PASS: F/G/N: incompatible recovered scope is retained visibly and blocked; only an explicit narrower choice enables a new unconfirmed review
+PASS: 16 exact Custom SVG strings and decoded PDF streams; Workshop 11 / Detailed Engineering 15 PDF streams unchanged
+Captured 1440-applied-catalogue-summary.png
+ExpectError: expect(locator).toContainText(expected) failed
+
+Locator: getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('tabpanel', { name: 'Customer Drawings', exact: true }).locator('svg[data-customer-sheet]')
+Expected substring: "User-specified"
+Received string:    "Product presentation — Design proposal, not for manufactureCUSTOMER DRAWINGSChest of drawersCustomer: SYNTHETIC persisted recipientCD-001  /  Product presentationDesign proposal - Not for manufactureCD-001  |  Revision A  |  Source 754B43F4Illustrative appearance - no supplier texture or verified colour matchFitted isometric presentation - not a measuring view4 drawers  /  single-column chestClosed envelope: 900 W x 850 H x 518 D mmCarcass: 900 x 850 x 500 mm (nominal)MATERIALS & FINISHESCarcass / 4 panelsMaterial: demo-sheet(provisional)Finish A: Not specified; B:Not specifiedBack / 1 panelMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer boxes / 20 panelsMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer fronts / 1 panelMaterial: SYNTHETICcontextual board(provisional)manufacturer: SYNTHETICfixture makerproduct: SYNTHETIC productrange: SYNTHETIC range1 / 3"
+Timeout: 5000ms
+
+Call log:
+  - Expect "toContainText" getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('tabpanel', { name: 'Customer Drawings', exact: true }).locator('svg[data-customer-sheet]') with timeout 5000ms
+  - waiting for getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('tabpanel', { name: 'Customer Drawings', exact: true }).locator('svg[data-customer-sheet]')
+    13 × locator resolved to <svg role="img" viewBox="0 0 297 210" data-customer-sheet="CD-001" class="h-auto w-full bg-white" xmlns="http://www.w3.org/2000/svg" aria-label="CD-001: Product presentation">…</svg>
+       - unexpected value "Product presentation — Design proposal, not for manufactureCUSTOMER DRAWINGSChest of drawersCustomer: SYNTHETIC persisted recipientCD-001  /  Product presentationDesign proposal - Not for manufactureCD-001  |  Revision A  |  Source 754B43F4Illustrative appearance - no supplier texture or verified colour matchFitted isometric presentation - not a measuring view4 drawers  /  single-column chestClosed envelope: 900 W x 850 H x 518 D mmCarcass: 900 x 850 x 500 mm (nominal)MATERIALS & FINISHESCarcass / 4 panelsMaterial: demo-sheet(provisional)Finish A: Not specified; B:Not specifiedBack / 1 panelMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer boxes / 20 panelsMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer fronts / 1 panelMaterial: SYNTHETICcontextual board(provisional)manufacturer: SYNTHETICfixture makerproduct: SYNTHETIC productrange: SYNTHETIC range1 / 3"
+
+    at captureRawStack (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright-core/lib/coreBundle.js:9551:17)
+    at callMatcherAsStep (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13342:57)
+    at Object.toContainText (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13334:23)
+    at verifyCustomerBoundaries (/Users/robertadzimidaite/Desktop/draftelm/scripts/verify-customer-drawings.mjs:52:540)
+    at async verifyCustomerDrawings (/Users/robertadzimidaite/Desktop/draftelm/scripts/verify-customer-drawings.mjs:42:2)
+    at async file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-customer-drawings.mjs:28:13 {
+  matcherResult: {
+    name: 'toContainText',
+    expected: 'User-specified',
+    message: 'expect(locator).toContainText(expected) failed\n' +
+      '\n' +
+      "Locator: getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('tabpanel', { name: 'Customer Drawings', exact: true }).locator('svg[data-customer-sheet]')\n" +
+      'Expected substring: "User-specified"\n' +
+      'Received string:    "Product presentation — Design proposal, not for manufactureCUSTOMER DRAWINGSChest of drawersCustomer: SYNTHETIC persisted recipientCD-001  /  Product presentationDesign proposal - Not for manufactureCD-001  |  Revision A  |  Source 754B43F4Illustrative appearance - no supplier texture or verified colour matchFitted isometric presentation - not a measuring view4 drawers  /  single-column chestClosed envelope: 900 W x 850 H x 518 D mmCarcass: 900 x 850 x 500 mm (nominal)MATERIALS & FINISHESCarcass / 4 panelsMaterial: demo-sheet(provisional)Finish A: Not specified; B:Not specifiedBack / 1 panelMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer boxes / 20 panelsMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer fronts / 1 panelMaterial: SYNTHETICcontextual board(provisional)manufacturer: SYNTHETICfixture makerproduct: SYNTHETIC productrange: SYNTHETIC range1 / 3"\n' +
+      'Timeout: 5000ms\n' +
+      '\n' +
+      'Call log:\n' +
+      `  - Expect "toContainText" getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('tabpanel', { name: 'Customer Drawings', exact: true }).locator('svg[data-customer-sheet]') with timeout 5000ms\n` +
+      "  - waiting for getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('tabpanel', { name: 'Customer Drawings', exact: true }).locator('svg[data-customer-sheet]')\n" +
+      '    13 × locator resolved to <svg role="img" viewBox="0 0 297 210" data-customer-sheet="CD-001" class="h-auto w-full bg-white" xmlns="http://www.w3.org/2000/svg" aria-label="CD-001: Product presentation">…</svg>\n' +
+      '       - unexpected value "Product presentation — Design proposal, not for manufactureCUSTOMER DRAWINGSChest of drawersCustomer: SYNTHETIC persisted recipientCD-001  /  Product presentationDesign proposal - Not for manufactureCD-001  |  Revision A  |  Source 754B43F4Illustrative appearance - no supplier texture or verified colour matchFitted isometric presentation - not a measuring view4 drawers  /  single-column chestClosed envelope: 900 W x 850 H x 518 D mmCarcass: 900 x 850 x 500 mm (nominal)MATERIALS & FINISHESCarcass / 4 panelsMaterial: demo-sheet(provisional)Finish A: Not specified; B:Not specifiedBack / 1 panelMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer boxes / 20 panelsMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer fronts / 1 panelMaterial: SYNTHETICcontextual board(provisional)manufacturer: SYNTHETICfixture makerproduct: SYNTHETIC productrange: SYNTHETIC range1 / 3"\n',
+    pass: false,
+    actual: 'Product presentation — Design proposal, not for manufactureCUSTOMER DRAWINGSChest of drawersCustomer: SYNTHETIC persisted recipientCD-001  /  Product presentationDesign proposal - Not for manufactureCD-001  |  Revision A  |  Source 754B43F4Illustrative appearance - no supplier texture or verified colour matchFitted isometric presentation - not a measuring view4 drawers  /  single-column chestClosed envelope: 900 W x 850 H x 518 D mmCarcass: 900 x 850 x 500 mm (nominal)MATERIALS & FINISHESCarcass / 4 panelsMaterial: demo-sheet(provisional)Finish A: Not specified; B:Not specifiedBack / 1 panelMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer boxes / 20 panelsMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer fronts / 1 panelMaterial: SYNTHETICcontextual board(provisional)manufacturer: SYNTHETICfixture makerproduct: SYNTHETIC productrange: SYNTHETIC range1 / 3',
+    log: [
+      `  - Expect "toContainText" getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('tabpanel', { name: 'Customer Drawings', exact: true }).locator('svg[data-customer-sheet]') with timeout 5000ms`,
+      "  - waiting for getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('tabpanel', { name: 'Customer Drawings', exact: true }).locator('svg[data-customer-sheet]')",
+      '    13 × locator resolved to <svg role="img" viewBox="0 0 297 210" data-customer-sheet="CD-001" class="h-auto w-full bg-white" xmlns="http://www.w3.org/2000/svg" aria-label="CD-001: Product presentation">…</svg>',
+      '       - unexpected value "Product presentation — Design proposal, not for manufactureCUSTOMER DRAWINGSChest of drawersCustomer: SYNTHETIC persisted recipientCD-001  /  Product presentationDesign proposal - Not for manufactureCD-001  |  Revision A  |  Source 754B43F4Illustrative appearance - no supplier texture or verified colour matchFitted isometric presentation - not a measuring view4 drawers  /  single-column chestClosed envelope: 900 W x 850 H x 518 D mmCarcass: 900 x 850 x 500 mm (nominal)MATERIALS & FINISHESCarcass / 4 panelsMaterial: demo-sheet(provisional)Finish A: Not specified; B:Not specifiedBack / 1 panelMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer boxes / 20 panelsMaterial: demo-plywood(provisional)Finish A: Not specified; B:Not specifiedDrawer fronts / 1 panelMaterial: SYNTHETICcontextual board(provisional)manufacturer: SYNTHETICfixture makerproduct: SYNTHETIC productrange: SYNTHETIC range1 / 3"'
+    ],
+    timeout: 5000,
+    ariaSnapshot: `- 'img "CD-001: Product presentation"': "CUSTOMER DRAWINGS Chest of drawers Customer: SYNTHETIC persisted recipient CD-001 / Product presentation Design proposal - Not for manufacture CD-001 | Revision A | Source 754B43F4 Illustrative appearance - no supplier texture or verified colour match Fitted isometric presentation - not a measuring view 4 drawers / single-column chest Closed envelope: 900 W x 850 H x 518 D mm Carcass: 900 x 850 x 500 mm (nominal) MATERIALS & FINISHES Carcass / 4 panels Material: demo-sheet (provisional) Finish A: Not specified; B: Not specified Back / 1 panel Material: demo-plywood (provisional) Finish A: Not specified; B: Not specified Drawer boxes / 20 panels Material: demo-plywood (provisional) Finish A: Not specified; B: Not specified Drawer fronts / 1 panel Material: SYNTHETIC contextual board (provisional) manufacturer: SYNTHETIC fixture maker product: SYNTHETIC product range: SYNTHETIC range 1 / 3"`
+  }
+}

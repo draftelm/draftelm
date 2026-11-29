@@ -1,0 +1,154 @@
+{
+  "phase": "5UX.9A",
+  "areas": [
+    {
+      "area": "document-types",
+      "files": [
+        "src/drawings/types.ts"
+      ],
+      "existingContract": "Document 1 / profile 3; original sheet/view/table/annotation/reference contracts",
+      "decision": "Unchanged; Customer input/review types remain separate future design"
+    },
+    {
+      "area": "geometry-projections",
+      "files": [
+        "src/drawings/projections.ts",
+        "src/drawings/edgeVisibility.ts",
+        "src/drawings/viewports.ts"
+      ],
+      "existingContract": "Parallel front/top/right/isometric source-panel projection and hidden-edge treatment",
+      "decision": "Reuse source helpers; perspective/customer colour/interior recipe deferred"
+    },
+    {
+      "area": "sheet-generation",
+      "files": [
+        "src/drawings/generate.ts",
+        "src/drawings/assemblySheets.ts",
+        "src/drawings/manufacturingOutput.ts"
+      ],
+      "existingContract": "Authoritative generation and exact configured/paginated sheet definitions",
+      "decision": "No generator, sheet-order or layout changes"
+    },
+    {
+      "area": "dimension-derivation",
+      "files": [
+        "src/drawings/planning/gaPlan.ts",
+        "src/drawings/planning/componentDimensions.ts",
+        "src/drawings/planning/functionalDimensions.ts",
+        "src/drawings/dimensionPlot.ts"
+      ],
+      "existingContract": "Nominal linked dimensions, 29/87/26 reference coverage, no verified finished/cutting sizes",
+      "decision": "Original semantic plans unchanged; Customer closed-envelope policy designed only"
+    },
+    {
+      "area": "annotations",
+      "files": [
+        "src/drawings/annotations.ts",
+        "src/drawings/manufacturingAnnotations.ts",
+        "src/drawings/catalogueLegend.ts"
+      ],
+      "existingContract": "BOM-linked callouts, physical grain/face/edge keys, pin legend",
+      "decision": "Unchanged; audience selects navigation only"
+    },
+    {
+      "area": "title-blocks-numbering",
+      "files": [
+        "src/drawings/layout.ts",
+        "src/drawings/generate.ts",
+        "src/drawings/profiles.ts"
+      ],
+      "existingContract": "Existing project/company/additional fields and prefix/revision/scheme/startAt",
+      "decision": "Project identity passed read only; title metadata never silently overwritten"
+    },
+    {
+      "area": "paper-scale-style",
+      "files": [
+        "src/drawings/style.ts",
+        "src/drawings/composition.ts",
+        "src/drawings/componentDimensionLayout.ts"
+      ],
+      "existingContract": "A4\u2013A1 landscape, paper-mm positioning, projection, scale labels, original technical styles",
+      "decision": "No technical redesign or normative conformity change"
+    },
+    {
+      "area": "svg",
+      "files": [
+        "src/components/drawings/SheetPreview.tsx",
+        "src/drawings/plot.ts"
+      ],
+      "existingContract": "Common vector/text primitives",
+      "decision": "All sixteen exact original outer SVG strings preserved"
+    },
+    {
+      "area": "pdf",
+      "files": [
+        "src/drawings/pdf.ts"
+      ],
+      "existingContract": "Same plotted primitives, monochrome ink, supported text guard, preliminary metadata",
+      "decision": "Engine unchanged; new separate UI audience-intent cancellation before download"
+    },
+    {
+      "area": "packages",
+      "files": [
+        "src/drawings/outputPackages.ts",
+        "tests/fixtures/purpose-drawing-packages-v1.json"
+      ],
+      "existingContract": "Workshop 11 / Detailed Engineering 15 / reference legacy Custom 16; explicit scope semantics",
+      "decision": "No audience keys encoded as profile IDs and no recipe/fixture changes"
+    },
+    {
+      "area": "component-mapping",
+      "files": [
+        "src/components/drawings/panelDrawingDestination.ts"
+      ],
+      "existingContract": "Individual/grouped physical references; explicit unavailable reasons, no GA fallback",
+      "decision": "New requests force Manufacturing; mapping function unchanged"
+    },
+    {
+      "area": "revision-source",
+      "files": [
+        "src/manufacturing/validation.ts",
+        "src/manufacturing/reviewIssues.ts",
+        "src/components/drawings/DrawingPanel.tsx",
+        "src/drawings/audiences.ts"
+      ],
+      "existingContract": "Engineering revision, exact applied/evidence/pin provenance and current-document export guard",
+      "decision": "Provenance helper validates existing source; no geometry/draft store"
+    },
+    {
+      "area": "persistence",
+      "files": [
+        "src/project/projectFile.ts",
+        "src/drawings/preferences.ts"
+      ],
+      "existingContract": "Strict project schema 1; local drawing preferences 3; drawing profile 3",
+      "decision": "All unchanged; audience session-only, no extra accepted JSON keys"
+    },
+    {
+      "area": "viewer-state",
+      "files": [
+        "src/components/drawings/DrawingViewport.tsx",
+        "src/components/drawings/drawingView.ts",
+        "src/components/drawings/DrawingReviewWorkspace.tsx"
+      ],
+      "existingContract": "25\u2013400% manual zoom, fit, pointer/keyboard pan, retained model/selection/camera/return",
+      "decision": "Manufacturing viewer remains mounted; screen view never changes print scale"
+    }
+  ],
+  "implementedCustomerCapabilities": [
+    "Audience navigation",
+    "Honest availability",
+    "Read-only current/withheld applied source and identity/pin count",
+    "Existing linked project model inspection, not a Customer sheet preview"
+  ],
+  "deferredCustomerCapabilities": [
+    "Generation",
+    "Colour paper renderer",
+    "Customer PDF",
+    "Configuration authoring",
+    "Customer/branding asset storage",
+    "Interior/perspective recipes",
+    "Customer review persistence/authentication"
+  ],
+  "persistence": "Audience is session-only; no strict v1 project changes"
+}

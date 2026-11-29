@@ -1,0 +1,21 @@
+PASS: A–D: front→carcass side→drawer bottom preserves compatible category; provisional edging and Material/Finish drafts remain separate from applied values
+PASS: E/I: exact trace clipboard/category navigation preserve valid consent; individual edge Apply leaves other fields, occurrences and unrelated pending drafts unchanged
+PASS: K: schema-v1 Save/Open restores exact applied pin and optional unrelated pending fields, without restoring consent
+PASS: H: all eight physical face/rotation views retain the same selected edge ID and applied treatment
+PASS: I/J: Advanced Undo/history and nested trace survive; exact selected-panel drawing returns to Advanced or contextual category without changing the draft
+PASS: F/G: reviewed compatible four-front scope applies only grain and preserves the individual Face A exception
+PASS: M: exact assembly-tree selection synchronises with the inspector; BOM/Schedule/Issues remain accessible with 29 panels and 290 cells
+Captured 1440-mirrored-trace.png
+PASS: H: imported mirrored signed frame, keyboard physical-edge selection and trace identity agree through both faces / four rotations
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('dialog').getByRole('button', { name: 'Replace current project', exact: true })[22m
+
+    at open (/Users/robertadzimidaite/Desktop/draftelm/scripts/verify-contextual-inspector.mjs:18:311)
+    at async verifyContextualInspector (/Users/robertadzimidaite/Desktop/draftelm/scripts/verify-contextual-inspector.mjs:64:159)
+    at async file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-contextual-inspector.mjs:25:15 {
+  log: [
+    "  - waiting for getByRole('dialog').getByRole('button', { name: 'Replace current project', exact: true })"
+  ],
+  name: 'TimeoutError'
+}

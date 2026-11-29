@@ -19,12 +19,24 @@ import type { PanelNavigationRequest } from "../../manufacturing/reviewIssues";
 import { panelDrawingDestination } from "./panelDrawingDestination";
 
 import type { ManufacturingDrawingInput } from "../../drawings/manufacturing";
+import { DRAWING_AUDIENCES } from "../../drawings/audiences";
+import type { DrawingAudience } from "../../drawings/audiences";
+import WorkspaceTabs from "../furniture/WorkspaceTabs";
+import CustomerDrawingWorkspace from "./CustomerDrawingWorkspace";
+import "./drawing-audiences.css";
 import { manufacturingWorkflowProfile } from "../../drawings/manufacturingOutput";
 import ConfirmProjectAction from "../furniture/ConfirmProjectAction";
 import type { ProjectAction } from "../furniture/ConfirmProjectAction";
 
-export default function DrawingPanel({ dialog = false, result, manufacturingInput, panelViews, onNavigate, requestedManufacturingDrawing, mode = "drawings", pendingCount = 0, settings, onSettingsChange }: { dialog?: boolean; settings: DrawingProjectSettings; onSettingsChange: (settings: DrawingProjectSettings) => void; mode?: "drawings" | "schedule"; pendingCount?: number; result: FurnitureResult; manufacturingInput?: ManufacturingDrawingInput; panelViews?: ManufacturingDrawingInput["panelViews"]; onNavigate: (request: PanelNavigationRequest) => void; requestedManufacturingDrawing?: { panelId: string; serial: number } }) {
+export default function DrawingPanel({ projectIdentity, dialog = false, result, manufacturingInput, panelViews, onNavigate, requestedManufacturingDrawing, mode = "drawings", pendingCount = 0, settings, onSettingsChange }: { projectIdentity?: {id:string;name:string}; dialog?: boolean; settings: DrawingProjectSettings; onSettingsChange: (settings: DrawingProjectSettings) => void; mode?: "drawings" | "schedule"; pendingCount?: number; result: FurnitureResult; manufacturingInput?: ManufacturingDrawingInput; panelViews?: ManufacturingDrawingInput["panelViews"]; onNavigate: (request: PanelNavigationRequest) => void; requestedManufacturingDrawing?: { panelId: string; serial: number } }) {
   const [action, setAction] = useState<ProjectAction | null>(null);
+  const [audience,setAudience]=useState<DrawingAudience>("manufacturing");
+  const latestAudience=useRef<DrawingAudience>("manufacturing");
+  const audienceExportVersion=useRef(0);
+  const [audienceRequest,setAudienceRequest]=useState(requestedManufacturingDrawing?.serial);
+  if(audienceRequest!==requestedManufacturingDrawing?.serial){setAudienceRequest(requestedManufacturingDrawing?.serial);if(requestedManufacturingDrawing)setAudience("manufacturing");}
+  useEffect(()=>{if(latestAudience.current!==audience)audienceExportVersion.current++;latestAudience.current=audience;},[audience]);
+  function chooseAudience(value:DrawingAudience){if(latestAudience.current!==value)audienceExportVersion.current++;latestAudience.current=value;setAudience(value);}
   const { profile, baseProfileId } = settings;
   const setProfile = (profile: DrawingProfile) => onSettingsChange({ ...settings, profile: customiseDrawingPackage(profile) });
   const settingsDisclosure = useRef<HTMLDetailsElement>(null);
@@ -50,7 +62,7 @@ export default function DrawingPanel({ dialog = false, result, manufacturingInpu
   const sheet = panelDestination ? panelDestination.kind === "unavailable" ? undefined : panelDestination.sheet : document?.sheets.find(s => s.id === selectedSheet) ?? document?.sheets[0];
   const annotationModel = sheet?.annotationModel ?? document?.drawingAnnotations;
   function selectProfile(id: string) {
-    onSettingsChange({ baseProfileId: id, profile: manufacturingInput ? manufacturingWorkflowProfile(getDrawingProfile(id)) : getDrawingProfile(id) }); setPreferencesMessage("Profile defaults applied. Preview updated.");
+    onSettingsChange({ ...settings, baseProfileId: id, profile: manufacturingInput ? manufacturingWorkflowProfile(getDrawingProfile(id)) : getDrawingProfile(id) }); setPreferencesMessage("Profile defaults applied. Preview updated.");
   }
   function savePreferences() {
     try {
@@ -61,7 +73,7 @@ export default function DrawingPanel({ dialog = false, result, manufacturingInpu
   function loadPreferences() {
     try {
       const saved = loadDrawingPreferences(window.localStorage);
-      if (saved.profile && saved.baseProfileId) { onSettingsChange({ profile: saved.profile, baseProfileId: saved.baseProfileId }); }
+      if (saved.profile && saved.baseProfileId) { onSettingsChange({ ...settings, profile: saved.profile, baseProfileId: saved.baseProfileId }); }
       setPreferencesMessage(saved.message);
     } catch { setPreferencesMessage("Browser storage is unavailable. Current settings are unchanged."); }
   }
@@ -74,13 +86,15 @@ export default function DrawingPanel({ dialog = false, result, manufacturingInpu
     if (value === "custom" && settingsDisclosure.current) { setNavChoice(true); settingsDisclosure.current.open = true; }
   }
   async function exportPDF() {
-    if (!document) return;
+    if (!document || latestAudience.current !== "manufacturing") return;
     const captured = document;
+    const capturedAudienceVersion=audienceExportVersion.current;
     setExporting(true); setExportError("");
     try {
       const { exportDrawingPDF } = await import("../../drawings/pdf");
       const bytes = await exportDrawingPDF(captured);
       if (latestDocument.current !== captured) throw new Error("Drawing inputs changed during export. Export the regenerated package.");
+      if (latestAudience.current !== "manufacturing" || audienceExportVersion.current!==capturedAudienceVersion) throw new Error("Drawing inputs changed during export. Return to Manufacturing Drawings and export again.");
       const url = URL.createObjectURL(new Blob([Uint8Array.from(bytes)], { type: "application/pdf" }));
       const anchor = window.document.createElement("a");
       anchor.href = url; anchor.download = `DRAFTELM-${captured.profile.numbering.prefix}-${captured.profile.numbering.revision}.pdf`;
@@ -126,8 +140,10 @@ export default function DrawingPanel({ dialog = false, result, manufacturingInpu
         {sheet.assemblyScope && <p className="mt-2 break-words text-xs text-slate-400">Assembly occurrences: {sheet.assemblyScope.assemblyIds.join(", ")}. Scoped quantities exclude hardware allowances. Reused sheets compare existing panel layouts; manufacturing interchangeability remains unassessed.</p>}
 
         </details>) : null;
-  return <section ref={surface} style={dialog?{"--drawing-nav-width":`${navOpen?navWidth:40}px`} as CSSProperties:undefined} data-navigation-open={navOpen} className={`mt-4 min-w-0 ${dialog?"drawing-professional-panel":""} ${settingsExpanded ? "drawing-settings-expanded" : ""}`} aria-label="Engineering drawings">
-    <div role="tabpanel" id="manufacturing-area-panel-drawings" aria-labelledby="manufacturing-area-tab-drawings" hidden={mode !== "drawings"}>
+  return <section ref={surface} style={dialog?{"--drawing-nav-width":`${navOpen?navWidth:40}px`} as CSSProperties:undefined} data-navigation-open={navOpen} className={`mt-4 min-w-0 ${dialog?"drawing-professional-panel":""} drawing-audience-shell ${settingsExpanded ? "drawing-settings-expanded" : ""}`} aria-label="Engineering drawings">
+    {mode === "drawings" && <nav className="drawing-audience-navigation" aria-label="Drawing audiences"><WorkspaceTabs<DrawingAudience> compact id="drawing-audience" label="Drawing audience" value={audience} onChange={chooseAudience} items={DRAWING_AUDIENCES}/></nav>}
+    <CustomerDrawingWorkspace active={mode==="drawings"&&audience==="customer"} source={result} applied={manufacturingInput?.properties} project={projectIdentity} preferences={settings.customer} defaultCompany={profile.titleBlock.companyName??""} pendingCount={pendingCount} onChange={customer=>onSettingsChange({...settings,customer})} getAudienceVersion={()=>audienceExportVersion.current} canExport={()=>latestAudience.current==="customer"}/>
+    <div role="tabpanel" id="manufacturing-area-panel-drawings" aria-labelledby="drawing-audience-tab-manufacturing" hidden={mode !== "drawings"||audience!=="manufacturing"}>
       <h3 className="drawing-studio-heading text-lg font-medium">Drawings &amp; Export</h3>
       <p className="drawing-studio-lead mt-1 text-sm text-amber-200">Draft / Preliminary — not for manufacture. Generating a PDF does not approve production or save your project.</p>
       <p className="drawing-studio-status mt-1 text-xs text-slate-400">Use Save project for a portable job file; its unsaved-change status appears in the project bar. BS 8888:2025 compliance remains unverified. Sizes are nominal, with no verified cutting allowances or finished sizes.</p>

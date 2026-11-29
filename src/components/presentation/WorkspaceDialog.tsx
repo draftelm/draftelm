@@ -14,8 +14,8 @@ export default function WorkspaceDialog({ open, title, description, size = "larg
       if (!dialog.open) {
         previous.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
         dialog.showModal();
+        dialog.querySelector<HTMLElement>("[data-dialog-initial-focus]")?.focus();
       }
-      dialog.querySelector<HTMLElement>("[data-dialog-initial-focus]")?.focus();
     } else if (!open && dialog.open) {
       dialog.close();
       if (previous.current?.isConnected && previous.current.getClientRects().length) previous.current.focus();

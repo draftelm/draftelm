@@ -1,0 +1,191 @@
+{
+  "result": "FAIL",
+  "phase": "5UX.8A",
+  "baseline": false,
+  "buildId": "3RVxlVL3myyGIAVrCOYKM",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "1590: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape",
+    "1590: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog",
+    "1590: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied",
+    "1440: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape",
+    "1440: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog",
+    "1440: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied",
+    "1024: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape",
+    "1024: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog",
+    "1024: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied",
+    "390: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape",
+    "390: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog"
+  ],
+  "captures": [
+    {
+      "name": "basic-orientation",
+      "file": "1590-basic-orientation.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "technical-traceability",
+      "file": "1590-technical-traceability.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "advanced-traceability",
+      "file": "1590-advanced-traceability.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "review-after-roundtrip",
+      "file": "1590-review-after-roundtrip.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      }
+    },
+    {
+      "name": "basic-orientation",
+      "file": "1440-basic-orientation.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "technical-traceability",
+      "file": "1440-technical-traceability.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "advanced-traceability",
+      "file": "1440-advanced-traceability.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "review-after-roundtrip",
+      "file": "1440-review-after-roundtrip.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "name": "basic-orientation",
+      "file": "1024-basic-orientation.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "technical-traceability",
+      "file": "1024-technical-traceability.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "advanced-traceability",
+      "file": "1024-advanced-traceability.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "review-after-roundtrip",
+      "file": "1024-review-after-roundtrip.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "name": "basic-orientation",
+      "file": "390-basic-orientation.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "technical-traceability",
+      "file": "390-technical-traceability.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "advanced-traceability",
+      "file": "390-advanced-traceability.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "review-after-roundtrip",
+      "file": "390-review-after-roundtrip.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "scopes": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "panel": "chest/carcass/back",
+      "rows": 7,
+      "appliedScope": [
+        "chest/carcass/back"
+      ],
+      "pendingAdvancedPreserved": true
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "panel": "chest/carcass/back",
+      "rows": 7,
+      "appliedScope": [
+        "chest/carcass/back"
+      ],
+      "pendingAdvancedPreserved": true
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "panel": "chest/carcass/back",
+      "rows": 7,
+      "appliedScope": [
+        "chest/carcass/back"
+      ],
+      "pendingAdvancedPreserved": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": []
+}

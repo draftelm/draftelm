@@ -27,3 +27,5 @@ export { contextualViewCollisions } from "./contextualSections";
 export type * from "./planning/functionalContextTypes";
 export { createFunctionalContextPlan, FUNCTIONAL_FRONT_ID } from "./planning/functionalContext";
 export { functionalContextCollisions } from "./functionalContext";
+
+export { assessManufacturingPresentation } from "./presentationValidation";

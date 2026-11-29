@@ -1,0 +1,77 @@
+Captured 1590-default-inspector.png
+Captured 1590-size.png
+Captured 1590-material.png
+Captured 1590-edging.png
+Captured 1590-grain.png
+Captured 1590-faces.png
+Captured 1590-finish.png
+Captured 1590-details.png
+Captured 1590-technical-details.png
+Captured 1590-advanced.png
+Captured 1590-draft-review.png
+Captured 1590-group-scope.png
+Captured 1590-material-editor.png
+Captured 1590-edging-editor.png
+PASS: 1590: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 1440-default-inspector.png
+Captured 1440-size.png
+Captured 1440-material.png
+Captured 1440-edging.png
+Captured 1440-grain.png
+Captured 1440-faces.png
+Captured 1440-finish.png
+Captured 1440-details.png
+Captured 1440-technical-details.png
+Captured 1440-advanced.png
+Captured 1440-draft-review.png
+Captured 1440-group-scope.png
+Captured 1440-material-editor.png
+Captured 1440-edging-editor.png
+PASS: 1440: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 1024-default-inspector.png
+Captured 1024-size.png
+Captured 1024-material.png
+Captured 1024-edging.png
+Captured 1024-grain.png
+Captured 1024-faces.png
+Captured 1024-finish.png
+Captured 1024-details.png
+Captured 1024-technical-details.png
+Captured 1024-advanced.png
+Captured 1024-draft-review.png
+Captured 1024-group-scope.png
+Captured 1024-material-editor.png
+Captured 1024-edging-editor.png
+PASS: 1024: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 390-default-inspector.png
+Captured 390-size.png
+Captured 390-material.png
+Captured 390-edging.png
+Captured 390-grain.png
+Captured 390-faces.png
+Captured 390-finish.png
+Captured 390-details.png
+Captured 390-technical-details.png
+Captured 390-advanced.png
+Captured 390-draft-review.png
+Captured 390-group-scope.png
+Captured 390-material-editor.png
+Captured 390-edging-editor.png
+Captured 390-mobile-model-tools.png
+PASS: 390: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 1440-carcass-edging.png
+PASS: A–D: front→carcass side→drawer bottom preserves compatible category; provisional edging and Material/Finish drafts remain separate from applied values
+PASS: E/I: exact trace clipboard/category navigation preserve valid consent; individual edge Apply leaves other fields, occurrences and unrelated pending drafts unchanged
+PASS: K: schema-v1 Save/Open restores exact applied pin and optional unrelated pending fields, without restoring consent
+PASS: H: all eight physical face/rotation views retain the same selected edge ID and applied treatment
+PASS: I/J: Advanced Undo/history and nested trace survive; exact selected-panel drawing returns to Advanced or contextual category without changing the draft
+PASS: F/G: reviewed compatible four-front scope applies only grain and preserves the individual Face A exception
+Captured 1440-material-product.png
+PASS: Material/L: all seven product facts remain visible; unfinished custom fields survive category and original/professional workspace changes; immutable applied v1 pins survive library Save/Load
+PASS: M: exact assembly-tree selection synchronises with the inspector; BOM/Schedule/Issues remain accessible with 29 panels and 290 cells
+PASS: M/N: real raycast↔BOM selection, hidden-filter reveal, hardware purchasing zero, proof-checked Issues→Grain focus, non-modal tools, explosion/drawer movement and source dialog retained
+Captured 1440-mirrored-trace.png
+PASS: H: imported mirrored signed frame, keyboard physical-edge selection and trace identity agree through both faces / four rotations
+Captured 1440-blocked-recovered-scope.png
+PASS: F/G/N: incompatible recovered scope is retained visibly and blocked; only an explicit narrower choice enables a new unconfirmed review
+PASS: 16 exact Custom SVG strings and decoded PDF streams; Workshop 11 / Detailed Engineering 15 PDF streams unchanged

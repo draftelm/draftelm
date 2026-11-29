@@ -8,7 +8,7 @@ import { allPhysicalReferencesText, faceRoleText, physicalReferenceRows } from '
 import './physical-references.css';
 
 /** A read-only view of the current editor context; closing changes no project values. */
-export default function PhysicalReferences({topology,face,rotation,requirement,panelName,summary=false}:{topology:PanelTopology;face:FaceKey;rotation:PanelViewRotation;requirement:PanelPropertyDraft['faces']['a'];panelName:string;summary?:boolean}) {
+export default function PhysicalReferences({topology,face,rotation,requirement,panelName,summary=false}:{topology:PanelTopology;face:FaceKey;rotation:PanelViewRotation;requirement:PanelPropertyDraft['faces']['a'];panelName:string;summary?:boolean|"inline"}) {
   const [open,setOpen]=useState(false),[message,setMessage]=useState('');
   const view=panelFaceView(topology,face,rotation),rows=physicalReferenceRows(topology,face,rotation);
   async function copy(value:string,label:string) {
@@ -29,7 +29,7 @@ export default function PhysicalReferences({topology,face,rotation,requirement,p
     {action}
   </div>;
   return <>
-    {summary?<details className="physical-reference-disclosure mt-3 text-xs"><summary>Physical references and local orientation</summary>{readable}</details>:<div className="physical-traceability-launcher">{action}</div>}
+    {summary === "inline" ? readable : summary?<details className="physical-reference-disclosure mt-3 text-xs"><summary>Physical references and local orientation</summary>{readable}</details>:<div className="physical-traceability-launcher">{action}</div>}
     <WorkspaceDialog open={open} onClose={()=>setOpen(false)} size="focused" className="physical-traceability-dialog" title="Technical traceability" description="Read-only physical references · exact values · no changes applied" footer={<><span role="status" className="trace-copy-status">{message}</span><button type="button" onClick={()=>copy(allPhysicalReferencesText(rows),'All technical references')}>Copy all technical references</button></>}>
       {open&&<><p className="trace-panel-context">{panelName} · Face {face.toUpperCase()} · {rotation}°</p>
       <dl className="physical-trace-rows">{rows.map(row=><div className="physical-trace-row" key={row.label} data-reference-label={row.label}>

@@ -1,0 +1,37 @@
+/* Original shared workspace tokens. Manufacturing evidence/status has its own semantics. */
+body:has(.unified-workspace) {
+  --ws-background:#f3f5f7;
+  --ws-surface:#ffffff;
+  --ws-surface-muted:#f7f9fb;
+  --ws-border:#d3dbe4;
+  --ws-border-strong:#9baabd;
+  --ws-ink:#243446;
+  --ws-muted:#526276;
+  --ws-hover:#edf2f7;
+  --ws-focus:#245f9d;
+  --ws-disabled-ink:#5b6879;
+  --ws-disabled-surface:#edf0f4;
+  --ws-design:#346ba5;
+  --ws-design-tint:#eaf1f9;
+  --ws-manufacturing:#7956b2;
+  --ws-manufacturing-tint:#f1edf8;
+  --ws-bom:#60788d;
+  --ws-bom-tint:#edf1f5;
+  --ws-drawings:#25818c;
+  --ws-drawings-tint:#e9f5f5;
+  --ws-nester:#cb843c; /* Reserved token; no unsupported workspace command. */
+  --ws-success:#36865d;
+  --ws-success-ink:#276544;
+  --ws-warning:#80500c;
+  --ws-warning-surface:#fff7e8;
+  --ws-warning-border:#d6b77d;
+  --ws-error:#a62d40;
+  --ws-error-surface:#fff1f3;
+  --ws-radius:7px;
+  --ws-control-height:34px;
+  --ws-space-1:4px;
+  --ws-space-2:8px;
+  --ws-space-3:12px;
+  --ws-space-4:16px;
+}
+.workspace-icon { flex:none; vertical-align:middle; }

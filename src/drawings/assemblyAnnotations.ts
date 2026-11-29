@@ -1,3 +1,4 @@
+import { formatManufacturingNumber } from "./presentation";
 import type { FurnitureResult, PanelComponent } from "../furniture";
 import type { AnyDrawingAnnotationModel, DrawingProfile, DrawingScopeItem, DrawingSheet, ScopedDrawingAnnotationModel } from "./types";
 import type { AssemblyDrawingPlan } from "./planning/assemblies";
@@ -23,7 +24,7 @@ export function createScopedAnnotations(result: FurnitureResult, plan: AssemblyD
       const bom = result.bom.find(line => line.kind === "panel" && line.componentIds.includes(p.id));
       if (!bom?.cutSize) throw new Error(`Scoped panel lacks its nominal BOM blank: ${p.id}.`);
       const { length, width, thickness } = bom.cutSize;
-      const size = [length, width, thickness].map(n => Number(n.toFixed(6))).join(" x ");
+      const size = [length, width, thickness].map(formatManufacturingNumber).join(" x ");
       items.push({ kind: "panel", key: `occurrence:${p.id}`, number: 0, label: "", bomId: bom.id, componentIds: [p.id],
         description: `${p.name} - ${positionName(p, panels)}`, quantity: p.quantity, materialId: p.materialId, cuttingListBomId: bom.id,
         references: [panelReference(p, bom.id)], scopeDetails: `${bom.id}\n${size} mm\n${p.materialId}` });

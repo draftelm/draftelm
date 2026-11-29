@@ -1,0 +1,28 @@
+ M eslint.config.mjs
+ M src/components/furniture/FurniturePreview.tsx
+ M src/components/furniture/PanelManufacturingEditor.tsx
+ M src/components/furniture/ProjectFileControls.tsx
+ M src/components/furniture/UnifiedInspectionDock.tsx
+ M src/components/furniture/UnifiedInspector.tsx
+ M src/components/furniture/UnifiedPartsTree.tsx
+ M src/components/furniture/WorkspaceTabs.tsx
+ M src/components/furniture/unifiedWorkspace.ts
+ M tests/unifiedWorkspace.test.ts
+?? Docs/5ux8b-product-architecture-consolidation.md
+?? Docs/5ux8c1-professional-workspace-shell.md
+?? Docs/drawing-product-architecture.md
+?? Docs/feature-preservation-matrix.md
+?? Docs/manual-component-inspection-plan.md
+?? Docs/next-development-roadmap.md
+?? Docs/sheet-nester-architecture.md
+?? Docs/standards/
+?? Docs/ux-5ux8b/
+?? Docs/ux-5ux8c1/
+?? Docs/ux-5ux8c2/
+?? scripts/check-professional-shell.mjs
+?? scripts/verify-workspace-interactions.mjs
+?? src/components/furniture/WorkspaceIcon.tsx
+?? src/components/furniture/WorkspaceMenu.tsx
+?? src/components/furniture/WorkspaceNavigation.tsx
+?? src/components/furniture/professional-workspace.css
+?? src/components/furniture/workspace-tokens.css

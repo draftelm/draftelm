@@ -1,0 +1,40 @@
+PASS: 1590: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape
+PASS: 1590: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog
+PASS: 1590: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied
+PASS: 1440: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape
+PASS: 1440: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog
+PASS: 1440: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied
+PASS: 1024: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape
+PASS: 1024: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog
+PASS: 1024: schema-v1 draft Save/Open retains identity/scope, consent resets on Open, field-specific Apply stays explicit and leaves Advanced material unapplied
+PASS: 390: compact Basic summary, seven exact references, full per-row/combined clipboard, contained rows, focus trapping and safe Escape
+PASS: 390: traceability preserves Basic review consent, good-face/edge drafts, Advanced mode and draft; child Escape closes only the focused trace dialog
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+ExpectError: expect(received).toBe(expected) // Object.is equality
+
+Expected: 1
+Received: 0
+
+Call Log:
+- Timeout 5000ms exceeded while waiting on the predicate
+    at captureRawStack (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright-core/lib/coreBundle.js:9551:17)
+    at callMatcherAsStep (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13342:57)
+    at Object.toBe (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13334:23)
+    at /Users/robertadzimidaite/Desktop/draftelm/scripts/check-physical-traceability.mjs:27:1875 {
+  matcherResult: {
+    pass: false,
+    message: 'expect(received).toBe(expected) // Object.is equality\n' +
+      '\n' +
+      'Expected: 1\n' +
+      'Received: 0\n' +
+      '\n' +
+      'Call Log:\n' +
+      '- Timeout 5000ms exceeded while waiting on the predicate',
+    name: 'toBe'
+  }
+}
+
+Node.js v24.18.0

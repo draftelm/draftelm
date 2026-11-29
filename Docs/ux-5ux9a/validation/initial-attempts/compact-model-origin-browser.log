@@ -1,0 +1,57 @@
+Captured 1590-custom.png
+Captured 1590-customer.png
+Captured 1590-workshop-controls.png
+Captured 1590-workshop.png
+Captured 1590-detailed-controls.png
+Captured 1590-detailed.png
+Captured 1590-zoomed.png
+Captured 1590-selected-panel.png
+PASS: 1590: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context
+Captured 1440-custom.png
+Captured 1440-customer.png
+Captured 1440-workshop-controls.png
+Captured 1440-workshop.png
+Captured 1440-detailed-controls.png
+Captured 1440-detailed.png
+Captured 1440-zoomed.png
+Captured 1440-selected-panel.png
+PASS: 1440: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context
+Captured 1024-custom.png
+Captured 1024-customer.png
+Captured 1024-workshop-controls.png
+Captured 1024-workshop.png
+Captured 1024-detailed-controls.png
+Captured 1024-detailed.png
+Captured 1024-zoomed.png
+Captured 1024-selected-panel.png
+PASS: 1024: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context
+Captured 390-custom.png
+Captured 390-customer.png
+Captured 390-workshop-controls.png
+Captured 390-workshop.png
+Captured 390-detailed-controls.png
+Captured 390-detailed.png
+Captured 390-zoomed.png
+Captured 390-selected-panel.png
+PASS: 390: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context
+PASS: F: selected sheet, exact SVG and manual view survive audience round trips; 25–400%, Fit page/width, pointer and keyboard pan do not change vector output
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    height: 554.484375,
+    width: 198,
++   x: 1154,
+-   x: 1222,
+    y: 199.890625
+  }
+
+    at verifyDrawingAudiences (file:///Users/robertadzimidaite/Desktop/draftelm/scripts/verify-drawing-audiences.mjs:31:346)
+    at async file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-drawing-audiences.mjs:29:13 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Object],
+  expected: [Object],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

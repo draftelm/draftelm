@@ -1,0 +1,105 @@
+{
+  "phase": "5UX.8C.1",
+  "before": false,
+  "buildId": "3RVxlVL3myyGIAVrCOYKM",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "direct construction controls, flattened exact tree, tab keyboard navigation and visible focus",
+    "Project tools exposes real library/source/local commands, dismissal and stable dialog return focus",
+    "top-level BOM, real raycast/table/tree selection, hidden-filter reveal, ten fields and hardware purchasing exclusion",
+    "camera direction/zoom, pane collapse/maximise, floating tool move/resize, explosion interlock and drawer movement preserved",
+    "guided field/single-occurrence scope, reviewed consent across dialogs, schema-v1 draft recovery, reset consent on Open and explicit Apply",
+    "Advanced Undo/Restore, exact seven-reference clipboard, nested Escape, exact panel drawing and return-to-Advanced consent/draft preservation",
+    "provisional product Cancel/create/stage/review/Apply and immutable v1 catalogue pins survive library save/load"
+  ],
+  "captures": [
+    {
+      "name": "workflow-reviewed-scope",
+      "file": "1440-workflow-reviewed-scope.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "workflow-advanced-retained",
+      "file": "1440-workflow-advanced-retained.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    }
+  ],
+  "packages": {},
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "contrast": [
+    {
+      "label": "navigation Design",
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(234, 241, 249)",
+      "fontSize": "13px",
+      "outline": "rgb(36, 52, 70)",
+      "ratio": 11.14949996972471,
+      "min": 4.5
+    },
+    {
+      "label": "navigation Manufacturing",
+      "foreground": "rgb(82, 98, 118)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "13px",
+      "outline": "rgb(82, 98, 118)",
+      "ratio": 6.236187923658727,
+      "min": 4.5
+    },
+    {
+      "label": "BOM command",
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "13px",
+      "outline": "rgb(36, 52, 70)",
+      "ratio": 12.6915096730165,
+      "min": 4.5
+    },
+    {
+      "label": "Save project",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(52, 107, 165)",
+      "fontSize": "12px",
+      "outline": "rgb(255, 255, 255)",
+      "ratio": 5.537371028135444,
+      "min": 4.5
+    },
+    {
+      "label": "unsaved status",
+      "foreground": "rgb(128, 80, 12)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "11px",
+      "outline": "rgb(128, 80, 12)",
+      "ratio": 6.839027456226129,
+      "min": 4.5
+    },
+    {
+      "label": "nominal inspector label",
+      "foreground": "rgb(82, 98, 118)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "12px",
+      "outline": "rgb(82, 98, 118)",
+      "ratio": 6.236187923658727,
+      "min": 4.5
+    }
+  ],
+  "result": "FAIL",
+  "failure": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('dialog').getByRole('button', { name: 'Cancel', exact: true })\u001b[22m\n"
+}

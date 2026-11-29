@@ -1,0 +1,63 @@
+{
+  "phase": "5UX.9A",
+  "result": "PASS",
+  "date": "2026-11-28",
+  "buildId": "jhEYk3WmGDZJVa7lD22Mf",
+  "baselineTests": 1099,
+  "finalTests": 1109,
+  "newContractTests": 10,
+  "browser": {
+    "version": "158.0.8127.37",
+    "checkGroups": 27,
+    "beforeCaptures": 28,
+    "afterCaptures": 98,
+    "pageErrors": [],
+    "consoleErrors": [],
+    "networkErrors": []
+  },
+  "commands": {
+    "typescript": 0,
+    "lint": 0,
+    "fullTests": 0,
+    "webpackBuild": 0,
+    "productionChrome": 0
+  },
+  "sourceInvariants": {
+    "physicalPanels": 29,
+    "nominalMeasurements": 87,
+    "functionalRelationships": 26,
+    "manufacturingReady": false,
+    "approvedPurchasingForUnverifiedHardware": 0
+  },
+  "referenceParity": {
+    "customSvgAndPdfStreams": 16,
+    "workshopPdfStreams": 11,
+    "detailedPdfStreams": 15,
+    "matchesRetainedC3Originals": true
+  },
+  "features": 116,
+  "audienceAccessPaths": 27,
+  "unchangedCommandStateDefinitions": 32,
+  "existingEngineFilesUnchanged": 81,
+  "projectSchema": 1,
+  "audiencePersistence": "session-only",
+  "customerImplemented": [
+    "Availability",
+    "Applied-source and identity inspection",
+    "Existing linked project model inspection"
+  ],
+  "customerDeferred": [
+    "Generation",
+    "Configuration authoring",
+    "Colour paper rendering",
+    "Customer PDF",
+    "Durable authenticated review"
+  ],
+  "limits": [
+    "Compact linked model may need expansion for tools",
+    "Mobile Chrome emulation, no physical device/complete assistive-technology review",
+    "Production client artifacts routed locally, no deployment/hosting verification",
+    "Future contract types are not an external parser or persistence implementation",
+    "Standards verification remains pending; no conformity claim"
+  ]
+}

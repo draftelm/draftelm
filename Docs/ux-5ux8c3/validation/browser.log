@@ -1,0 +1,144 @@
+Captured 1590-material.png
+Captured 1590-material-advanced.png
+Captured 1590-material-advanced-fields.png
+Captured 1590-edging.png
+Captured 1590-edging-advanced.png
+Captured 1590-edging-advanced-fields.png
+Captured 1590-full-advanced.png
+Captured 1590-technical.png
+Captured 1590-review.png
+Captured 1590-bom.png
+Captured 1590-schedule.png
+Captured 1590-selected-specification.png
+Captured 1590-issues.png
+Captured 1590-issues-expanded.png
+PASS: 1590: focused properties exclude unrelated controls; full editor, all ten fields, BOM/Schedule/Issues, trace/review and one retained model
+Captured 1440-material.png
+Captured 1440-material-advanced.png
+Captured 1440-material-advanced-fields.png
+Captured 1440-edging.png
+Captured 1440-edging-advanced.png
+Captured 1440-edging-advanced-fields.png
+Captured 1440-full-advanced.png
+Captured 1440-technical.png
+Captured 1440-review.png
+Captured 1440-bom.png
+Captured 1440-schedule.png
+Captured 1440-selected-specification.png
+Captured 1440-issues.png
+Captured 1440-issues-expanded.png
+PASS: 1440: focused properties exclude unrelated controls; full editor, all ten fields, BOM/Schedule/Issues, trace/review and one retained model
+Captured 1024-material.png
+Captured 1024-material-advanced.png
+Captured 1024-material-advanced-fields.png
+Captured 1024-edging.png
+Captured 1024-edging-advanced.png
+Captured 1024-edging-advanced-fields.png
+Captured 1024-full-advanced.png
+Captured 1024-technical.png
+Captured 1024-review.png
+Captured 1024-bom.png
+Captured 1024-schedule.png
+Captured 1024-selected-specification.png
+Captured 1024-issues.png
+Captured 1024-issues-expanded.png
+PASS: 1024: focused properties exclude unrelated controls; full editor, all ten fields, BOM/Schedule/Issues, trace/review and one retained model
+Captured 390-material.png
+Captured 390-material-advanced.png
+Captured 390-material-advanced-fields.png
+Captured 390-edging.png
+Captured 390-edging-advanced.png
+Captured 390-edging-advanced-fields.png
+Captured 390-full-advanced.png
+Captured 390-technical.png
+Captured 390-review.png
+Captured 390-bom.png
+Captured 390-inspection-filters.png
+PASS: 390: optional inspection filters retain values and reveal exact match counts while collapsed
+Captured 390-schedule.png
+Captured 390-selected-specification.png
+Captured 390-issues.png
+Captured 390-issues-expanded.png
+PASS: 390: focused properties exclude unrelated controls; full editor, all ten fields, BOM/Schedule/Issues, trace/review and one retained model
+PASS: A–E: related advanced material / grain controls share the same draft; focused/full/Basic transitions and reusable-definition fields survive without Apply
+Captured 1440-advanced-review.png
+PASS: Advanced: hidden-category draft fields enter the explicit all-fields review; confirmation gates Apply and a value change invalidates consent
+PASS: I/L: applied ten-field details and exact drawing return retain inspection context; corrective action returns to Material with the pending advanced draft intact
+PASS: I–K: focus-table layout retains a single renderer; issue occurrence filters are honoured without changing domain diagnostics or target sets
+Captured 1590-preserved-default-inspector.png
+Captured 1590-preserved-size.png
+Captured 1590-preserved-material.png
+Captured 1590-preserved-edging.png
+Captured 1590-preserved-grain.png
+Captured 1590-preserved-faces.png
+Captured 1590-preserved-finish.png
+Captured 1590-preserved-details.png
+Captured 1590-preserved-technical-details.png
+Captured 1590-preserved-full-advanced.png
+Captured 1590-preserved-draft-review.png
+Captured 1590-preserved-group-scope.png
+Captured 1590-preserved-material-editor.png
+Captured 1590-preserved-edging-editor.png
+PASS: 1590: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 1440-preserved-default-inspector.png
+Captured 1440-preserved-size.png
+Captured 1440-preserved-material.png
+Captured 1440-preserved-edging.png
+Captured 1440-preserved-grain.png
+Captured 1440-preserved-faces.png
+Captured 1440-preserved-finish.png
+Captured 1440-preserved-details.png
+Captured 1440-preserved-technical-details.png
+Captured 1440-preserved-full-advanced.png
+Captured 1440-preserved-draft-review.png
+Captured 1440-preserved-group-scope.png
+Captured 1440-preserved-material-editor.png
+Captured 1440-preserved-edging-editor.png
+PASS: 1440: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 1024-preserved-default-inspector.png
+Captured 1024-preserved-size.png
+Captured 1024-preserved-material.png
+Captured 1024-preserved-edging.png
+Captured 1024-preserved-grain.png
+Captured 1024-preserved-faces.png
+Captured 1024-preserved-finish.png
+Captured 1024-preserved-details.png
+Captured 1024-preserved-technical-details.png
+Captured 1024-preserved-full-advanced.png
+Captured 1024-preserved-draft-review.png
+Captured 1024-preserved-group-scope.png
+Captured 1024-preserved-material-editor.png
+Captured 1024-preserved-edging-editor.png
+PASS: 1024: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 390-preserved-default-inspector.png
+Captured 390-preserved-size.png
+Captured 390-preserved-material.png
+Captured 390-preserved-edging.png
+Captured 390-preserved-grain.png
+Captured 390-preserved-faces.png
+Captured 390-preserved-finish.png
+Captured 390-preserved-details.png
+Captured 390-preserved-technical-details.png
+Captured 390-preserved-full-advanced.png
+Captured 390-preserved-draft-review.png
+Captured 390-preserved-group-scope.png
+Captured 390-preserved-material-editor.png
+Captured 390-preserved-edging-editor.png
+Captured 390-preserved-mobile-model-tools.png
+PASS: 390: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context
+Captured 1440-preserved-carcass-edging.png
+PASS: A–D: front→carcass side→drawer bottom preserves compatible category; provisional edging and Material/Finish drafts remain separate from applied values
+PASS: E/I: exact trace clipboard/category navigation preserve valid consent; individual edge Apply leaves other fields, occurrences and unrelated pending drafts unchanged
+PASS: K: schema-v1 Save/Open restores exact applied pin and optional unrelated pending fields, without restoring consent
+PASS: H: all eight physical face/rotation views retain the same selected edge ID and applied treatment
+PASS: I/J: Advanced Undo/history and nested trace survive; exact selected-panel drawing returns to Advanced or contextual category without changing the draft
+PASS: F/G: reviewed compatible four-front scope applies only grain and preserves the individual Face A exception
+Captured 1440-preserved-material-product.png
+PASS: Material/L: all seven product facts remain visible; unfinished custom fields survive category and original/professional workspace changes; immutable applied v1 pins survive library Save/Load
+PASS: M: exact assembly-tree selection synchronises with the inspector; BOM/Schedule/Issues remain accessible with 29 panels and 290 cells
+PASS: M/N: real raycast↔BOM selection, hidden-filter reveal, hardware purchasing zero, proof-checked Issues→Grain focus, non-modal tools, explosion/drawer movement and source dialog retained
+Captured 1440-preserved-mirrored-trace.png
+PASS: H: imported mirrored signed frame, keyboard physical-edge selection and trace identity agree through both faces / four rotations
+Captured 1440-preserved-blocked-recovered-scope.png
+PASS: F/G/N: incompatible recovered scope is retained visibly and blocked; only an explicit narrower choice enables a new unconfirmed review
+PASS: 16 exact Custom SVG strings and decoded PDF streams; Workshop 11 / Detailed Engineering 15 PDF streams unchanged

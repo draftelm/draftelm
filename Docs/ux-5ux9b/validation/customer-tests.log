@@ -1,0 +1,80 @@
+✔ Customer reference package uses real closed physical extents, distinct carcass extents and stable sheets (78.429495ms)
+✔ 720/740/430/3: Customer extents and drawer configuration derive from source without mutation (58.745444ms)
+✔ 1100/1120/620/5: Customer extents and drawer configuration derive from source without mutation (115.287469ms)
+✔ 1001.5/920/551.25/4: Customer extents and drawer configuration derive from source without mutation (67.376557ms)
+✔ Arrangement projections share an actual paper scale and three source-derived external dimensions (35.297768ms)
+✔ Exact visible-face fragments agree with independent source ray visibility and remain on physical panel faces (40.053159ms)
+✔ Applied material product facts and finish status appear; a pending draft does not (83.702118ms)
+✔ Representative, user-indicative and monochrome appearance never fabricate verified supplier RGB (102.045177ms)
+✔ A3: actual Customer PDF pages, physical dimensions, vector content and exact provenance attachment (147.539499ms)
+✔ A4: actual Customer PDF pages, physical dimensions, vector content and exact provenance attachment (105.898317ms)
+✔ A3 and A4 keep all labels within physical paper bounds using the actual exported font metrics (111.532326ms)
+✔ Long metadata/notes are preserved in readable continuation pages and page numbers reflect selected output (60.11635ms)
+✔ Selected Customer sheet identifiers are distinct, ordered and not Manufacturing recipes (53.74264ms)
+✔ Changed or invalid source is withheld and pending/viewer transforms are outside the Customer input contract (77.886001ms)
+✔ Unsupported PDF text is retained in vector preview and explicitly blocks export without substitution (68.584259ms)
+✔ Strict optional Customer settings round trip in project v1; old files and Manufacturing vectors are unchanged (4132.860942ms)
+✔ Customer preference boundary rejects unsupported data {"schemaVersion":2} (0.160678ms)
+✔ Customer preference boundary rejects unsupported data {"paper":"A2"} (0.073794ms)
+✔ Customer preference boundary rejects unsupported data {"selectedSheets":[]} (0.071971ms)
+✔ Customer preference boundary rejects unsupported data {"selectedSheets":["CD-001","CD-001"]} (0.07897ms)
+✔ Customer preference boundary rejects unsupported data {"colours":{"fronts":"url(evil)"}} (0.083248ms)
+✔ Customer preference boundary rejects unsupported data {"metadata":{"approval":"approved"}} (0.069004ms)
+✔ Original Customer v1 fixtures preserve deterministic entity output across seven declared presentation cases (227.689955ms)
+✖ Supported construction changes use represented panel extents without changing model geometry (12.950846ms)
+✔ Customer PDF rejects modified vector output or altered input preferences (48.715701ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 24
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5888.507552
+
+✖ failing tests:
+
+test at ../../../../private/tmp/draftelm-9b-tests-GYaM9r/tests/customerDrawings.test.js:180:25
+✖ Supported construction changes use represented panel extents without changing model geometry (12.950846ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (source.geometryValid)
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9b-tests-GYaM9r/tests/customerDrawings.test.js:187:26)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+node:child_process:964
+    throw err;
+    ^
+
+Error: Command failed: /usr/local/bin/node --test /private/tmp/draftelm-9b-tests-GYaM9r/tests/customerDrawings.test.js
+    at genericNodeError (node:internal/errors:985:15)
+    at wrappedFn (node:internal/errors:539:14)
+    at checkExecSyncError (node:child_process:925:11)
+    at execFileSync (node:child_process:961:15)
+    at [stdin]:1:319
+    at runScriptInThisContext (node:internal/vm:219:10)
+    at node:internal/process/execution:451:12
+    at [stdin]-wrapper:6:24
+    at runScriptInContext (node:internal/process/execution:449:60)
+    at evalFunction (node:internal/process/execution:283:30) {
+  status: 1,
+  signal: null,
+  output: [ null, null, null ],
+  pid: 6320,
+  stdout: null,
+  stderr: null
+}
+
+Node.js v24.18.0

@@ -1,0 +1,32 @@
+Captured 1590-manufacturing-GA-001.png
+Captured 1590-manufacturing-EA-001.png
+Captured 1590-manufacturing-DS-001.png
+Captured 1590-manufacturing-CS-001.png
+Captured 1590-manufacturing-SC-001.png
+Captured 1590-manufacturing-FC-001.png
+Captured 1590-manufacturing-FC-002.png
+Captured 1590-manufacturing-CP-001.png
+Captured 1590-manufacturing-CP-002.png
+Captured 1590-manufacturing-CP-003.png
+Captured 1590-manufacturing-MP-001.png
+Captured 1590-manufacturing-MS-001.png
+Captured 1590-manufacturing-MS-002.png
+Captured 1590-manufacturing-MS-003.png
+Captured 1590-manufacturing-MS-004.png
+Captured 1590-manufacturing-HW-001.png
+Captured 1590-third-angle-arrangement.png
+PASS: Manufacturing: changing projection moves the real named views and printed convention together; sixteen A3 PDF pages downloaded
+PASS: 1590: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context
+Captured 1440-manufacturing-GA-001.png
+Captured 1440-manufacturing-MP-001.png
+Captured 1440-manufacturing-MS-004.png
+PASS: 1440: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context
+Captured 1024-manufacturing-GA-001.png
+Captured 1024-manufacturing-MP-001.png
+Captured 1024-manufacturing-MS-004.png
+PASS: 1024: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context
+Captured 390-manufacturing-GA-001.png
+Captured 390-manufacturing-MP-001.png
+Captured 390-manufacturing-MS-004.png
+PASS: 390: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context
+PASS: Final build: all sixteen actual SVG line/text sets match the same-capture vector PDF, physical sizes and no raster images

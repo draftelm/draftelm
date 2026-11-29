@@ -1,0 +1,1812 @@
+
+> draftelm@0.1.0 test
+> node tests/run-tests.mjs
+
+✔ four user groups partition reference 4 + 4 + 1 + 20 without changing the five-panel carcass assembly (73.493782ms)
+✔ 760/1: navigation and role counts derive from exact registered occurrences (13.364136ms)
+✔ 900/1: navigation and role counts derive from exact registered occurrences (10.237115ms)
+✔ 1100/1: navigation and role counts derive from exact registered occurrences (10.125426ms)
+✔ 760/2: navigation and role counts derive from exact registered occurrences (8.546709ms)
+✔ 900/2: navigation and role counts derive from exact registered occurrences (8.59898ms)
+✔ 1100/2: navigation and role counts derive from exact registered occurrences (10.763092ms)
+✔ 760/4: navigation and role counts derive from exact registered occurrences (21.935279ms)
+✔ 900/4: navigation and role counts derive from exact registered occurrences (18.300149ms)
+✔ 1100/4: navigation and role counts derive from exact registered occurrences (14.399298ms)
+✔ 760/6: navigation and role counts derive from exact registered occurrences (17.116964ms)
+✔ 900/6: navigation and role counts derive from exact registered occurrences (12.351648ms)
+✔ 1100/6: navigation and role counts derive from exact registered occurrences (14.078738ms)
+✔ 760/12: navigation and role counts derive from exact registered occurrences (33.381706ms)
+✔ 900/12: navigation and role counts derive from exact registered occurrences (36.247847ms)
+✔ 1100/12: navigation and role counts derive from exact registered occurrences (23.581887ms)
+✔ role classification is independent of translated display names, array order and equal blank sizes (22.929554ms)
+✔ chest/carcass/left: Basic role application preserves all other occurrences and fields (355.2582ms)
+✔ chest/carcass/top: Basic role application preserves all other occurrences and fields (255.125662ms)
+✔ chest/carcass/back: Basic role application preserves all other occurrences and fields (260.686426ms)
+✔ chest/drawer-1/left: Basic role application preserves all other occurrences and fields (772.079733ms)
+✔ chest/drawer-1/box-front: Basic role application preserves all other occurrences and fields (621.137501ms)
+✔ chest/drawer-1/bottom: Basic role application preserves all other occurrences and fields (353.645847ms)
+✔ Basic refuses structural role crossing chest/carcass/top → chest/carcass/left (23.960398ms)
+✔ Basic refuses structural role crossing chest/carcass/top → chest/carcass/back (10.590355ms)
+✔ Basic refuses structural role crossing chest/drawer-1/left → chest/drawer-1/box-front (19.19568ms)
+✔ Basic refuses structural role crossing chest/drawer-1/left → chest/drawer-1/bottom (8.66629ms)
+✔ Basic refuses structural role crossing chest/drawer-1/front → chest/drawer-1/box-front (9.470332ms)
+✔ chest/carcass/top/a/0: displayed sides resolve actual physical edge identity (162.776124ms)
+✔ chest/carcass/top/a/90: displayed sides resolve actual physical edge identity (141.402539ms)
+✔ chest/carcass/top/a/180: displayed sides resolve actual physical edge identity (149.721877ms)
+✔ chest/carcass/top/a/270: displayed sides resolve actual physical edge identity (138.817596ms)
+✔ chest/carcass/top/b/0: displayed sides resolve actual physical edge identity (124.947873ms)
+✔ chest/carcass/top/b/90: displayed sides resolve actual physical edge identity (129.02983ms)
+✔ chest/carcass/top/b/180: displayed sides resolve actual physical edge identity (129.885168ms)
+✔ chest/carcass/top/b/270: displayed sides resolve actual physical edge identity (148.92652ms)
+✔ chest/carcass/left/a/0: displayed sides resolve actual physical edge identity (132.992017ms)
+✔ chest/carcass/left/a/90: displayed sides resolve actual physical edge identity (124.756038ms)
+✔ chest/carcass/left/a/180: displayed sides resolve actual physical edge identity (116.756225ms)
+✔ chest/carcass/left/a/270: displayed sides resolve actual physical edge identity (123.311249ms)
+✔ chest/carcass/left/b/0: displayed sides resolve actual physical edge identity (138.578123ms)
+✔ chest/carcass/left/b/90: displayed sides resolve actual physical edge identity (118.832285ms)
+✔ chest/carcass/left/b/180: displayed sides resolve actual physical edge identity (123.679074ms)
+✔ chest/carcass/left/b/270: displayed sides resolve actual physical edge identity (129.034899ms)
+✔ chest/carcass/back/a/0: displayed sides resolve actual physical edge identity (122.828818ms)
+✔ chest/carcass/back/a/90: displayed sides resolve actual physical edge identity (115.183329ms)
+✔ chest/carcass/back/a/180: displayed sides resolve actual physical edge identity (116.70843ms)
+✔ chest/carcass/back/a/270: displayed sides resolve actual physical edge identity (134.376733ms)
+✔ chest/carcass/back/b/0: displayed sides resolve actual physical edge identity (136.95823ms)
+✔ chest/carcass/back/b/90: displayed sides resolve actual physical edge identity (117.671638ms)
+✔ chest/carcass/back/b/180: displayed sides resolve actual physical edge identity (113.710386ms)
+✔ chest/carcass/back/b/270: displayed sides resolve actual physical edge identity (123.068218ms)
+✔ chest/drawer-1/bottom/a/0: displayed sides resolve actual physical edge identity (129.758338ms)
+✔ chest/drawer-1/bottom/a/90: displayed sides resolve actual physical edge identity (129.333103ms)
+✔ chest/drawer-1/bottom/a/180: displayed sides resolve actual physical edge identity (114.356785ms)
+✔ chest/drawer-1/bottom/a/270: displayed sides resolve actual physical edge identity (126.517198ms)
+✔ chest/drawer-1/bottom/b/0: displayed sides resolve actual physical edge identity (122.892995ms)
+✔ chest/drawer-1/bottom/b/90: displayed sides resolve actual physical edge identity (131.515776ms)
+✔ chest/drawer-1/bottom/b/180: displayed sides resolve actual physical edge identity (137.936559ms)
+✔ chest/drawer-1/bottom/b/270: displayed sides resolve actual physical edge identity (187.709341ms)
+✔ chest/drawer-1/left/a/0: displayed sides resolve actual physical edge identity (235.883371ms)
+✔ chest/drawer-1/left/a/90: displayed sides resolve actual physical edge identity (211.245348ms)
+✔ chest/drawer-1/left/a/180: displayed sides resolve actual physical edge identity (268.448769ms)
+✔ chest/drawer-1/left/a/270: displayed sides resolve actual physical edge identity (251.277165ms)
+✔ chest/drawer-1/left/b/0: displayed sides resolve actual physical edge identity (132.970853ms)
+✔ chest/drawer-1/left/b/90: displayed sides resolve actual physical edge identity (108.56433ms)
+✔ chest/drawer-1/left/b/180: displayed sides resolve actual physical edge identity (115.246364ms)
+✔ chest/drawer-1/left/b/270: displayed sides resolve actual physical edge identity (129.427216ms)
+✔ chest/drawer-1/box-front/a/0: displayed sides resolve actual physical edge identity (198.627852ms)
+✔ chest/drawer-1/box-front/a/90: displayed sides resolve actual physical edge identity (163.26528ms)
+✔ chest/drawer-1/box-front/a/180: displayed sides resolve actual physical edge identity (126.513001ms)
+✔ chest/drawer-1/box-front/a/270: displayed sides resolve actual physical edge identity (132.213021ms)
+✔ chest/drawer-1/box-front/b/0: displayed sides resolve actual physical edge identity (132.134148ms)
+✔ chest/drawer-1/box-front/b/90: displayed sides resolve actual physical edge identity (116.820337ms)
+✔ chest/drawer-1/box-front/b/180: displayed sides resolve actual physical edge identity (133.972654ms)
+✔ chest/drawer-1/box-front/b/270: displayed sides resolve actual physical edge identity (110.890084ms)
+✔ legacy broad carcass and drawer-box recovery scopes round-trip without narrowing or implicit Apply (203.458356ms)
+✔ multi-role exact products and drawing preferences survive a complete project file round trip (19076.606165ms)
+✔ v3 defaults add three readable assembly sheets while preserving the clean GA and all 29 panel occurrences (692.385386ms)
+✔ four drawers reuse one six-panel drawing with explicit occurrence correspondence and per-drawer quantities (545.796613ms)
+✔ GA and exploded scoped lists conserve leaf membership without counting assemblies as manufactured panels (525.844695ms)
+✔ scoped parts retain the source blank identity and verified nominal dimensions, including shared blanks across scopes (306.114375ms)
+✔ 900 mm / 1 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (292.598046ms)
+✔ 900 mm / 3 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (350.397534ms)
+✔ 900 mm / 4 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (426.547939ms)
+✔ 900 mm / 6 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (472.158983ms)
+✔ 900 mm / 12 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (728.396835ms)
+✔ 1000 mm / 1 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (245.40175ms)
+✔ 1000 mm / 3 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (293.329137ms)
+✔ 1000 mm / 4 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (330.418775ms)
+✔ 1000 mm / 6 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (412.12561ms)
+✔ 1000 mm / 12 drawers: deterministic rigid groups, complete membership, unchanged engineering geometry/BOM (663.952653ms)
+✔ hierarchy, assembly equivalence and translations survive source array reordering (720.952437ms)
+✔ different drawer panel geometry/orientation/material and hardware allowances cannot silently reuse a drawer drawing (2549.541372ms)
+✔ hierarchy rejects duplicate ownership, orphan/cyclic assemblies and invalid drawer membership (66.318419ms)
+✔ furniture-workshop / first-angle / A4: scoped view/list/balloon vector bounds fit the sheet (2201.11802ms)
+✔ furniture-workshop / first-angle / A3: scoped view/list/balloon vector bounds fit the sheet (1693.249435ms)
+✔ furniture-workshop / first-angle / A2: scoped view/list/balloon vector bounds fit the sheet (1631.225053ms)
+✔ furniture-workshop / first-angle / A1: scoped view/list/balloon vector bounds fit the sheet (1837.169721ms)
+✔ furniture-workshop / third-angle / A4: scoped view/list/balloon vector bounds fit the sheet (2254.832907ms)
+✔ furniture-workshop / third-angle / A3: scoped view/list/balloon vector bounds fit the sheet (1756.000281ms)
+✔ furniture-workshop / third-angle / A2: scoped view/list/balloon vector bounds fit the sheet (1868.187475ms)
+✔ furniture-workshop / third-angle / A1: scoped view/list/balloon vector bounds fit the sheet (1730.261293ms)
+✔ engineering / first-angle / A4: scoped view/list/balloon vector bounds fit the sheet (2333.050027ms)
+✔ engineering / first-angle / A3: scoped view/list/balloon vector bounds fit the sheet (1790.708373ms)
+✔ engineering / first-angle / A2: scoped view/list/balloon vector bounds fit the sheet (1819.790949ms)
+✔ engineering / first-angle / A1: scoped view/list/balloon vector bounds fit the sheet (1728.122613ms)
+✔ engineering / third-angle / A4: scoped view/list/balloon vector bounds fit the sheet (2340.126347ms)
+✔ engineering / third-angle / A3: scoped view/list/balloon vector bounds fit the sheet (1730.7717ms)
+✔ engineering / third-angle / A2: scoped view/list/balloon vector bounds fit the sheet (1750.555722ms)
+✔ engineering / third-angle / A1: scoped view/list/balloon vector bounds fit the sheet (1699.318823ms)
+✔ first-angle: all sheet inclusion combinations and numbering schemes preserve stable kind IDs (3838.5903ms)
+✔ third-angle: all sheet inclusion combinations and numbering schemes preserve stable kind IDs (3763.291975ms)
+✔ assembly-only subsets and hidden annotation settings retain all source data without empty GA sheets (156.195987ms)
+✔ visible assembly occurrences use assembly membership, while subassembly balloons identify all physical panels (355.491378ms)
+✔ v1/v2 migrate without changing previous output; v3 preferences persist all new switches and GA level (823.60843ms)
+✔ unplaced balloons, concealed internal panels and unresolved projection overlaps remain explicit and revision bound (2060.18063ms)
+✔ physical box interval packing separates panels beyond the former uniform expansion limit (1.789987ms)
+✔ long source materials paginate scoped lists at fixed lettering with unique numbering and complete quantities (3711.840942ms)
+✔ render/export rejects tampered hierarchy, scoped quantities, source offsets, geometry, hidden diagnostics and stale plans (4414.336511ms)
+✔ browser/PDF share every assembly geometry segment as vectors on the corresponding page (3120.719883ms)
+✔ legacy catalogue round-trip preserves exact version fingerprints and does not invent product facts (6.956482ms)
+✔ material: optional typed product details survive immutable pins and local catalogue parsing (2.816197ms)
+✔ edge-treatment: optional typed product details survive immutable pins and local catalogue parsing (1.844541ms)
+✔ finish: optional typed product details survive immutable pins and local catalogue parsing (8.691406ms)
+✔ invalid product metadata is rejected: {"schemaVersion":2} (0.77492ms)
+✔ invalid product metadata is rejected: {"schemaVersion":1,"approved":true} (0.671698ms)
+✔ invalid product metadata is rejected: {"schemaVersion":1,"manufacturer":""} (0.743752ms)
+✔ invalid product metadata is rejected: {"schemaVersion":1,"decor":null} (0.609671ms)
+✔ invalid product metadata is rejected: {"schemaVersion":1,"sku":"bad\ncode"} (0.653103ms)
+✔ changed product facts invalidate same-version supplied evidence and pinned fingerprints (2.034497ms)
+✔ a new custom version never upgrades an applied pin; same-version product conflict is refused (4.491572ms)
+✔ product search uses supplied attributes and supports legacy names without inferring identity (1.173403ms)
+✔ product availability only represents implemented source stock/thickness checks (0.950288ms)
+✔ custom unknowns stay omitted; incomplete generic treatment never gains a SKU, thickness or approval (0.498885ms)
+✔ invalid custom treatment thickness 0 cannot become a catalogue entry (0.445163ms)
+✔ invalid custom treatment thickness -1 cannot become a catalogue entry (0.419171ms)
+✔ invalid custom treatment thickness NaN cannot become a catalogue entry (0.410142ms)
+✔ invalid custom treatment thickness Infinity cannot become a catalogue entry (0.306837ms)
+✔ compact review groups identical comparisons without merging occurrences or omitting differing old specifications (207.850127ms)
+✔ product metadata applies through existing field commands without changing geometry, IDs, variants or readiness (305.870506ms)
+✔ unselected per-panel treatment exceptions remain visible and unchanged in a compact review (328.794173ms)
+✔ all 29 panel occurrences have three unique source-bound nominal geometry measurements and seven blank groups (684.565517ms)
+✔ grouped drawings display two geometric dimensions and an explicitly linked thickness note without duplicate measurements (1982.016845ms)
+✔ 900 mm / 1 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (609.704575ms)
+✔ 900 mm / 3 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (654.780856ms)
+✔ 900 mm / 4 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (667.849747ms)
+✔ 900 mm / 8 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (782.414255ms)
+✔ 1000 mm / 1 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (506.779819ms)
+✔ 1000 mm / 3 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (579.807008ms)
+✔ 1000 mm / 4 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (649.879506ms)
+✔ 1000 mm / 8 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (1117.974991ms)
+✔ 1100 mm / 1 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (644.927168ms)
+✔ 1100 mm / 3 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (582.19986ms)
+✔ 1100 mm / 4 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (632.594528ms)
+✔ 1100 mm / 8 drawers: exact geometry, complete nominal coverage and stable surviving occurrence IDs (723.25456ms)
+✔ semantic identities and representative frames survive source reordering and transient BOM ID changes (652.644538ms)
+✔ a shared blank across different assembly orientations retains each source frame and measured axis (187.276856ms)
+✔ equal face lengths choose deterministic model axes without declaring grain or inspection datums (180.531685ms)
+✔ thickness edits resolve from the actual thin axis for every nonrepresentative member (322.48496ms)
+✔ physical face axes and occurrence dimension IDs survive long/short edge swaps (597.090601ms)
+✔ plans are immutable and reject changed engineering revisions, geometry snapshots, profiles and tampered cached values (625.248767ms)
+✔ paper placement uses projected extents and can switch to top/right when reserved regions block bottom/left (284.684663ms)
+✔ short projected spans use outside arrows without changing measured values or shrinking text (276.234251ms)
+✔ collision checks detect outlines, labels/reserved regions, competing dimensions and clipping (304.291446ms)
+✔ scale fitting retries conventional reductions while retaining model geometry, IDs and readable values (285.580133ms)
+✔ impossible placement retains all semantic requests and reports diagnostics instead of drawing false dimensions (281.579395ms)
+✔ future company presentation styles affect layout only and invalid styles fail explicitly (304.430671ms)
+✔ furniture-workshop / first-angle / A4: component dimensions fit view/sheet bands with complete coverage (1548.902354ms)
+✔ furniture-workshop / first-angle / A3: component dimensions fit view/sheet bands with complete coverage (1140.098216ms)
+✔ furniture-workshop / first-angle / A2: component dimensions fit view/sheet bands with complete coverage (1148.793051ms)
+✔ furniture-workshop / first-angle / A1: component dimensions fit view/sheet bands with complete coverage (1128.741955ms)
+✔ furniture-workshop / third-angle / A4: component dimensions fit view/sheet bands with complete coverage (1449.211111ms)
+✔ furniture-workshop / third-angle / A3: component dimensions fit view/sheet bands with complete coverage (1265.633257ms)
+✔ furniture-workshop / third-angle / A2: component dimensions fit view/sheet bands with complete coverage (1155.707409ms)
+✔ furniture-workshop / third-angle / A1: component dimensions fit view/sheet bands with complete coverage (1133.568781ms)
+✔ engineering / first-angle / A4: component dimensions fit view/sheet bands with complete coverage (1394.291908ms)
+✔ engineering / first-angle / A3: component dimensions fit view/sheet bands with complete coverage (1100.900832ms)
+✔ engineering / first-angle / A2: component dimensions fit view/sheet bands with complete coverage (1200.304857ms)
+✔ engineering / first-angle / A1: component dimensions fit view/sheet bands with complete coverage (1138.613572ms)
+✔ engineering / third-angle / A4: component dimensions fit view/sheet bands with complete coverage (1432.846773ms)
+✔ engineering / third-angle / A3: component dimensions fit view/sheet bands with complete coverage (1149.734079ms)
+✔ engineering / third-angle / A2: component dimensions fit view/sheet bands with complete coverage (1222.830649ms)
+✔ engineering / third-angle / A1: component dimensions fit view/sheet bands with complete coverage (1050.755434ms)
+✔ hiding component drawings preserves all identities while reporting missing display coverage (252.991381ms)
+✔ render and PDF reject stale component semantics, false thickness notes, detached dimensions and altered layout/coverage (4430.933085ms)
+✔ furniture-workshop / first-angle: per-page PDF dimensions/outlines equal browser vector plots (2542.076753ms)
+✔ furniture-workshop / third-angle: per-page PDF dimensions/outlines equal browser vector plots (2257.002752ms)
+✔ engineering / first-angle: per-page PDF dimensions/outlines equal browser vector plots (2329.001348ms)
+✔ engineering / third-angle: per-page PDF dimensions/outlines equal browser vector plots (2136.007786ms)
+✔ A-A intersects real required solids at their common width midpoint and accounts for every occurrence (806.939402ms)
+✔ cut and retained visible edges are distinguished; hatching belongs only to actual cut material (548.332528ms)
+✔ detail is a true crop with surrounding solids and no invented closing edges (618.279561ms)
+✔ context dimensions reuse functional IDs/values with explicit real-face or coplanar-envelope anchors (419.569438ms)
+✔ cutting arrows and detail references share stable labels and real model coordinates (432.738481ms)
+✔ 900 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (255.671318ms)
+✔ 900 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (346.198337ms)
+✔ 900 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (385.330743ms)
+✔ 900 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (547.139637ms)
+✔ 1000 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (240.98944ms)
+✔ 1000 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (304.091852ms)
+✔ 1000 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (323.280329ms)
+✔ 1000 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (516.95237ms)
+✔ 1100 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (238.256507ms)
+✔ 1100 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (296.31111ms)
+✔ 1100 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (342.779968ms)
+✔ 1100 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (740.753407ms)
+✔ height, depth, rear inset, drawer depth and gaps regenerate geometry and reuse source measurements (574.374794ms)
+✔ furniture-workshop / first-angle / A4: readable composition, immutable GA and sheet/reference validity (1063.557654ms)
+✔ furniture-workshop / first-angle / A3: readable composition, immutable GA and sheet/reference validity (779.931206ms)
+✔ furniture-workshop / first-angle / A1: readable composition, immutable GA and sheet/reference validity (719.168338ms)
+✔ furniture-workshop / third-angle / A4: readable composition, immutable GA and sheet/reference validity (900.739311ms)
+✔ furniture-workshop / third-angle / A3: readable composition, immutable GA and sheet/reference validity (771.202062ms)
+✔ furniture-workshop / third-angle / A1: readable composition, immutable GA and sheet/reference validity (744.252694ms)
+✔ engineering / first-angle / A4: readable composition, immutable GA and sheet/reference validity (857.087834ms)
+✔ engineering / first-angle / A3: readable composition, immutable GA and sheet/reference validity (767.93355ms)
+✔ engineering / first-angle / A1: readable composition, immutable GA and sheet/reference validity (815.644098ms)
+✔ engineering / third-angle / A4: readable composition, immutable GA and sheet/reference validity (1037.806471ms)
+✔ engineering / third-angle / A3: readable composition, immutable GA and sheet/reference validity (809.179041ms)
+✔ engineering / third-angle / A1: readable composition, immutable GA and sheet/reference validity (760.884269ms)
+✔ stable IDs survive geometry and revision changes; stale plan or presentation is rejected (6499.338478ms)
+✔ over-constrained viewports explicitly defer measurements and labels with diagnostics (369.365092ms)
+✔ profiles persist optional sections; absent older flags stay off and subsets keep legacy coverage (1532.953496ms)
+✔ right: reusable half-space intersections, cut face areas and tangent material (1.496137ms)
+✔ top: reusable half-space intersections, cut face areas and tangent material (0.596174ms)
+✔ front: reusable half-space intersections, cut face areas and tangent material (0.59613ms)
+✔ retained opaque panels behind a cut face are occluded; removed/tangent-removed solids are unhatchable (3.625479ms)
+✔ unsupported source adapters and coincident contextual references are explicit, preserving all functional data (573.86649ms)
+✖ furniture-workshop / first-angle: section/browser/PDF vector parity, cut weight, hatches and references (3222.267765ms)
+✖ furniture-workshop / third-angle: section/browser/PDF vector parity, cut weight, hatches and references (3010.315076ms)
+✖ engineering / first-angle: section/browser/PDF vector parity, cut weight, hatches and references (3073.472409ms)
+✖ engineering / third-angle: section/browser/PDF vector parity, cut weight, hatches and references (2926.490732ms)
+✔ section identities and exact intersections are independent of source array ordering (745.269159ms)
+✖ expanded title blocks preserve section frames, labels and mandatory functional coverage (157.849296ms)
+✔ section depth visibility retains the exposed part of an uncut panel behind the cut face (0.632198ms)
+✔ Customer reference package uses real closed physical extents, distinct carcass extents and stable sheets (217.948482ms)
+✔ 720/740/430/3: Customer extents and drawer configuration derive from source without mutation (203.324644ms)
+✔ 1100/1120/620/5: Customer extents and drawer configuration derive from source without mutation (322.359969ms)
+✔ 1001.5/920/551.25/4: Customer extents and drawer configuration derive from source without mutation (249.379196ms)
+✔ Arrangement projections share an actual paper scale and three source-derived external dimensions (104.370019ms)
+✔ Exact visible-face fragments agree with independent source ray visibility and remain on physical panel faces (117.058004ms)
+✔ Applied material product facts and finish status appear; a pending draft does not (287.453379ms)
+✔ Representative, user-indicative and monochrome appearance never fabricate verified supplier RGB (502.351511ms)
+✔ A3: actual Customer PDF pages, physical dimensions, vector content and exact provenance attachment (494.699087ms)
+✔ A4: actual Customer PDF pages, physical dimensions, vector content and exact provenance attachment (321.89648ms)
+✔ A3 and A4 keep all labels within physical paper bounds using the actual exported font metrics (386.956909ms)
+✔ Long metadata/notes are preserved in readable continuation pages and page numbers reflect selected output (132.826401ms)
+✔ Selected Customer sheet identifiers are distinct, ordered and not Manufacturing recipes (160.634512ms)
+✔ Changed or invalid source is withheld and pending/viewer transforms are outside the Customer input contract (260.96028ms)
+✔ Unsupported PDF text is retained in vector preview and explicitly blocks export without substitution (202.454767ms)
+✔ Strict optional Customer settings round trip in project v1; old files and Manufacturing vectors are unchanged (12647.935803ms)
+✔ Customer preference boundary rejects unsupported data {"schemaVersion":2} (0.685346ms)
+✔ Customer preference boundary rejects unsupported data {"paper":"A2"} (0.346648ms)
+✔ Customer preference boundary rejects unsupported data {"selectedSheets":[]} (0.644987ms)
+✔ Customer preference boundary rejects unsupported data {"selectedSheets":["CD-001","CD-001"]} (0.255549ms)
+✔ Customer preference boundary rejects unsupported data {"colours":{"fronts":"url(evil)"}} (0.202682ms)
+✔ Customer preference boundary rejects unsupported data {"metadata":{"approval":"approved"}} (0.140176ms)
+✔ Original Customer v1 fixtures preserve deterministic entity output across seven declared presentation cases (721.753956ms)
+✔ Supported construction changes use represented panel extents without changing model geometry (86.6244ms)
+✔ Customer PDF rejects modified vector output or altered input preferences (124.839868ms)
+✔ Each independently selected Customer sheet prints its own appearance qualification (209.725605ms)
+✔ drawer grouping follows each assembly and includes exactly its front and five box panels (19.916461ms)
+✔ group membership cannot be inferred solely from a shared-looking ID (4.858356ms)
+✔ opening is a negative-Z translation in metres, with unchanged X and Y (0.400452ms)
+✔ all six drawer panels share the same translation without mutating engineering or BOM data (11.208142ms)
+✔ drawer positions are independent and multiple drawers can remain open (5.021519ms)
+✔ Reset Drawers returns every current drawer to closed and drops stale keys (6.123989ms)
+✔ state reconciliation removes deleted drawers and newly added drawers start closed (4.257627ms)
+✔ drawer targets clamp safely: -1 (2.029332ms)
+✔ drawer targets clamp safely: 2 (3.049495ms)
+✔ drawer targets clamp safely: NaN (2.24859ms)
+✔ drawer targets clamp safely: Infinity (2.731015ms)
+✔ demo maximum travel is finite and clamped: -1 (0.211236ms)
+✔ demo maximum travel is finite and clamped: 0 (0.122328ms)
+✔ demo maximum travel is finite and clamped: 125 (0.376036ms)
+✔ demo maximum travel is finite and clamped: 10000 (0.15823ms)
+✔ demo maximum travel is finite and clamped: NaN (0.116946ms)
+✔ demo maximum travel is finite and clamped: Infinity (0.092162ms)
+✔ animation advances smoothly and monotonically to each target without overshooting (0.847499ms)
+✔ rapid reversals and invalid frame deltas cannot exceed travel limits (0.28478ms)
+✔ lowering maximum travel clamps an already-open group before its next rendered frame (0.167375ms)
+✔ component and grouped BOM selection highlight their complete parent drawers (2.134219ms)
+✔ camera envelope includes demo travel without changing the closed model bounds (2.805597ms)
+✔ invalid specifications expose no moving groups or stale movement bounds (0.811229ms)
+✔ seven canonical items account for all 29 panels while retaining every BOM and occurrence reference (457.594869ms)
+✔ item numbering survives BOM/component array reordering, membership order and transient BOM-ID changes (525.367764ms)
+✔ dimension change {"width":1100} preserves numbering and uses current geometry for anchors (466.481181ms)
+✔ dimension change {"height":1000} preserves numbering and uses current geometry for anchors (573.430943ms)
+✔ dimension change {"depth":600} preserves numbering and uses current geometry for anchors (407.74638ms)
+✔ 1 valid drawers retain grouping, quantities, occurrence IDs and complete parts-list coverage (108.918722ms)
+✔ 3 valid drawers retain grouping, quantities, occurrence IDs and complete parts-list coverage (161.85737ms)
+✔ 6 valid drawers retain grouping, quantities, occurrence IDs and complete parts-list coverage (261.549696ms)
+✔ 12 valid drawers retain grouping, quantities, occurrence IDs and complete parts-list coverage (498.294298ms)
+✔ genuine engine grouping shared between carcass and drawer roles shares one item number (85.777381ms)
+✔ default closed assembly places only three reliable group balloons and explicitly reports four concealed groups (190.219051ms)
+✔ every leader terminates on its actual engine panel edge, visible source line and correct item occurrence (189.797806ms)
+✔ visibility rejects foreground occluders and self-hidden faces instead of trusting isometric wireframe lines (0.408203ms)
+✔ per-occurrence display distinguishes 29 physical requests while repeated parts keep the same item label (283.871245ms)
+✔ workshop first-angle A4: balloons, leaders, dimensions and parts-list regions stay separated (1162.275146ms)
+✔ workshop first-angle A3: balloons, leaders, dimensions and parts-list regions stay separated (817.154606ms)
+✔ workshop first-angle A2: balloons, leaders, dimensions and parts-list regions stay separated (803.718122ms)
+✔ workshop first-angle A1: balloons, leaders, dimensions and parts-list regions stay separated (1082.116962ms)
+✔ workshop third-angle A4: balloons, leaders, dimensions and parts-list regions stay separated (1287.687446ms)
+✔ workshop third-angle A3: balloons, leaders, dimensions and parts-list regions stay separated (755.63733ms)
+✔ workshop third-angle A2: balloons, leaders, dimensions and parts-list regions stay separated (719.078359ms)
+✔ workshop third-angle A1: balloons, leaders, dimensions and parts-list regions stay separated (738.894705ms)
+✔ engineering first-angle A4: balloons, leaders, dimensions and parts-list regions stay separated (1099.837012ms)
+✔ engineering first-angle A3: balloons, leaders, dimensions and parts-list regions stay separated (779.570847ms)
+✔ engineering first-angle A2: balloons, leaders, dimensions and parts-list regions stay separated (725.9737ms)
+✔ engineering first-angle A1: balloons, leaders, dimensions and parts-list regions stay separated (720.458334ms)
+✔ engineering third-angle A4: balloons, leaders, dimensions and parts-list regions stay separated (1279.1133ms)
+✔ engineering third-angle A3: balloons, leaders, dimensions and parts-list regions stay separated (742.69227ms)
+✔ engineering third-angle A2: balloons, leaders, dimensions and parts-list regions stay separated (728.858954ms)
+✔ engineering third-angle A1: balloons, leaders, dimensions and parts-list regions stay separated (736.761317ms)
+✔ selected orthographic alternatives are used when isometric is hidden (135.742638ms)
+✔ hidden annotations retain numbering, internal references and full source reconciliation (330.976294ms)
+✔ hiding GA reports unavailable annotations without adding empty pages (98.625753ms)
+✔ long material identifiers paginate the parts list at readable size without repeating quantities or losing links (177.4183ms)
+✔ annotation reconciliation flags changed quantities, missing items, wrong balloon membership and detached anchors (233.922608ms)
+✔ v1 profile/preferences migrate without enabling new output, while current saved settings round-trip (6.125651ms)
+✔ invalid/future annotation settings are rejected rather than silently dropped (0.566761ms)
+✔ annotation generation is immutable and keeps hardware allowances outside numbered panel/purchasing items (170.923475ms)
+✔ A3: PDF includes vector balloon circles, matching item text and every numbered parts-list page (1150.859789ms)
+✔ A4: PDF includes vector balloon circles, matching item text and every numbered parts-list page (1422.816261ms)
+✔ drawing audience source binds the same applied revision without geometry or presentation stores (110.431747ms)
+✔ pending properties cannot enter a captured applied drawing source; explicit Apply invalidates it (143.538133ms)
+✔ audience source rejects invalid geometry and altered physical snapshots even with an unchanged revision string (48.390831ms)
+✔ changed source evidence invalidates the shared drawing source without inventing approval (59.786254ms)
+✔ source binding rejects unsupported versions and unexpected fields rather than guessing a migration (91.747558ms)
+✔ exact applied catalogue version pins participate in drawing source identity (192.261086ms)
+✔ custom: audience provenance agrees with the unchanged generated manufacturing document (1336.654173ms)
+✔ workshop: audience provenance agrees with the unchanged generated manufacturing document (653.067083ms)
+✔ detailed: audience provenance agrees with the unchanged generated manufacturing document (803.727601ms)
+✔ existing schema-v1 files retain manufacturing settings and reject audience keys added to their strict shape (254.24175ms)
+✔ furniture-workshop/first-angle/900: composed A3 view families, physical bounds, balloons and conserved source (1125.824647ms)
+✔ furniture-workshop/first-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (881.20344ms)
+✖ furniture-workshop/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (612.839166ms)
+✖ furniture-workshop/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (622.603775ms)
+✔ furniture-workshop/third-angle/900: composed A3 view families, physical bounds, balloons and conserved source (582.859991ms)
+✔ furniture-workshop/third-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (535.679764ms)
+✖ furniture-workshop/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (511.116525ms)
+✖ furniture-workshop/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (493.291181ms)
+✔ engineering/first-angle/900: composed A3 view families, physical bounds, balloons and conserved source (513.153731ms)
+✔ engineering/first-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (514.478557ms)
+✖ engineering/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (506.676868ms)
+✖ engineering/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (850.004527ms)
+✔ engineering/third-angle/900: composed A3 view families, physical bounds, balloons and conserved source (606.219997ms)
+✔ engineering/third-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (619.393996ms)
+✖ engineering/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (490.081165ms)
+✖ engineering/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (432.708458ms)
+✔ 900/600/450/1: parameter range retains fitted geometry and functional coverage (296.220833ms)
+✔ 1000/600/450/1: parameter range retains fitted geometry and functional coverage (252.035532ms)
+✔ 1100/600/450/1: parameter range retains fitted geometry and functional coverage (245.536039ms)
+✔ 1200/600/450/1: parameter range retains fitted geometry and functional coverage (277.849867ms)
+✔ 900/1000/550/3: parameter range retains fitted geometry and functional coverage (413.591911ms)
+✔ 1000/1000/550/3: parameter range retains fitted geometry and functional coverage (408.098462ms)
+✔ 1100/1000/550/3: parameter range retains fitted geometry and functional coverage (418.630721ms)
+✔ 1200/1000/550/3: parameter range retains fitted geometry and functional coverage (422.940484ms)
+✔ 900/1600/600/8: parameter range retains fitted geometry and functional coverage (653.469555ms)
+✔ 1000/1600/600/8: parameter range retains fitted geometry and functional coverage (632.508452ms)
+✔ 1100/1600/600/8: parameter range retains fitted geometry and functional coverage (627.82844ms)
+✔ 1200/1600/600/8: parameter range retains fitted geometry and functional coverage (701.172041ms)
+✔ 900/2200/650/12: parameter range retains fitted geometry and functional coverage (1120.247223ms)
+✔ 1000/2200/650/12: parameter range retains fitted geometry and functional coverage (935.300994ms)
+✔ 1100/2200/650/12: parameter range retains fitted geometry and functional coverage (922.61606ms)
+✔ 1200/2200/650/12: parameter range retains fitted geometry and functional coverage (957.602176ms)
+✔ composition diagnostics detect disturbed fitting, border margins, crossings and low utilisation without changing engineering coverage (757.697784ms)
+✔ conventional fitting chooses a uniform largest supported scale and larger context insets (514.64021ms)
+✔ company style overrides round trip, reject unsafe values, retain old selections and preserve engineering meaning (1391.89413ms)
+✔ furniture-workshop/first-angle: printed stroke, dash, text and vector PDF parity across view scales (7619.545762ms)
+✔ furniture-workshop/third-angle: printed stroke, dash, text and vector PDF parity across view scales (7438.421304ms)
+✔ engineering/first-angle: printed stroke, dash, text and vector PDF parity across view scales (7740.729384ms)
+✔ engineering/third-angle: printed stroke, dash, text and vector PDF parity across view scales (7993.816264ms)
+✔ every physical panel has one grouped drawing and cutting-list entry, including all six parts of every drawer (339.879425ms)
+✔ complete schedule is an immutable BOM projection with explicit materials and unresolved hardware quantities (214.047089ms)
+✔ reconciliation flags missing decorative front BOM link and withholds the entire drawing package (3.21569ms)
+✔ reconciliation flags missing physical drawer rear and withholds the entire drawing package (6.833703ms)
+✔ reconciliation flags duplicate ID within BOM group and withholds the entire drawing package (2.455843ms)
+✔ reconciliation flags duplicate BOM line and withholds the entire drawing package (2.429915ms)
+✔ reconciliation flags duplicate engineering component and withholds the entire drawing package (4.604042ms)
+✔ reconciliation flags extra BOM part ID and withholds the entire drawing package (2.438365ms)
+✔ reconciliation flags wrong group quantity and withholds the entire drawing package (2.39572ms)
+✔ reconciliation flags wrong material on nonrepresentative member and withholds the entire drawing package (2.57529ms)
+✔ reconciliation flags wrong cut dimension on nonrepresentative member and withholds the entire drawing package (15.548554ms)
+✔ reconciliation flags wrong thickness axis dimension and withholds the entire drawing package (2.22147ms)
+✔ reconciliation flags wrong BOM cut size and withholds the entire drawing package (2.38221ms)
+✔ reconciliation flags missing BOM cut size and withholds the entire drawing package (2.321776ms)
+✔ reconciliation flags wrong BOM kind and withholds the entire drawing package (8.370438ms)
+✔ reconciliation flags wrong BOM description and withholds the entire drawing package (3.034366ms)
+✔ reconciliation flags wrong hardware quantity and withholds the entire drawing package (1.983949ms)
+✔ reconciliation flags missing hardware line and withholds the entire drawing package (2.162886ms)
+✔ drawing schedule and component views are checked independently against the source BOM (186.495413ms)
+✔ 1 drawers: every updated engine dimension and ID is traced with no stale parts (91.130821ms)
+✔ 3 drawers: every updated engine dimension and ID is traced with no stale parts (174.229645ms)
+✔ 8 drawers: every updated engine dimension and ID is traced with no stale parts (353.713902ms)
+✔ 64 drawers: every updated engine dimension and ID is traced with no stale parts (3532.958731ms)
+✔ all panel drawings and schedule sizes follow changed engine dimensions, thicknesses and nominal back gap (687.750191ms)
+✔ drawing groups stay linked when engine BOM combines the same blank across component roles (333.023896ms)
+✔ multiple BOM faults report all implicated IDs instead of only the first error (2.112645ms)
+✖ A4 workshop: full text and dimension extents fit reserved bands and schedule cells (3841.908978ms)
+✖ A4 engineering: full text and dimension extents fit reserved bands and schedule cells (3243.090002ms)
+✔ A3 workshop: full text and dimension extents fit reserved bands and schedule cells (2134.638699ms)
+✔ A3 engineering: full text and dimension extents fit reserved bands and schedule cells (2359.959442ms)
+✔ A2 workshop: full text and dimension extents fit reserved bands and schedule cells (1738.943153ms)
+✔ A2 engineering: full text and dimension extents fit reserved bands and schedule cells (1773.102494ms)
+✔ A1 workshop: full text and dimension extents fit reserved bands and schedule cells (1892.801414ms)
+✔ A1 engineering: full text and dimension extents fit reserved bands and schedule cells (1745.635313ms)
+✔ long material identifiers continue without losing characters or creating duplicate quantities (142.03815ms)
+✔ Panel-only profile preserves the six-sheet Phase 4B presentation and legacy options API (868.237502ms)
+✖ Engineering profile changes presentation without changing geometry or claiming compliance (1355.695863ms)
+✔ all 127 nonempty visibility combinations preserve full internal reconciliation and produce no empty pages (15910.610502ms)
+✔ empty settings withhold output and report a useful correction (4.142705ms)
+✔ hidden details and schedules still detect a missing, duplicate or mismatched source part (11.914596ms)
+✔ omitted cutting lists have no dangling schedule instructions in component annotations (642.66752ms)
+✔ assembly scale declarations include only selected views (251.354219ms)
+✔ by-sheet-kind numbering remains unique and contiguous after cutting-list reordering and omissions (93.47814ms)
+✔ sequential numbering remains unique and contiguous after cutting-list reordering and omissions (91.831751ms)
+✔ unverified allowances preserve exact BOM quantities and never become purchasing quantities (310.674006ms)
+✔ saving/loading local custom preferences preserves settings, base profile and output without storing geometry (295.426348ms)
+✔ missing, corrupted, oversized and unsupported saved preferences leave current settings usable (163.177854ms)
+✔ profile validation rejects future version (0.50305ms)
+✔ profile validation rejects unknown root fields (0.243501ms)
+✔ profile validation rejects geometry overrides (0.238817ms)
+✔ profile validation rejects purchasing override (0.272354ms)
+✔ profile validation rejects duplicate views (0.245106ms)
+✔ profile validation rejects unknown view (0.234816ms)
+✔ profile validation rejects coerced sheet format (0.242542ms)
+✔ profile validation rejects invalid booleans (0.254259ms)
+✔ profile validation rejects fractional numbering (0.25024ms)
+✔ profile validation rejects empty revision (0.275679ms)
+✔ profile validation rejects control characters (0.34272ms)
+✔ profile validation rejects executable extension (0.441161ms)
+✔ profile validation rejects template markup (0.24293ms)
+✔ profile validation rejects prototype pollution (0.289561ms)
+✔ reserved branding/material/machining references round-trip safely and are inert (312.595356ms)
+✔ A4: company and optional metadata reserve space without losing required title-block information (2127.292769ms)
+✔ A3: company and optional metadata reserve space without losing required title-block information (1243.445436ms)
+✔ A2: company and optional metadata reserve space without losing required title-block information (1232.347954ms)
+✔ A1: company and optional metadata reserve space without losing required title-block information (1209.749046ms)
+✔ cutting-only: configured PDF pagination matches visible vector sheets (341.54527ms)
+✔ hardware-only: configured PDF pagination matches visible vector sheets (211.386593ms)
+✔ front-only: configured PDF pagination matches visible vector sheets (198.338792ms)
+✔ custom-package: configured PDF pagination matches visible vector sheets (1322.29283ms)
+✔ workshop: schema-v1 project restores exact contents, applied data and deterministic vectors (7677.008927ms)
+✔ detailed: schema-v1 project restores exact contents, applied data and deterministic vectors (10819.847768ms)
+✔ custom: schema-v1 project restores exact contents, applied data and deterministic vectors (12010.06252ms)
+✔ workshop: selection preserves company, revision, format, projection and source without aliasing (33.927687ms)
+✔ detailed: selection preserves company, revision, format, projection and source without aliasing (23.994778ms)
+✔ Workshop intentionally excludes functional duplication, sections, hardware and detailed property tables (481.765793ms)
+✔ Detailed Engineering includes implemented sections, all 26 relationships and unverified hardware schedule (610.371278ms)
+✔ Original configuration stays at 16 sheets with unchanged source/profile and every vector (11957.993143ms)
+✔ Custom keeps selected recipe contents unchanged, and modified named content cannot masquerade as a preset (13.692585ms)
+✔ recipe classification is independent of JSON key order; future recipes reject and ordinary custom IDs retain literal settings (13.026015ms)
+✔ workshop: local preference save/load retains package identity without a new preference schema (12.027236ms)
+✔ detailed: local preference save/load retains package identity without a new preference schema (49.851828ms)
+✔ custom: local preference save/load retains package identity without a new preference schema (21.866141ms)
+✔ named packages ignore unrelated inspection and include every edited physical occurrence individually (1150.823632ms)
+✔ Custom selected-only mode honours an explicit existing inspected occurrence (448.953065ms)
+✔ sheet navigation uses exact generated references, never a guessed property/section or absent identity (611.357414ms)
+✔ drawing issue links reuse original evidence, keep optional notes informational and reject stale proof (74.292659ms)
+✔ workshop: draft PDF pages exactly match generated preview and carry preliminary markings (6398.050909ms)
+✔ detailed: draft PDF pages exactly match generated preview and carry preliminary markings (10219.54967ms)
+✔ 1 drawers: package previews count actual generated sheets and quantities (476.410434ms)
+✔ 3 drawers: package previews count actual generated sheets and quantities (689.114795ms)
+✔ 6 drawers: package previews count actual generated sheets and quantities (977.352964ms)
+✔ invalid source, stale applied document and empty Custom cannot expose a current package (13.254862ms)
+✔ version-1 package contents match explicit new reference fixtures without replacing the original profile baseline (883.406651ms)
+✔ fit page contains every A3 corner at desktop, tablet and phone sizes (2.249415ms)
+✔ fit width uses available width and supports keyboard/drag vertical travel without losing paper (0.456029ms)
+✔ pointer-centred zoom preserves the paper point beneath the pointer away from pan limits (0.400487ms)
+✔ manual zoom clamps finite bounds and auto fit can safely fit larger paper below 25% (0.295555ms)
+✔ extreme pan attempts keep a meaningful paper region visible; a fitted small sheet remains centred (0.386747ms)
+✔ resizing preserves the centre paper point and zoom, without mutating input view state (0.387976ms)
+✔ model framing adapts to a narrow linked viewport while preserving round-trip relative zoom (0.532133ms)
+✔ A3 package retains general assembly and carcass sheets alongside all panel details and schedules (335.341704ms)
+✖ GA dimensions distinguish 518 mm overall depth from the 500 mm carcass (167.941668ms)
+✔ asymmetric coordinate markers preserve front, top and right orientation (0.459621ms)
+✔ isometric is linear, parallel and equally foreshortens all three axes (181.045614ms)
+✔ first-angle named views are correctly placed and aligned without mirroring geometry (335.566188ms)
+✔ third-angle named views are correctly placed and aligned without mirroring geometry (293.33104ms)
+✔ orthographic occlusion omits fully hidden outlines and clips partially hidden segments (0.896083ms)
+✔ carcass sheet uses BOM identities, exact panel blanks and quantities (158.231059ms)
+✔ A4 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (1051.754078ms)
+✔ A4 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (1354.88747ms)
+✔ A3 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (860.350999ms)
+✔ A3 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (682.805648ms)
+✔ A2 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (683.950325ms)
+✔ A2 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (642.892924ms)
+✔ A1 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (685.061255ms)
+✔ A1 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (658.695584ms)
+✔ dimension lines, two extension lines and vector arrowheads share exact source references (133.768898ms)
+✔ dimensions and fitting follow engine changes {"width":1100} (121.480003ms)
+✔ dimensions and fitting follow engine changes {"height":1000} (120.12264ms)
+✔ dimensions and fitting follow engine changes {"depth":600} (133.260693ms)
+✔ templates never change engineering projections or imply standards compliance (343.980355ms)
+✔ generation is immutable and missing BOM links/invalid inputs withhold drawings (242.094751ms)
+✔ vector PDF preserves every A3 sheet and exact plotted line coordinates without screenshots (989.108413ms)
+✔ overall depth extension lines originate on actual front and rear component corners (131.810656ms)
+✖ long metadata stays intact in the model and is conservatively abbreviated in the title block (233.055908ms)
+✔ BOM/component disagreement cannot produce misleading component drawings (118.166289ms)
+✔ canonical source and variant identities are summarized without modifying exact engineering bytes (130.593845ms)
+✔ configuration text uses supported source fields; unknown, malformed and non-mm snapshots do not invent defaults (4.468161ms)
+✔ physical and stock orientation summaries preserve signed axes and explicit reversal permissions (12.838796ms)
+✔ review text distinguishes unknown, explicit none, supplied constraints and retained structured values without JSON (0.979784ms)
+✔ all 16 reference drawing sheets print human text, retain 29/87/26, and exclude unverified hardware purchasing (6759.80396ms)
+✔ assembly explosion keeps carcass fixed and translates each drawer rigidly along negative Z (20.238185ms)
+✔ individual panel directions follow construction axes, not random displacement (5.752551ms)
+✔ progressive panel stage waits until complete drawers are extracted (5.201448ms)
+✔ assembly zero/reset offsets preserve all closed coordinates and IDs (3.877136ms)
+✔ panels zero/reset offsets preserve all closed coordinates and IDs (3.345571ms)
+✔ explosion supports 900/850/500/4 with separated final boxes and finite camera bounds (14.129489ms)
+✔ explosion supports 1100/1000/600/4 with separated final boxes and finite camera bounds (8.991791ms)
+✔ explosion supports 900/850/500/3 with separated final boxes and finite camera bounds (6.082294ms)
+✔ explosion supports 900/850/500/1 with separated final boxes and finite camera bounds (2.828136ms)
+✔ activation closes visual opening first, never sums opening and explosion, and restores saved values (7.31988ms)
+✔ mode switching reassembles fully before changing directions, even after rapid reversals (5.063039ms)
+✔ Reset Drawers and Reset Explosion act independently on saved state (4.022471ms)
+✔ parameter/count revisions create fresh plans without deleted IDs or engine/BOM mutations (5.46998ms)
+✔ non-finite explosion inputs fail closed and invalid models have no plan/bounds (3.627856ms)
+✔ 26 source requests have exactly one primary contextual mapping; all 23 former legacy-only requests are accounted for (899.031692ms)
+✔ front gaps/reveals use cropped closed assembly outlines, sufficient adjacent context and verified repeated source measurements (662.799511ms)
+✔ C-C is a true Y=94 mm horizontal section through drawer/carcass panels with cut-only hatching (584.338613ms)
+✔ left/right 12.7 mm side spaces preserve all eight exact source occurrence links and cut-face witness points (557.766121ms)
+✔ A-A and B are reused for all four measured rear spaces and inset without duplicating semantic measurements (551.3839ms)
+✔ 900 mm / 1 drawers: full contextual coverage and unchanged engineering/BOM (300.284534ms)
+✔ 900 mm / 3 drawers: full contextual coverage and unchanged engineering/BOM (555.010891ms)
+✔ 900 mm / 4 drawers: full contextual coverage and unchanged engineering/BOM (497.375828ms)
+✔ 900 mm / 8 drawers: full contextual coverage and unchanged engineering/BOM (712.017272ms)
+✔ 1000 mm / 1 drawers: full contextual coverage and unchanged engineering/BOM (289.400859ms)
+✔ 1000 mm / 3 drawers: full contextual coverage and unchanged engineering/BOM (437.636312ms)
+✔ 1000 mm / 4 drawers: full contextual coverage and unchanged engineering/BOM (494.29657ms)
+✔ 1000 mm / 8 drawers: full contextual coverage and unchanged engineering/BOM (747.271116ms)
+✔ 1100 mm / 1 drawers: full contextual coverage and unchanged engineering/BOM (261.172517ms)
+✔ 1100 mm / 3 drawers: full contextual coverage and unchanged engineering/BOM (442.981615ms)
+✔ 1100 mm / 4 drawers: full contextual coverage and unchanged engineering/BOM (464.243361ms)
+✔ 1100 mm / 8 drawers: full contextual coverage and unchanged engineering/BOM (696.602063ms)
+✔ furniture-workshop / first-angle / A4: readable referenced context without dimension/label/table collisions (388.6301ms)
+✔ furniture-workshop / first-angle / A3: readable referenced context without dimension/label/table collisions (567.174131ms)
+✔ furniture-workshop / first-angle / A2: readable referenced context without dimension/label/table collisions (500.066048ms)
+✔ furniture-workshop / first-angle / A1: readable referenced context without dimension/label/table collisions (374.895051ms)
+✔ furniture-workshop / third-angle / A4: readable referenced context without dimension/label/table collisions (369.516871ms)
+✔ furniture-workshop / third-angle / A3: readable referenced context without dimension/label/table collisions (486.955087ms)
+✔ furniture-workshop / third-angle / A2: readable referenced context without dimension/label/table collisions (550.722469ms)
+✔ furniture-workshop / third-angle / A1: readable referenced context without dimension/label/table collisions (361.543914ms)
+✔ engineering / first-angle / A4: readable referenced context without dimension/label/table collisions (350.608675ms)
+✔ engineering / first-angle / A3: readable referenced context without dimension/label/table collisions (506.911042ms)
+✔ engineering / first-angle / A2: readable referenced context without dimension/label/table collisions (501.636918ms)
+✔ engineering / first-angle / A1: readable referenced context without dimension/label/table collisions (350.39055ms)
+✔ engineering / third-angle / A4: readable referenced context without dimension/label/table collisions (371.997072ms)
+✔ engineering / third-angle / A3: readable referenced context without dimension/label/table collisions (571.634114ms)
+✔ engineering / third-angle / A2: readable referenced context without dimension/label/table collisions (462.697685ms)
+✔ engineering / third-angle / A1: readable referenced context without dimension/label/table collisions (368.92457ms)
+✔ dimension values follow changed height/depth, overlays, gap, drawer depth and unverified side-space input (442.437184ms)
+✔ expanded company title blocks preserve linked view placement and quantity coverage (1256.970398ms)
+✔ equal display grouping checks actual face geometry and splits unequal values rather than trusting old rounded groups (536.432789ms)
+✔ contextual zero reveals are linked coincident-face notes, with no invented zero-length edge (494.83891ms)
+✔ hidden vertical or functional views retain explicit request-level missing coverage and never add FD sheets silently (767.206428ms)
+✔ over-constrained annotations remain traceable and explicitly deferred rather than falsely covered (499.248473ms)
+✔ profiles retain older company settings and explicit diagnostic mode across save/load and numbering changes (1227.736119ms)
+✔ source geometry/BOM, clean GA and purchasing exclusions are unchanged by consolidation (905.89908ms)
+✔ stable source/display/section IDs survive size edits and source reordering; stale and corrupted packages are rejected (7108.005885ms)
+✔ furniture-workshop / first-angle: browser/PDF vector parity for contextual outlines, hatch, dimensions and references (5472.108983ms)
+✔ furniture-workshop / third-angle: browser/PDF vector parity for contextual outlines, hatch, dimensions and references (5032.543785ms)
+✔ engineering / first-angle: browser/PDF vector parity for contextual outlines, hatch, dimensions and references (4618.263056ms)
+✔ engineering / third-angle: browser/PDF vector parity for contextual outlines, hatch, dimensions and references (3685.046874ms)
+✔ reference chest resolves real gaps/reveals/spaces and preserves every physical panel and existing component dimension (678.583103ms)
+✔ all face/edge references resolve to physical panel geometry with stable orientation and source BOM identity (473.42663ms)
+✔ actual clearances are distinct from nominal exact/minimum intent and source assumptions never become supplier specifications (383.613995ms)
+✔ 900 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (601.147466ms)
+✔ 900 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (677.232894ms)
+✔ 900 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (650.972601ms)
+✔ 900 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (816.328169ms)
+✔ 1000 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (515.666713ms)
+✔ 1000 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (591.869967ms)
+✔ 1000 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (738.97349ms)
+✔ 1000 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (879.621553ms)
+✔ 1100 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (554.466702ms)
+✔ 1100 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (638.256156ms)
+✔ 1100 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (629.459325ms)
+✔ 1100 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (795.718342ms)
+✔ changed source overlay/gaps/inset/clearance/setback are measured without substituting nominal edge-gap inputs (621.553918ms)
+✔ shared physical face pairs have one measurement with separate intent checks, not contradictory duplicate dimensions (316.910814ms)
+✔ reordered source arrays preserve the complete plan; changed transient BOM IDs preserve geometric identities (777.714924ms)
+✔ source intent contradictions and missing review evidence remain explicit even with a claimed-valid engineering result (322.682897ms)
+✔ negative, nonparallel, nonoverlapping and unsupported camera relationships produce no invented values (326.480289ms)
+✔ unknown engineering adapters are explicitly unsupported, including functional-only export selection (312.525188ms)
+✔ reference preferences change view/station selection only and proposed overrides cannot become implicit datums (303.387303ms)
+✔ unsupported construction contracts and error-bearing geometry results do not gain inferred functional values (308.347591ms)
+✔ plans and geometry are immutable and changed model/profile/revision inputs invalidate cached relationships (760.920038ms)
+✖ furniture-workshop / first-angle / A4: true reference-edge projections, readable placements and no clipping (124.808489ms)
+✔ furniture-workshop / first-angle / A3: true reference-edge projections, readable placements and no clipping (685.177832ms)
+✔ furniture-workshop / first-angle / A2: true reference-edge projections, readable placements and no clipping (618.220953ms)
+✔ furniture-workshop / first-angle / A1: true reference-edge projections, readable placements and no clipping (635.752954ms)
+✖ furniture-workshop / third-angle / A4: true reference-edge projections, readable placements and no clipping (121.116375ms)
+✔ furniture-workshop / third-angle / A3: true reference-edge projections, readable placements and no clipping (651.682418ms)
+✔ furniture-workshop / third-angle / A2: true reference-edge projections, readable placements and no clipping (652.293118ms)
+✔ furniture-workshop / third-angle / A1: true reference-edge projections, readable placements and no clipping (668.817516ms)
+✖ engineering / first-angle / A4: true reference-edge projections, readable placements and no clipping (115.412329ms)
+✔ engineering / first-angle / A3: true reference-edge projections, readable placements and no clipping (755.13307ms)
+✔ engineering / first-angle / A2: true reference-edge projections, readable placements and no clipping (707.288973ms)
+✔ engineering / first-angle / A1: true reference-edge projections, readable placements and no clipping (687.105601ms)
+✖ engineering / third-angle / A4: true reference-edge projections, readable placements and no clipping (115.15533ms)
+✔ engineering / third-angle / A3: true reference-edge projections, readable placements and no clipping (713.286852ms)
+✔ engineering / third-angle / A2: true reference-edge projections, readable placements and no clipping (671.878305ms)
+✔ engineering / third-angle / A1: true reference-edge projections, readable placements and no clipping (721.263541ms)
+✔ zero separation is a linked coincident-face note and never a fake zero-length dimension (878.670128ms)
+✔ an over-constrained detail reports deferred placement with every required occurrence still traceable (372.559377ms)
+✔ optional functional sheets persist safely and old profiles retain their earlier output (933.799176ms)
+✔ by-sheet-kind: functional-only subset retains source data and correct unique numbering (87.967274ms)
+✔ sequential: functional-only subset retains source data and correct unique numbering (78.197197ms)
+✔ render/PDF boundaries reject altered references, values, source intent, crops, placements and missing coverage (4456.903037ms)
+✔ furniture-workshop / first-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (3007.603316ms)
+✔ furniture-workshop / third-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (2866.169039ms)
+✔ engineering / first-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (2784.256613ms)
+✔ engineering / third-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (2590.305193ms)
+✔ reference carcass: 900 x 500 x 18, 814 side height, 864 internal width (17.488651ms)
+✔ square back has nominal zero edge gap, rear inset and unverified surface hardware (5.612105ms)
+✔ drawer boxes use five non-overlapping panels and separate fronts (3.980868ms)
+✔ parametric change to width (3.643022ms)
+✔ parametric change to height (2.054799ms)
+✔ parametric change to depth (2.606115ms)
+✔ parametric change to all dimensions (1.866034ms)
+✔ carcass thickness changes opening and side height without changing full-width top (2.004239ms)
+✔ box wall, bottom and front thicknesses are independent (2.660398ms)
+✔ configurable runner, back clearance and inset front (2.76054ms)
+✔ BOM includes every component once, aggregates blanks and eight individual runners (2.994513ms)
+✔ deterministic IDs, input immutability and valid assembly references (5.129333ms)
+✔ assumptions cannot be verified without evidence; phase 1 cannot certify manufacture (5.846249ms)
+✔ drawer count is parametric within single-column construction (1.810251ms)
+✔ rejects NaN (0.828683ms)
+✔ rejects infinity (0.927987ms)
+✔ rejects zero thickness (0.496125ms)
+✔ rejects negative gap (0.472033ms)
+✔ rejects excessive gap (0.487798ms)
+✔ rejects impossible opening (0.427649ms)
+✔ rejects shallow carcass (0.418017ms)
+✔ rejects short carcass (0.467943ms)
+✔ rejects fractional count (0.54323ms)
+✔ rejects zero count (0.484632ms)
+✔ rejects resource limit (1.049517ms)
+✔ rejects invalid fixing count (0.532033ms)
+✔ rejects runner side space (0.53453ms)
+✔ rejects runner length (0.4388ms)
+✔ rejects runner height (0.449597ms)
+✔ rejects runner bottom (0.416442ms)
+✔ rejects box interior (0.393523ms)
+✔ rejects back clearances (0.446162ms)
+✔ rejects legacy independent front setback (0.491432ms)
+✔ rejects unsupported overlay (0.424132ms)
+✔ rejects unknown stock (0.40909ms)
+✔ rejects duplicate material (1.075194ms)
+✔ rejects unsupported family (0.457444ms)
+✔ rejects grooved back (0.502023ms)
+✔ rejects overlapping front (1.873442ms)
+✔ intersection checker allows touching but rejects real penetration and duplicates (2.314425ms)
+✔ all four fronts share box pitch, cover boxes, and directly contact box-front faces (4.198695ms)
+✔ rejects review regression: 200 mm front gaps (0.530331ms)
+✔ rejects zero running gap (0.471114ms)
+✔ rejects narrow fronts cannot cover boxes (0.448419ms)
+✔ rejects floating runner (0.393053ms)
+✔ rejects runner wider than mounting space (0.856026ms)
+✔ rejects box bottom outside its front cell (0.464597ms)
+✔ rejects box too high for front cell (0.418546ms)
+✔ rejects insufficient screw attachment area (0.427532ms)
+✔ rejects single back bracket unsupported (0.410078ms)
+✔ rejects off-panel back mounting offset (0.413246ms)
+✔ rejects bottom fixing allowance misses walls (0.407216ms)
+✔ rejects unsupported grooved bottom (0.434662ms)
+✔ detached decorative front is rejected even with zero panel intersections (3.974297ms)
+✔ shifted front with partial contact is still rejected by shared-layout validation (2.920027ms)
+✔ bottom must contact all four walls with its specified full footprint (6.73476ms)
+✔ missing required panel or runner is rejected (4.968793ms)
+✔ runner must touch drawer and cabinet, not float inside the side gap (3.026603ms)
+✔ runner inside back panel and hardware-to-hardware intersections are detected (2.720162ms)
+✔ contact validation distinguishes area contact, penetration, gaps and edge touching (2.688176ms)
+✔ eight back brackets have unique positions and valid back/carcass face anchors (5.117047ms)
+✔ back brackets cannot have displaced, duplicated or off-face anchors (6.089939ms)
+✔ adjustable inset depth maintains direct screw contact (1.868799ms)
+✔ approval evidence invalidates after changing bottom thickness (4.222956ms)
+✔ approval evidence invalidates after changing overall width (3.837552ms)
+✔ approval evidence invalidates after changing runner envelope and space (3.113329ms)
+✔ approval evidence invalidates after changing front gap (3.562819ms)
+✔ approval evidence invalidates after changing back mounting position (4.38642ms)
+✔ approval evidence invalidates after changing bottom fixing count (3.171964ms)
+✔ revision is independent of object key order and verification text (2.267788ms)
+✔ required fixing allowances and hardware definitions cannot be omitted or substituted (10.319899ms)
+✔ unmodelled packing or extra fittings are not silently accepted (5.115544ms)
+✔ reference back bears against all four internal faces without positive-volume intersections (4.860266ms)
+✔ zero-gap back cannot shrink away from its supporting faces even without collision (3.360084ms)
+✔ zero-gap back shifted into the carcass fails collision and contact checks (3.584885ms)
+✔ explicit 0.5 mm back edge clearance is preserved without claiming bearing contact (6.884868ms)
+✔ explicit 1 mm back edge clearance is preserved without claiming bearing contact (2.856191ms)
+✔ explicit 2 mm back edge clearance is preserved without claiming bearing contact (2.893863ms)
+✔ back clearance changes only back-related components, not any drawer geometry or hardware (6.072901ms)
+✔ eight brackets remain individually positioned unverified retention allowances at zero gap (3.353447ms)
+✔ changing back edge clearance invalidates existing approval evidence (3.466257ms)
+✔ invalid back edge clearance -1 cannot produce a BOM (0.439449ms)
+✔ invalid back edge clearance NaN cannot produce a BOM (0.412811ms)
+✔ invalid back edge clearance Infinity cannot produce a BOM (0.352457ms)
+✔ invalid back edge clearance 407 cannot produce a BOM (0.343136ms)
+✔ GA plan has four stable semantic dimensions, explicit source identity and model-space references (394.337307ms)
+✔ {"width":1100} regenerates values/references and rejects a reused stale plan (535.70173ms)
+✔ {"height":1000} regenerates values/references and rejects a reused stale plan (525.571678ms)
+✔ {"depth":600} regenerates values/references and rejects a reused stale plan (515.579916ms)
+✔ position and quantity changes cannot reuse a plan even if the engineering revision string was left unchanged (190.846871ms)
+✔ profile presentation, visibility, numbering and company metadata are all revision-bound (1423.700549ms)
+✔ reordered source arrays retain plan identity, while a valid reusable plan is detached from caller objects (344.21191ms)
+✔ unknown furniture policies and ambiguous/malformed source identities fail closed (161.323006ms)
+✔ hidden supporting views retain all semantic values and identify missing preliminary coverage (1146.650851ms)
+✔ furniture-workshop first-angle A4: dominant isometric, aligned supports, readable disjoint parts list and exact values (1231.17304ms)
+✔ furniture-workshop first-angle A3: dominant isometric, aligned supports, readable disjoint parts list and exact values (778.357261ms)
+✔ furniture-workshop first-angle A2: dominant isometric, aligned supports, readable disjoint parts list and exact values (828.161752ms)
+✔ furniture-workshop first-angle A1: dominant isometric, aligned supports, readable disjoint parts list and exact values (758.529876ms)
+✔ furniture-workshop third-angle A4: dominant isometric, aligned supports, readable disjoint parts list and exact values (1145.677371ms)
+✔ furniture-workshop third-angle A3: dominant isometric, aligned supports, readable disjoint parts list and exact values (926.565223ms)
+✔ furniture-workshop third-angle A2: dominant isometric, aligned supports, readable disjoint parts list and exact values (727.12401ms)
+✔ furniture-workshop third-angle A1: dominant isometric, aligned supports, readable disjoint parts list and exact values (690.75009ms)
+✔ engineering first-angle A4: dominant isometric, aligned supports, readable disjoint parts list and exact values (1179.864561ms)
+✔ engineering first-angle A3: dominant isometric, aligned supports, readable disjoint parts list and exact values (779.267308ms)
+✔ engineering first-angle A2: dominant isometric, aligned supports, readable disjoint parts list and exact values (709.502195ms)
+✔ engineering first-angle A1: dominant isometric, aligned supports, readable disjoint parts list and exact values (741.182346ms)
+✔ engineering third-angle A4: dominant isometric, aligned supports, readable disjoint parts list and exact values (1127.280055ms)
+✔ engineering third-angle A3: dominant isometric, aligned supports, readable disjoint parts list and exact values (814.075847ms)
+✔ engineering third-angle A2: dominant isometric, aligned supports, readable disjoint parts list and exact values (930.791202ms)
+✔ engineering third-angle A1: dominant isometric, aligned supports, readable disjoint parts list and exact values (851.278764ms)
+✔ semantic dimensions project through one adapter without deriving values from isometric lengths (182.023293ms)
+✔ tampered semantic plans, visible dimensions, geometry or profile bindings cannot render or export (2009.847343ms)
+✔ 1 drawers retain source identity, four nominal measures, all occurrences and BOM reconciliation (207.687828ms)
+✔ 3 drawers retain source identity, four nominal measures, all occurrences and BOM reconciliation (218.82543ms)
+✔ 6 drawers retain source identity, four nominal measures, all occurrences and BOM reconciliation (412.8357ms)
+✔ planning leaves engineering geometry/BOM and annotation identities untouched; no manufacturing variants or approvals are invented (189.989144ms)
+✔ PDF preserves semantic dimension values and plan-selected geometry as vector content (1046.900487ms)
+✔ reference groups partition actual 29 occurrences into 4 fronts, 5 carcass and 20 box panels (45.812941ms)
+✔ unregistered identities are explicit Other panels, not inferred from dimensions or names (5.259947ms)
+✔ 900/1: groups conserve source IDs and field-specific proposals conserve geometry/BOM (85.7724ms)
+✔ 900/4: groups conserve source IDs and field-specific proposals conserve geometry/BOM (315.826975ms)
+✔ 900/6: groups conserve source IDs and field-specific proposals conserve geometry/BOM (545.560706ms)
+✔ 900/12: groups conserve source IDs and field-specific proposals conserve geometry/BOM (1740.714928ms)
+✔ 1000/1: groups conserve source IDs and field-specific proposals conserve geometry/BOM (56.138542ms)
+✔ 1000/4: groups conserve source IDs and field-specific proposals conserve geometry/BOM (292.817291ms)
+✔ 1000/6: groups conserve source IDs and field-specific proposals conserve geometry/BOM (604.790276ms)
+✔ 1000/12: groups conserve source IDs and field-specific proposals conserve geometry/BOM (1712.541244ms)
+✔ 1100/1: groups conserve source IDs and field-specific proposals conserve geometry/BOM (65.227806ms)
+✔ 1100/4: groups conserve source IDs and field-specific proposals conserve geometry/BOM (342.229806ms)
+✔ 1100/6: groups conserve source IDs and field-specific proposals conserve geometry/BOM (524.06041ms)
+✔ 1100/12: groups conserve source IDs and field-specific proposals conserve geometry/BOM (1738.860749ms)
+✔ only material may change; unrelated finishes, matching, metadata and IDs are preserved (198.352486ms)
+✔ only grain may change; unrelated finishes, matching, metadata and IDs are preserved (267.279766ms)
+✔ only face:a:requirements may change; unrelated finishes, matching, metadata and IDs are preserved (241.104235ms)
+✔ only face:a:finish may change; unrelated finishes, matching, metadata and IDs are preserved (188.796695ms)
+✔ only face:b:requirements may change; unrelated finishes, matching, metadata and IDs are preserved (197.785769ms)
+✔ only face:b:finish may change; unrelated finishes, matching, metadata and IDs are preserved (185.760746ms)
+✔ only edge:u-min may change; unrelated finishes, matching, metadata and IDs are preserved (195.03858ms)
+✔ only edge:u-max may change; unrelated finishes, matching, metadata and IDs are preserved (193.459518ms)
+✔ only edge:v-min may change; unrelated finishes, matching, metadata and IDs are preserved (188.975006ms)
+✔ only edge:v-max may change; unrelated finishes, matching, metadata and IDs are preserved (178.321882ms)
+✔ material-only library application carries its own pinned metadata but never invents grain, good face or finishes (209.188064ms)
+✔ a supplied verified catalogue entry remains a provisional occurrence proposal, not an approved stock (208.769693ms)
+✔ unknown versus explicit no treatment can be applied to one physical edge without clearing any others (336.436493ms)
+✔ mixed stock/thickness group produces blocking conflicts and cannot partially apply (315.078661ms)
+✔ mirrored group mapping requires individual review; same-size panels never imply orientation compatibility (235.60506ms)
+✔ a/0: selecting the displayed left edge targets its actual stable physical surface (184.80933ms)
+✔ a/90: selecting the displayed left edge targets its actual stable physical surface (214.807179ms)
+✔ a/180: selecting the displayed left edge targets its actual stable physical surface (158.30975ms)
+✔ a/270: selecting the displayed left edge targets its actual stable physical surface (152.401451ms)
+✔ b/0: selecting the displayed left edge targets its actual stable physical surface (169.820326ms)
+✔ b/90: selecting the displayed left edge targets its actual stable physical surface (203.808762ms)
+✔ b/180: selecting the displayed left edge targets its actual stable physical surface (159.503668ms)
+✔ b/270: selecting the displayed left edge targets its actual stable physical surface (160.637239ms)
+✔ empty fields, foreign/duplicate IDs and unsupported fields never create an implicit all-fields proposal (88.067669ms)
+✔ review is invalidated by scope, field, draft, catalogue, synthetic provenance or document changes (711.14416ms)
+✔ stale source dimensions cannot accept a reviewed proposal (113.992987ms)
+✔ merging committed fields back into a draft preserves unselected Advanced edits and removes detached-reference residue (12.449647ms)
+✔ furniture-workshop/first-angle: guided proposals retain source-bound 29/87/26 drawing and variant safeguards (1601.281753ms)
+✔ furniture-workshop/third-angle: guided proposals retain source-bound 29/87/26 drawing and variant safeguards (1404.998071ms)
+✔ engineering/first-angle: guided proposals retain source-bound 29/87/26 drawing and variant safeguards (1266.18571ms)
+✔ engineering/third-angle: guided proposals retain source-bound 29/87/26 drawing and variant safeguards (1249.951997ms)
+✔ scope equivalence compares physical identity sets regardless of order or repeated IDs (1.844327ms)
+✔ equal counts, shared prefixes and mirrored roles never imply the same scope (0.309935ms)
+✔ deduplication retains the first label and exact arrays without modifying active targets (2.038825ms)
+✔ empty choices remain empty and identical empty candidate sets do not invent a selection (0.377902ms)
+✔ 1 drawers: back/front/carcass/box scope choices use actual dynamic role membership (17.889662ms)
+✔ 4 drawers: back/front/carcass/box scope choices use actual dynamic role membership (10.329751ms)
+✔ 5 drawers: back/front/carcass/box scope choices use actual dynamic role membership (7.574617ms)
+✔ a deduplicated selected choice still requires reviewed consent and cannot apply to the other fronts (240.528754ms)
+(node:10979) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ a solid box has nine visible edges; diagnostic mode retains all twelve (11.018029ms)
+✔ a solid foreground panel hides another panel with the same projected extent (1.277152ms)
+✔ partial occlusion clips a source edge into visible intervals, without removing its exposed ends (1.101317ms)
+✔ a narrow occluder between sampling positions still removes its entire covered edge interval (0.784988ms)
+✔ coplanar adjacent panel seams survive with both source identities; overlapping duplicate edges merge (9.278304ms)
+✔ partially overlapping solids retain exposed boundaries and near-coplanar faces are numerically stable (9.461773ms)
+✔ closed four-drawer chest shows each front rim and separation, with no rear or interior edges (417.17146ms)
+✔ 1 drawers: continuous clipping agrees with independent ray tests on source edges and visible fragments (190.690757ms)
+✔ 4 drawers: continuous clipping agrees with independent ray tests on source edges and visible fragments (336.059667ms)
+✔ 8 drawers: continuous clipping agrees with independent ray tests on source edges and visible fragments (649.401868ms)
+✔ furniture-workshop, first-angle: same visible edges, dimensions, stable items and source-bound balloons (355.700652ms)
+✔ furniture-workshop, third-angle: same visible edges, dimensions, stable items and source-bound balloons (356.358915ms)
+✔ engineering, first-angle: same visible edges, dimensions, stable items and source-bound balloons (372.9195ms)
+✔ engineering, third-angle: same visible edges, dimensions, stable items and source-bound balloons (346.07903ms)
+✔ old profiles default to clean output; diagnostic preference persists and invalidates an existing plan (477.195884ms)
+✔ size changes regenerate visible edges and reject stale geometry while retaining dimensions and BOM identities (570.142032ms)
+✔ PDF and browser plot use the same clipped vector segments, with no image objects or hidden wireframe (1201.882393ms)
+✔ catalogue versions are immutable and pinned references survive later library versions (257.483132ms)
+✔ unknown library definitions remain unknown and cannot be selected as specifications (1.877217ms)
+✔ supplied catalogue verification is version/value-bound and never upgrades occurrence approval (95.091316ms)
+✔ catalogue parser rejects duplicate identities, malformed fields and approval overrides (1.954614ms)
+✔ material selections cannot replace engineering stock or conflict with actual nominal thickness (46.459601ms)
+✔ manual edits detach affected references while retaining other pinned face/edge/material definitions (119.458345ms)
+✔ conflicting definitions cannot share a pinned catalogue identity and version across occurrences (100.878044ms)
+✔ library proposals participate in explicit bulk review and never merge unresolved variants (222.8473ms)
+✔ library references survive reviewed geometry rebase as pinned definitions with provisional panel values (98.78214ms)
+✔ pinned references and actual values cannot be edited independently (93.277652ms)
+✔ furniture-workshop: a/0 grain, edge keys and reference dimensions use actual panel axes (1906.379534ms)
+✔ furniture-workshop: a/90 grain, edge keys and reference dimensions use actual panel axes (1504.417506ms)
+✔ furniture-workshop: a/180 grain, edge keys and reference dimensions use actual panel axes (1298.137205ms)
+✔ furniture-workshop: a/270 grain, edge keys and reference dimensions use actual panel axes (1537.838788ms)
+✔ furniture-workshop: b/0 grain, edge keys and reference dimensions use actual panel axes (1308.856791ms)
+✔ furniture-workshop: b/90 grain, edge keys and reference dimensions use actual panel axes (1309.647555ms)
+✔ furniture-workshop: b/180 grain, edge keys and reference dimensions use actual panel axes (1410.406117ms)
+✔ furniture-workshop: b/270 grain, edge keys and reference dimensions use actual panel axes (1474.215592ms)
+✔ engineering: a/0 grain, edge keys and reference dimensions use actual panel axes (1547.264705ms)
+✔ engineering: a/90 grain, edge keys and reference dimensions use actual panel axes (1516.355726ms)
+✔ engineering: a/180 grain, edge keys and reference dimensions use actual panel axes (1515.510043ms)
+✔ engineering: a/270 grain, edge keys and reference dimensions use actual panel axes (1387.101558ms)
+✔ engineering: b/0 grain, edge keys and reference dimensions use actual panel axes (1469.993234ms)
+✔ engineering: b/90 grain, edge keys and reference dimensions use actual panel axes (1526.613773ms)
+✔ engineering: b/180 grain, edge keys and reference dimensions use actual panel axes (1454.999566ms)
+✔ engineering: b/270 grain, edge keys and reference dimensions use actual panel axes (1384.4301ms)
+✔ grain is never inferred from library stock direction or non-directional/unknown properties (1295.693996ms)
+✔ edge unknown, explicit no treatment and specified treatments retain distinct drawing/schedule meanings (744.939497ms)
+✔ explicit matching groups are occurrence-bound, distinct from shared grain direction and remain unverified (6145.792864ms)
+✔ unknown/independent matching and incomplete registration cannot become assumed continuous grain (71.871273ms)
+✔ compact schedule aliases resolve to one pinned library definition per version (636.279768ms)
+✔ library tables/annotations can be hidden without losing bound snapshots or occurrence rows (698.15338ms)
+✔ missing/tampered library legend sheets and lost synthetic labelling are rejected (1413.968289ms)
+✔ invalid view face/rotation references cannot bypass validation by hiding property drawings (665.9355ms)
+✔ equal stock blanks with different library finishes remain distinct manufacturing variants (15.999953ms)
+✔ new drawing annotation switches preserve older saved profile output and reject unsupported overrides (0.604255ms)
+✔ 900 mm/1 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (244.915881ms)
+✔ 900 mm/4 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (681.62948ms)
+✔ 900 mm/6 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (417.264085ms)
+✔ 900 mm/12 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (560.241853ms)
+✔ 1000 mm/1 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (148.323106ms)
+✔ 1000 mm/4 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (264.308792ms)
+✔ 1000 mm/6 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (333.476301ms)
+✔ 1000 mm/12 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (569.069794ms)
+✔ 1100 mm/1 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (152.148488ms)
+✔ 1100 mm/4 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (273.892474ms)
+✔ 1100 mm/6 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (369.811818ms)
+✔ 1100 mm/12 drawers: source geometry, panel IDs, nominal dimensions and allowances survive library drawings (573.812995ms)
+✔ keyed manufacturing annotations and catalogue tables remain vector PDF primitives with fixed printed sizes (3409.80367ms)
+✔ transverse grain remains visible beside keyed edges in narrow rotated views (254.677167ms)
+✔ reusable definitions capture complete staged library metadata rather than discarding supplier/process values (15.221017ms)
+✔ chest/carcass/left: signed/swapped local frames resolve grain in actual assembly axes (449.832207ms)
+✔ chest/carcass/top: signed/swapped local frames resolve grain in actual assembly axes (531.499447ms)
+✔ chest/drawer-1/front: signed/swapped local frames resolve grain in actual assembly axes (493.968307ms)
+✔ reviewed rebase resets a pinned stock definition when actual panel thickness changes (31.925902ms)
+✔ catalogue snapshots pin evidence/status as well as definition and local loads cannot clobber known versions (2.563845ms)
+✔ lipping catalogue proposals identify the treated physical edge without changing nominal blank dimensions (249.565854ms)
+✔ grain and treatment strokes use fixed paper semantic widths across scales and company profiles (1567.722814ms)
+✔ catalogue evidence changes invalidate captured metadata without changing physical variant meaning (13.654038ms)
+✔ catalogue namespace delimiters cannot alias printed physical property references (0.361156ms)
+✔ front face A uses workshop sides; B mirrors horizontal physical edges and flipping twice restores them (6.316234ms)
+✔ signed, rotated and mirrored x-normal panels retain physical face/edge mappings (22.643155ms)
+✔ signed, rotated and mirrored y-normal panels retain physical face/edge mappings (14.85479ms)
+✔ signed, rotated and mirrored z-normal panels retain physical face/edge mappings (14.648931ms)
+✔ diagram rotation moves the selected physical edge and grain without changing the property document (77.720711ms)
+✔ generic banding is incomplete, source-bound and separate from unknown and explicit none (226.472412ms)
+✔ missing treatment specification prevents equivalence even with supplied verified children/parent (11.587513ms)
+✔ project and company edging presets round-trip plain fields and reject injected approval/invalid values (1.307468ms)
+✔ bulk review pins exact occurrence IDs, values and current property snapshot (340.572543ms)
+✔ bulk review cannot survive a geometry change or explicit provisional rebase (158.223899ms)
+✔ single edits require no bulk approval and preserve engineering stock/grade and unedited manufacturing requirements (12.25895ms)
+✔ grouped verified variant display conserves quantities and every underlying occurrence/BOM link (17.832266ms)
+✔ matching unknown/provisional proposals and reference equal blanks never become grouped equivalent parts (95.081784ms)
+✔ engineering/first-angle compact notes and output controls preserve geometry, dimensions and traceability (3495.049916ms)
+✔ engineering/third-angle compact notes and output controls preserve geometry, dimensions and traceability (3176.752017ms)
+✔ furniture-workshop/first-angle compact notes and output controls preserve geometry, dimensions and traceability (3248.10962ms)
+✔ furniture-workshop/third-angle compact notes and output controls preserve geometry, dimensions and traceability (3089.014462ms)
+✔ selected-only output avoids automatic maps for every edited occurrence; detailed output remains available (1382.593889ms)
+✔ new manufacturing profile settings persist, old profile migrations retain detailed output, invalid controls fail (2.010033ms)
+✔ all 29 compact panel maps at A4 preserve nominal scales and avoid annotation clipping (1217.172953ms)
+✔ all 29 compact panel maps at A3 preserve nominal scales and avoid annotation clipping (1259.279937ms)
+✔ all 29 compact panel maps at A2 preserve nominal scales and avoid annotation clipping (1208.957067ms)
+✔ all 29 compact panel maps at A1 preserve nominal scales and avoid annotation clipping (1020.476972ms)
+✔ editing one edge attribute preserves supplied material grade/codes, process notes and good-face identities (12.95014ms)
+✔ detailed property tables can be printed independently of optional panel maps (995.56983ms)
+✔ compact summaries use 2.5 mm printed notes and retain supplied other requirements (1401.307652ms)
+✔ long compact notes continue readably and explicitly identify unlisted treatments as unknown (799.547321ms)
+(node:10994) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✔ Custom uses the actual individual Drawer 1 bottom map when available (1316.392767ms)
+✔ Workshop finds a real grouped bottom drawing rather than an assembly reference (632.939342ms)
+✔ GA references alone never satisfy an individual panel drawing request (741.594658ms)
+✔ unsupported, stale and unknown physical drawing destinations are explicit and do not mutate a package (735.591295ms)
+✔ camera fit projects every actual box corner inside desktop, tablet and phone viewports (7.715503ms)
+✔ initial framing excludes hypothetical travel and is materially closer than the old sphere/envelope (4.660006ms)
+✔ framing reads actual drawer targets and selection while retaining immutable source panels (1.388111ms)
+✔ explosion framing uses existing display offsets and hidden selected layers do not invent a visible part (0.863473ms)
+✔ camera envelope union contains both endpoints and zero viewport sizes stay finite (0.676945ms)
+✔ reference foundation preserves all 29 occurrences and stock BOM; unknown facts stay unknown (114.14054ms)
+✔ x-normal: stable broad faces, four edge surfaces, local/world inverse and actual extents (2.486169ms)
+✔ y-normal: stable broad faces, four edge surfaces, local/world inverse and actual extents (1.373146ms)
+✔ z-normal: stable broad faces, four edge surfaces, local/world inverse and actual extents (2.243446ms)
+✔ explicit signed orientation 1,1,1: physical IDs survive 180-degree rotations and grain follows local U/V (0.845328ms)
+✔ explicit signed orientation -1,-1,1: physical IDs survive 180-degree rotations and grain follows local U/V (0.430622ms)
+✔ explicit signed orientation -1,1,-1: physical IDs survive 180-degree rotations and grain follows local U/V (0.446197ms)
+✔ explicit signed orientation 1,-1,-1: physical IDs survive 180-degree rotations and grain follows local U/V (0.450759ms)
+✔ a quarter-turn maps an explicitly treated physical face/edge to the correct world side without changing IDs (13.225301ms)
+✔ equal-sized verified panels share a property-scoped variant; opposite face finishes split variants but retain a stock blank group (29.870354ms)
+✔ unknown grain never establishes manufacturing equivalence (12.443011ms)
+✔ unknown grainMatching never establishes manufacturing equivalence (8.328012ms)
+✔ unknown material-grade never establishes manufacturing equivalence (47.985773ms)
+✔ unknown face-finish never establishes manufacturing equivalence (27.180824ms)
+✔ unknown face-requirements never establishes manufacturing equivalence (7.95669ms)
+✔ unknown edge-treatment never establishes manufacturing equivalence (7.593749ms)
+✔ unknown otherRequirements never establishes manufacturing equivalence (13.77128ms)
+✔ provisional none, verified none and unassigned are different states; no treatment changes dimensions (21.555364ms)
+✔ stock groups respect material identity, ordered stock axes and reversal constraints without adopting finish equivalence (34.63451ms)
+✔ explicit material differences split manufacturing variants (11.851444ms)
+✔ explicit stockOrientation differences split manufacturing variants (11.428787ms)
+✔ explicit grain differences split manufacturing variants (9.397833ms)
+✔ explicit good-face differences split manufacturing variants (8.753376ms)
+✔ explicit edge differences split manufacturing variants (8.312595ms)
+✔ explicit finish differences split manufacturing variants (8.714967ms)
+✔ explicit other differences split manufacturing variants (7.643973ms)
+✔ matching is explicit, occurrence-bound and not inferred from adjacent drawer fronts (35.912179ms)
+✔ dimension source changes invalidate existing property bindings (8.431695ms)
+✔ position source changes invalidate existing property bindings (9.968017ms)
+✔ material source changes invalidate existing property bindings (6.149951ms)
+✔ orientation source changes invalidate existing property bindings (5.148565ms)
+✔ quantity source changes invalidate existing property bindings (6.934553ms)
+✔ revision source changes invalidate existing property bindings (4.670937ms)
+✔ local frame edits invalidate even provisional properties, and copying or modifying verification records is detected (12.593328ms)
+✔ source and record ordering does not alter topology, variant fingerprints, quantities or plan identity (50.127085ms)
+✔ invalid foreign face is diagnosed and cannot resolve into a manufacturing plan (6.777123ms)
+✔ invalid foreign edge is diagnosed and cannot resolve into a manufacturing plan (7.05543ms)
+✔ invalid duplicate face is diagnosed and cannot resolve into a manufacturing plan (6.348863ms)
+✔ invalid missing edge is diagnosed and cannot resolve into a manufacturing plan (6.510488ms)
+✔ invalid missing panel is diagnosed and cannot resolve into a manufacturing plan (4.295965ms)
+✔ invalid duplicate occurrence is diagnosed and cannot resolve into a manufacturing plan (7.73972ms)
+✔ invalid invalid local basis is diagnosed and cannot resolve into a manufacturing plan (6.085296ms)
+✔ invalid missing evidence is diagnosed and cannot resolve into a manufacturing plan (7.374865ms)
+✔ invalid conflicting face role is diagnosed and cannot resolve into a manufacturing plan (12.319864ms)
+✔ invalid stock substitution is diagnosed and cannot resolve into a manufacturing plan (6.065246ms)
+✔ untrusted malformed document null is rejected (6.030528ms)
+✔ untrusted malformed document {} is rejected (5.858122ms)
+✔ untrusted malformed document {"schemaVersion":2} is rejected (4.779308ms)
+✔ untrusted malformed document {"manufacturingReady":true} is rejected (5.089103ms)
+✔ untrusted malformed document {"panels":[]} is rejected (4.20973ms)
+✔ untrusted malformed document {"status":"approved"} is rejected (6.623138ms)
+✔ nonfinite treatment values, unsupported fields and fabricated release flags are rejected at runtime (9.314381ms)
+✔ demonstration stocks cannot be upgraded by manufacturing metadata; invalid source BOM and geometry are rejected (47.21491ms)
+✔ furniture-workshop/first-angle: manufacturing foundation does not change the 12-page package, 87 dimensions, vector PDF or purchasing exclusions (6641.00777ms)
+✔ furniture-workshop/third-angle: manufacturing foundation does not change the 12-page package, 87 dimensions, vector PDF or purchasing exclusions (5398.190482ms)
+✔ engineering/first-angle: manufacturing foundation does not change the 12-page package, 87 dimensions, vector PDF or purchasing exclusions (5192.088482ms)
+✔ engineering/third-angle: manufacturing foundation does not change the 12-page package, 87 dimensions, vector PDF or purchasing exclusions (3986.944788ms)
+✔ fingerprints are canonical finite JSON identities, not ambiguous string concatenations or authentication (3.569415ms)
+✔ 900 mm: unchanged occurrence identities, exhaustive partitions and source quantity/BOM conservation (50.152831ms)
+✔ 1000 mm: unchanged occurrence identities, exhaustive partitions and source quantity/BOM conservation (38.594715ms)
+✔ 1100 mm: unchanged occurrence identities, exhaustive partitions and source quantity/BOM conservation (31.177137ms)
+✔ 1200 mm: unchanged occurrence identities, exhaustive partitions and source quantity/BOM conservation (34.388616ms)
+✔ verification attribution cannot create distinct variants, but a changed verified definition invalidates a cached plan (29.937664ms)
+✔ single-member matching remains incomplete; foreign faces and non-directional contradictions are invalid (7.21518ms)
+✔ nested treatment unknowns cannot hide behind a verified parent; negative or zero band thickness is rejected (10.256271ms)
+✔ orientation binding catches unreviewed provisional treatment remapping and malformed property arrays stay diagnostic (2.312557ms)
+✔ traceability rows retain all seven actual occurrence, face and edge IDs (4.456616ms)
+✔ 29 panels, both faces and every rotation label the actual displayed physical edge (16.336791ms)
+✔ mirrored and swapped signed frames keep canonical IDs and use existing face-view semantics (2.165251ms)
+✔ Copy all retains every full percent-encoded ID, including very long and Unicode source values (0.921543ms)
+✔ presentation and clipboard formatting do not mutate source geometry, properties or topology (10.446553ms)
+✔ good-face summaries preserve unknown and explicit appearance decisions without implying approval (0.616948ms)
+✔ complete project save/open is an exact round trip without shared mutable records (215.201145ms)
+✔ configuration 1000 × 900 × 550, 3 drawers restores exact engineering source (126.092202ms)
+✔ configuration 1100 × 1050 × 600, 5 drawers restores exact engineering source (232.204143ms)
+✔ configuration 760 × 700 × 480, 2 drawers restores exact engineering source (125.04804ms)
+✔ configuration 900 × 850 × 500, 4 drawers restores exact engineering source (148.262158ms)
+✔ supported non-default construction settings and hardware IDs survive without default substitution (95.328942ms)
+✔ applied product versions, manufacturer identity and per-occurrence differences recover (301.917826ms)
+✔ newer catalogue versions do not substitute applied older pins (174.365737ms)
+✔ self-contained older pins recover even when active library has another namespace (106.281511ms)
+✔ explicit per-occurrence grain matching is preserved alongside face and edge identity (138.394031ms)
+✔ drawing company fields, projection, profile and drawing revision recover independently of saved project revision (86.451201ms)
+✔ draft recovery preserves incomplete text and scopes without changing committed engineering data (136.956989ms)
+✔ applied-only snapshot excludes drafts and all draft-only catalogue pins (168.454372ms)
+✔ synthetic example exit snapshot recovers exact prior applied values (132.040911ms)
+✔ unsafe import rejected: newer schema (89.529276ms)
+✔ unsafe import rejected: missing schema (95.448488ms)
+✔ unsafe import rejected: unknown engineering property (95.573707ms)
+✔ unsafe import rejected: unsupported product family (93.30115ms)
+✔ unsafe import rejected: incompatible engine (100.994974ms)
+✔ unsafe import rejected: wrong units (89.63559ms)
+✔ unsafe import rejected: string dimension (89.137684ms)
+✔ unsafe import rejected: negative dimension (108.477699ms)
+✔ unsafe import rejected: null dimension (81.971283ms)
+✔ unsafe import rejected: overflowed dimension (82.797538ms)
+✔ unsafe import rejected: fractional drawer count (85.229242ms)
+✔ unsafe import rejected: unbounded drawer count (95.583373ms)
+✔ unsafe import rejected: saved engineering revision (109.845428ms)
+✔ unsafe import rejected: stale dimensions (102.761785ms)
+✔ unsafe import rejected: missing physical panel (119.739583ms)
+✔ unsafe import rejected: unknown physical panel (104.594963ms)
+✔ unsafe import rejected: duplicate physical panel (109.058506ms)
+✔ unsafe import rejected: stale panel binding (134.238006ms)
+✔ unsafe import rejected: unrecognised manufacturing requirement (111.229378ms)
+✔ unsafe import rejected: release override (119.421007ms)
+✔ unsafe import rejected: drawing purchase override (124.202424ms)
+✔ unsafe import rejected: missing drawing panel (130.377633ms)
+✔ unsafe import rejected: invalid project revision (100.566861ms)
+✔ unsafe import rejected: unknown top-level data (94.916546ms)
+✔ catalogue recovery rejects missing pinned snapshot (161.624155ms)
+✔ catalogue recovery rejects stale pin fingerprint (171.96438ms)
+✔ catalogue recovery rejects conflicting immutable catalogue version (189.021513ms)
+✔ catalogue recovery rejects removed synthetic provenance (154.335923ms)
+✔ draft recovery rejects different project (178.881485ms)
+✔ draft recovery rejects different source (168.897902ms)
+✔ draft recovery rejects different applied state (145.385833ms)
+✔ draft recovery rejects changed occurrence record (241.176798ms)
+✔ draft recovery rejects missing scope occurrence (171.564588ms)
+✔ draft recovery rejects cross-group guided scope (189.462189ms)
+✔ draft recovery rejects restored review consent (142.949805ms)
+✔ draft recovery rejects unknown draft property (151.392289ms)
+✔ malformed, partial legacy, huge and deeply nested files reject without mutating the current project (169.621352ms)
+✔ geometry, BOM, occurrence variants and every drawing vector regenerate deterministically; reference invariants stay intact (12077.533909ms)
+✔ safe project-based filenames and independent save/drawing revisions (62.575272ms)
+✔ portable JSON excludes derived geometry/BOM snapshots and restores evidence bindings exactly (95.587903ms)
+✔ draft-only incompatible catalogue stock is rejected before replacement (49.477705ms)
+✔ supplied occurrence evidence remains exactly bound after portable binding reconstruction (118.343194ms)
+✔ compact role summaries preserve every occurrence, quantity, BOM, variant and all ten original fields (185.533412ms)
+✔ 1 drawers: role presentation conserves dynamic physical quantities (27.359459ms)
+✔ 3 drawers: role presentation conserves dynamic physical quantities (53.089245ms)
+✔ 5 drawers: role presentation conserves dynamic physical quantities (80.230723ms)
+✔ 12 drawers: role presentation conserves dynamic physical quantities (165.183291ms)
+✔ equal-looking provisional rows remain distinct, including a material and edge exception (118.273591ms)
+✔ verified equivalence never removes individual occurrence access or implies interchangeability (26.687139ms)
+✔ exact catalogue versions and maker codes remain visible when display names match (154.518678ms)
+✔ chest/carcass/top: edge summary uses actual Face A/0 physical mapping (90.683881ms)
+✔ chest/carcass/left: edge summary uses actual Face A/0 physical mapping (86.799724ms)
+✔ chest/carcass/back: edge summary uses actual Face A/0 physical mapping (89.770921ms)
+✔ chest/drawer-1/bottom: edge summary uses actual Face A/0 physical mapping (109.184767ms)
+✔ a/requirements: diagnostic maps only its own physical face (0.625278ms)
+✔ a/finish: diagnostic maps only its own physical face (0.177214ms)
+✔ b/requirements: diagnostic maps only its own physical face (0.206613ms)
+✔ b/finish: diagnostic maps only its own physical face (0.234165ms)
+✔ u-min: nested diagnostics retain exact physical edge identity (0.305969ms)
+✔ u-max: nested diagnostics retain exact physical edge identity (0.158024ms)
+✔ v-min: nested diagnostics retain exact physical edge identity (0.178247ms)
+✔ v-max: nested diagnostics retain exact physical edge identity (0.136596ms)
+✔ material: supported category or safe generic review (0.165954ms)
+✔ material/grade: supported category or safe generic review (0.105148ms)
+✔ material/catalogue: supported category or safe generic review (0.226593ms)
+✔ grain: supported category or safe generic review (0.130626ms)
+✔ stockOrientation: supported category or safe generic review (0.126435ms)
+✔ grainMatching: supported category or safe generic review (0.140475ms)
+✔ otherRequirements: supported category or safe generic review (0.122861ms)
+✔ unsupported/process: supported category or safe generic review (0.231365ms)
+✔ baseline missing values are review warnings, optional fields are informational, never invented blockers (42.548141ms)
+✔ all real source/manufacturing diagnostics remain inspectable and revision-bound (84.395978ms)
+✔ generic matching/process information cannot invent a specific editor destination (34.548355ms)
+✔ stale binding and geometry errors are actual blockers; unsafe field actions are unavailable (70.001592ms)
+✔ invalid design still offers real engineering diagnostics without manufacturing rows (9.475222ms)
+✔ unsupported source references remain in evidence instead of becoming arbitrary panel actions (32.481472ms)
+✔ revision or applied changes invalidate captured navigation without mutating any engineering state (93.364323ms)
+✔ material: valid navigation only focuses controls and preserves source proof (27.386146ms)
+✔ grain: valid navigation only focuses controls and preserves source proof (35.320065ms)
+✔ edge: valid navigation only focuses controls and preserves source proof (42.289824ms)
+✔ face: valid navigation only focuses controls and preserves source proof (29.605127ms)
+✔ finish: valid navigation only focuses controls and preserves source proof (27.117643ms)
+✔ opposite-face navigation focuses the explicit selector, preserving view and valid review consent (0.268943ms)
+✔ schema-v1 Save/Open regenerates equal compact schedule, issues and unchanged reference drawing vectors (13056.149053ms)
+✔ changed engineering evidence invalidates navigation even when geometry revision is unchanged (23.861383ms)
+✔ professional shell defaults on, with the original workspace available explicitly (3.27311ms)
+✔ explicit workspace URLs take precedence over either build-time default (0.491963ms)
+✔ 1 drawers: tree/BOM projection partitions exact physical identities without variants merging (91.437813ms)
+✔ 3 drawers: tree/BOM projection partitions exact physical identities without variants merging (78.829075ms)
+✔ 4 drawers: tree/BOM projection partitions exact physical identities without variants merging (119.514861ms)
+✔ 6 drawers: tree/BOM projection partitions exact physical identities without variants merging (142.814658ms)
+✔ per-occurrence differences, quantities, original ten fields, BOM IDs and pinned variants remain authoritative (202.992662ms)
+✔ stale manufacturing binding withholds applied summaries but retains current nominal physical group identities (56.445337ms)
+✔ invalid source exposes supported issues and withholds tree and BOM rather than retaining an obsolete panel (21.407882ms)
+✔ all inspection navigation uses original revision proof, unknown optional paths remain generic (128.913442ms)
+✔ schema-v1 recovery, BOM, source pins and all 16 drawing vectors regenerate without persisting UI docks (12967.046617ms)
+✔ all 29 physical panels have stable identities and unchanged XYZ bounds after conversion (18.440442ms)
+✔ front negative Z and thin X/Y/Z panel orientations are preserved (6.314051ms)
+✔ global drawer coordinates do not get an extra assembly transform (4.016027ms)
+✔ bounds frame the full assembly including projecting decorative fronts (3.074629ms)
+✔ presentation roles distinguish carcass, boxes, decorative fronts and back (3.480407ms)
+✔ single-panel selection resolves exactly the clicked stable ID (2.722577ms)
+✔ BOM selection highlights all and only its linked panels (2.979419ms)
+✔ stale selections, duplicated IDs and deselection are handled (1.992184ms)
+✔ invalid empty numeric input never yields renderable panels or bounds (1.071885ms)
+✔ invalid fractional count never yields renderable panels or bounds (0.902037ms)
+✔ invalid unsupported count never yields renderable panels or bounds (0.721464ms)
+✔ invalid insufficient height never yields renderable panels or bounds (1.141704ms)
+✔ invalid insufficient depth never yields renderable panels or bounds (0.512655ms)
+✔ even a claimed-valid result with malformed panel geometry is withheld (2.325575ms)
+✔ parameter recalculation uses the engine's current dimensions and does not retain stale boxes (1.939481ms)
+✔ preview uses the nominal zero-gap back and its updated BOM link (3.354973ms)
+✔ the visible application slice adds a physical panel map and ten-field schedule while preserving nominal output (1797.146032ms)
+✔ grain, finish, good face, codes and edge edits update actual properties, their occurrence drawing and schedule (1557.321647ms)
+✔ bulk proposals apply only to explicit occurrence IDs and invalid scopes/specifications fail atomically (143.561819ms)
+✔ explicit none and not specified produce different schedule values and neither creates an edge symbol (844.080626ms)
+✔ geometry changes retain stale data until explicit review; rebasing strips previous verification claims (775.813309ms)
+✔ local saving/loading preserves source binding and rejects corrupt or approval-bearing documents (682.404827ms)
+✔ furniture-workshop/first-angle/A4: actual-scale manufacturing maps and property tables stay clear (1298.310441ms)
+✔ furniture-workshop/first-angle/A3: actual-scale manufacturing maps and property tables stay clear (1385.918594ms)
+✔ furniture-workshop/first-angle/A2: actual-scale manufacturing maps and property tables stay clear (1339.651051ms)
+✔ furniture-workshop/first-angle/A1: actual-scale manufacturing maps and property tables stay clear (823.429611ms)
+✔ furniture-workshop/third-angle/A4: actual-scale manufacturing maps and property tables stay clear (754.287532ms)
+✔ furniture-workshop/third-angle/A3: actual-scale manufacturing maps and property tables stay clear (1184.630153ms)
+✔ furniture-workshop/third-angle/A2: actual-scale manufacturing maps and property tables stay clear (1120.11426ms)
+✔ furniture-workshop/third-angle/A1: actual-scale manufacturing maps and property tables stay clear (486.76345ms)
+✔ engineering/first-angle/A4: actual-scale manufacturing maps and property tables stay clear (466.223933ms)
+✔ engineering/first-angle/A3: actual-scale manufacturing maps and property tables stay clear (622.69961ms)
+✔ engineering/first-angle/A2: actual-scale manufacturing maps and property tables stay clear (612.936472ms)
+✔ engineering/first-angle/A1: actual-scale manufacturing maps and property tables stay clear (506.391221ms)
+✔ engineering/third-angle/A4: actual-scale manufacturing maps and property tables stay clear (465.879049ms)
+✔ engineering/third-angle/A3: actual-scale manufacturing maps and property tables stay clear (555.104254ms)
+✔ engineering/third-angle/A2: actual-scale manufacturing maps and property tables stay clear (748.531221ms)
+✔ engineering/third-angle/A1: actual-scale manufacturing maps and property tables stay clear (501.333769ms)
+✔ all rectangular occurrences can be requested without changing controlling component measurement coverage (299.668938ms)
+✔ captured manufacturing values, notes, symbols, pagination and missing bindings cannot be silently tampered (2030.945292ms)
+✔ long source-bound schedule fields paginate at readable sizes and never duplicate quantities (327.949809ms)
+✔ furniture-workshop/first-angle: manufacturing SVG/PDF vector parity, reference dimensions, tables and synthetic status (3629.508168ms)
+✔ furniture-workshop/third-angle: manufacturing SVG/PDF vector parity, reference dimensions, tables and synthetic status (3363.625534ms)
+✔ engineering/first-angle: manufacturing SVG/PDF vector parity, reference dimensions, tables and synthetic status (3084.316704ms)
+✔ engineering/third-angle: manufacturing SVG/PDF vector parity, reference dimensions, tables and synthetic status (3103.547357ms)
+✔ explicit rebase retains one edited manufacturing map instead of expanding every audit-only change into a drawing (467.659464ms)
+✔ grain sense is preserved in editable drafts and explicit directional proposals draw a single correct arrowhead (482.06134ms)
+✔ 900 mm: visible manufacturing slice retains source identity, dimensions and all core coverage (252.634908ms)
+✔ 1000 mm: visible manufacturing slice retains source identity, dimensions and all core coverage (270.414245ms)
+✔ 1100 mm: visible manufacturing slice retains source identity, dimensions and all core coverage (253.247388ms)
+✔ 1200 mm: visible manufacturing slice retains source identity, dimensions and all core coverage (264.133775ms)
+✔ actual signed local orientation controls which physical edge is marked and the world direction of grain (216.129429ms)
+✔ profiles can hide printable manufacturing maps or schedules while the full data and missing-coverage status remain explicit (381.401787ms)
+✔ supplied finish appearance and additional manufacturing requirements remain visible in source-bound tables (447.549192ms)
+✔ unsupported manufacturing text is retained in the browser and explicitly withholds PDF instead of substituting a material/finish value (2191.508654ms)
+ℹ tests 1135
+ℹ suites 0
+ℹ pass 1113
+ℹ fail 22
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 93567.147508
+
+✖ failing tests:
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:321:33
+✖ furniture-workshop / first-angle: section/browser/PDF vector parity, cut weight, hatches and references (3222.267765ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (content.includes(String(0.45 * pdf_1.MM_TO_PT).slice(0, 10)))
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:342:38)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:321:33
+✖ furniture-workshop / third-angle: section/browser/PDF vector parity, cut weight, hatches and references (3010.315076ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (content.includes(String(0.45 * pdf_1.MM_TO_PT).slice(0, 10)))
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:342:38)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:321:33
+✖ engineering / first-angle: section/browser/PDF vector parity, cut weight, hatches and references (3073.472409ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (content.includes(String(0.45 * pdf_1.MM_TO_PT).slice(0, 10)))
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:342:38)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:321:33
+✖ engineering / third-angle: section/browser/PDF vector parity, cut weight, hatches and references (2926.490732ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (content.includes(String(0.45 * pdf_1.MM_TO_PT).slice(0, 10)))
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:342:38)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:358:25
+✖ expanded title blocks preserve section frames, labels and mandatory functional coverage (157.849296ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   'Sheet viewport cannot fit geometry.'
+  + ]
+  - []
+  
+      at fixture (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:24:22)
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/contextualSections.test.js:364:30)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'Sheet viewport cannot fit geometry.' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (612.839166ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     code: 'poor-utilisation',
+  +     message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.',
+  +     sheetId: 'GA-001',
+  +     viewId: 'ga-isometric'
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:42:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { code: 'poor-utilisation', sheetId: 'GA-001', viewId: 'ga-isometric', message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.' } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (622.603775ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     code: 'poor-utilisation',
+  +     message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.',
+  +     sheetId: 'GA-001',
+  +     viewId: 'ga-isometric'
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:42:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { code: 'poor-utilisation', sheetId: 'GA-001', viewId: 'ga-isometric', message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.' } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (511.116525ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     code: 'poor-utilisation',
+  +     message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.',
+  +     sheetId: 'GA-001',
+  +     viewId: 'ga-isometric'
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:42:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { code: 'poor-utilisation', sheetId: 'GA-001', viewId: 'ga-isometric', message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.' } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:31:37
+✖ furniture-workshop/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (493.291181ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     code: 'poor-utilisation',
+  +     message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.',
+  +     sheetId: 'GA-001',
+  +     viewId: 'ga-isometric'
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:42:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { code: 'poor-utilisation', sheetId: 'GA-001', viewId: 'ga-isometric', message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.' } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:31:37
+✖ engineering/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (506.676868ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     code: 'poor-utilisation',
+  +     message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.',
+  +     sheetId: 'GA-001',
+  +     viewId: 'ga-isometric'
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:42:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { code: 'poor-utilisation', sheetId: 'GA-001', viewId: 'ga-isometric', message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.' } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:31:37
+✖ engineering/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (850.004527ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     code: 'poor-utilisation',
+  +     message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.',
+  +     sheetId: 'GA-001',
+  +     viewId: 'ga-isometric'
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:42:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { code: 'poor-utilisation', sheetId: 'GA-001', viewId: 'ga-isometric', message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.' } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:31:37
+✖ engineering/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (490.081165ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     code: 'poor-utilisation',
+  +     message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.',
+  +     sheetId: 'GA-001',
+  +     viewId: 'ga-isometric'
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:42:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { code: 'poor-utilisation', sheetId: 'GA-001', viewId: 'ga-isometric', message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.' } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:31:37
+✖ engineering/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (432.708458ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + [
+  +   {
+  +     code: 'poor-utilisation',
+  +     message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.',
+  +     sheetId: 'GA-001',
+  +     viewId: 'ga-isometric'
+  +   }
+  + ]
+  - []
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingComposition.test.js:42:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { code: 'poor-utilisation', sheetId: 'GA-001', viewId: 'ga-isometric', message: 'Projected envelope uses less than 14% of its allocated frame; review scale or composition.' } ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingPackage.test.js:217:33
+✖ A4 workshop: full text and dimension extents fit reserved bands and schedule cells (3841.908978ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      'chest/carcass/joint-screws',
+      'chest/carcass/back-screws-1',
+      'chest/carcass/back-screws-2',
+      'chest/carcass/back-screws-3',
+  ...
+      'chest/drawer-10/front-screws',
+  +   'chest/drawer-10/runner-screw',
+  +   's',
+  -   'chest/drawer-10/runner-screws',
+      'chest/drawer-11/box-screws',
+      'chest/drawer-11/front-screws',
+  +   'chest/drawer-11/runner-screw',
+  +   's',
+  -   'chest/drawer-11/runner-screws',
+      'chest/drawer-12/box-screws',
+      'chest/drawer-12/front-screws',
+  +   'chest/drawer-12/runner-screw',
+  +   's'
+  -   'chest/drawer-12/runner-screws'
+    ]
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingPackage.test.js:241:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [
+      'chest/carcass/joint-screws',   'chest/carcass/back-screws-1',
+      'chest/carcass/back-screws-2',  'chest/carcass/back-screws-3',
+      'chest/carcass/back-screws-4',  'chest/carcass/back-screws-5',
+      'chest/carcass/back-screws-6',  'chest/carcass/back-screws-7',
+      'chest/carcass/back-screws-8',  'chest/drawer-1/box-screws',
+      'chest/drawer-1/front-screws',  'chest/drawer-1/runner-screws',
+      'chest/drawer-2/box-screws',    'chest/drawer-2/front-screws',
+      'chest/drawer-2/runner-screws', 'chest/drawer-3/box-screws',
+      'chest/drawer-3/front-screws',  'chest/drawer-3/runner-screws',
+      'chest/drawer-4/box-screws',    'chest/drawer-4/front-screws',
+      'chest/drawer-4/runner-screws', 'chest/drawer-5/box-screws',
+      'chest/drawer-5/front-screws',  'chest/drawer-5/runner-screws',
+      'chest/drawer-6/box-screws',    'chest/drawer-6/front-screws',
+      'chest/drawer-6/runner-screws', 'chest/drawer-7/box-screws',
+      'chest/drawer-7/front-screws',  'chest/drawer-7/runner-screws',
+      'chest/drawer-8/box-screws',    'chest/drawer-8/front-screws',
+      'chest/drawer-8/runner-screws', 'chest/drawer-9/box-screws',
+      'chest/drawer-9/front-screws',  'chest/drawer-9/runner-screws',
+      'chest/drawer-10/box-screws',   'chest/drawer-10/front-screws',
+      'chest/drawer-10/runner-screw', 's',
+      'chest/drawer-11/box-screws',   'chest/drawer-11/front-screws',
+      'chest/drawer-11/runner-screw', 's',
+      'chest/drawer-12/box-screws',   'chest/drawer-12/front-screws',
+      'chest/drawer-12/runner-screw', 's'
+    ],
+    expected: [
+      'chest/carcass/joint-screws',    'chest/carcass/back-screws-1',
+      'chest/carcass/back-screws-2',   'chest/carcass/back-screws-3',
+      'chest/carcass/back-screws-4',   'chest/carcass/back-screws-5',
+      'chest/carcass/back-screws-6',   'chest/carcass/back-screws-7',
+      'chest/carcass/back-screws-8',   'chest/drawer-1/box-screws',
+      'chest/drawer-1/front-screws',   'chest/drawer-1/runner-screws',
+      'chest/drawer-2/box-screws',     'chest/drawer-2/front-screws',
+      'chest/drawer-2/runner-screws',  'chest/drawer-3/box-screws',
+      'chest/drawer-3/front-screws',   'chest/drawer-3/runner-screws',
+      'chest/drawer-4/box-screws',     'chest/drawer-4/front-screws',
+      'chest/drawer-4/runner-screws',  'chest/drawer-5/box-screws',
+      'chest/drawer-5/front-screws',   'chest/drawer-5/runner-screws',
+      'chest/drawer-6/box-screws',     'chest/drawer-6/front-screws',
+      'chest/drawer-6/runner-screws',  'chest/drawer-7/box-screws',
+      'chest/drawer-7/front-screws',   'chest/drawer-7/runner-screws',
+      'chest/drawer-8/box-screws',     'chest/drawer-8/front-screws',
+      'chest/drawer-8/runner-screws',  'chest/drawer-9/box-screws',
+      'chest/drawer-9/front-screws',   'chest/drawer-9/runner-screws',
+      'chest/drawer-10/box-screws',    'chest/drawer-10/front-screws',
+      'chest/drawer-10/runner-screws', 'chest/drawer-11/box-screws',
+      'chest/drawer-11/front-screws',  'chest/drawer-11/runner-screws',
+      'chest/drawer-12/box-screws',    'chest/drawer-12/front-screws',
+      'chest/drawer-12/runner-screws'
+    ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingPackage.test.js:217:33
+✖ A4 engineering: full text and dimension extents fit reserved bands and schedule cells (3243.090002ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      'chest/carcass/joint-screws',
+      'chest/carcass/back-screws-1',
+      'chest/carcass/back-screws-2',
+      'chest/carcass/back-screws-3',
+  ...
+      'chest/drawer-10/front-screws',
+  +   'chest/drawer-10/runner-screw',
+  +   's',
+  -   'chest/drawer-10/runner-screws',
+      'chest/drawer-11/box-screws',
+      'chest/drawer-11/front-screws',
+  +   'chest/drawer-11/runner-screw',
+  +   's',
+  -   'chest/drawer-11/runner-screws',
+      'chest/drawer-12/box-screws',
+      'chest/drawer-12/front-screws',
+  +   'chest/drawer-12/runner-screw',
+  +   's'
+  -   'chest/drawer-12/runner-screws'
+    ]
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingPackage.test.js:241:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [
+      'chest/carcass/joint-screws',   'chest/carcass/back-screws-1',
+      'chest/carcass/back-screws-2',  'chest/carcass/back-screws-3',
+      'chest/carcass/back-screws-4',  'chest/carcass/back-screws-5',
+      'chest/carcass/back-screws-6',  'chest/carcass/back-screws-7',
+      'chest/carcass/back-screws-8',  'chest/drawer-1/box-screws',
+      'chest/drawer-1/front-screws',  'chest/drawer-1/runner-screws',
+      'chest/drawer-2/box-screws',    'chest/drawer-2/front-screws',
+      'chest/drawer-2/runner-screws', 'chest/drawer-3/box-screws',
+      'chest/drawer-3/front-screws',  'chest/drawer-3/runner-screws',
+      'chest/drawer-4/box-screws',    'chest/drawer-4/front-screws',
+      'chest/drawer-4/runner-screws', 'chest/drawer-5/box-screws',
+      'chest/drawer-5/front-screws',  'chest/drawer-5/runner-screws',
+      'chest/drawer-6/box-screws',    'chest/drawer-6/front-screws',
+      'chest/drawer-6/runner-screws', 'chest/drawer-7/box-screws',
+      'chest/drawer-7/front-screws',  'chest/drawer-7/runner-screws',
+      'chest/drawer-8/box-screws',    'chest/drawer-8/front-screws',
+      'chest/drawer-8/runner-screws', 'chest/drawer-9/box-screws',
+      'chest/drawer-9/front-screws',  'chest/drawer-9/runner-screws',
+      'chest/drawer-10/box-screws',   'chest/drawer-10/front-screws',
+      'chest/drawer-10/runner-screw', 's',
+      'chest/drawer-11/box-screws',   'chest/drawer-11/front-screws',
+      'chest/drawer-11/runner-screw', 's',
+      'chest/drawer-12/box-screws',   'chest/drawer-12/front-screws',
+      'chest/drawer-12/runner-screw', 's'
+    ],
+    expected: [
+      'chest/carcass/joint-screws',    'chest/carcass/back-screws-1',
+      'chest/carcass/back-screws-2',   'chest/carcass/back-screws-3',
+      'chest/carcass/back-screws-4',   'chest/carcass/back-screws-5',
+      'chest/carcass/back-screws-6',   'chest/carcass/back-screws-7',
+      'chest/carcass/back-screws-8',   'chest/drawer-1/box-screws',
+      'chest/drawer-1/front-screws',   'chest/drawer-1/runner-screws',
+      'chest/drawer-2/box-screws',     'chest/drawer-2/front-screws',
+      'chest/drawer-2/runner-screws',  'chest/drawer-3/box-screws',
+      'chest/drawer-3/front-screws',   'chest/drawer-3/runner-screws',
+      'chest/drawer-4/box-screws',     'chest/drawer-4/front-screws',
+      'chest/drawer-4/runner-screws',  'chest/drawer-5/box-screws',
+      'chest/drawer-5/front-screws',   'chest/drawer-5/runner-screws',
+      'chest/drawer-6/box-screws',     'chest/drawer-6/front-screws',
+      'chest/drawer-6/runner-screws',  'chest/drawer-7/box-screws',
+      'chest/drawer-7/front-screws',   'chest/drawer-7/runner-screws',
+      'chest/drawer-8/box-screws',     'chest/drawer-8/front-screws',
+      'chest/drawer-8/runner-screws',  'chest/drawer-9/box-screws',
+      'chest/drawer-9/front-screws',   'chest/drawer-9/runner-screws',
+      'chest/drawer-10/box-screws',    'chest/drawer-10/front-screws',
+      'chest/drawer-10/runner-screws', 'chest/drawer-11/box-screws',
+      'chest/drawer-11/front-screws',  'chest/drawer-11/runner-screws',
+      'chest/drawer-12/box-screws',    'chest/drawer-12/front-screws',
+      'chest/drawer-12/runner-screws'
+    ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingProfiles.test.js:46:25
+✖ Engineering profile changes presentation without changing geometry or claiming compliance (1355.695863ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (texts(b.document).some(t => t.includes("compliance not yet verified")))
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawingProfiles.test.js:53:26)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawings.test.js:43:25
+✖ GA dimensions distinguish 518 mm overall depth from the 500 mm carcass (167.941668ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0.1 !== 0.05
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawings.test.js:47:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0.1,
+    expected: 0.05,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawings.test.js:213:25
+✖ long metadata stays intact in the model and is conservatively abbreviated in the title block (233.055908ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    (texts.some(e => e.text.startsWith("WWW") && e.text.endsWith("...")))
+  
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/drawings.test.js:217:26)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:275:37
+✖ furniture-workshop / first-angle / A4: true reference-edge projections, readable placements and no clipping (124.808489ms)
+  AssertionError [ERR_ASSERTION]: Sheet viewport cannot fit geometry.
+      at fixture (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:23:26)
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:280:44)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:275:37
+✖ furniture-workshop / third-angle / A4: true reference-edge projections, readable placements and no clipping (121.116375ms)
+  AssertionError [ERR_ASSERTION]: Sheet viewport cannot fit geometry.
+      at fixture (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:23:26)
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:280:44)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:275:37
+✖ engineering / first-angle / A4: true reference-edge projections, readable placements and no clipping (115.412329ms)
+  AssertionError [ERR_ASSERTION]: Sheet viewport cannot fit geometry.
+      at fixture (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:23:26)
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:280:44)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at ../../../../private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:275:37
+✖ engineering / third-angle / A4: true reference-edge projections, readable placements and no clipping (115.15533ms)
+  AssertionError [ERR_ASSERTION]: Sheet viewport cannot fit geometry.
+      at fixture (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:23:26)
+      at TestContext.<anonymous> (/private/var/folders/j4/_b022x7j06dcsmyt663kvjr80000gn/T/draftelm-furniture-tests-bWKnUy/tests/functionalDimensions.test.js:280:44)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

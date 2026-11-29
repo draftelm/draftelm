@@ -1,0 +1,100 @@
+Captured 1590-material.png
+Captured 1590-material-advanced.png
+Captured 1590-material-advanced-fields.png
+Captured 1590-edging.png
+Captured 1590-edging-advanced.png
+Captured 1590-edging-advanced-fields.png
+Captured 1590-full-advanced.png
+Captured 1590-technical.png
+Captured 1590-review.png
+Captured 1590-bom.png
+Captured 1590-schedule.png
+Captured 1590-selected-specification.png
+Captured 1590-issues.png
+Captured 1590-issues-expanded.png
+PASS: 1590: focused properties exclude unrelated controls; full editor, all ten fields, BOM/Schedule/Issues, trace/review and one retained model
+Captured 1440-material.png
+Captured 1440-material-advanced.png
+Captured 1440-material-advanced-fields.png
+Captured 1440-edging.png
+Captured 1440-edging-advanced.png
+Captured 1440-edging-advanced-fields.png
+Captured 1440-full-advanced.png
+Captured 1440-technical.png
+Captured 1440-review.png
+Captured 1440-bom.png
+Captured 1440-schedule.png
+Captured 1440-selected-specification.png
+Captured 1440-issues.png
+Captured 1440-issues-expanded.png
+PASS: 1440: focused properties exclude unrelated controls; full editor, all ten fields, BOM/Schedule/Issues, trace/review and one retained model
+Captured 1024-material.png
+Captured 1024-material-advanced.png
+Captured 1024-material-advanced-fields.png
+Captured 1024-edging.png
+Captured 1024-edging-advanced.png
+Captured 1024-edging-advanced-fields.png
+Captured 1024-full-advanced.png
+Captured 1024-technical.png
+Captured 1024-review.png
+Captured 1024-bom.png
+Captured 1024-schedule.png
+Captured 1024-selected-specification.png
+Captured 1024-issues.png
+Captured 1024-issues-expanded.png
+PASS: 1024: focused properties exclude unrelated controls; full editor, all ten fields, BOM/Schedule/Issues, trace/review and one retained model
+Captured 390-material.png
+Captured 390-material-advanced.png
+Captured 390-material-advanced-fields.png
+Captured 390-edging.png
+Captured 390-edging-advanced.png
+Captured 390-edging-advanced-fields.png
+Captured 390-full-advanced.png
+Captured 390-technical.png
+Captured 390-review.png
+Captured 390-bom.png
+ExpectError: expect(locator).toHaveCount(expected) failed
+
+Locator:  getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]')
+Expected: 4
+Received: 12
+Timeout:  5000ms
+
+Call log:
+  - Expect "toHaveCount" getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]') with timeout 5000ms
+  - waiting for getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]')
+    14 × locator resolved to 12 elements
+       - unexpected value "12"
+
+    at captureRawStack (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright-core/lib/coreBundle.js:9551:17)
+    at callMatcherAsStep (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13342:57)
+    at Object.toHaveCount (/private/tmp/draftelm-5ux5b-tools/node_modules/playwright/lib/matchers/expect.js:13334:23)
+    at verifyAdvancedInspection (/Users/robertadzimidaite/Desktop/draftelm/scripts/verify-advanced-inspection.mjs:20:401)
+    at async file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-advanced-inspection.mjs:26:13 {
+  matcherResult: {
+    actual: 12,
+    expected: 4,
+    message: 'expect(locator).toHaveCount(expected) failed\n' +
+      '\n' +
+      "Locator:  getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]')\n" +
+      'Expected: 4\n' +
+      'Received: 12\n' +
+      'Timeout:  5000ms\n' +
+      '\n' +
+      'Call log:\n' +
+      `  - Expect "toHaveCount" getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]') with timeout 5000ms\n` +
+      "  - waiting for getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]')\n" +
+      '    14 × locator resolved to 12 elements\n' +
+      '       - unexpected value "12"\n',
+    name: 'toHaveCount',
+    pass: false,
+    log: [
+      `  - Expect "toHaveCount" getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]') with timeout 5000ms`,
+      "  - waiting for getByRole('dialog', { name: 'Full manufacturing inspection', exact: true }).locator('[data-inspection-panel]')",
+      '    14 × locator resolved to 12 elements',
+      '       - unexpected value "12"'
+    ],
+    timeout: 5000,
+    ariaSnapshot: undefined
+  }
+}

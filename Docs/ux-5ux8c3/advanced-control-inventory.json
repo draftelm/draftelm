@@ -1,0 +1,203 @@
+{
+  "phase": "5UX.8C.3",
+  "controlFamilies": [
+    {
+      "id": "A01",
+      "family": "Material description",
+      "classification": "Frequent; Basic duplicate",
+      "previousAccess": "Basic Material / full Advanced material input",
+      "implementedAccess": "Material details; same draft input"
+    },
+    {
+      "id": "A02",
+      "family": "Manufacturer material codes",
+      "classification": "Frequent advanced",
+      "previousAccess": "Bottom of full Advanced references",
+      "implementedAccess": "Material details, before reusable definitions"
+    },
+    {
+      "id": "A03",
+      "family": "Versioned target selection and reviewed preset staging",
+      "classification": "Setup; explicit replacement",
+      "previousAccess": "Advanced target library selector / review / staging",
+      "implementedAccess": "Related Material / Edging / Finish property group"
+    },
+    {
+      "id": "A04",
+      "family": "Immutable reusable version creation: name, owner, project/company scope",
+      "classification": "Large structured form",
+      "previousAccess": "Inline creator disclosure",
+      "implementedAccess": "Related category \u2192 focused definition dialog; local form state retained"
+    },
+    {
+      "id": "A05",
+      "family": "Supplied grade, appearance, maker/supplier references",
+      "classification": "Rare supplied overrides",
+      "previousAccess": "Creator \u2192 optional metadata disclosure",
+      "implementedAccess": "Direct fields inside definition dialog; existing blank override semantics"
+    },
+    {
+      "id": "A06",
+      "family": "Stock axis and reversal constraint",
+      "classification": "Rare engineering configuration",
+      "previousAccess": "Material creator \u2192 optional metadata",
+      "implementedAccess": "Same definition dialog; supplied constraints only; no geometry editing"
+    },
+    {
+      "id": "A07",
+      "family": "Treatment/finish process reference",
+      "classification": "Rare supplied configuration",
+      "previousAccess": "Creator \u2192 optional metadata",
+      "implementedAccess": "Direct process reference in applicable definition dialog"
+    },
+    {
+      "id": "A08",
+      "family": "Grain direction and direction sense",
+      "classification": "Frequent / advanced sense",
+      "previousAccess": "Mixed material/grain fields plus references bottom",
+      "implementedAccess": "Grain details; same physical local-axis semantics"
+    },
+    {
+      "id": "A09",
+      "family": "Matching state, group, sequence, face, U/V origins and registration turn",
+      "classification": "Large optional requirement",
+      "previousAccess": "Full Advanced \u2192 matching disclosure",
+      "implementedAccess": "Grain details \u2192 matching group open by default; remains unverified"
+    },
+    {
+      "id": "A10",
+      "family": "Face flip, diagram turn, exact edge selection and physical lengths",
+      "classification": "Frequent shared orientation",
+      "previousAccess": "Full Advanced diagram",
+      "implementedAccess": "Related focused groups or full editor; same E/M presentation state"
+    },
+    {
+      "id": "A11",
+      "family": "All face roles and good-face criterion",
+      "classification": "Frequent; Basic duplicate",
+      "previousAccess": "Full Advanced Face A/B fieldset",
+      "implementedAccess": "Faces details; opposite-face values retained"
+    },
+    {
+      "id": "A12",
+      "family": "Surface finish state, own reference, exact version and definition",
+      "classification": "Frequent; Basic duplicate",
+      "previousAccess": "Full Advanced face fieldset mixed with appearance",
+      "implementedAccess": "Finish details; same per-face draft; target authoring forms retained"
+    },
+    {
+      "id": "A13",
+      "family": "Edge unknown / none / band / lipping / other and code",
+      "classification": "Frequent; Basic duplicate",
+      "previousAccess": "Full Advanced edge fieldset",
+      "implementedAccess": "Edging details; same selected physical key"
+    },
+    {
+      "id": "A14",
+      "family": "Nominal edge thickness, treatment material, appearance and process",
+      "classification": "Frequent advanced",
+      "previousAccess": "Below library/preset tools in full edge fieldset",
+      "implementedAccess": "Edging details before reuse tools; no allowances"
+    },
+    {
+      "id": "A15",
+      "family": "Legacy replaceable edging presets: name, scope, save, load, selection",
+      "classification": "Compatibility tools",
+      "previousAccess": "Full Advanced edge \u2192 local preset disclosure",
+      "implementedAccess": "Edging details / full editor; no migration to immutable catalogue"
+    },
+    {
+      "id": "A16",
+      "family": "Supplied grades, matching/process evidence, other requirements",
+      "classification": "Read only; source evidence",
+      "previousAccess": "Bottom full Advanced reference payload",
+      "implementedAccess": "Details properties \u2192 readable additional requirements / exact optional evidence"
+    },
+    {
+      "id": "A17",
+      "family": "Exact occurrence, faces, edges, axes and normals / copy",
+      "classification": "Rare technical identity",
+      "previousAccess": "Existing traceability dialog",
+      "implementedAccess": "Same dialog from related advanced orientation or applied inspection details"
+    },
+    {
+      "id": "A18",
+      "family": "Exact Advanced wider scope and bulk review",
+      "classification": "Occasional / overrides",
+      "previousAccess": "Full editor bottom scope disclosure",
+      "implementedAccess": "Retained scope disclosure and target count in focused/full Advanced"
+    },
+    {
+      "id": "A19",
+      "family": "All-fields before/after, conflicts, exact confirmation, Apply",
+      "classification": "Mandatory safeguard",
+      "previousAccess": "Existing Advanced review region",
+      "implementedAccess": "Unchanged command and review region; hidden-category fields still reviewed explicitly"
+    },
+    {
+      "id": "A20",
+      "family": "Per-panel draft history / Restore / Basic field mask",
+      "classification": "Mandatory safeguard",
+      "previousAccess": "Existing form and Basic proposal owners",
+      "implementedAccess": "Same owners; no duplication or automatic field broadening"
+    },
+    {
+      "id": "I01",
+      "family": "BOM identities, quantities, material/variant summaries, hardware",
+      "classification": "Inspection",
+      "previousAccess": "Full table / nested row source",
+      "implementedAccess": "Same table; direct applied specifications; exact source retained"
+    },
+    {
+      "id": "I02",
+      "family": "All ten applied business fields, face/edge/matching/other requirements",
+      "classification": "Inspection",
+      "previousAccess": "Wide schedule table; return to editor for detail",
+      "implementedAccess": "Table retained plus ten-field selected specification and readable requirement notes"
+    },
+    {
+      "id": "I03",
+      "family": "Issues severity/category, exact affected sets and evidence",
+      "classification": "Inspection",
+      "previousAccess": "Category \u2192 issue disclosure \u2192 action",
+      "implementedAccess": "Open diagnostics within selected category; filters correctly constrain action list, not diagnostic authority"
+    },
+    {
+      "id": "I04",
+      "family": "Search, group/role filter, row reveal and bidirectional selection",
+      "classification": "Inspection",
+      "previousAccess": "Full inspection / compact dock",
+      "implementedAccess": "Same filter owners / callbacks; selected row/specification follow actual active ID"
+    },
+    {
+      "id": "I05",
+      "family": "Linked 3D and desktop table focus",
+      "classification": "Inspection layout",
+      "previousAccess": "Fixed split, existing phone switch",
+      "implementedAccess": "Optional full table width and same retained live model; no new canvas"
+    },
+    {
+      "id": "I06",
+      "family": "Exact panel drawing / return",
+      "classification": "Inspection navigation",
+      "previousAccess": "Editor shortcut only",
+      "implementedAccess": "Inspection specification \u2192 same existing drawing request \u2192 prior inspection context"
+    }
+  ],
+  "owners": {
+    "selection": "FurnitureProjectSession",
+    "applied/catalogue/views": "PanelManufacturingEditor",
+    "draft/history/Advanced review": "PanelPropertyForm",
+    "Basic mask/scope/review": "GuidedPanelSetup",
+    "definition-local unfinished values": "CataloguePresetPicker",
+    "inspection filters/layout/tab": "FullInspection / UnifiedInspectionDock",
+    "engineering authorities": "unchanged domain modules"
+  },
+  "unsupportedAuthoring": [
+    "Arbitrary per-panel dimensions",
+    "Assembly properties / invented multi-edit",
+    "Direct approval / authenticated source verification",
+    "New additional-requirements authoring beyond existing read-only source",
+    "Cutting/finished dimensions, machining, XYZ, nesting, Customer generation"
+  ]
+}

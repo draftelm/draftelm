@@ -1,0 +1,995 @@
+ Furniture Workshop - preliminary drawing
+ISOMETRIC | 1:10
+TOP | 1:20
+Assembly parts list - scoped quantities
+Parallel isometric; solid panel hidden edges removed.
+Nominal closed geometry only. No tolerances or manufacturing instructions supplied.
+2
+1
+FRONT | 1:20
+RIGHT SIDE | 1:20
+    850 Carcass 500
+         900
+        Overall 518
+              Item
+Description
+Drawer assembly Sheet DS-001
+Qty
+BOM / size / material
+      1
+Carcass assembly Sheet CS-001
+1
+Assembly (5 panels each)
+     2
+4
+Assembly (6 panels each)
+   PROJECT
+DRAFTELM
+ASSEMBLY / COMPONENT
+Drawer chest - General assembly
+DRAWING NUMBER
+DRF-CD-GA-001
+     REVISION
+A
+UNITS
+mm
+SCALE
+iso 1:10 primary; 1:20 orthographic
+PROJECTION
+THIRD-ANGLE
+SHEET
+1/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+EXPLODED ISOMETRIC | 1:20
+Assembly parts list - scoped quantities
+     Item
+Description
+Qty
+BOM / size / material
+     1
+Drawer assembly Sheet DS-001
+4
+Assembly (6 panels each)
+         2
+Inset square-cut back - rear
+1
+bom-3
+864 x 814 x 6 mm demo-plywood
+        3
+Carcass base - bottom
+1
+bom-1
+900 x 500 x 18 mm demo-sheet
+       4
+Carcass side - left
+1
+bom-2
+814 x 500 x 18 mm demo-sheet
+         5
+Carcass side - right
+1
+bom-2
+814 x 500 x 18 mm demo-sheet
+ 6
+        6
+Carcass top - top
+1
+bom-1
+900 x 500 x 18 mm demo-sheet
+    2
+  4
+     3
+5
+ Presentation offsets only; 0 balloons unplaced; 4 unresolved visibility/overlap diagnostics. Existing panel geometry only; no joint, fixing or assembly-process specification.
+1
+   PROJECT
+DRAFTELM
+ASSEMBLY / COMPONENT
+Exploded assembly - carcass panels and rigid drawer g...
+DRAWING NUMBER
+DRF-CD-EA-001
+     REVISION
+A
+UNITS
+mm
+SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+SHEET
+2/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+EXPLODED ISOMETRIC | 1:10
+Assembly parts list - scoped quantities
+    4
+5
+Item
+Description
+Drawer box front/rear - front
+Qty
+BOM / size / material
+        1
+Drawer bottom - bottom
+1
+bom-6
+838.6 x 400 x 6 mm demo-plywood
+      2
+1
+bom-8
+814.6 x 124 x 12 mm demo-plywood
+      3
+Separate drawer front - front
+1
+bom-9
+896 x 209.25 x 18 mm demo-sheet
+         4
+Drawer side - left
+1
+bom-7
+400 x 124 x 12 mm demo-plywood
+       5
+Drawer box front/rear - rear
+1
+bom-8
+814.6 x 124 x 12 mm demo-plywood
+        6
+Drawer side - right
+1
+bom-7
+400 x 124 x 12 mm demo-plywood
+      ASSEMBLED ISOMETRIC | 1:10
+       1
+   2
+6
+3
+    Presentation offsets only; 0 balloons unplaced; 0 unresolved visibility/overlap diagnostics.
+Qty 4 existing panel-layout equivalents; list quantities are per drawer. No fixing or machining details.
+   PROJECT
+DRAFTELM
+ASSEMBLY / COMPONENT
+Drawer subassembly - qty 4
+DRAWING NUMBER
+DRF-CD-DS-001
+     REVISION
+A
+PRELIMINARY - NOT FOR MANUFACTURE
+UNITS
+mm
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+SHEET
+3/16
+FORMAT
+A3 landscape
+       
+ Furniture Workshop - preliminary drawing
+ASSEMBLED ISOMETRIC | 1:10
+Assembly parts list - scoped quantities
+    Description
+Inset square-cut back - rear
+BOM / size / material
+       1
+1
+bom-3
+864 x 814 x 6 mm demo-plywood
+      2
+Carcass base - bottom
+1
+bom-1
+900 x 500 x 18 mm demo-sheet
+       Presentation offsets only; 0 balloons unplaced; 0 unresolved visibility/overlap diagnostics. Existing panel geometry; section A-A / detail B: SC-001. No fixing specifications.
+Item
+3
+Carcass side - left
+EXPLODED ISOMETRIC | 1:20
+Qty
+ 1
+bom-2
+814 x 500 x 18 mm demo-sheet
+      4
+Carcass side - right
+1
+bom-2
+814 x 500 x 18 mm demo-sheet
+     5
+Carcass top - top
+1
+bom-1
+900 x 500 x 18 mm demo-sheet
+  5
+     3
+1
+     24
+   PROJECT
+DRAFTELM
+ASSEMBLY / COMPONENT
+Carcass subassembly - qty 1
+DRAWING NUMBER
+DRF-CD-CS-001
+     REVISION
+A
+UNITS
+mm
+SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+SHEET
+4/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+SECTION A-A - LOOKING -X | 1:5
+TOP - CUTTING PLANE | 1:20
+                                    REF 3
+             Cut: hatch; retained: thin edges.
+Detail B: SC-001; REF source measurements.
+Assembly context: CS-001. Measured REF dimensions repeat existing source relationships; see functional coverage for complete relationship mapping. 0 contextual placement diagnostics. Hatching denotes actual intersected panels only; no material layers inferred.
+From A-A: SC-001. Crop limits are not physical edges.
+REF measured geometry; no tolerance or fixing specification. Actual rear space; source minimum 10 mm (unverified).
+B
+A-A: SC-001; arrows look toward -X.
+DETAIL B - LOWEST DRAWER / BACK / BASE | 1:2
+4x REF 84
+Rear
+Back
+Base
+A
+A
+REF 10
+  PROJECT
+DRAFTELM
+ ASSEMBLY / COMPONENT
+SC-001 - Assembly section A-A and contextual detail
+DRAWING NUMBER
+DRF-CD-SC-001
+REVISION
+A
+  UNITS
+mm
+ SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+  SHEET
+5/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+CLOSED FRONT - CONTEXT REFERENCES | 1:10
+DETAIL D - FRONT GAP | 1:2.5
+              D
+       CC
+E
+      REF 2
+REF 2
+3x REF 3
+Cut C-C looks down; enlarged references on FC sheets. D: FC-001; E: FC-001; F: FC-001; C-C: FC-002
+Crop limits are not physical edges.
+Closed assembly; measured reveals / gaps. From FRONT: FC-001.
+Crop limits are not physical edges.
+Closed assembly; measured reveals / gaps. From FRONT: FC-001.
+Measured geometry; shared REF values link verified equal source relationships. No tolerances, datums or hardware installation specification. 0 functional annotation placements deferred on this sheet.
+F
+Crop limits are not physical edges.
+Closed assembly; measured reveals / gaps. From FRONT: FC-001.
+DETAIL E - LOWER LEFT REVEALS | 1:2
+DETAIL F - UPPER RIGHT REVEALS | 1:2
+4x REF 2
+4x REF 2
+  PROJECT
+DRAFTELM
+ ASSEMBLY / COMPONENT
+FC-001 - Contextual functional relationships
+DRAWING NUMBER
+DRF-CD-FC-001
+REVISION
+A
+  UNITS
+mm
+ SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+  SHEET
+6/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+SECTION C-C - LOOKING DOWN (-Y) | 1:10
+DETAIL I - LEFT BOX / CARCASS SPACE | 1:1
+DETAIL J - RIGHT BOX / CARCASS SPACE | 1:1
+4x REF 12.7
+4x REF 12.7
+                       I
+     J
+     Cut material hatched; uncut edges thin. I: FC-002; J: FC-002
+Crop limits are not physical edges. Outer: carcass side. Inner: drawer side. From C-C: FC-002.
+Crop limits are not physical edges. Outer: carcass side. Inner: drawer side. From C-C: FC-002.
+Measured geometry; shared REF values link verified equal source relationships. No tolerances, datums or hardware installation specification. 0 functional annotation placements deferred on this sheet.
+  PROJECT
+DRAFTELM
+ ASSEMBLY / COMPONENT
+FC-002 - Contextual functional relationships
+DRAWING NUMBER
+DRF-CD-FC-002
+REVISION
+A
+  UNITS
+mm
+ SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+  SHEET
+7/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+Carcass base / Carcass top | 1:10
+Carcass side | 1:10
+Inset square-cut back | 1:10
+        500
+500
+814
+    Thickness 18 mm (normal to face)
+Qty 2
+Material: demo-sheet
+All 2 unique part IDs: bom-1 in schedule.
+Nominal blank; bound panel properties are separate.
+Thickness 18 mm (normal to face)
+Qty 2
+Material: demo-sheet
+All 2 unique part IDs: bom-2 in schedule.
+Nominal blank; bound panel properties are separate.
+Thickness 6 mm (normal to face)
+Qty 1
+Material: demo-plywood
+All 1 unique part IDs: bom-3 in schedule.
+Nominal blank; bound panel properties are separate.
+Nominal blank dimensions; linked thickness is normal to face. No finished sizes or tolerances supplied.
+900
+814
+864
+  PROJECT
+DRAFTELM
+ ASSEMBLY / COMPONENT
+Carcass components
+DRAWING NUMBER
+DRF-CD-CP-001
+REVISION
+A
+  UNITS
+mm
+ SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+  SHEET
+8/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+Drawer bottom | 1:10
+Drawer side | 1:5
+Drawer box front/rear | 1:10
+      400
+124
+124
+   Thickness 6 mm (normal to face)
+Qty 4
+Material: demo-plywood
+All 4 unique part IDs: bom-6 in schedule.
+Nominal blank; bound panel properties are separate.
+Thickness 12 mm (normal to face)
+Qty 8
+Material: demo-plywood
+All 8 unique part IDs: bom-7 in schedule.
+Nominal blank; bound panel properties are separate.
+Thickness 12 mm (normal to face)
+Qty 8
+Material: demo-plywood
+All 8 unique part IDs: bom-8 in schedule.
+Nominal blank; bound panel properties are separate.
+Nominal blank dimensions; linked thickness is normal to face. No finished sizes or tolerances supplied.
+838.6
+400
+814.6
+  PROJECT
+DRAFTELM
+ ASSEMBLY / COMPONENT
+Panel components
+DRAWING NUMBER
+DRF-CD-CP-002
+REVISION
+A
+  UNITS
+mm
+ SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+  SHEET
+9/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+Separate drawer front | 1:2.5
+    209.25
+  Thickness 18 mm (normal to face)
+Qty 4
+Material: demo-sheet
+All 4 unique part IDs: bom-9 in schedule.
+Nominal blank; bound panel properties are separate.
+Nominal blank dimensions; linked thickness is normal to face. No finished sizes or tolerances supplied.
+896
+  PROJECT
+DRAFTELM
+ ASSEMBLY / COMPONENT
+Panel components
+DRAWING NUMBER
+DRF-CD-CP-003
+REVISION
+A
+  UNITS
+mm
+ SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+  SHEET
+10/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+PHYSICAL PANEL / LOCAL FACE MAP | FACE A / 0 deg | 1:2.5
+   E4
+FACE A VIEW
+E3
+E1
+E2
+  REF 209.25
+ Thickness 18 mm (normal to face) chest/drawer-1/front
+A: local T=0; B: opposite broad face. U: +X; V: +Y; T: +Z.
+REF dimensions repeat the nominal component measurements.
+Edge strips are symbols; no thickness deduction.
+Displayed face A; diagram turn 0 deg. Physical edge IDs unchanged.
+Edge keys: E1=u-min; E2=u-max; E3=v-min; E4=v-max. * = assigned treatment. Grain arrow = explicit local pattern; continuity is not inferred.
+Material / code: demo-sheet; Code: Not specified; Grade: Not specified [P] Grain (local axes): Not specified
+Face A requirements: Not specified
+Face A finish: Not specified
+Face B requirements: Not specified
+Face B finish: Not specified
+Unlisted edge treatments: Not specified
+Compact summary; detailed process/material fields retained in source properties and optional tables.
+Compact property presentation; full source-bound properties retained. P = provisional; V = supplied record only. No manufacturing or purchasing approval. Finished dimensions: Not specified.
+REF 896
+  PROJECT
+DRAFTELM
+ ASSEMBLY / COMPONENT
+Manufacturing panel: chest/drawer-1/front
+DRAWING NUMBER
+DRF-CD-MP-001
+REVISION
+A
+  UNITS
+mm
+ SCALE
+See individual views
+PROJECTION
+THIRD-ANGLE
+  SHEET
+11/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+Panel manufacturing schedule - preliminary
+ Part number
+  Description / occurrence
+    Not specified
+ Inset square-cut back chest/carcass/back BOM bom-3
+  Not specified
+ Carcass base chest/carcass/base BOM bom-1
+  Not specified
+ Carcass side chest/carcass/left BOM bom-2
+  Not specified
+ Carcass side chest/carcass/right BOM bom-2
+  Not specified
+ Carcass top chest/carcass/top BOM bom-1
+  Not specified
+ Drawer bottom chest/drawer-1/bottom BOM bom-6
+  Not specified
+ Drawer box front/rear chest/drawer-1/box-front BOM bom-8
+  Not specified
+ Separate drawer front chest/drawer-1/front BOM bom-9
+ Not specified
+ Drawer side chest/drawer-1/left BOM bom-7
+                               P = provisional / unverified; V = supplied verification record only. No manufacturing or purchasing approval. Finished dimensions: Not specified.
+Qty
+1
+1
+1
+1
+1
+1
+1
+1
+1
+L x W x T (mm)
+864 x 814 x 6
+900 x 500 x 18
+900 x 500 x 18
+Material / code
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+Grain direction
+Not specified
+Edge banding / treatments
+Not specified
+Not specified
+Not specified
+Finished dimensions
+Not specified
+Surface finish
+Not specified
+Not specified
+Not specified
+Manufacturing notes
+        Good face: Not specified Unverified / preliminary
+        Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             814 x 500 x 18
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             814 x 500 x 18
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+      Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             838.6 x 400 x 6
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             814.6 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             896 x 209.25 x 18
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+          400 x 124 x 12
+ ASSEMBLY / COMPONENT
+Panel manufacturing schedule - preliminary
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+DRAWING NUMBER
+DRF-CD-MS-001
+Not specified
+Good face: Not specified Unverified / preliminary
+    PROJECT
+DRAFTELM
+     REVISION
+A
+UNITS
+mm
+SCALE
+Not to scale
+PROJECTION
+THIRD-ANGLE
+SHEET
+12/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+Panel manufacturing schedule - preliminary
+ Part number
+  Description / occurrence
+    Not specified
+ Drawer box front/rear chest/drawer-1/rear BOM bom-8
+  Not specified
+ Drawer side chest/drawer-1/right BOM bom-7
+  Not specified
+ Drawer bottom chest/drawer-2/bottom BOM bom-6
+  Not specified
+ Drawer box front/rear chest/drawer-2/box-front BOM bom-8
+  Not specified
+ Separate drawer front chest/drawer-2/front BOM bom-9
+  Not specified
+ Drawer side chest/drawer-2/left BOM bom-7
+  Not specified
+ Drawer box front/rear chest/drawer-2/rear BOM bom-8
+  Not specified
+ Drawer side chest/drawer-2/right BOM bom-7
+ Not specified
+ Drawer bottom chest/drawer-3/bottom BOM bom-6
+                               P = provisional / unverified; V = supplied verification record only. No manufacturing or purchasing approval. Finished dimensions: Not specified.
+Qty
+1
+1
+1
+1
+1
+1
+1
+1
+1
+L x W x T (mm)
+814.6 x 124 x 12
+400 x 124 x 12
+896 x 209.25 x 18
+Material / code
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+Grain direction
+Not specified
+Edge banding / treatments
+Not specified
+Not specified
+Not specified
+Finished dimensions
+Not specified
+Surface finish
+Not specified
+Not specified
+Not specified
+Manufacturing notes
+        Good face: Not specified Unverified / preliminary
+        Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             838.6 x 400 x 6
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             814.6 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+      Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             400 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             814.6 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             400 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+          838.6 x 400 x 6
+ ASSEMBLY / COMPONENT
+Panel manufacturing schedule - preliminary
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+DRAWING NUMBER
+DRF-CD-MS-002
+Not specified
+Good face: Not specified Unverified / preliminary
+    PROJECT
+DRAFTELM
+     REVISION
+A
+UNITS
+mm
+SCALE
+Not to scale
+PROJECTION
+THIRD-ANGLE
+SHEET
+13/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+Panel manufacturing schedule - preliminary
+ Part number
+  Description / occurrence
+    Not specified
+ Drawer box front/rear chest/drawer-3/box-front BOM bom-8
+  Not specified
+ Separate drawer front chest/drawer-3/front BOM bom-9
+  Not specified
+ Drawer side chest/drawer-3/left BOM bom-7
+  Not specified
+ Drawer box front/rear chest/drawer-3/rear BOM bom-8
+  Not specified
+ Drawer side chest/drawer-3/right BOM bom-7
+  Not specified
+ Drawer bottom chest/drawer-4/bottom BOM bom-6
+  Not specified
+ Drawer box front/rear chest/drawer-4/box-front BOM bom-8
+  Not specified
+ Separate drawer front chest/drawer-4/front BOM bom-9
+ Not specified
+ Drawer side chest/drawer-4/left BOM bom-7
+                               P = provisional / unverified; V = supplied verification record only. No manufacturing or purchasing approval. Finished dimensions: Not specified.
+Qty
+1
+1
+1
+1
+1
+1
+1
+1
+1
+L x W x T (mm)
+814.6 x 124 x 12
+896 x 209.25 x 18
+400 x 124 x 12
+Material / code
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Grain direction
+Not specified
+Edge banding / treatments
+Not specified
+Not specified
+Not specified
+Finished dimensions
+Not specified
+Surface finish
+Not specified
+Not specified
+Not specified
+Manufacturing notes
+        Good face: Not specified Unverified / preliminary
+        Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             400 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             814.6 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+      Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             838.6 x 400 x 6
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             814.6 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+             896 x 209.25 x 18
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+          400 x 124 x 12
+ ASSEMBLY / COMPONENT
+Panel manufacturing schedule - preliminary
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+DRAWING NUMBER
+DRF-CD-MS-003
+Not specified
+Good face: Not specified Unverified / preliminary
+    PROJECT
+DRAFTELM
+     REVISION
+A
+UNITS
+mm
+SCALE
+Not to scale
+PROJECTION
+THIRD-ANGLE
+SHEET
+14/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      
+ Furniture Workshop - preliminary drawing
+Panel manufacturing schedule - preliminary
+ Part number
+  Description / occurrence
+    Not specified
+ Drawer box front/rear chest/drawer-4/rear BOM bom-8
+ Not specified
+ Drawer side chest/drawer-4/right BOM bom-7
+       P = provisional / unverified; V = supplied verification record only. No manufacturing or purchasing approval. Finished dimensions: Not specified.
+Qty
+1
+1
+L x W x T (mm)
+Material / code
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Grain direction
+Edge banding / treatments
+Not specified
+Finished dimensions
+Surface finish
+Manufacturing notes
+                    814.6 x 124 x 12
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+          400 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+     PROJECT
+DRAFTELM
+REVISION
+A
+PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+SCALE
+Not to scale
+ASSEMBLY / COMPONENT
+Panel manufacturing schedule - preliminary
+PROJECTION
+THIRD-ANGLE
+DRAWING NUMBER
+DRF-CD-MS-004
+     UNITS
+mm
+SHEET
+15/16
+FORMAT
+A3 landscape
+       
+ Furniture Workshop - preliminary drawing
+UNVERIFIED hardware allowances
+ BOM / kind
+  Description
+  Unique part IDs
+  Allowance qty
+  Cut L x W x T (mm)
+  Material / item ID
+   bom-4 hardware
+ Carcass joint screws (unverified selection) / Back bracket screws / Drawer box screws / Drawer front attachment screws / Runner mounting screws
+chest/carcass/joint-screws chest/carcass/back-screws-1 chest/carcass/back-screws-2 chest/carcass/back-screws-3 chest/carcass/back-screws-4 chest/carcass/back-screws-5 chest/carcass/back-screws-6 chest/carcass/back-screws-7 chest/carcass/back-screws-8 chest/drawer-1/box-screws chest/drawer-1/front-screws chest/drawer-1/runner-screws chest/drawer-2/box-screws chest/drawer-2/front-screws chest/drawer-2/runner-screws chest/drawer-3/box-screws chest/drawer-3/front-screws chest/drawer-3/runner-screws chest/drawer-4/box-screws chest/drawer-4/front-screws chest/drawer-4/runner-screws
+    160
+ Not specified
+ generic-unverified-screw
+  bom-5 hardware
+ Back surface bracket (unverified fixing allowance)
+ chest/carcass/back-bracket-1 chest/carcass/back-bracket-2 chest/carcass/back-bracket-3 chest/carcass/back-bracket-4 chest/carcass/back-bracket-5 chest/carcass/back-bracket-6 chest/carcass/back-bracket-7 chest/carcass/back-bracket-8
+   8
+ Not specified
+ generic-unverified-back-bracket
+ bom-10 hardware
+ Side-mounted ball-bearing runner (single side)
+ chest/drawer-1/runner-left chest/drawer-1/runner-right chest/drawer-2/runner-left chest/drawer-2/runner-right chest/drawer-3/runner-left chest/drawer-3/runner-right chest/drawer-4/runner-left chest/drawer-4/runner-right
+   8
+ Not specified
+ generic-unverified-runner
+UNVERIFIED demonstration allowances. Excluded from purchasing totals; no approved hardware quantities.
+  PROJECT
+DRAFTELM
+ ASSEMBLY / COMPONENT
+UNVERIFIED hardware allowances
+DRAWING NUMBER
+DRF-CD-HW-001
+REVISION
+A
+  UNITS
+mm
+ SCALE
+Not to scale
+PROJECTION
+THIRD-ANGLE
+  SHEET
+16/16
+FORMAT
+A3 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+Nominal design geometry only. Materials, hardware and manufacturing details unverified.
+      

@@ -1,0 +1,1531 @@
+{
+  "phase": "5UX.9C",
+  "cases": [
+    {
+      "key": "reference",
+      "exactEngineeringInvariants": true,
+      "oldSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ],
+      "newSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ],
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "requiredFunctionalRelationships": 26,
+      "oldSheets": 16,
+      "newSheets": 16,
+      "oldPDFPages": 16,
+      "newPDFPages": 16,
+      "paper": {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      "printFindings": [],
+      "compositionDiagnostics": []
+    },
+    {
+      "key": "first-angle",
+      "exactEngineeringInvariants": true,
+      "oldSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ],
+      "newSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ],
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "requiredFunctionalRelationships": 26,
+      "oldSheets": 16,
+      "newSheets": 16,
+      "oldPDFPages": 16,
+      "newPDFPages": 16,
+      "paper": {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      "printFindings": [],
+      "compositionDiagnostics": []
+    },
+    {
+      "key": "three-drawers",
+      "exactEngineeringInvariants": true,
+      "oldSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "HW-001"
+      ],
+      "newSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "HW-001"
+      ],
+      "panels": 23,
+      "nominalMeasurements": 69,
+      "requiredFunctionalRelationships": 20,
+      "oldSheets": 15,
+      "newSheets": 15,
+      "oldPDFPages": 15,
+      "newPDFPages": 15,
+      "paper": {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      "printFindings": [],
+      "compositionDiagnostics": [
+        {
+          "code": "poor-utilisation",
+          "sheetId": "CS-001",
+          "viewId": "CS-001-assembled",
+          "message": "Projected envelope uses less than 14% of its allocated frame; review scale or composition."
+        }
+      ]
+    },
+    {
+      "key": "five-drawers",
+      "exactEngineeringInvariants": true,
+      "oldSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ],
+      "newSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ],
+      "panels": 35,
+      "nominalMeasurements": 105,
+      "requiredFunctionalRelationships": 32,
+      "oldSheets": 16,
+      "newSheets": 16,
+      "oldPDFPages": 16,
+      "newPDFPages": 16,
+      "paper": {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      "printFindings": [],
+      "compositionDiagnostics": []
+    },
+    {
+      "key": "inset",
+      "exactEngineeringInvariants": true,
+      "oldSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ],
+      "newSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ],
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "requiredFunctionalRelationships": 26,
+      "oldSheets": 16,
+      "newSheets": 16,
+      "oldPDFPages": 16,
+      "newPDFPages": 16,
+      "paper": {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      "printFindings": [],
+      "compositionDiagnostics": []
+    },
+    {
+      "key": "a4",
+      "exactEngineeringInvariants": true,
+      "oldSheetIds": [
+        "GA-001",
+        "AP-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "SC-002",
+        "FC-001",
+        "FC-002",
+        "FC-003",
+        "FC-004",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "CP-004",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "MS-005",
+        "MS-006",
+        "MS-007",
+        "MS-008",
+        "MS-009",
+        "MS-010",
+        "HW-001",
+        "HW-002"
+      ],
+      "newSheetIds": [
+        "GA-001",
+        "AP-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "SC-002",
+        "FC-001",
+        "FC-002",
+        "FC-003",
+        "FC-004",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "CP-004",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "MS-005",
+        "MS-006",
+        "MS-007",
+        "MS-008",
+        "MS-009",
+        "MS-010",
+        "HW-001",
+        "HW-002"
+      ],
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "requiredFunctionalRelationships": 26,
+      "oldSheets": 28,
+      "newSheets": 28,
+      "oldPDFPages": 28,
+      "newPDFPages": 28,
+      "paper": {
+        "width": 841.8897637795277,
+        "height": 595.2755905511812
+      },
+      "printFindings": [],
+      "compositionDiagnostics": [
+        {
+          "code": "poor-utilisation",
+          "sheetId": "CS-001",
+          "viewId": "CS-001-assembled",
+          "message": "Projected envelope uses less than 14% of its allocated frame; review scale or composition."
+        },
+        {
+          "code": "poor-utilisation",
+          "sheetId": "CS-001",
+          "viewId": "CS-001-exploded",
+          "message": "Projected envelope uses less than 14% of its allocated frame; review scale or composition."
+        }
+      ]
+    },
+    {
+      "key": "a2",
+      "exactEngineeringInvariants": true,
+      "oldSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "HW-001"
+      ],
+      "newSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "HW-001"
+      ],
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "requiredFunctionalRelationships": 26,
+      "oldSheets": 14,
+      "newSheets": 14,
+      "oldPDFPages": 14,
+      "newPDFPages": 14,
+      "paper": {
+        "width": 1683.7795275590554,
+        "height": 1190.5511811023623
+      },
+      "printFindings": [],
+      "compositionDiagnostics": [
+        {
+          "code": "poor-utilisation",
+          "sheetId": "DS-001",
+          "viewId": "DS-001-assembled",
+          "message": "Projected envelope uses less than 14% of its allocated frame; review scale or composition."
+        }
+      ]
+    },
+    {
+      "key": "a1",
+      "exactEngineeringInvariants": true,
+      "oldSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "FC-001",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "HW-001"
+      ],
+      "newSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "FC-001",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "HW-001"
+      ],
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "requiredFunctionalRelationships": 26,
+      "oldSheets": 11,
+      "newSheets": 11,
+      "oldPDFPages": 11,
+      "newPDFPages": 11,
+      "paper": {
+        "width": 2383.937007874016,
+        "height": 1683.7795275590554
+      },
+      "printFindings": [],
+      "compositionDiagnostics": []
+    }
+  ],
+  "referenceSheets": [
+    {
+      "id": "GA-001",
+      "subject": "Drawer chest - General assembly",
+      "originalEntitySha256": "5c753f4ea9846b0023839138ef08814075bdee3b54e8ad96a60c2a3e2216c072",
+      "revisedEntitySha256": "4b1abe6d622466bc8d6ab3895e86b47a96ddfc47ed7df8e964d2a07fa814b807",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "ga-front",
+          "scale": 0.05,
+          "frame": {
+            "x": 186,
+            "y": 128,
+            "width": 112,
+            "height": 105
+          }
+        },
+        {
+          "id": "ga-top",
+          "scale": 0.05,
+          "frame": {
+            "x": 186,
+            "y": 23,
+            "width": 112,
+            "height": 105
+          }
+        },
+        {
+          "id": "ga-right",
+          "scale": 0.05,
+          "frame": {
+            "x": 298,
+            "y": 128,
+            "width": 112,
+            "height": 105
+          }
+        },
+        {
+          "id": "ga-isometric",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 168,
+            "height": 210
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "ga-front",
+          "scale": 0.1,
+          "frame": {
+            "x": 285,
+            "y": 23,
+            "width": 125,
+            "height": 105
+          }
+        },
+        {
+          "id": "ga-top",
+          "scale": 0.1,
+          "frame": {
+            "x": 285,
+            "y": 128,
+            "width": 125,
+            "height": 105
+          }
+        },
+        {
+          "id": "ga-right",
+          "scale": 0.1,
+          "frame": {
+            "x": 160,
+            "y": 23,
+            "width": 125,
+            "height": 105
+          }
+        },
+        {
+          "id": "ga-isometric",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 144,
+            "height": 210
+          }
+        }
+      ]
+    },
+    {
+      "id": "EA-001",
+      "subject": "Exploded assembly - carcass panels and rigid drawer groups",
+      "originalEntitySha256": "67a7325715780e83cce3c52fc3f00eb393b4db6a779d9bdaf052a37c65a9a397",
+      "revisedEntitySha256": "f5f6aea375cf526bc27ed5f0fd5d9bd0c4baba14a200877e254860a07c1e15ea",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "EA-001-exploded",
+          "scale": 0.05,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 240,
+            "height": 210
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "EA-001-exploded",
+          "scale": 0.05,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 240,
+            "height": 210
+          }
+        }
+      ]
+    },
+    {
+      "id": "DS-001",
+      "subject": "Drawer subassembly - qty 4",
+      "originalEntitySha256": "5d934f555590a415c9a812544e6307ef25700a93bbfaaa2c46ccc8d35be5acd6",
+      "revisedEntitySha256": "c5ffb54d838fc3500b2bba513aee480190d48a65eab994a0fced39aa03ae0367",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "DS-001-assembled",
+          "scale": 0.1,
+          "frame": {
+            "x": 256,
+            "y": 128.6,
+            "width": 154,
+            "height": 104.4
+          }
+        },
+        {
+          "id": "DS-001-exploded",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 240,
+            "height": 210
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "DS-001-assembled",
+          "scale": 0.1,
+          "frame": {
+            "x": 256,
+            "y": 128.6,
+            "width": 154,
+            "height": 104.4
+          }
+        },
+        {
+          "id": "DS-001-exploded",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 240,
+            "height": 210
+          }
+        }
+      ]
+    },
+    {
+      "id": "CS-001",
+      "subject": "Carcass subassembly - qty 1",
+      "originalEntitySha256": "ca24e4f1da5310fb812f1d8b2f7e2688aff5fa16dd41c35b928cca31e18ed593",
+      "revisedEntitySha256": "037dd4175d1f2ae3f1461e07032935f5dd470cba054a4d04b2d8ff2458205f02",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "CS-001-assembled",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 240,
+            "height": 210
+          }
+        },
+        {
+          "id": "CS-001-exploded",
+          "scale": 0.05,
+          "frame": {
+            "x": 256,
+            "y": 115,
+            "width": 154,
+            "height": 118
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "CS-001-assembled",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 240,
+            "height": 210
+          }
+        },
+        {
+          "id": "CS-001-exploded",
+          "scale": 0.05,
+          "frame": {
+            "x": 256,
+            "y": 115,
+            "width": 154,
+            "height": 118
+          }
+        }
+      ]
+    },
+    {
+      "id": "SC-001",
+      "subject": "SC-001 - Assembly section A-A and contextual detail",
+      "originalEntitySha256": "585f6692d46c14973e33baaee647a81cd09406f2aa0457b3c963e51c5e8b994a",
+      "revisedEntitySha256": "1fd5cccab78ba1869b966296274a3ac20056c41a62c7a0e636b40f543fa2b061",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "context-section-parent",
+          "scale": 0.05,
+          "frame": {
+            "x": 186,
+            "y": 23,
+            "width": 224.00000000000003,
+            "height": 63
+          }
+        },
+        {
+          "id": "context-section-A-A",
+          "scale": 0.2,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 176,
+            "height": 210
+          }
+        },
+        {
+          "id": "context-detail-B",
+          "scale": 0.5,
+          "frame": {
+            "x": 186,
+            "y": 86,
+            "width": 224.00000000000003,
+            "height": 147
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "context-section-parent",
+          "scale": 0.04,
+          "frame": {
+            "x": 186,
+            "y": 23,
+            "width": 224.00000000000003,
+            "height": 63
+          }
+        },
+        {
+          "id": "context-section-A-A",
+          "scale": 0.2,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 176,
+            "height": 210
+          }
+        },
+        {
+          "id": "context-detail-B",
+          "scale": 0.5,
+          "frame": {
+            "x": 186,
+            "y": 86,
+            "width": 224.00000000000003,
+            "height": 147
+          }
+        }
+      ]
+    },
+    {
+      "id": "FC-001",
+      "subject": "FC-001 - Contextual functional relationships",
+      "originalEntitySha256": "e4887444221e7c9558737bbed836be805d9f2e5435f746993e94cb29eae2fe89",
+      "revisedEntitySha256": "5ddf5abb2b190411e471fda6035681e761d1a94c7615b07647351abfdd128a3a",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "functional-context-front",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 135,
+            "height": 210
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1%7Cchest%2Fdrawer-2:front-gap",
+          "scale": 0.4,
+          "frame": {
+            "x": 146,
+            "y": 23,
+            "width": 263,
+            "height": 93.5
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:front-left-reveal",
+          "scale": 0.5,
+          "frame": {
+            "x": 146,
+            "y": 117.5,
+            "width": 130.5,
+            "height": 115.5
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:front-right-reveal",
+          "scale": 0.5,
+          "frame": {
+            "x": 277.5,
+            "y": 117.5,
+            "width": 130.5,
+            "height": 115.5
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "functional-context-front",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 135,
+            "height": 210
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1%7Cchest%2Fdrawer-2:front-gap",
+          "scale": 0.4,
+          "frame": {
+            "x": 146,
+            "y": 23,
+            "width": 263,
+            "height": 93.5
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:front-left-reveal",
+          "scale": 0.5,
+          "frame": {
+            "x": 146,
+            "y": 117.5,
+            "width": 130.5,
+            "height": 115.5
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:front-right-reveal",
+          "scale": 0.5,
+          "frame": {
+            "x": 277.5,
+            "y": 117.5,
+            "width": 130.5,
+            "height": 115.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "FC-002",
+      "subject": "FC-002 - Contextual functional relationships",
+      "originalEntitySha256": "a5821af6219a66eb918d394ef4761f7d09c6a0bdd0dd5a1acf30eef3fe54a9aa",
+      "revisedEntitySha256": "e389198c2739e3d7ca1bb0d837f2d1ee200df47bae457039d4497befe1ff0f56",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "functional-context-section:chest/drawer-1",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 135,
+            "height": 210
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:drawer-left-clearance",
+          "scale": 1,
+          "frame": {
+            "x": 146,
+            "y": 23,
+            "width": 131,
+            "height": 210
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:drawer-right-clearance",
+          "scale": 1,
+          "frame": {
+            "x": 278,
+            "y": 23,
+            "width": 131,
+            "height": 210
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "functional-context-section:chest/drawer-1",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 135,
+            "height": 210
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:drawer-left-clearance",
+          "scale": 1,
+          "frame": {
+            "x": 146,
+            "y": 23,
+            "width": 131,
+            "height": 210
+          }
+        },
+        {
+          "id": "functional-context-detail:verified-group:functional-request:chest%2Fdrawer-1:drawer-right-clearance",
+          "scale": 1,
+          "frame": {
+            "x": 278,
+            "y": 23,
+            "width": 131,
+            "height": 210
+          }
+        }
+      ]
+    },
+    {
+      "id": "CP-001",
+      "subject": "Carcass components",
+      "originalEntitySha256": "e0678bac63193863be63c4e2df78969e28ea067ae803de722e4f219567394a92",
+      "revisedEntitySha256": "63179ece45975e084c383ba5e586b628932e7fc0fee27ebaaa8278fa096459c2",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "component-bom-1",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        },
+        {
+          "id": "component-bom-2",
+          "scale": 0.1,
+          "frame": {
+            "x": 143.33333333333334,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        },
+        {
+          "id": "component-bom-3",
+          "scale": 0.1,
+          "frame": {
+            "x": 276.6666666666667,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "component-bom-1",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        },
+        {
+          "id": "component-bom-2",
+          "scale": 0.1,
+          "frame": {
+            "x": 143.33333333333334,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        },
+        {
+          "id": "component-bom-3",
+          "scale": 0.1,
+          "frame": {
+            "x": 276.6666666666667,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        }
+      ]
+    },
+    {
+      "id": "CP-002",
+      "subject": "Panel components",
+      "originalEntitySha256": "fca83004fc9bf8c180e3c68607162ff908660565dba9427021029769e6d80478",
+      "revisedEntitySha256": "a89dd25b1bef4d36dfa9fec3f755b058a023e05ee3253e506477fc2dff9962dd",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "component-bom-6",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        },
+        {
+          "id": "component-bom-7",
+          "scale": 0.2,
+          "frame": {
+            "x": 143.33333333333334,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        },
+        {
+          "id": "component-bom-8",
+          "scale": 0.1,
+          "frame": {
+            "x": 276.6666666666667,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "component-bom-6",
+          "scale": 0.1,
+          "frame": {
+            "x": 10,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        },
+        {
+          "id": "component-bom-7",
+          "scale": 0.2,
+          "frame": {
+            "x": 143.33333333333334,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        },
+        {
+          "id": "component-bom-8",
+          "scale": 0.1,
+          "frame": {
+            "x": 276.6666666666667,
+            "y": 28,
+            "width": 133.33333333333334,
+            "height": 197
+          }
+        }
+      ]
+    },
+    {
+      "id": "CP-003",
+      "subject": "Panel components",
+      "originalEntitySha256": "44effa89dffe8408afefde390c91465e6f54bfdb63ebca8234926b7ed2d7e7bf",
+      "revisedEntitySha256": "f5b51d95ad8a238be871d71985467ae9732843e1677865739fa1f164585bdf05",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "component-bom-9",
+          "scale": 0.4,
+          "frame": {
+            "x": 10,
+            "y": 28,
+            "width": 400,
+            "height": 197
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "component-bom-9",
+          "scale": 0.4,
+          "frame": {
+            "x": 10,
+            "y": 28,
+            "width": 400,
+            "height": 197
+          }
+        }
+      ]
+    },
+    {
+      "id": "MP-001",
+      "subject": "Manufacturing panel: chest/drawer-1/front",
+      "originalEntitySha256": "35a8f8620509e8efe056ee68b461838930f49397fa1607def2325bd51e020822",
+      "revisedEntitySha256": "a54a3b0dfe68fd6d1a16bfe4817a53c4f794bdb9b49bc391ed8e16562e95f5d3",
+      "intentionalPresentationChange": true,
+      "oldViews": [
+        {
+          "id": "manufacturing-panel:chest%2Fdrawer-1%2Ffront",
+          "scale": 0.4,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 400,
+            "height": 210
+          }
+        }
+      ],
+      "newViews": [
+        {
+          "id": "manufacturing-panel:chest%2Fdrawer-1%2Ffront",
+          "scale": 0.4,
+          "frame": {
+            "x": 10,
+            "y": 23,
+            "width": 400,
+            "height": 210
+          }
+        }
+      ]
+    },
+    {
+      "id": "MS-001",
+      "subject": "Panel manufacturing schedule - preliminary",
+      "originalEntitySha256": "3fcc103cd619e5a4b199981a39230d7025a6929aaeaad583dc4ea731b5269672",
+      "revisedEntitySha256": "fb12bd1f73a04443b604b56b3430329ab06e1e84d6843ff34d80de90bc490b9f",
+      "intentionalPresentationChange": true,
+      "oldViews": [],
+      "newViews": []
+    },
+    {
+      "id": "MS-002",
+      "subject": "Panel manufacturing schedule - preliminary",
+      "originalEntitySha256": "463031efa8d8b94c069285615bafe0f4d67dd905b822dd9872ed108a1a2a7041",
+      "revisedEntitySha256": "13fb7e456c75e8b89df25a4d7ad854c28545fbfaca0e73332657deac6613527d",
+      "intentionalPresentationChange": true,
+      "oldViews": [],
+      "newViews": []
+    },
+    {
+      "id": "MS-003",
+      "subject": "Panel manufacturing schedule - preliminary",
+      "originalEntitySha256": "a5a52c80822f93962e2274195b382b6cf8957df3eb6f7646775422eddd895414",
+      "revisedEntitySha256": "0c3e1e86a17251d121520fee36ad1cecab249211c8715b0b97e39791b83cf418",
+      "intentionalPresentationChange": true,
+      "oldViews": [],
+      "newViews": []
+    },
+    {
+      "id": "MS-004",
+      "subject": "Panel manufacturing schedule - preliminary",
+      "originalEntitySha256": "3a38069940b249a0ec60c7e6e34fcda0a3dd558d1d8d0e443f95ad95e54084d0",
+      "revisedEntitySha256": "fc81b57fe61f5ead84840ea6b3f051a82a1452f3781e072ada16a37ed1f074fd",
+      "intentionalPresentationChange": true,
+      "oldViews": [],
+      "newViews": []
+    },
+    {
+      "id": "HW-001",
+      "subject": "UNVERIFIED hardware allowances",
+      "originalEntitySha256": "77588c8a39883271967f5a47a1e94bb324ccaa5916c482aa5d8f7c102e1093ad",
+      "revisedEntitySha256": "207a4072b736e1c18f450ecea6ae464fb5046b8c8265ef50176a805fae0509a9",
+      "intentionalPresentationChange": true,
+      "oldViews": [],
+      "newViews": []
+    }
+  ],
+  "packages": {
+    "custom": {
+      "oldPages": 16,
+      "newPages": 16,
+      "oldAndNewSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MP-001",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ]
+    },
+    "workshop": {
+      "oldPages": 11,
+      "newPages": 11,
+      "oldAndNewSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004"
+      ],
+      "membershipEvidence": "Unchanged original fixture; baseline/final automated package-membership assertions and actual PDF page counts"
+    },
+    "detailed": {
+      "oldPages": 15,
+      "newPages": 15,
+      "oldAndNewSheetIds": [
+        "GA-001",
+        "EA-001",
+        "DS-001",
+        "CS-001",
+        "SC-001",
+        "FC-001",
+        "FC-002",
+        "CP-001",
+        "CP-002",
+        "CP-003",
+        "MS-001",
+        "MS-002",
+        "MS-003",
+        "MS-004",
+        "HW-001"
+      ],
+      "membershipEvidence": "Unchanged original fixture; baseline/final automated package-membership assertions and actual PDF page counts"
+    }
+  },
+  "originalManufacturingSVGsPreserved": true,
+  "customerGoldenUnchanged": true,
+  "actualBrowser": {
+    "buildId": "4LhRKjBDDpnHMzM-zwwW3",
+    "sameCaptureVectorParity": {
+      "method": "Actual same-capture browser SVG line coordinates and encoded text against actual downloaded PDF; vector coordinates compared to six decimal points in PDF pt, source measurements remain exact in independent invariants",
+      "records": [
+        {
+          "id": "GA-001",
+          "page": 1,
+          "svgLinesMatched": 198,
+          "svgTextRecordsMatched": 53,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "EA-001",
+          "page": 2,
+          "svgLinesMatched": 287,
+          "svgTextRecordsMatched": 75,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "DS-001",
+          "page": 3,
+          "svgLinesMatched": 218,
+          "svgTextRecordsMatched": 78,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "CS-001",
+          "page": 4,
+          "svgLinesMatched": 194,
+          "svgTextRecordsMatched": 69,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "SC-001",
+          "page": 5,
+          "svgLinesMatched": 527,
+          "svgTextRecordsMatched": 43,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "FC-001",
+          "page": 6,
+          "svgLinesMatched": 105,
+          "svgTextRecordsMatched": 51,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "FC-002",
+          "page": 7,
+          "svgLinesMatched": 386,
+          "svgTextRecordsMatched": 41,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "CP-001",
+          "page": 8,
+          "svgLinesMatched": 50,
+          "svgTextRecordsMatched": 51,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "CP-002",
+          "page": 9,
+          "svgLinesMatched": 50,
+          "svgTextRecordsMatched": 51,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "CP-003",
+          "page": 10,
+          "svgLinesMatched": 30,
+          "svgTextRecordsMatched": 32,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "MP-001",
+          "page": 11,
+          "svgLinesMatched": 30,
+          "svgTextRecordsMatched": 50,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "MS-001",
+          "page": 12,
+          "svgLinesMatched": 380,
+          "svgTextRecordsMatched": 218,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "MS-002",
+          "page": 13,
+          "svgLinesMatched": 340,
+          "svgTextRecordsMatched": 197,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "MS-003",
+          "page": 14,
+          "svgLinesMatched": 340,
+          "svgTextRecordsMatched": 198,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "MS-004",
+          "page": 15,
+          "svgLinesMatched": 340,
+          "svgTextRecordsMatched": 197,
+          "paperMm": [
+            420,
+            297
+          ]
+        },
+        {
+          "id": "HW-001",
+          "page": 16,
+          "svgLinesMatched": 116,
+          "svgTextRecordsMatched": 97,
+          "paperMm": [
+            420,
+            297
+          ]
+        }
+      ],
+      "rasterImages": 0
+    },
+    "referenceSheets": [
+      {
+        "id": "GA-001",
+        "originalSVG": "6ca32f745059b25cc962aa7aeaae72beb73beab07013123cc327a892a9dd417e",
+        "revisedSVG": "cd15195e637ac42ccd70b5d85322a44fd902c086d6c42c5b5fd6ff69637a2b29",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "EA-001",
+        "originalSVG": "3a95d44230ab7c0e941c3ecc77f41a6f7eb1aaabf223362ce99ea8faf88b63f7",
+        "revisedSVG": "75a1ac019b608bcb99d0eda4db946beb90ce7ba4e9ff64d3a72543c91b47565b",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "DS-001",
+        "originalSVG": "5ac4d6e16ef273a824395b310aafa58613cbcdfb9a89653d1a6a9605b72c884d",
+        "revisedSVG": "f6c4a942ba7218e8aaec1b36628dd4a62e8b10897cb2c7bd138d872d0312f92f",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "CS-001",
+        "originalSVG": "7d67609f162c22a7105ca7b6faa74baaa91093f2660fb326e7278b1d6a7e49b1",
+        "revisedSVG": "91f8a16b34a7d84be22c30d17a6884622b21c7cae584c3bbb1d94fb7c6233502",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "SC-001",
+        "originalSVG": "3c71b4f5d5231d67c188e6ce19f49850c0f44fd35570f99b868354f5b403670c",
+        "revisedSVG": "c739b39736ca74c700cd632d3608bff817fc9786d24130ddea387d0ca0fe687e",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "FC-001",
+        "originalSVG": "5d789f6b42160c6c9e49b15d023bb430d70f4002f7242750c8198d45cb10e629",
+        "revisedSVG": "d5ff1f4ffc944a28873177ec37c2b8fddf2dbf17b9ce2582d9fd2a34ce657e60",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "FC-002",
+        "originalSVG": "ca8a8a94f61a1b3661b67e216259268316fa283f62ccc9e8863016920caf52ba",
+        "revisedSVG": "111309984476f1c57ea9c368e05dc31ae7797437872067acd083405a9705366b",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "CP-001",
+        "originalSVG": "571508bb2f3509c4f97fa678b09b7534e4d548bf8427e10efeeb5e965c47ed06",
+        "revisedSVG": "ada0d259fa2a026534e652ad47680f9d48cee19485c9540d23b0338c7148e2f8",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "CP-002",
+        "originalSVG": "7599feb58e6c2ce0131eff01eba8be5465f5a1187d7256839c478cea5e1a81d0",
+        "revisedSVG": "b8d4a549cafbf2cfc65906e32b1c24ebeeadd1bd15465035e3acc058896763cf",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "CP-003",
+        "originalSVG": "366d10bfe0a5770e19002e35c46432d40f438f6afb2483c11fa2814fba123846",
+        "revisedSVG": "1f857a8b5a100d1aa48b7b00e6f50b42d1c38b8d68c88de0c492a9d280bb99c5",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "MP-001",
+        "originalSVG": "bddc3079055159382213326a0662db1fb11f6225f40b1df86eb7acf587cf7b3d",
+        "revisedSVG": "a1a6e72d6c621b81150ad7a3843905adcb6b9f64fe1efd4f8be5d530f6dfc477",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "MS-001",
+        "originalSVG": "b54ed47569b6dfcdae6a2531564658d23df272a558b3ea7a0fcb1654ba562da7",
+        "revisedSVG": "cba318350ab39fac803f0a2cf54265bbef9c3e24bb3bf96764745794d2bfb3b2",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "MS-002",
+        "originalSVG": "a8e4330e65331a690947a3b2b0d718dc2c84458a85023321d535428213e5154d",
+        "revisedSVG": "67f25ff3a7d06909af0ac42900a95c9458b02c011cde73732bf06df190a75e2a",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "MS-003",
+        "originalSVG": "7d5b7320f658b1e77498ae80e9174ad085a7dc2c08d2b1439d4a8b3cb19d8cd1",
+        "revisedSVG": "04605cff3b0a566f9b465339ca9760343f869a96dc2d139d31f6cc43341563af",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "MS-004",
+        "originalSVG": "373124f7def5f8a73571dd9993ea1c604fda3f966d9af86ec1031febaa0114a3",
+        "revisedSVG": "ced8a8a1ad5e23f1c2d3d8c3d893f27628002660997dc2ddf9645eded0c6fe9d",
+        "intentionalPresentationChange": true
+      },
+      {
+        "id": "HW-001",
+        "originalSVG": "985abd6e15a13a446373370b35cd111b7769a53513b66f74cbe78b8865a99737",
+        "revisedSVG": "4d808f6bb1de71cef4e449ab286746f61c9804eafcc69497cbeda351f01c0baf",
+        "intentionalPresentationChange": true
+      }
+    ],
+    "packages": {
+      "custom": {
+        "pages": 16,
+        "paperMm": [
+          420,
+          297
+        ],
+        "sha256": "84020d8db14be5d70e16dcbe31d94b7114ef46d042c04dcf7af3671667969d5e"
+      },
+      "workshop": {
+        "pages": 11,
+        "paperMm": [
+          420,
+          297
+        ],
+        "sha256": "3959bca6d15a8b6da61f05a4c9a2c5bc1703ca5efb0a1d4cbb0841333a74fce1"
+      },
+      "detailed": {
+        "pages": 15,
+        "paperMm": [
+          420,
+          297
+        ],
+        "sha256": "084726972ac8abb9bf9f18b281518f1db225b0c3b86ffabe082ee0c0b26d0741"
+      }
+    }
+  }
+}

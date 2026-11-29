@@ -1,0 +1,63 @@
+{
+  "initialFiles": 1918,
+  "unchanged": 1893,
+  "intentionallyChanged": [
+    "src/drawings/componentDimensionLayout.ts",
+    "src/drawings/functionalDetails.ts",
+    "src/drawings/functionalContext.ts",
+    "src/drawings/composition.ts",
+    "src/drawings/manufacturing.ts",
+    "src/drawings/contextualSections.ts",
+    "src/drawings/annotationPlot.ts",
+    "src/drawings/pdf.ts",
+    "src/drawings/viewports.ts",
+    "src/drawings/layout.ts",
+    "src/drawings/generate.ts",
+    "src/drawings/index.ts",
+    "src/drawings/style.ts",
+    "src/drawings/assemblyAnnotations.ts",
+    "src/drawings/manufacturingOutput.ts",
+    "src/drawings/plot.ts",
+    "src/drawings/dimensionPlot.ts",
+    "src/drawings/planning/gaValidation.ts",
+    "src/drawings/planning/gaLayout.ts",
+    "tests/drawings.test.ts",
+    "tests/gaPlan.test.ts",
+    "Docs/drawing-product-architecture.md",
+    "Docs/next-development-roadmap.md",
+    "Docs/feature-preservation-matrix.md",
+    "Docs/standards/drawing-standard-register.md"
+  ],
+  "missing": [],
+  "protectedFamilies": {
+    "src/furniture/": {
+      "count": 9,
+      "allUnchanged": true
+    },
+    "src/manufacturing/": {
+      "count": 18,
+      "allUnchanged": true
+    },
+    "src/project/": {
+      "count": 1,
+      "allUnchanged": true
+    },
+    "src/components/": {
+      "count": 76,
+      "allUnchanged": true
+    },
+    "src/drawings/customer/": {
+      "count": 5,
+      "allUnchanged": true
+    }
+  },
+  "build": {
+    "id": "4LhRKjBDDpnHMzM-zwwW3",
+    "inputs": 188,
+    "drift": []
+  },
+  "featureLedger": {
+    "entries": 116,
+    "originalIdsAndFeaturesRetained": true
+  }
+}

@@ -1,0 +1,58 @@
+Captured 1590-custom.png
+Captured 1590-customer.png
+Captured 1590-workshop-controls.png
+Captured 1590-workshop.png
+Captured 1590-detailed-controls.png
+Captured 1590-detailed.png
+Captured 1590-zoomed.png
+Captured 1590-selected-panel.png
+PASS: 1590: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context
+Captured 1440-custom.png
+Captured 1440-customer.png
+Captured 1440-workshop-controls.png
+Captured 1440-workshop.png
+Captured 1440-detailed-controls.png
+Captured 1440-detailed.png
+Captured 1440-zoomed.png
+Captured 1440-selected-panel.png
+PASS: 1440: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context
+Captured 1024-custom.png
+Captured 1024-customer.png
+Captured 1024-workshop-controls.png
+Captured 1024-workshop.png
+Captured 1024-detailed-controls.png
+Captured 1024-detailed.png
+Captured 1024-zoomed.png
+Captured 1024-selected-panel.png
+PASS: 1024: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context
+Captured 390-custom.png
+Captured 390-customer.png
+Captured 390-workshop-controls.png
+Captured 390-workshop.png
+Captured 390-detailed-controls.png
+Captured 390-detailed.png
+Captured 390-zoomed.png
+Captured 390-selected-panel.png
+PASS: 390: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context
+PASS: F: selected sheet, exact SVG and manual view survive audience round trips; 25–400%, Fit page/width, pointer and keyboard pan do not change vector output
+Captured 1440-customer-linked-inspection.png
+PASS: G: existing linked live model and non-modal Model Tools survive audience navigation with retained camera, canvas dimensions and one active WebGL context
+PASS: I/J: audience navigation does not change applied data, settings, pins or pending recovery; schema-v1 Save/Open restores values and starts on Manufacturing
+Captured 1440-stale-manufacturing.png
+Captured 1440-stale-customer-source.png
+PASS: H: changed engineering revision withholds stale Manufacturing preview/export and Customer current-source claims
+Captured 1440-unavailable-selected-panel.png
+PASS: D/E: exact unavailable component destination forces Manufacturing and gives a missing-sheet explanation without silent GA substitution
+Captured 1440-cancelled-audience-export.png
+PASS: Export: Manufacturing→Customer→Manufacturing during held lazy PDF generation cancels the old intent with zero downloads
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('tablist', { name: 'Furniture workspaces', exact: true }).getByRole('tab', { name: 'Manufacturing', exact: true })[22m
+
+    at verifyDrawingAudiences (/Users/robertadzimidaite/Desktop/draftelm/scripts/verify-drawing-audiences.mjs:39:203)
+    at async file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-drawing-audiences.mjs:29:13 {
+  log: [
+    "  - waiting for getByRole('tablist', { name: 'Furniture workspaces', exact: true }).getByRole('tab', { name: 'Manufacturing', exact: true })"
+  ],
+  name: 'TimeoutError'
+}

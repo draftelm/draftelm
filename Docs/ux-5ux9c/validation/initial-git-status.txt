@@ -1,0 +1,75 @@
+ M eslint.config.mjs
+ M src/components/drawings/DrawingPanel.tsx
+ M src/components/drawings/DrawingViewport.tsx
+ M src/components/furniture/CataloguePresetPicker.tsx
+ M src/components/furniture/FullInspection.tsx
+ M src/components/furniture/FurniturePreview.tsx
+ M src/components/furniture/GuidedPanelSetup.tsx
+ M src/components/furniture/ManufacturingProductChooser.tsx
+ M src/components/furniture/ManufacturingSchedule.tsx
+ M src/components/furniture/ManufacturingWorkflowBar.tsx
+ M src/components/furniture/PanelManufacturingEditor.tsx
+ M src/components/furniture/PanelPropertyForm.tsx
+ M src/components/furniture/PhysicalReferences.tsx
+ M src/components/furniture/ProjectFileControls.tsx
+ M src/components/furniture/UnifiedInspectionDock.tsx
+ M src/components/furniture/UnifiedInspector.tsx
+ M src/components/furniture/UnifiedPartsTree.tsx
+ M src/components/furniture/WorkspaceTabs.tsx
+ M src/components/furniture/unifiedWorkspace.ts
+ M src/components/presentation/WorkspaceDialog.tsx
+ M src/project/projectFile.ts
+ M tests/unifiedWorkspace.test.ts
+?? Docs/5ux8b-product-architecture-consolidation.md
+?? Docs/5ux8c1-professional-workspace-shell.md
+?? Docs/5ux8c2-contextual-component-inspector.md
+?? Docs/5ux8c3-advanced-and-inspection-consolidation.md
+?? Docs/5ux9a-drawing-audience-architecture.md
+?? Docs/5ux9b-customer-drawing-generation.md
+?? Docs/drawing-product-architecture.md
+?? Docs/feature-preservation-matrix.md
+?? Docs/manual-component-inspection-plan.md
+?? Docs/next-development-roadmap.md
+?? Docs/sheet-nester-architecture.md
+?? Docs/standards/
+?? Docs/ux-5ux8b/
+?? Docs/ux-5ux8c1/
+?? Docs/ux-5ux8c2/
+?? Docs/ux-5ux8c3/
+?? Docs/ux-5ux9a/
+?? Docs/ux-5ux9b/
+?? Docs/ux-5ux9c/
+?? scripts/check-advanced-inspection.mjs
+?? scripts/check-contextual-inspector.mjs
+?? scripts/check-customer-drawings.mjs
+?? scripts/check-drawing-audiences.mjs
+?? scripts/check-professional-shell.mjs
+?? scripts/generate-customer-fixtures.mjs
+?? scripts/measure-advanced-inspection.mjs
+?? scripts/measure-inspector-tasks.mjs
+?? scripts/verify-advanced-inspection.mjs
+?? scripts/verify-contextual-inspector.mjs
+?? scripts/verify-customer-drawings.mjs
+?? scripts/verify-drawing-audiences.mjs
+?? scripts/verify-preserved-inspector-8c3.mjs
+?? scripts/verify-workspace-interactions.mjs
+?? src/components/drawings/CustomerDrawingFoundation.tsx
+?? src/components/drawings/CustomerDrawingWorkspace.tsx
+?? src/components/drawings/CustomerSheetPreview.tsx
+?? src/components/drawings/customer-drawings.css
+?? src/components/drawings/drawing-audiences.css
+?? src/components/furniture/InspectionOccurrence.tsx
+?? src/components/furniture/InspectorCategories.tsx
+?? src/components/furniture/WorkspaceIcon.tsx
+?? src/components/furniture/WorkspaceMenu.tsx
+?? src/components/furniture/WorkspaceNavigation.tsx
+?? src/components/furniture/advanced-inspection.css
+?? src/components/furniture/contextual-inspector.css
+?? src/components/furniture/professional-workspace.css
+?? src/components/furniture/workspace-tokens.css
+?? src/drawings/audiences.ts
+?? src/drawings/customer/
+?? tests/customerDrawingFixtures.ts
+?? tests/customerDrawings.test.ts
+?? tests/drawingAudiences.test.ts
+?? tests/fixtures/customer-drawings-v1.json

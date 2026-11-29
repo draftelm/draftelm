@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "reference": "Retained 9A original after captures and fresh 9B before captures",
+  "customSVG": 16,
+  "customPDF": 16,
+  "workshopPDF": 11,
+  "detailedEngineeringPDF": 15,
+  "comparison": "Exact SVG strings and decoded PDF vector/text content streams; no original fixture updates"
+}

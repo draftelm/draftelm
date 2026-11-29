@@ -1,0 +1,12 @@
+import {createDemoChestSpecification,generateFurniture} from "../src/furniture";
+import {createPanelManufacturingDocument,panelPropertyDraft,applyPanelPropertyDraft,catalogueDefinitionFromDraft,catalogueReference,stageCataloguePreset} from "../src/manufacturing";
+import type {CatalogueEntry} from "../src/manufacturing";
+import {defaultCustomerPreferences} from "../src/drawings/customer/preferences";
+
+export const CUSTOMER_FIXTURE_CASES=['reference-a3','reference-a4','three-drawers','five-drawers','monochrome','metadata','applied-material'] as const;
+export function customerDrawingFixture(key:string){
+ const spec=createDemoChestSpecification();if(key==='three-drawers'){spec.drawerCount=3;Object.assign(spec.dimensions,{width:720,height:740,depth:430});}if(key==='five-drawers'){spec.drawerCount=5;Object.assign(spec.dimensions,{width:1100,height:1120,depth:620});}
+ const source=generateFurniture(spec);if(!source.geometryValid)throw Error('Invalid fixture source '+key);let applied=createPanelManufacturingDocument(source);const prefs=defaultCustomerPreferences();if(key==='reference-a4')prefs.paper='A4';if(key==='monochrome')prefs.colourMode='monochrome';if(key==='metadata')Object.assign(prefs.metadata,{title:'SYNTHETIC project presentation',company:'SYNTHETIC maker - test only',customer:'SYNTHETIC customer - test only',reference:'SYNTHETIC-REF-001',revision:'B',notes:'SYNTHETIC presentation note. Confirm indicative appearance against the actual material sample. No approval is recorded.'});
+ if(key==='applied-material'){const id='chest/drawer-1/front',record=applied.panels.find(p=>p.componentId===id)!,draft=panelPropertyDraft(record),def=catalogueDefinitionFromDraft('material',draft,record,18,'a','u-min');def.product={schemaVersion:1,manufacturer:'SYNTHETIC manufacturer',product:'SYNTHETIC board',range:'SYNTHETIC range',type:'SYNTHETIC board type',decor:'SYNTHETIC warm decor',sku:'SYNTHETIC-SKU-01'};def.appearance='SYNTHETIC descriptive appearance; no colour match';const entry:CatalogueEntry={id:'synthetic-board',version:1,name:'SYNTHETIC applied material',kind:'material',owner:{kind:'project',id:'synthetic-fixture'},syntheticExample:true,specification:{status:'provisional',value:def,reason:'SYNTHETIC test, no supplier approval'}};applied=applyPanelPropertyDraft(applied,source,[id],stageCataloguePreset(draft,catalogueReference('synthetic',entry),{kind:'material'}),true);}
+ return{spec,source,applied,prefs,project:{id:'SYNTHETIC-customer-fixture',name:'Chest of drawers'}};
+}

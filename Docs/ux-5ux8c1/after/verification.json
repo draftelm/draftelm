@@ -1,0 +1,618 @@
+{
+  "phase": "5UX.8C.1",
+  "before": false,
+  "buildId": "ST78jCyLk8CJclnMwUJTH",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "16 exact Custom SVG strings and decoded PDF streams; Workshop 11 / Detailed Engineering 15 PDF streams unchanged",
+    "1590: matched surfaces, tools do not change canvas/pose, dialog return and one retained WebGL context",
+    "1440: matched surfaces, tools do not change canvas/pose, dialog return and one retained WebGL context",
+    "1024: matched surfaces, tools do not change canvas/pose, dialog return and one retained WebGL context",
+    "390: matched surfaces, tools do not change canvas/pose, dialog return and one retained WebGL context",
+    "direct construction controls, flattened exact tree, tab keyboard navigation and visible focus",
+    "Project tools exposes real library/source/local commands, dismissal and stable dialog return focus",
+    "relocated Layers controls retain four real toggles and selecting a hidden occurrence reveals its layer",
+    "top-level BOM, real raycast/table/tree selection, hidden-filter reveal, ten fields and hardware purchasing exclusion",
+    "Issues navigation retains proof and focuses the existing exact physical grain editor",
+    "camera direction/zoom, pane collapse/maximise, floating tool move/resize, explosion interlock and drawer movement preserved",
+    "drawing zoom/keyboard pan only transform the view and original profile/template/paper/projection settings remain accessible",
+    "guided field/single-occurrence scope, reviewed consent across dialogs, schema-v1 draft recovery, reset consent on Open and explicit Apply",
+    "Advanced Undo/Restore, exact seven-reference clipboard, nested Escape, exact panel drawing and return-to-Advanced consent/draft preservation",
+    "provisional product Cancel/create/stage/review/Apply and immutable v1 catalogue pins survive library save/load",
+    "invalid Open/New cancellation preserve work and stale engineering bindings still block drawing export",
+    "original/professional switch retains applied requirements and selection in one project/Canvas session",
+    "mobile Model/Component sequencing preserves drafts/selection and a useful canvas, Parts and BOM linked model",
+    "explicit original URL remains functional and upgrades presentation in the same Canvas/session"
+  ],
+  "captures": [
+    {
+      "name": "design",
+      "file": "1590-design.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "toolbar",
+      "file": "1590-toolbar.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "construction",
+      "file": "1590-construction.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "inspector",
+      "file": "1590-inspector.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "model-tools",
+      "file": "1590-model-tools.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing",
+      "file": "1590-manufacturing.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "bom",
+      "file": "1590-bom.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "drawings",
+      "file": "1590-drawings.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "design",
+      "file": "1440-design.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "toolbar",
+      "file": "1440-toolbar.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "construction",
+      "file": "1440-construction.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "inspector",
+      "file": "1440-inspector.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "model-tools",
+      "file": "1440-model-tools.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing",
+      "file": "1440-manufacturing.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "bom",
+      "file": "1440-bom.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "drawings",
+      "file": "1440-drawings.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "design",
+      "file": "1024-design.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "toolbar",
+      "file": "1024-toolbar.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "construction",
+      "file": "1024-construction.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "inspector",
+      "file": "1024-inspector.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "model-tools",
+      "file": "1024-model-tools.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing",
+      "file": "1024-manufacturing.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "bom",
+      "file": "1024-bom.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "drawings",
+      "file": "1024-drawings.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "design",
+      "file": "390-design.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "toolbar",
+      "file": "390-toolbar.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "construction",
+      "file": "390-construction.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "model-tools",
+      "file": "390-model-tools.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing",
+      "file": "390-manufacturing.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "bom",
+      "file": "390-bom.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "drawings",
+      "file": "390-drawings.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "workflow-reviewed-scope",
+      "file": "1440-workflow-reviewed-scope.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "workflow-advanced-retained",
+      "file": "1440-workflow-advanced-retained.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "workflow-mobile-component",
+      "file": "390-workflow-mobile-component.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "workflow-mobile-model",
+      "file": "390-workflow-mobile-model.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    }
+  ],
+  "packages": {
+    "custom": {
+      "sheets": 16,
+      "svgStrings": 16,
+      "pdfPages": 16,
+      "streams": [
+        [
+          "64014cf50b62ea53b16728791296418800070b57f3a3618c5c079b8f993c3031"
+        ],
+        [
+          "7913de8151d95c28b29e65fddb03954c44a3b4a2dc54dbc3773d5cd39822872d"
+        ],
+        [
+          "9173b6051b8c69bf9975f9a7ac9c67327d10c5bf1c06f1d896056a219d32abae"
+        ],
+        [
+          "2ddc3c9d8506e11a48bc6ed70459c185e5bf9f5808c42fc48d8a62ca3c7c0a5b"
+        ],
+        [
+          "ee6698588ba9936e0d7b91284174823e5b4efac5b7d60a76d5bcd6cd9ffdb6ce"
+        ],
+        [
+          "69f918dcd51c1c760cb4db42f171f36874436f412fa8a608ebf5f703babadb3a"
+        ],
+        [
+          "efa207ed509a358b8130dc4ff6e05f0c881a88ed96e2515dd3325bc2c2fbde78"
+        ],
+        [
+          "2930d5a39b140d922fb57b4785224f3ddae571dce758df2363e27094aa0265d3"
+        ],
+        [
+          "32fede52e4d1a0f762e8f83c2b4967d90f77e6755d18939c59b7be95b6e5e4b3"
+        ],
+        [
+          "267c5ebf560523374b262b7a2848671a42a775c4bd47f2ab2f2c20797b4b9b0a"
+        ],
+        [
+          "9069a399d13c50b0764c4d1dc063df540756fe36fa9c731b12abfb655785f155"
+        ],
+        [
+          "2acfaeed33ae7ad072887052dc0cd3bf5c8dea59b39e6a8720284eda53072fad"
+        ],
+        [
+          "a44044abfb405a28f96acaee846fde1cbbe8d71a77514840cc8d535a20125cf7"
+        ],
+        [
+          "a74a65dc66b297e98700ac4f6fa3d8381ba51768d77604b5e3f600f1e88100c8"
+        ],
+        [
+          "f440303453671baf36286e62d607168a5a55eed6fc45c1f7c86cfee9bc9112f6"
+        ],
+        [
+          "73f788edf7c17806b1204334afe8a48e1eff72b3655211b9e1967d461c8fd668"
+        ]
+      ]
+    },
+    "workshop": {
+      "sheets": 11,
+      "pdfPages": 11
+    },
+    "detailed": {
+      "sheets": 15,
+      "pdfPages": 15
+    }
+  },
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "contrast": [
+    {
+      "label": "navigation Design",
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(234, 241, 249)",
+      "fontSize": "13px",
+      "outline": "rgb(36, 52, 70)",
+      "ratio": 11.14949996972471,
+      "min": 4.5
+    },
+    {
+      "label": "navigation Manufacturing",
+      "foreground": "rgb(82, 98, 118)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "13px",
+      "outline": "rgb(82, 98, 118)",
+      "ratio": 6.236187923658727,
+      "min": 4.5
+    },
+    {
+      "label": "BOM command",
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "13px",
+      "outline": "rgb(36, 52, 70)",
+      "ratio": 12.6915096730165,
+      "min": 4.5
+    },
+    {
+      "label": "Save project",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(52, 107, 165)",
+      "fontSize": "12px",
+      "outline": "rgb(255, 255, 255)",
+      "ratio": 5.537371028135444,
+      "min": 4.5
+    },
+    {
+      "label": "unsaved status",
+      "foreground": "rgb(128, 80, 12)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "11px",
+      "outline": "rgb(128, 80, 12)",
+      "ratio": 6.839027456226129,
+      "min": 4.5
+    },
+    {
+      "label": "nominal inspector label",
+      "foreground": "rgb(82, 98, 118)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "12px",
+      "outline": "rgb(82, 98, 118)",
+      "ratio": 6.236187923658727,
+      "min": 4.5
+    },
+    {
+      "label": "disabled Apply",
+      "foreground": "rgb(91, 104, 121)",
+      "background": "rgb(237, 240, 244)",
+      "fontSize": "13px",
+      "outline": "rgb(91, 104, 121)",
+      "ratio": 4.963799271369539,
+      "min": 4.5
+    }
+  ],
+  "result": "PASS"
+}

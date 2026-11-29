@@ -1,0 +1,146 @@
+{
+  "phase": "5UX.8C.1",
+  "before": false,
+  "buildId": "ST78jCyLk8CJclnMwUJTH",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "direct construction controls, flattened exact tree, tab keyboard navigation and visible focus",
+    "Project tools exposes real library/source/local commands, dismissal and stable dialog return focus",
+    "relocated Layers controls retain four real toggles and selecting a hidden occurrence reveals its layer",
+    "top-level BOM, real raycast/table/tree selection, hidden-filter reveal, ten fields and hardware purchasing exclusion",
+    "Issues navigation retains proof and focuses the existing exact physical grain editor",
+    "camera direction/zoom, pane collapse/maximise, floating tool move/resize, explosion interlock and drawer movement preserved",
+    "drawing zoom/keyboard pan only transform the view and original profile/template/paper/projection settings remain accessible",
+    "guided field/single-occurrence scope, reviewed consent across dialogs, schema-v1 draft recovery, reset consent on Open and explicit Apply",
+    "Advanced Undo/Restore, exact seven-reference clipboard, nested Escape, exact panel drawing and return-to-Advanced consent/draft preservation",
+    "provisional product Cancel/create/stage/review/Apply and immutable v1 catalogue pins survive library save/load",
+    "invalid Open/New cancellation preserve work and stale engineering bindings still block drawing export",
+    "original/professional switch retains applied requirements and selection in one project/Canvas session",
+    "mobile Model/Component sequencing preserves drafts/selection and a useful canvas, Parts and BOM linked model",
+    "explicit original URL remains functional and upgrades presentation in the same Canvas/session"
+  ],
+  "captures": [
+    {
+      "name": "workflow-reviewed-scope",
+      "file": "1440-workflow-reviewed-scope.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "workflow-advanced-retained",
+      "file": "1440-workflow-advanced-retained.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "workflow-mobile-component",
+      "file": "390-workflow-mobile-component.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "workflow-mobile-model",
+      "file": "390-workflow-mobile-model.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    }
+  ],
+  "packages": {},
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "contrast": [
+    {
+      "label": "navigation Design",
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(234, 241, 249)",
+      "fontSize": "13px",
+      "outline": "rgb(36, 52, 70)",
+      "ratio": 11.14949996972471,
+      "min": 4.5
+    },
+    {
+      "label": "navigation Manufacturing",
+      "foreground": "rgb(82, 98, 118)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "13px",
+      "outline": "rgb(82, 98, 118)",
+      "ratio": 6.236187923658727,
+      "min": 4.5
+    },
+    {
+      "label": "BOM command",
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "13px",
+      "outline": "rgb(36, 52, 70)",
+      "ratio": 12.6915096730165,
+      "min": 4.5
+    },
+    {
+      "label": "Save project",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(52, 107, 165)",
+      "fontSize": "12px",
+      "outline": "rgb(255, 255, 255)",
+      "ratio": 5.537371028135444,
+      "min": 4.5
+    },
+    {
+      "label": "unsaved status",
+      "foreground": "rgb(128, 80, 12)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "11px",
+      "outline": "rgb(128, 80, 12)",
+      "ratio": 6.839027456226129,
+      "min": 4.5
+    },
+    {
+      "label": "nominal inspector label",
+      "foreground": "rgb(82, 98, 118)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "12px",
+      "outline": "rgb(82, 98, 118)",
+      "ratio": 6.236187923658727,
+      "min": 4.5
+    },
+    {
+      "label": "disabled Apply",
+      "foreground": "rgb(91, 104, 121)",
+      "background": "rgb(237, 240, 244)",
+      "fontSize": "13px",
+      "outline": "rgb(91, 104, 121)",
+      "ratio": 4.963799271369539,
+      "min": 4.5
+    }
+  ],
+  "result": "PASS"
+}

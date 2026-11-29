@@ -5,6 +5,8 @@ import { manufacturingFingerprint as fingerprint, assertPanelManufacturingDocume
 import type { PanelManufacturingDocument, ManufacturingCatalogue, CatalogueReference, PanelPropertyDraft, PanelProposalField, EdgeKey, FaceKey, PanelViewRotation } from "../manufacturing";
 import { parseDrawingProfile } from "../drawings/profiles";
 import type { DrawingProfile } from "../drawings/types";
+import { parseCustomerPreferences } from "../drawings/customer/preferences";
+import type { CustomerDrawingPreferencesV1 } from "../drawings/customer/types";
 
 export const PROJECT_SCHEMA_VERSION = 1;
 export const MAX_PROJECT_BYTES = 16 * 1024 * 1024;
@@ -14,7 +16,8 @@ export interface PanelDraftRecovery {
   selectedEdge: EdgeKey; advancedScope: string[]; guided: GuidedRecovery;
 }
 export interface AppliedSession { properties: PanelManufacturingDocument; syntheticExample: boolean }
-export interface DrawingProjectSettings { profile: DrawingProfile; baseProfileId: string }
+/** Explicit optional v1 extension. Absent settings preserve old project shape. */
+export interface DrawingProjectSettings { profile: DrawingProfile; baseProfileId: string; customer?: CustomerDrawingPreferencesV1 }
 export interface ManufacturingSessionSnapshot extends AppliedSession {
   beforeExample: AppliedSession | null;
   catalogue: ManufacturingCatalogue;
@@ -161,7 +164,8 @@ export function parseProjectFile(raw: string): ProjectCandidate {
   const panelIds = result.components.filter(p => p.kind === "panel").map(p => p.id);
   if (!object(m.panelViews)) fail("Panel drawing views must be an object.");
   for (const [id, v] of Object.entries(m.panelViews)) { if (!panelIds.includes(id)) fail(`Drawing view has missing physical panel identity ${id}.`); shape(v, ["face", "rotation"]); choice(v.face, FACE_KEYS, "Drawing face"); choice(v.rotation, [0, 90, 180, 270], "Drawing rotation"); }
-  shape(m.drawing, ["profile", "baseProfileId"]); choice(m.drawing.baseProfileId, ["furniture-workshop", "engineering"], "Base drawing profile");
+  shape(m.drawing, ["profile", "baseProfileId"], ["customer"]); choice(m.drawing.baseProfileId, ["furniture-workshop", "engineering"], "Base drawing profile");
+  if(m.drawing.customer!==undefined)m.drawing.customer=parseCustomerPreferences(m.drawing.customer);
   if (!object(m.drawing.profile) || m.drawing.profile.schemaVersion !== 3) fail("Project drawing profile must use supported schema 3.");
   const profile = parseDrawingProfile(m.drawing.profile); if (!profile.profile) fail(`Drawing settings: ${profile.issues.join(" ")}`);
   shape(parsed.presentation, ["workspace", "selectedIds", "activeId"]); choice(parsed.presentation.workspace, ["design", "manufacturing"], "Workspace"); ids(parsed.presentation.selectedIds, panelIds, "Selection");

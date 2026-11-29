@@ -1,0 +1,76 @@
+CUSTOMER DRAWINGS
+SYNTHETIC customer presentation
+Customer: SYNTHETIC customer - test only Project reference: SYNTHETIC-REF
+CD-001 / Product presentation
+SYNTHETIC company - test only
+  Illustrative appearance - no supplier texture or verified colour match
+Fitted isometric presentation - not a measuring view
+4 drawers / single-column chest
+Closed envelope: 900 W x 850 H x 518 D mm
+Carcass: 900 x 850 x 500 mm (nominal)
+Design proposal - Not for manufacture
+CD-001 | Revision B | Source 13A26F3B
+MATERIALS & FINISHES
+Carcass / 4 panels
+Material: demo-sheet (provisional)
+Finish A: Not specified; B: Not specified
+Back / 1 panel
+Material: demo-plywood (provisional)
+Finish A: Not specified; B: Not specified
+Drawer boxes / 20 panels
+Material: demo-plywood (provisional)
+Finish A: Not specified; B: Not specified
+Drawer fronts / 4 panels
+Material: demo-sheet (provisional)
+Finish A: Not specified; B: Not specified
+Representative colours only. Exact product colour is not
+ Appearance: representative colours; no verified product colour match.
+1 / 4
+
+CUSTOMER DRAWINGS
+SYNTHETIC customer presentation
+Customer: SYNTHETIC customer - test only Project reference: SYNTHETIC-REF
+CD-001-C01 / Materials, finishes and notes - continued
+verified.
+CUSTOMER NOTES
+SYNTHETIC presentation notes. No approval is recorded.
+SYNTHETIC company - test only
+  Design proposal - Not for manufacture
+CD-001-C01 | Revision B | Source 13A26F3B
+2 / 4
+Appearance: representative colours; no verified product colour match.
+
+CUSTOMER DRAWINGS
+SYNTHETIC customer presentation
+SYNTHETIC company - test only
+Customer: SYNTHETIC customer - test only Project reference: SYNTHETIC-REF
+CD-002 / Overall arrangement
+PLAN / 1:25
+FRONT / 1:25
+RIGHT SIDE / 1:25
+Design proposal - Not for manufacture
+CD-002 | Revision B | Source 13A26F3B
+3 / 4
+Appearance: representative colours; no verified product colour match.
+900
+518
+Third-angle arrangement / nominal closed external dimensions in mm
+Dimensions include represented projecting fronts. No finished-size tolerance or manufacturing allowance is specified.
+                              850
+   
+CUSTOMER DRAWINGS
+SYNTHETIC customer presentation
+Customer: SYNTHETIC customer - test only Project reference: SYNTHETIC-REF
+CD-003 / Interior configuration
+SYNTHETIC company - test only
+ 4 actual drawer boxes
+No illustrative drawer extension, runner travel or hardware is added.
+Drawer 1 (bottom to top): 838.6 x 130 x 400 mm nominal box envelope
+Drawer 2 (bottom to top): 838.6 x 130 x 400 mm nominal box envelope
+Drawer 3 (bottom to top): 838.6 x 130 x 400 mm nominal box envelope
+Drawer 4 (bottom to top): 838.6 x 130 x 400 mm nominal box envelope
+ Cutaway: top, right carcass side, decorative fronts and right drawer walls omitted. Remaining panels stay in their closed assembled positions.
+Design proposal - Not for manufacture
+CD-003 | Revision B | Source 13A26F3B
+4 / 4
+ Appearance: representative colours; no verified product colour match.

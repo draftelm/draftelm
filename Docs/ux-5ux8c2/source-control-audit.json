@@ -1,0 +1,151 @@
+{
+  "result": "PASS",
+  "unchangedCommandAndGuardFunctions": 19,
+  "functions": [
+    {
+      "file": "GuidedPanelSetup.tsx",
+      "function": "stage",
+      "result": "UNCHANGED",
+      "sha256": "73b077abf3ff3fff63b1539365e2054f36e33943489f43943c68e4ade34dfa89"
+    },
+    {
+      "file": "GuidedPanelSetup.tsx",
+      "function": "choosePreset",
+      "result": "UNCHANGED",
+      "sha256": "8370cbc88cbecde86379fb9aab00118eb779fb216c42fceb3b0b84edad7b8f4f"
+    },
+    {
+      "file": "GuidedPanelSetup.tsx",
+      "function": "product",
+      "result": "UNCHANGED",
+      "sha256": "12581efe780464c20c8998b48f488b43c0aa57a1999e1f71713b12c48631e5e6"
+    },
+    {
+      "file": "GuidedPanelSetup.tsx",
+      "function": "actionSummary",
+      "result": "UNCHANGED",
+      "sha256": "a8872931acf5eb561d3fd9d0a67610c690ad40b7303986d95730e98c3bb98096"
+    },
+    {
+      "file": "GuidedPanelSetup.tsx",
+      "function": "prepare",
+      "result": "UNCHANGED",
+      "sha256": "1f0589f5b6dea83af0e7cc849f69e23562fa7817d0c7b93cc3b6edefc28e1f3a"
+    },
+    {
+      "file": "GuidedPanelSetup.tsx",
+      "function": "apply",
+      "result": "UNCHANGED",
+      "sha256": "aeceecdfbea3313982033ef1d9514b036c1b99cc0c95f279661bed27f348ca2b"
+    },
+    {
+      "file": "GuidedPanelSetup.tsx",
+      "function": "mergeDraftForCompare",
+      "result": "UNCHANGED",
+      "sha256": "987fba2706d4da3fd0ea7ae6a2da22036717c49adad4263590d91d3aba4ffe82"
+    },
+    {
+      "file": "PanelPropertyForm.tsx",
+      "function": "update",
+      "result": "UNCHANGED",
+      "sha256": "e8bdb9a310d94496b5ffc4b0a6f3099825ac965950d08a75494d8f35b4378cd1"
+    },
+    {
+      "file": "PanelPropertyForm.tsx",
+      "function": "save",
+      "result": "UNCHANGED",
+      "sha256": "db89096965cee3b939114e2c0b3cb1ccb0fe95e20bbb9b4f9cf24586b0c6335e"
+    },
+    {
+      "file": "PanelPropertyForm.tsx",
+      "function": "prepareReview",
+      "result": "UNCHANGED",
+      "sha256": "85dde1cada746837d132b5ee81915dc041bc1384abd5a3b491e88b369614acf3"
+    },
+    {
+      "file": "PanelPropertyForm.tsx",
+      "function": "savePreset",
+      "result": "UNCHANGED",
+      "sha256": "2207c44a31c466af5e0f8a434a9fced3fa32f209f713a175356d9c065217f597"
+    },
+    {
+      "file": "PanelManufacturingEditor.tsx",
+      "function": "closeDrawing",
+      "result": "UNCHANGED",
+      "sha256": "92b8075bfb0d5e9b9eada64fcf44cdd76e79adf95bf431311ff012ff253a0f55"
+    },
+    {
+      "file": "PanelManufacturingEditor.tsx",
+      "function": "navigate",
+      "result": "UNCHANGED",
+      "sha256": "649949bff40f993631f9e7defd5ef111372ccb5cf0977fd8c1946d420947c068"
+    },
+    {
+      "file": "PanelManufacturingEditor.tsx",
+      "function": "clearDrafts",
+      "result": "UNCHANGED",
+      "sha256": "17dab6ea3fd66a32286de98e7bfa075710be8e601f88440a4077b5d2dc136424"
+    },
+    {
+      "file": "PanelManufacturingEditor.tsx",
+      "function": "replacement",
+      "result": "UNCHANGED",
+      "sha256": "1449c3ce73da26e13f2fede8b6411014814c0f363d19be3232583a006172992e"
+    },
+    {
+      "file": "PanelManufacturingEditor.tsx",
+      "function": "changed",
+      "result": "UNCHANGED",
+      "sha256": "4bbd866de823c9878e1d09f8d65e52d316e39974e1aee534212b66068094be0c"
+    },
+    {
+      "file": "PanelManufacturingEditor.tsx",
+      "function": "save",
+      "result": "UNCHANGED",
+      "sha256": "b0418226da30adc66859224a2d1786274b462834d674e0b83ee6fb208f06598b"
+    },
+    {
+      "file": "PanelManufacturingEditor.tsx",
+      "function": "load",
+      "result": "UNCHANGED",
+      "sha256": "a7ad78921bb6c93f225188354d7db5a79c4b607528cbd015534984e5966f2e33"
+    },
+    {
+      "file": "PanelManufacturingEditor.tsx",
+      "function": "rebase",
+      "result": "UNCHANGED",
+      "sha256": "09186bc612ab1cbd2b30bba59e7979c6fca63d741f5f239c0ec2c91086b40ad0"
+    }
+  ],
+  "note": "Presentation reuses these original handlers. Full domain/file/renderer integrity is recorded separately.",
+  "additionalAuthorityChecks": [
+    {
+      "file": "FurniturePreview.tsx",
+      "name": "FurnitureProjectSession",
+      "kind": "function",
+      "result": "UNCHANGED",
+      "sha256": "80a52c548ae0d7c915c8b15c5bb16b1422f0e3276b00081ceed6821b34eeb63b"
+    },
+    {
+      "file": "PanelManufacturingEditor.tsx",
+      "name": "capture",
+      "kind": "variable",
+      "result": "UNCHANGED",
+      "sha256": "44fc8bd51c8ff88dfd08cd111464d4fa4d9be6c0a02d0d534182ea4eb3008898"
+    },
+    {
+      "file": "PanelPropertyForm.tsx",
+      "name": "onCommit",
+      "kind": "jsx",
+      "result": "UNCHANGED",
+      "sha256": "260d838c24dc2caab5cc407b4ccafff472c99600209fc0aa8792bfb78d5ba509"
+    },
+    {
+      "file": "GuidedPanelSetup.tsx",
+      "name": "context",
+      "kind": "variable",
+      "result": "UNCHANGED",
+      "sha256": "48cf7c315c3496c7af2a56e3bd6b309dd07ef272e23b208234c6505c1160d9f1"
+    }
+  ]
+}

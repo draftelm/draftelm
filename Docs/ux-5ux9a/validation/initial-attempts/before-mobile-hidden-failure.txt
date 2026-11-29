@@ -1,0 +1,93 @@
+Error: expect(locator).toHaveCount(expected) failed
+
+Locator:  getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option')
+Expected: 11
+Received: 0
+Timeout:  5000ms
+
+Call log:
+  - Expect "toHaveCount" getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option') with timeout 5000ms
+  - waiting for getByRole('dialog', { name: 'Drawing review', exact: true }).getByRole('combobox', { name: 'Drawing sheet', exact: true }).locator('option')
+    13 × locator resolved to 0 elements
+       - unexpected value "0"
+
+Project name
+
+Unsaved changes · revision 0
+
+New
+Open
+Save project
+Save options & recovery
+Design
+Manufacturing
+BOM
+Drawings
+◇
+Preliminary
+Project tools
+⌄
+29 physical panels · Automatic fit
+Parts
+Layers
+⌄
+Model tools
+Fit model
+Reset view
+Maximise model
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+Drawing review
+
+Preliminary · applied project values
+
+Close
+Package & sheets
+Documentation package
+Workshop
+Assembly, nominal parts and compact applied manufacturing notes. Omits functional detail, sections and hardware allowances.
+Detailed Engineering
+Assembly, exploded views, sections, functional details, nominal parts and detailed applied specifications. Still preliminary.
+Custom
+Keep the current contents and choose supported sheets and presentation settings.
+
+Version 1 package · property sheets cover all applied edited panels, independent of inspection, unless Custom explicitly selects one panel.
+
+Customise / Advanced
+Workshop · 11 sheets
+
+A3 landscape · third-angle · drawing revision A · Preliminary
+
+1. Drawer chest - General assembly
+DRF-CD-GA-001 · A3 · 420 × 297 mm
+2. Exploded assembly - carcass panels and rigid drawer groups
+DRF-CD-EA-001 · A3 · 420 × 297 mm
+3. Drawer subassembly - qty 4
+DRF-CD-DS-001 · A3 · 420 × 297 mm
+4. Carcass subassembly - qty 1
+DRF-CD-CS-001 · A3 · 420 × 297 mm
+5. Carcass components
+DRF-CD-CP-001 · A3 · 420 × 297 mm
+6. Panel components
+DRF-CD-CP-002 · A3 · 420 × 297 mm
+7. Panel components
+DRF-CD-CP-003 · A3 · 420 × 297 mm
+8. Panel manufacturing schedule - preliminary
+DRF-CD-MS-001 · A3 · 420 × 297 mm
+9. Panel manufacturing schedule - preliminary
+DRF-CD-MS-002 · A3 · 420 × 297 mm
+10. Panel manufacturing schedule - preliminary
+DRF-CD-MS-003 · A3 · 420 × 297 mm
+11. Panel manufacturing schedule - preliminary
+DRF-CD-MS-004 · A3 · 420 × 297 mm
+Excluded / outside this package
+Project source & output scope
+Review issues & sheet links
+Engineering checks & source traceability · 29 panels · 87 component measurements · 0 core relationships
+Inspect in 3D
+Done
+BOM
+Schedule
+Issues
+Open full inspection

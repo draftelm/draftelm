@@ -1,3 +1,4 @@
+import { validateDrawingMetadata } from "../metadataValidation";
 import type { FurnitureResult } from "../../furniture";
 import type { DrawingDocument } from "../types";
 import { bounds2, isometricLines, orthographicLines } from "../projections";
@@ -25,6 +26,7 @@ export function validateGADocument(document: DrawingDocument): string[] {
     const source: FurnitureResult = JSON.parse(plan.binding.sourceSnapshot);
     const issues = validateGeneralAssemblyPlan(plan, source, document.profile, document.drawingAnnotations);
     if (issues.length) return issues;
+    issues.push(...validateDrawingMetadata(document));
     issues.push(...validateCompositionReport(document));
     issues.push(...validateComponentDimensionDocument(document, source));
     issues.push(...validateManufacturingDrawings(document, source));

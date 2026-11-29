@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "docs": [
+    "Docs/5ux8c2-contextual-component-inspector.md",
+    "Docs/feature-preservation-matrix.md",
+    "Docs/ux-5ux8c2/README.md",
+    "Docs/ux-5ux8c2/validation/README.md"
+  ],
+  "localLinks": 121,
+  "tables": 15,
+  "galleryImages": 97,
+  "inventoryEntries": 116,
+  "relocatedControlFamilies": 37,
+  "problems": []
+}

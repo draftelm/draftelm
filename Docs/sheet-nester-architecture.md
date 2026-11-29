@@ -1,0 +1,133 @@
+# Sheet Nester architecture — Phase 5UX.8B
+
+Future dedicated workspace · 28 November 2026 · no optimiser, production layout or application source is implemented here.
+
+## Production gate
+
+**Phase 5D.5 is a prerequisite for verified cutting dimensions.** Current nominal BOM `cutSize`, CP dimensions, physical frame size and stock-blank grouping are not verified production blank requirements. Do not feed them to a production optimiser, even if all rectangles fit attractively on a sheet. Never calculate or export a production cutting layout using unverified nominal sizes.
+
+Before that prerequisite is complete, a Nester entry may show a read-only eligibility/requirements view or an explicitly separate synthetic demonstration. It must not calculate job cutting layouts from current nominal panels. No production sheet count, utilisation, cutting-list or PDF is offered as usable output. Synthetic examples need original artificial IDs/values, persistent DEMONSTRATION labels and no automatic transfer into a real job.
+
+Even after verified cuts are implemented, current project `manufacturingReady=false` remains. A validated nesting candidate does not approve hardware, machining, safety, materials or release. Manufacturing release is a separate future authority.
+
+## Original Sheet Nester wireframe
+
+```text
+┌ Sheet Nester · Chest of drawers · revision [Details]       Preliminary ┐
+│ [Panel saw / guillotine] [CNC: future]    [Validate inputs] [Optimise]   │
+├────────────────────┬──────────────────────────────┬────────────────────┤
+│ MATERIAL / STOCK   │ Sheet 1 / exact stock board  │ SELECTED PART      │
+│ Board version ...  │ [Fit] [Zoom] [Select] [Move]  │ physical occurrence│
+│ Thickness ...      │ ┌──────────────────────────┐ │ BOM / variant refs │
+│ Sheet size ...     │ │ trim boundary            │ │ Verified blank ... │
+│ Face / grain ...   │ │  ┌──────┐  ┌─────────┐    │ │ Stock / grain ...  │
+│ Kerf: not supplied │ │  │Part A│  │Part B ↑ │    │ │ Edge treatment map │
+│ Trim: not supplied │ │  └──────┘  └─────────┘    │ │ X [...] Y [...]    │
+│ Spacing: unresolved│ └──────────────────────────┘ │ Rotation [allowed] │
+│ [Resolve inputs]   │ exact labels + grain arrows │ [Validate move]    │
+│ Unplaced parts ... │ Sheets / utilisation: gated │ [Reset placement]  │
+├────────────────────┴──────────────────────────────┴────────────────────┤
+│ BLOCKED: verified cutting dimensions unavailable (Phase 5D.5)          │
+│ Production Optimise / PDF / cutting-list export disabled              │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+The schematic rectangles show layout intent only, not calculated furniture cuts. Fields remain unresolved until supplied and verified where required. Optimise/production export are disabled in the present baseline. A user-supplied zero is different from a blank/unknown value and still needs an appropriate process basis.
+
+## Reuse and authority
+
+| Existing system | Reuse | Limit |
+| --- | --- | --- |
+| Furniture engine, original BOM, physical occurrence IDs | Bind demand to exact parts/quantities, reconcile totals | Nominal geometry does not establish cutting blanks |
+| `manufacturing/topology.ts` and `panelView.ts` | Stable physical edges/faces, signed U/V/T frame and orientation transforms | Screen Left/Right is not a stock or cutting axis |
+| `manufacturing/variants.ts` | Retain finished-requirement variant and stock-blank group provenance | Current partitions are not a cutting solver; unknown/provisional groups remain occurrence-specific |
+| Catalogue pins and material/stock orientation | Exact versioned definitions, supplied product identity/reversal constraints | A material description or generic `demo-sheet` is not purchasable sheet stock |
+| Manufacturing schedule/review proof | Exact labels, applied requirements, missing/stale information and issue navigation | Its nominal dimensions/finished Not specified cells must not be reused as verified cuts |
+| Drawing vector/PDF primitives | Future paper-space cutting-layout report and legend | Layout export needs its own validated source contract and cut-sequence evidence |
+| Current selection/inspector pattern | Linked exact part selection and readable/exact reference actions | Sheet placement is separate from geometry, 3D viewer movement and applied property editing |
+
+Use a dedicated SVG or 2D canvas for sheets; it needs no second WebGL renderer. Preserve the one live furniture WebGL context for optional linked inspection. Share exact selected component IDs as appropriate, while a placement selection also identifies the specific sheet and placement record.
+
+## Phase 5D.5 required cutting contract
+
+Define and verify the distinction between nominal model size, finished size and cutting blank size, including construction/process-specific edging/lipping deductions, trimming/machining/finishing allowances and the affected physical edges/faces. Do not invent a universal deduction formula. A required allowance may be explicitly zero only with the applicable verified rule/evidence; unknown never means zero.
+
+An eventual cutting requirement should contain at least:
+
+- Project ID, engineering revision, applied manufacturing fingerprint, occurrence ID, source BOM ID and manufacturing variant ID; exact pinned material/stock definition and thickness.
+- Verified rectangular cutting length/width/thickness in explicit units, physical axes, permitted rotations/reversal, face orientation and grain direction/sense restrictions.
+- Applied edge/face requirements and the reviewed process/rule version that maps nominal/finished geometry to cutting size, with no double deduction in the optimiser.
+- Evidence/reviewer/verification scope and status, source fingerprints, rule version and invalidation/revocation state. Status is field/scope-specific, not a blanket release claim.
+- Explicit scope and quantity reconciliation; nonrectangular/unsupported parts remain unplaced/blocked with reasons.
+
+This is a future contract, not an addition to schema v1 or a claim that current `finishedDimensions` are established. Revalidate immediately before solving and again before export. Parameter edits, material/pin/edge/face/grain/process changes or evidence changes invalidate the affected job. Remove stale result usability, preserve it only as clearly historic evidence and require new validation.
+
+## Exact stock-board grouping and inputs
+
+First partition by exact compatible stock definition: pinned product/version, material/substrate/grade, thickness, decor/finish and face requirements, grain/stock-axis restrictions and permitted reversal. Then resolve exact available sheet sizes and user-supplied inventory/quantity constraints within that definition. Do not collapse two supplier products because their display name, nominal thickness or colour matches. Identical base board may still require face/finish/grain separation. Cross-version pooling requires explicit reviewed equivalence evidence; it is not a UI filter option.
+
+Keep the original finished manufacturing variant IDs even where two different parts use compatible verified blanks on the same sheet. Placement never merges finished part identity. A required material/stock equivalence decision has an engineering owner, not an optimiser guess.
+
+| Input | Required source / meaning | Unknown/conflict behavior |
+| --- | --- | --- |
+| Stock sheet length/width/thickness, units, quantity | Exact user/company stock-board record with provenance; match verified requirement | Block relevant group; no guessed standard sheet size |
+| Grain and stock direction/reversal | Pinned applied constraint and exact sheet axes/face | Block unresolved direction-sensitive group; no free rotation inference |
+| Saw kerf | Supplied actual process/machine/setup record with units, version/evidence and allowed scope | Blank never becomes a default machine value; block production solve |
+| Trimming allowances | Explicit stock-edge allowances (potentially four different edges), process basis and usable region | Unknown blocks; validate nonnegative values and remaining usable area |
+| Part spacing | Explicit process rule defining separation, handling and/or exclusion zones | Must specify whether it includes kerf; do not count kerf twice or substitute it silently |
+| Edge treatment requirements | Source-bound physical edge map + Phase 5D.5 rule output | Missing size-affecting treatment/process evidence blocks blank verification |
+| Process/machine constraints | Supplied panel-saw setup: cut direction/stages, minimum strips/clamps and other actual constraints if applicable | No supplier/machine parameters invented; unsupported constraint blocks claimed feasibility |
+| Demand scope | Explicit complete or selected occurrence IDs/quantities | Selected scope labelled on result/export; omitted/unplaced parts listed and reconciled |
+
+Empty values stay Not supplied/Not verified. No supplier inventory API, sheet-price database or machine catalogue exists in the current app. The workspace may author provisional records in a future phase, but entering them is not verification. A reviewer must establish applicability to the actual job/process.
+
+## Guillotine/panel-saw optimisation versus CNC nesting
+
+The first candidate optimiser is **rectangular guillotine/panel-saw optimisation**. Its result includes an ordered cut tree/sequence whose cuts pass fully across the current rectangular subpiece, account for actual kerf/trims, obey the supplied process constraints and reconcile every placed part. Rectangle packing alone is not proof a panel saw can cut the layout. A first implementation may support a bounded guillotine strategy and explicitly report more complex cut sequences as unsupported.
+
+**CNC nesting is a different future workflow.** It can require nonrectangular contours, cutter/tool clearances, hold-down/clamps/vacuum, lead-ins, drilling, tabs, machining order, compensation, machine coordinates and validated postprocessing. None is implied by drawing rectangles on sheets. No CNC toolpaths, G-code or machine-ready export is in this plan's initial scope. Reserve a clearly unavailable future process option rather than implying the guillotine result works for CNC.
+
+Algorithm choice is deferred to an implementation experiment using original synthetic verified inputs. Record solver/version, deterministic seed where relevant, objective order, elapsed limit and reason for termination. Describe results as **best candidate found**, not globally optimal, unless optimality is actually proven. Report sheet count and material yield; do not optimise unspecified cost or machine time. Long solves run in a worker with cancellation and a captured input fingerprint; a late stale result must never replace the current job.
+
+## Layout and manual interaction
+
+Use real mm-space coordinates with a defined stock origin, active face, grain arrow and trim boundary. A placement records sheet ID, occurrence ID, verified blank revision, X/Y, allowed quarter-turn and label orientation. The inspector maps transformed stock sides back to the original physical edge keys, so front/rear or edging instructions cannot swap on rotation.
+
+Selecting a label/rectangle selects the exact occurrence, highlights it in linked inspection and shows verified cutting vs nominal vs finished dimensions with their distinct statuses. Show every component's readable name plus an unambiguous short reference; full exact identity is one action away. Repeated compatible parts keep separate placement IDs and physical labels.
+
+Manual repositioning uses pointer drag and numeric X/Y with allowed rotations. During drag show a candidate and invalid reasons. On drop, recheck usable bounds, collisions, process clearances, grain/reversal/face, sheet-group compatibility and guillotine feasibility. A collision-free move can still break the cutting sequence. Such a move remains an invalid preview or requires explicit return/replan; never leave it exportable as a valid panel-saw plan. Do not apply changes to engineering positions, panel dimensions, BOM or manufacturing property records. Sheet moves are a separate draft/result transaction, not the 3D viewer's manual offsets.
+
+Support undo/reset placement and candidate-level restore in a later manual-layout slice; maintain an explicit valid/dirty state. Solver rerun respects explicitly locked placements only when it can validate them; otherwise reports infeasibility without discarding work. Display unplaced/oversize/unsupported parts with exact reasons and quantities. Do not hide them to improve apparent utilisation.
+
+## Counts, utilisation and conservation
+
+For each exact stock group and the entire job, show sheet count, placed/unplaced counts, demanded/placed quantities and clearly defined area figures. Proposed definitions: gross purchased area, usable area after perimeter trims, sum of verified placed rectangle areas, and the residual after process losses. Report part-area/gross-area utilisation and optionally part-area/usable-area utilisation with explicit denominators. Calculate kerf losses from the actual nonoverlapping cut sequence; do not pretend a simple per-part area expansion always represents them.
+
+Area checks must reconcile stock into parts, trim, kerf and remainder using a reviewed numerical tolerance; the tolerance itself is a computational check, not a manufactured part tolerance. Future reusable offcuts are a classified subset of remainder, not all unoccupied space. Under incomplete demand, display partial-job metrics and prevent a complete-job export claim.
+
+## Export and persistence boundaries
+
+Future PDF/cutting-list export contains exact stock definitions/sheet sizes, job/source revision and applied fingerprint, cutting requirement/process/solver versions, scope, labelled parts, grain and edge keys, supplied kerf/trims/spacing, sheet count/utilisation definitions, cut sequence, exceptions and status. Cutting-list rows bind back to every physical occurrence and BOM/variant; compare the PDF/list to the exact same validated result snapshot. Choose a file format/encoding and original schema deliberately; current standalone CSV/XLSX/DXF/machine exports do not exist.
+
+Revalidate on export and cancel on source/process/result change. Missing inputs or unverified cutting sizes block production exports rather than appearing only as a footnote. Any synthetic demo export stays a separate visibly marked artifact without a production job identity. No output uses Approved for manufacture, and `manufacturingReady=false` remains.
+
+Initial prototypes may keep job/results session-local. Durable stock/nest/offcut records require separately designed storage/versioning/migration; do not put them into strict schema-v1 project JSON without an explicit compatible schema phase. Existing project Save/Open must keep working and cannot imply it saved a nesting result until that persistence is implemented.
+
+## Later capabilities
+
+- **Offcut tracking:** stock identity, source sheet/face/grain, usable geometry, measured condition/defects, quantity, location, reservations and consumption audit; never assume a nominal remnant is reusable stock. Requires inventory ownership beyond current local library labels.
+- **Continuous grain matching:** ordered occurrence groups, face/origin/turn constraints, same-sheet registration and process feasibility. Current authored matching requirements remain UNVERIFIED and are not satisfied merely because arrows align. Preserve group evidence even while the optimiser cannot process it; block affected production output or report unsupported scope explicitly.
+- **CNC:** separate verified machining model and process/postprocessor acceptance. Cutting-size verification is necessary but insufficient.
+
+## Implementation acceptance gates
+
+| Slice | Acceptance |
+| --- | --- |
+| Eligibility workspace | Shows per-occurrence missing cutting/stock/process evidence and exact identity; production solve/PDF/list disabled; no real-job nominal nesting calculations |
+| Phase 5D.5 contract | Verified cutting rules/evidence and stale invalidation; distinguish nominal/finished/cut; approved test fixtures from engineering review; preserve original nominal references |
+| Verified stock/process input | Exact board/version grouping, all required values explicitly supplied with basis; conflicting/unknown grain, edging/kerf/trim/spacing blocks correctly |
+| Guillotine solver | Deterministic original rectangular fixtures, feasible cut tree, no overlap/trim/kerf/grain violations, quantity/area conservation, honest unplaced and timeout states; no optimality/CNC claim |
+| Manual layout | Pointer/numeric moves revalidate all geometry/process/sequence constraints; invalid moves cannot export; undo/reset do not alter source geometry/BOM/variants |
+| PDF/list export | Same captured validated result and provenance, exact labels/quantities, stale cancellation; current readiness false and hardware exclusion retained |
+
+The [development roadmap](next-development-roadmap.md) keeps these gates separate. No stock dimension, kerf, trim, part spacing, machine limit, supplier identity or cost is fabricated by this architecture.

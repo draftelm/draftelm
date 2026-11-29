@@ -38,8 +38,8 @@ test("GA dimensions distinguish 518 mm overall depth from the 500 mm carcass", (
   const { document } = reference();
   const dims = document.sheets[0].viewports.flatMap(v => v.dimensions);
   assert.deepEqual(dims.map(d => [d.id, d.valueMm]), [["overall-width", 900], ["overall-height", 850], ["carcass-depth", 500], ["overall-depth", 518]]);
-  assert.equal(document.sheets[0].viewports[0].scale, 0.05);
-  assert.equal(document.sheets[0].metadata.scale, "iso 1:10 primary; 1:20 orthographic");
+  assert.equal(document.sheets[0].viewports[0].scale, 0.1);
+  assert.equal(document.sheets[0].metadata.scale, "iso 1:10 primary; 1:10 orthographic");
 });
 
 test("asymmetric coordinate markers preserve front, top and right orientation", () => {
@@ -181,11 +181,11 @@ test("overall depth extension lines originate on actual front and rear component
   assert.equal(d.from.y, 2); assert.equal(d.to.y, 0);
 });
 
-test("long metadata stays intact in the model and is conservatively abbreviated in the title block", () => {
+test("long project metadata wraps intact and oversized revision labels remain explicitly abbreviated", () => {
   const { document } = reference({ projectName: "W".repeat(60), revision: "R".repeat(60) });
   assert.equal(document.sheets[0].metadata.projectName.length, 60);
   const texts = plotSheet(document, document.sheets[0]).filter(e => e.kind === "text");
-  assert(texts.some(e => e.text.startsWith("WWW") && e.text.endsWith("...")));
+  assert.equal(texts.filter(e => /^W+$/.test(e.text)).map(e => e.text).join(""), "W".repeat(60));
   assert(texts.some(e => e.text.startsWith("RRR") && e.text.endsWith("...")));
 });
 

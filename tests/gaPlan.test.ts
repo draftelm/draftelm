@@ -128,7 +128,7 @@ for (const template of ["furniture-workshop", "engineering"]) for (const convent
   assert.equal(front.scale, top.scale); assert.equal(front.scale, side.scale); assert.equal(front.origin.x, top.origin.x); assert.equal(front.origin.y, side.origin.y);
   assert.equal(top.frame.y > front.frame.y, convention === "first-angle"); assert.equal(side.frame.x < front.frame.x, convention === "first-angle");
   assert.deepEqual(sheet.viewports.flatMap(v => v.dimensions).map(d => [d.semanticDimensionId, d.valueMm]), dimensions(plan));
-  if (format === "A3") { assert.equal(primary.scale, 0.1); assert.equal(front.scale, 0.05); assert(sheet.assemblyPartsList); }
+  if (format === "A3") { assert.equal(primary.scale, 0.1); assert.equal(front.scale, 0.1); assert(sheet.assemblyPartsList); }
   if (format === "A4") assert(document.sheets.some(s => s.id.startsWith("AP-")));
   for (const page of document.sheets) {
     if (page.assemblyPartsList) assert(page.viewports.every(v => !overlaps(v.frame, page.assemblyPartsList!.frame)));
@@ -209,5 +209,5 @@ test("PDF preserves semantic dimension values and plan-selected geometry as vect
   const fromX = (view.origin.x + dim.from.x * view.scale) * MM_TO_PT, toX = (view.origin.x + dim.to.x * view.scale) * MM_TO_PT;
   const paths = [...content.matchAll(/([-\d.]+) ([-\d.]+) m\s+([-\d.]+) ([-\d.]+) l/g)].map(m => m.slice(1).map(Number));
   assert(paths.some(p => Math.abs(p[0] - fromX) < 1e-6 && Math.abs(p[2] - toX) < 1e-6 && Math.abs(p[1] - p[3]) < 1e-6));
-  near(Math.abs(toX - fromX), 45 * MM_TO_PT);
+  near(Math.abs(toX - fromX), 90 * MM_TO_PT);
 });

@@ -1,0 +1,167 @@
+DRAFTELM / Furniture workspace · Preliminary
+Use original workspace
+Project name
+
+Unsaved changes · revision 0
+
+New project
+Open project
+Save project
+Save options & recovery
+Design
+Manufacturing
+Inspect
+Drawings review
+0 pending panel drafts · not applied
+Maximise model
+Hide parts tree
+Hide inspector
+Expand editor
+Design dimensions & visibility
+Assembly
+Hide parts
+
+Exact occurrences · 29 panels
+
+Drawer fronts · 4
+Drawer fronts · 4
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+Carcass panels · 4
+Sides · 2
+Carcass / Carcass side
+Carcass / Carcass side
+Top & base · 2
+Carcass / Carcass base
+Carcass / Carcass top
+Back panel · 1
+Back panel · 1
+Carcass / Inset square-cut back
+Drawer boxes · 20
+Sides · 8
+Drawer 1 (bottom to top) / Drawer side
+Drawer 1 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer side
+Fronts & rears · 8
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Drawer box front/rear
+Bottoms · 4
+Drawer 1 (bottom to top) / Drawer bottom
+Drawer 2 (bottom to top) / Drawer bottom
+Drawer 3 (bottom to top) / Drawer bottom
+Drawer 4 (bottom to top) / Drawer bottom
+29 physical panels · Automatic fit
+Model tools
+Fit model
+Reset view
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+29 panels need manufacturing informationNot approved for manufacture.Source & revision details
+Panel setup
+Basic
+Advanced
+Change component group
+Inspect a panel from this group
+Choose a panel
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+
+Current nominal model · 896 × 209.25 × 18 mm
+
+Applied specification
+
+Choose a manufacturing property to create a draft.
+
+Separate drawer front
+
+Drawer fronts · 4 occurrences · 4 targets
+
+Applied project values
+Face A
+Face B
+↻ 90°
+Apply scope · 4 panels
+Selected front only
+All 4 drawer fronts
+Choose occurrences · 4 selected
+Face A
+Top
+Bottom
+Left
+Right
+Face A · 0°
+Not specified
+· 896 × 209.25 mm face · 18 mm thick
+
+Click an edge or choose below. Flipping and rotation keep the same physical edges. Grain: Not specified.
+
+Selected physical edge
+Left · 209.25 mm · Not specified
+Right · 209.25 mm · Not specified
+Bottom · 896 mm · Not specified
+Top · 896 mm · Not specified
+Physical references and local orientation
+Physical face, edge diagram & scope
+Board material
+Not specified
+Edge banding
+bottom: Not specified
+Good face, grain & finish
+Face A · Not specified
+Choose the board product
+
+No board catalogue records loaded. Continue unresolved or supply a provisional product. No company approval is assumed.
+
+Browse board products (0)
+Add provisional board
+Select board product
+
+Choose an explicit recorded version for the manufacturing proposal. Review and Apply are still required.
+
+Close
+Find manufacturer, product, type, decor, thickness or code
+
+0 results · versions are explicit choices
+
+No matching recorded products. Change the search or leave this decision unresolved.
+
+Only engineering stock/thickness compatibility is checked for boards. Tape compatibility and approval are not established.
+
+Cancel
+Use a provisional description instead
+
+Nominal board: 18 mm. Source stock is fixed; product selection does not resize panels.
+
+Applied role information still needs review
+Review your proposal · 4 panels
+
+No fields selected. Choose a product or a visual requirement; skipping never clears values.
+
+Drawings and schedules use applied values. Save project downloads applied values, with optional uncommitted draft recovery.
+
+Undo draft change
+Restore applied values
+View this panel's manufacturing drawing
+Company / project library
+Legacy local tools
+BOM
+Schedule
+Issues
+Open full inspection
+Open dock

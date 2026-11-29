@@ -1,0 +1,38 @@
+{
+  "result": "PASS",
+  "initialFiles": 1448,
+  "unchangedFiles": 1441,
+  "intentionalChangedExistingFiles": [
+    "src/components/furniture/WorkspaceTabs.tsx",
+    "src/components/furniture/FurniturePreview.tsx",
+    "src/components/furniture/PanelManufacturingEditor.tsx",
+    "src/components/drawings/DrawingPanel.tsx",
+    "Docs/feature-preservation-matrix.md",
+    "Docs/drawing-product-architecture.md",
+    "Docs/next-development-roadmap.md"
+  ],
+  "missing": [],
+  "unchangedExistingDomainDrawingProjectFiles": 81,
+  "unchangedExistingTestFiles": 37,
+  "unchangedViewerAndDrawingViewerFiles": [
+    "src/components/furniture/drawerMotion.ts",
+    "src/components/furniture/modelFraming.ts",
+    "src/components/furniture/viewerGeometry.ts",
+    "src/components/furniture/ModelFirstCameraControls.tsx",
+    "src/components/furniture/SceneTransforms.tsx",
+    "src/components/furniture/ExplosionControls.tsx",
+    "src/components/furniture/ModelToolsPanel.tsx",
+    "src/components/furniture/DrawerControls.tsx",
+    "src/components/furniture/FurnitureCanvas.tsx",
+    "src/components/furniture/explosion.ts",
+    "src/components/drawings/DrawingViewport.tsx",
+    "src/components/drawings/drawing-viewer.css",
+    "src/components/drawings/drawingView.ts",
+    "src/components/drawings/DrawingReviewWorkspace.tsx"
+  ],
+  "buildInputsVerified": 176,
+  "buildInputDrift": [],
+  "initialHead": "0af93f1",
+  "finalBuildId": "jhEYk3WmGDZJVa7lD22Mf",
+  "note": "Actual inherited uncommitted C3 working tree used as baseline; no reset, discard, original fixture change, commit or push."
+}

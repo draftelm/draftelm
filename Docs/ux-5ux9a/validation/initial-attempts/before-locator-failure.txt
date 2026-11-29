@@ -1,0 +1,130 @@
+TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('region', { name: 'Guided manufacturing proposal', exact: true }).getByRole('button', { name: 'View this panel\'s manufacturing drawing', exact: true })[22m
+
+D
+DRAFTELM
+Furniture workspace
+Project name
+
+Unsaved changes · revision 0
+
+New
+Open
+Save project
+Save options & recovery
+Design
+Manufacturing
+BOM
+Drawings
+◇
+Preliminary
+0 pending panel drafts · not applied
+Project tools
+⌄
+Construction
+Carcass width (mm)
+Carcass height (mm)
+Carcass depth (mm)
+Drawer count (drawers)
+Construction notes & reset
+Assembly
+Collapse
+
+Exact occurrences · 29 panels
+
+Drawer fronts 4
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+Carcass panels 4
+Sides 2
+Carcass / Carcass side · Left
+Carcass / Carcass side · Right
+Top & base 2
+Carcass / Carcass base
+Carcass / Carcass top
+Back panel 1
+Carcass / Inset square-cut back
+Drawer boxes 20
+Sides 8
+Drawer 1 (bottom to top) / Drawer side · Left
+Drawer 1 (bottom to top) / Drawer side · Right
+Drawer 2 (bottom to top) / Drawer side · Left
+Drawer 2 (bottom to top) / Drawer side · Right
+Drawer 3 (bottom to top) / Drawer side · Left
+Drawer 3 (bottom to top) / Drawer side · Right
+Drawer 4 (bottom to top) / Drawer side · Left
+Drawer 4 (bottom to top) / Drawer side · Right
+Fronts & rears 8
+Drawer 1 (bottom to top) / Drawer box front/rear · Front
+Drawer 1 (bottom to top) / Drawer box front/rear · Rear
+Drawer 2 (bottom to top) / Drawer box front/rear · Front
+Drawer 2 (bottom to top) / Drawer box front/rear · Rear
+Drawer 3 (bottom to top) / Drawer box front/rear · Front
+Drawer 3 (bottom to top) / Drawer box front/rear · Rear
+Drawer 4 (bottom to top) / Drawer box front/rear · Front
+Drawer 4 (bottom to top) / Drawer box front/rear · Rear
+Bottoms 4
+Drawer 1 (bottom to top) / Drawer bottom
+Drawer 2 (bottom to top) / Drawer bottom
+Drawer 3 (bottom to top) / Drawer bottom
+Drawer 4 (bottom to top) / Drawer bottom
+29 physical panels · Automatic fit
+Parts
+Inspector
+Layers
+⌄
+Model tools
+Fit model
+Reset view
+Maximise model
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+Manufacturing
+
+Selected component requirements
+
+Choose component
+29 panels need reviewNot approved for manufacture.
+Panel setup
+Drawer 1 / Drawer front
+
+896 × 209.25 × 18 mm nominal panel
+
+Applied values
+Size
+Material
+Edging
+Grain
+Faces
+Finish
+Details
+Choose the board product
+
+No board catalogue records loaded. Continue unresolved or supply a provisional product. No company approval is assumed.
+
+Browse board products (0)
+Add provisional board
+Use a provisional description instead
+Material description
+
+No grade, grain or approval is inferred.
+
+Nominal board: 18 mm. Source stock is fixed; product selection does not resize panels.
+
+Advanced editor · Material details
+Selected front only
+All 4 drawer fronts
+Scope & fields · 4 panels · 0 fields
+Applied specification
+Undo draft change
+Restore applied values
+View this panel's manufacturing drawing
+BOM
+Schedule
+Issues
+Open full inspection
+Open dock

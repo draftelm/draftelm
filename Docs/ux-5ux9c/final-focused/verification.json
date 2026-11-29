@@ -1,0 +1,433 @@
+{
+  "phase": "5UX.9C",
+  "before": false,
+  "buildId": "4LhRKjBDDpnHMzM-zwwW3",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "Manufacturing: changing projection moves the real named views and printed convention together; sixteen A3 PDF pages downloaded",
+    "1590: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context",
+    "1440: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context",
+    "1024: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context",
+    "390: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context",
+    "Final build: all sixteen actual SVG line/text sets match the same-capture vector PDF, physical sizes and no raster images"
+  ],
+  "captures": [
+    {
+      "name": "manufacturing-GA-001",
+      "file": "1590-manufacturing-GA-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-EA-001",
+      "file": "1590-manufacturing-EA-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-DS-001",
+      "file": "1590-manufacturing-DS-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-CS-001",
+      "file": "1590-manufacturing-CS-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-SC-001",
+      "file": "1590-manufacturing-SC-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-FC-001",
+      "file": "1590-manufacturing-FC-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-FC-002",
+      "file": "1590-manufacturing-FC-002.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-CP-001",
+      "file": "1590-manufacturing-CP-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-CP-002",
+      "file": "1590-manufacturing-CP-002.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-CP-003",
+      "file": "1590-manufacturing-CP-003.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MP-001",
+      "file": "1590-manufacturing-MP-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MS-001",
+      "file": "1590-manufacturing-MS-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MS-002",
+      "file": "1590-manufacturing-MS-002.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MS-003",
+      "file": "1590-manufacturing-MS-003.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MS-004",
+      "file": "1590-manufacturing-MS-004.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-HW-001",
+      "file": "1590-manufacturing-HW-001.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "third-angle-arrangement",
+      "file": "1590-third-angle-arrangement.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-GA-001",
+      "file": "1440-manufacturing-GA-001.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MP-001",
+      "file": "1440-manufacturing-MP-001.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MS-004",
+      "file": "1440-manufacturing-MS-004.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-GA-001",
+      "file": "1024-manufacturing-GA-001.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MP-001",
+      "file": "1024-manufacturing-MP-001.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MS-004",
+      "file": "1024-manufacturing-MS-004.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-GA-001",
+      "file": "390-manufacturing-GA-001.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MP-001",
+      "file": "390-manufacturing-MP-001.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "manufacturing-MS-004",
+      "file": "390-manufacturing-MS-004.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    }
+  ],
+  "packages": {},
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "manufacturingPDF": {
+    "pages": 16,
+    "sizes": [
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      },
+      {
+        "width": 1190.5511811023623,
+        "height": 841.8897637795277
+      }
+    ]
+  },
+  "manufacturingPackages": {
+    "custom": 16,
+    "workshop": 11,
+    "detailed": 15
+  },
+  "result": "PASS"
+}

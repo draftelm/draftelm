@@ -1,0 +1,15 @@
+PASS: A–D: front→carcass side→drawer bottom preserves compatible category; provisional edging and Material/Finish drafts remain separate from applied values
+PASS: E/I: exact trace clipboard/category navigation preserve valid consent; individual edge Apply leaves other fields, occurrences and unrelated pending drafts unchanged
+PASS: K: schema-v1 Save/Open restores exact applied pin and optional unrelated pending fields, without restoring consent
+PASS: H: all eight physical face/rotation views retain the same selected edge ID and applied treatment
+PASS: I/J: Advanced Undo/history and nested trace survive; exact selected-panel drawing returns to Advanced or contextual category without changing the draft
+PASS: F/G: reviewed compatible four-front scope applies only grain and preserves the individual Face A exception
+Captured 1440-material-product.png
+PASS: Material/L: all seven product facts remain visible; unfinished custom fields survive category and original/professional workspace changes; immutable applied v1 pins survive library Save/Load
+PASS: M: exact assembly-tree selection synchronises with the inspector; BOM/Schedule/Issues remain accessible with 29 panels and 290 cells
+PASS: M/N: real raycast↔BOM selection, hidden-filter reveal, hardware purchasing zero, proof-checked Issues→Grain focus, non-modal tools, explosion/drawer movement and source dialog retained
+Captured 1440-mirrored-trace.png
+PASS: H: imported mirrored signed frame, keyboard physical-edge selection and trace identity agree through both faces / four rotations
+Captured 1440-blocked-recovered-scope.png
+PASS: F/G/N: incompatible recovered scope is retained visibly and blocked; only an explicit narrower choice enables a new unconfirmed review
+PASS: 16 exact Custom SVG strings and decoded PDF streams; Workshop 11 / Detailed Engineering 15 PDF streams unchanged

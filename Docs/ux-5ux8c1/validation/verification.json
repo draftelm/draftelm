@@ -1,0 +1,137 @@
+{
+  "phase": "5UX.8C.1",
+  "result": "PASS",
+  "date": "2026-11-28",
+  "head": "0af93f1fac0235bbc1aefc9d0b0d2aa3a94b285b",
+  "baselineBuild": "4aA6GdTNWitILiLmYpDxC",
+  "finalBuild": "ST78jCyLk8CJclnMwUJTH",
+  "baselineTests": 1098,
+  "finalTests": 1099,
+  "typescript": "PASS",
+  "lint": "PASS",
+  "webpackBuild": "PASS",
+  "productionBrowser": {
+    "shell": {
+      "groups": 19,
+      "captures": 35,
+      "receipt": "../after/verification.json"
+    },
+    "physicalTraceability": {
+      "groups": 14,
+      "captures": 18,
+      "receipt": "../physical-traceability/verification.json"
+    },
+    "activeWebGLContexts": 1,
+    "errors": [],
+    "consoleErrors": [],
+    "networkErrors": []
+  },
+  "matchedScreenshotPairs": 31,
+  "inventory": {
+    "originalEntries": 116,
+    "coveredEntries": 116,
+    "relocatedOrConsolidated": 31
+  },
+  "invariants": {
+    "referencePhysicalPanels": 29,
+    "referenceNominalMeasurements": 87,
+    "referenceFunctionalRelationships": 26,
+    "customSvgStringsEqual": 16,
+    "customPdfPageStreamsEqual": 16,
+    "workshopPdfPageStreamsEqual": 11,
+    "detailedPdfPageStreamsEqual": 15,
+    "manufacturingReady": false,
+    "unverifiedHardwareApprovedPurchasing": 0
+  },
+  "contrastSamples": [
+    {
+      "label": "navigation Design",
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(234, 241, 249)",
+      "fontSize": "13px",
+      "outline": "rgb(36, 52, 70)",
+      "ratio": 11.14949996972471,
+      "min": 4.5
+    },
+    {
+      "label": "navigation Manufacturing",
+      "foreground": "rgb(82, 98, 118)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "13px",
+      "outline": "rgb(82, 98, 118)",
+      "ratio": 6.236187923658727,
+      "min": 4.5
+    },
+    {
+      "label": "BOM command",
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "13px",
+      "outline": "rgb(36, 52, 70)",
+      "ratio": 12.6915096730165,
+      "min": 4.5
+    },
+    {
+      "label": "Save project",
+      "foreground": "rgb(255, 255, 255)",
+      "background": "rgb(52, 107, 165)",
+      "fontSize": "12px",
+      "outline": "rgb(255, 255, 255)",
+      "ratio": 5.537371028135444,
+      "min": 4.5
+    },
+    {
+      "label": "unsaved status",
+      "foreground": "rgb(128, 80, 12)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "11px",
+      "outline": "rgb(128, 80, 12)",
+      "ratio": 6.839027456226129,
+      "min": 4.5
+    },
+    {
+      "label": "nominal inspector label",
+      "foreground": "rgb(82, 98, 118)",
+      "background": "rgb(255, 255, 255)",
+      "fontSize": "12px",
+      "outline": "rgb(82, 98, 118)",
+      "ratio": 6.236187923658727,
+      "min": 4.5
+    },
+    {
+      "label": "disabled Apply",
+      "foreground": "rgb(91, 104, 121)",
+      "background": "rgb(237, 240, 244)",
+      "fontSize": "13px",
+      "outline": "rgb(91, 104, 121)",
+      "ratio": 4.963799271369539,
+      "min": 4.5
+    }
+  ],
+  "initialFilesHashChecked": 900,
+  "preExistingDocsChangedOnly": [
+    "Docs/feature-preservation-matrix.md"
+  ],
+  "changedInitialFiles": [
+    "Docs/feature-preservation-matrix.md",
+    "eslint.config.mjs",
+    "src/components/furniture/FurniturePreview.tsx",
+    "src/components/furniture/PanelManufacturingEditor.tsx",
+    "src/components/furniture/ProjectFileControls.tsx",
+    "src/components/furniture/UnifiedInspectionDock.tsx",
+    "src/components/furniture/UnifiedInspector.tsx",
+    "src/components/furniture/UnifiedPartsTree.tsx",
+    "src/components/furniture/WorkspaceTabs.tsx",
+    "src/components/furniture/unifiedWorkspace.ts",
+    "tests/unifiedWorkspace.test.ts"
+  ],
+  "protectedEngineeringDrawingFilesChecked": 102,
+  "protectedEngineeringDrawingFilesChanged": [],
+  "changedSinceFinalBuild": [],
+  "commitOrPushPerformed": false,
+  "limitations": [
+    "Chrome viewport emulation and local routing to completed production artifacts; no deployed server or physical device validation.",
+    "Retained-source inventory checks are not a claim of new browser testing for every individual legacy/advanced field.",
+    "Licensed drawing-standard verification, Customer Drawings, manual XYZ, cutting-size rules and nesting remain pending."
+  ]
+}

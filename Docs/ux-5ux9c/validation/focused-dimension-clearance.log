@@ -1,0 +1,310 @@
+✔ A-A intersects real required solids at their common width midpoint and accounts for every occurrence (353.341033ms)
+✔ cut and retained visible edges are distinguished; hatching belongs only to actual cut material (230.276379ms)
+✔ detail is a true crop with surrounding solids and no invented closing edges (183.057045ms)
+✔ context dimensions reuse functional IDs/values with explicit real-face or coplanar-envelope anchors (218.420912ms)
+✔ cutting arrows and detail references share stable labels and real model coordinates (198.412843ms)
+✔ 900 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (116.625308ms)
+✔ 900 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (138.930089ms)
+✔ 900 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (181.239769ms)
+✔ 900 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (267.321598ms)
+✔ 1000 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (98.659312ms)
+✔ 1000 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (130.71256ms)
+✔ 1000 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (140.904675ms)
+✔ 1000 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (235.688936ms)
+✔ 1100 mm / 1 drawers: intersections, traceability, deterministic geometry and full functional coverage (114.252084ms)
+✔ 1100 mm / 3 drawers: intersections, traceability, deterministic geometry and full functional coverage (125.538401ms)
+✔ 1100 mm / 4 drawers: intersections, traceability, deterministic geometry and full functional coverage (199.587973ms)
+✔ 1100 mm / 8 drawers: intersections, traceability, deterministic geometry and full functional coverage (240.136505ms)
+✔ height, depth, rear inset, drawer depth and gaps regenerate geometry and reuse source measurements (142.158335ms)
+✔ furniture-workshop / first-angle / A4: readable composition, immutable GA and sheet/reference validity (421.243721ms)
+✔ furniture-workshop / first-angle / A3: readable composition, immutable GA and sheet/reference validity (337.231317ms)
+✔ furniture-workshop / first-angle / A1: readable composition, immutable GA and sheet/reference validity (389.624079ms)
+✔ furniture-workshop / third-angle / A4: readable composition, immutable GA and sheet/reference validity (378.99409ms)
+✔ furniture-workshop / third-angle / A3: readable composition, immutable GA and sheet/reference validity (311.392575ms)
+✔ furniture-workshop / third-angle / A1: readable composition, immutable GA and sheet/reference validity (279.048916ms)
+✔ engineering / first-angle / A4: readable composition, immutable GA and sheet/reference validity (369.330628ms)
+✔ engineering / first-angle / A3: readable composition, immutable GA and sheet/reference validity (320.037336ms)
+✔ engineering / first-angle / A1: readable composition, immutable GA and sheet/reference validity (280.310929ms)
+✔ engineering / third-angle / A4: readable composition, immutable GA and sheet/reference validity (363.125744ms)
+✔ engineering / third-angle / A3: readable composition, immutable GA and sheet/reference validity (360.524173ms)
+✔ engineering / third-angle / A1: readable composition, immutable GA and sheet/reference validity (334.415107ms)
+✔ stable IDs survive geometry and revision changes; stale plan or presentation is rejected (2574.81484ms)
+✔ over-constrained viewports explicitly defer measurements and labels with diagnostics (136.982225ms)
+✔ profiles persist optional sections; absent older flags stay off and subsets keep legacy coverage (541.481528ms)
+✔ right: reusable half-space intersections, cut face areas and tangent material (0.778454ms)
+✔ top: reusable half-space intersections, cut face areas and tangent material (0.28408ms)
+✔ front: reusable half-space intersections, cut face areas and tangent material (0.271784ms)
+✔ retained opaque panels behind a cut face are occluded; removed/tangent-removed solids are unhatchable (0.718974ms)
+✔ unsupported source adapters and coincident contextual references are explicit, preserving all functional data (236.324587ms)
+✔ furniture-workshop / first-angle: section/browser/PDF vector parity, cut weight, hatches and references (1166.952134ms)
+✔ furniture-workshop / third-angle: section/browser/PDF vector parity, cut weight, hatches and references (1098.64034ms)
+✔ engineering / first-angle: section/browser/PDF vector parity, cut weight, hatches and references (1080.202786ms)
+✔ engineering / third-angle: section/browser/PDF vector parity, cut weight, hatches and references (1145.596087ms)
+✔ section identities and exact intersections are independent of source array ordering (304.169637ms)
+✖ expanded title blocks preserve section frames, labels and mandatory functional coverage (241.593397ms)
+✔ section depth visibility retains the exposed part of an uncut panel behind the cut face (0.300116ms)
+✔ furniture-workshop/first-angle/900: composed A3 view families, physical bounds, balloons and conserved source (474.981768ms)
+✔ furniture-workshop/first-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (296.573118ms)
+✔ furniture-workshop/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (318.2911ms)
+✔ furniture-workshop/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (269.055434ms)
+✔ furniture-workshop/third-angle/900: composed A3 view families, physical bounds, balloons and conserved source (264.256522ms)
+✔ furniture-workshop/third-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (264.112266ms)
+✔ furniture-workshop/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (222.650155ms)
+✔ furniture-workshop/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (229.802936ms)
+✔ engineering/first-angle/900: composed A3 view families, physical bounds, balloons and conserved source (239.757792ms)
+✔ engineering/first-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (238.464527ms)
+✔ engineering/first-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (239.760038ms)
+✔ engineering/first-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (261.141564ms)
+✔ engineering/third-angle/900: composed A3 view families, physical bounds, balloons and conserved source (235.570204ms)
+✔ engineering/third-angle/1000: composed A3 view families, physical bounds, balloons and conserved source (214.071576ms)
+✔ engineering/third-angle/1100: composed A3 view families, physical bounds, balloons and conserved source (207.536727ms)
+✔ engineering/third-angle/1200: composed A3 view families, physical bounds, balloons and conserved source (270.181866ms)
+✔ 900/600/450/1: parameter range retains fitted geometry and functional coverage (130.966154ms)
+✔ 1000/600/450/1: parameter range retains fitted geometry and functional coverage (114.817921ms)
+✔ 1100/600/450/1: parameter range retains fitted geometry and functional coverage (122.67752ms)
+✔ 1200/600/450/1: parameter range retains fitted geometry and functional coverage (110.247406ms)
+✔ 900/1000/550/3: parameter range retains fitted geometry and functional coverage (183.273015ms)
+✔ 1000/1000/550/3: parameter range retains fitted geometry and functional coverage (166.629782ms)
+✔ 1100/1000/550/3: parameter range retains fitted geometry and functional coverage (164.147099ms)
+✔ 1200/1000/550/3: parameter range retains fitted geometry and functional coverage (164.429806ms)
+✔ 900/1600/600/8: parameter range retains fitted geometry and functional coverage (272.498047ms)
+✔ 1000/1600/600/8: parameter range retains fitted geometry and functional coverage (266.730755ms)
+✔ 1100/1600/600/8: parameter range retains fitted geometry and functional coverage (262.386778ms)
+✔ 1200/1600/600/8: parameter range retains fitted geometry and functional coverage (251.461679ms)
+✔ 900/2200/650/12: parameter range retains fitted geometry and functional coverage (399.275562ms)
+✔ 1000/2200/650/12: parameter range retains fitted geometry and functional coverage (417.231288ms)
+✔ 1100/2200/650/12: parameter range retains fitted geometry and functional coverage (398.170222ms)
+✔ 1200/2200/650/12: parameter range retains fitted geometry and functional coverage (360.857286ms)
+✔ composition diagnostics detect disturbed fitting, border margins, crossings and low utilisation without changing engineering coverage (299.370618ms)
+✔ conventional fitting chooses a uniform largest supported scale and larger context insets (187.632889ms)
+✔ company style overrides round trip, reject unsafe values, retain old selections and preserve engineering meaning (638.681598ms)
+✔ furniture-workshop/first-angle: printed stroke, dash, text and vector PDF parity across view scales (2832.48754ms)
+✔ furniture-workshop/third-angle: printed stroke, dash, text and vector PDF parity across view scales (2652.679944ms)
+✔ engineering/first-angle: printed stroke, dash, text and vector PDF parity across view scales (2677.863898ms)
+✔ engineering/third-angle: printed stroke, dash, text and vector PDF parity across view scales (2594.901796ms)
+✔ every physical panel has one grouped drawing and cutting-list entry, including all six parts of every drawer (134.900221ms)
+✔ complete schedule is an immutable BOM projection with explicit materials and unresolved hardware quantities (96.776485ms)
+✔ reconciliation flags missing decorative front BOM link and withholds the entire drawing package (2.988649ms)
+✔ reconciliation flags missing physical drawer rear and withholds the entire drawing package (2.126762ms)
+✔ reconciliation flags duplicate ID within BOM group and withholds the entire drawing package (1.974652ms)
+✔ reconciliation flags duplicate BOM line and withholds the entire drawing package (1.707591ms)
+✔ reconciliation flags duplicate engineering component and withholds the entire drawing package (1.439294ms)
+✔ reconciliation flags extra BOM part ID and withholds the entire drawing package (1.311062ms)
+✔ reconciliation flags wrong group quantity and withholds the entire drawing package (1.407561ms)
+✔ reconciliation flags wrong material on nonrepresentative member and withholds the entire drawing package (1.76455ms)
+✔ reconciliation flags wrong cut dimension on nonrepresentative member and withholds the entire drawing package (2.114991ms)
+✔ reconciliation flags wrong thickness axis dimension and withholds the entire drawing package (1.566214ms)
+✔ reconciliation flags wrong BOM cut size and withholds the entire drawing package (1.703729ms)
+✔ reconciliation flags missing BOM cut size and withholds the entire drawing package (1.382157ms)
+✔ reconciliation flags wrong BOM kind and withholds the entire drawing package (1.307098ms)
+✔ reconciliation flags wrong BOM description and withholds the entire drawing package (1.713951ms)
+✔ reconciliation flags wrong hardware quantity and withholds the entire drawing package (1.351119ms)
+✔ reconciliation flags missing hardware line and withholds the entire drawing package (1.860436ms)
+✔ drawing schedule and component views are checked independently against the source BOM (84.848517ms)
+✔ 1 drawers: every updated engine dimension and ID is traced with no stale parts (45.180185ms)
+✔ 3 drawers: every updated engine dimension and ID is traced with no stale parts (53.055014ms)
+✔ 8 drawers: every updated engine dimension and ID is traced with no stale parts (148.006024ms)
+✔ 64 drawers: every updated engine dimension and ID is traced with no stale parts (1572.363283ms)
+✔ all panel drawings and schedule sizes follow changed engine dimensions, thicknesses and nominal back gap (366.33331ms)
+✔ drawing groups stay linked when engine BOM combines the same blank across component roles (164.900735ms)
+✔ multiple BOM faults report all implicated IDs instead of only the first error (1.792791ms)
+✔ A4 workshop: full text and dimension extents fit reserved bands and schedule cells (1462.404709ms)
+✔ A4 engineering: full text and dimension extents fit reserved bands and schedule cells (1368.060922ms)
+✔ A3 workshop: full text and dimension extents fit reserved bands and schedule cells (875.434029ms)
+✔ A3 engineering: full text and dimension extents fit reserved bands and schedule cells (932.878495ms)
+✔ A2 workshop: full text and dimension extents fit reserved bands and schedule cells (714.261777ms)
+✔ A2 engineering: full text and dimension extents fit reserved bands and schedule cells (660.08238ms)
+✔ A1 workshop: full text and dimension extents fit reserved bands and schedule cells (773.655619ms)
+✔ A1 engineering: full text and dimension extents fit reserved bands and schedule cells (672.460535ms)
+✔ long material identifiers continue without losing characters or creating duplicate quantities (55.007403ms)
+✔ A3 package retains general assembly and carcass sheets alongside all panel details and schedules (163.414952ms)
+✔ GA dimensions distinguish 518 mm overall depth from the 500 mm carcass (88.414755ms)
+✔ asymmetric coordinate markers preserve front, top and right orientation (0.45603ms)
+✔ isometric is linear, parallel and equally foreshortens all three axes (90.200388ms)
+✔ first-angle named views are correctly placed and aligned without mirroring geometry (152.794285ms)
+✔ third-angle named views are correctly placed and aligned without mirroring geometry (135.70012ms)
+✔ orthographic occlusion omits fully hidden outlines and clips partially hidden segments (0.543323ms)
+✔ carcass sheet uses BOM identities, exact panel blanks and quantities (63.345317ms)
+✔ A4 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (525.540105ms)
+✔ A4 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (477.10173ms)
+✔ A3 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (365.948354ms)
+✔ A3 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (307.81792ms)
+✔ A2 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (323.039335ms)
+✔ A2 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (326.707423ms)
+✔ A1 first-angle: sheet and viewport fitting keep all plotted primitives within boundaries (322.570344ms)
+✔ A1 third-angle: sheet and viewport fitting keep all plotted primitives within boundaries (311.517156ms)
+✔ dimension lines, two extension lines and vector arrowheads share exact source references (55.587543ms)
+✔ dimensions and fitting follow engine changes {"width":1100} (57.507639ms)
+✔ dimensions and fitting follow engine changes {"height":1000} (56.792648ms)
+✔ dimensions and fitting follow engine changes {"depth":600} (52.585029ms)
+✔ templates never change engineering projections or imply standards compliance (152.571189ms)
+✔ generation is immutable and missing BOM links/invalid inputs withhold drawings (118.372869ms)
+✔ vector PDF preserves every A3 sheet and exact plotted line coordinates without screenshots (493.29532ms)
+✔ overall depth extension lines originate on actual front and rear component corners (54.83083ms)
+✔ long project metadata wraps intact and oversized revision labels remain explicitly abbreviated (100.097986ms)
+✔ BOM/component disagreement cannot produce misleading component drawings (66.770385ms)
+✔ reference chest resolves real gaps/reveals/spaces and preserves every physical panel and existing component dimension (333.324372ms)
+✔ all face/edge references resolve to physical panel geometry with stable orientation and source BOM identity (213.691236ms)
+✔ actual clearances are distinct from nominal exact/minimum intent and source assumptions never become supplier specifications (170.751277ms)
+✔ 900 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (301.522684ms)
+✔ 900 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (326.918432ms)
+✔ 900 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (323.09358ms)
+✔ 900 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (382.230447ms)
+✔ 1000 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (230.436553ms)
+✔ 1000 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (275.441637ms)
+✔ 1000 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (290.22688ms)
+✔ 1000 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (410.873187ms)
+✔ 1100 mm / 1 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (228.017824ms)
+✔ 1100 mm / 3 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (262.43784ms)
+✔ 1100 mm / 4 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (263.476083ms)
+✔ 1100 mm / 8 drawers: geometry-derived relationships, stable surviving reference IDs and no stale panel memberships (384.617246ms)
+✔ changed source overlay/gaps/inset/clearance/setback are measured without substituting nominal edge-gap inputs (260.348018ms)
+✔ shared physical face pairs have one measurement with separate intent checks, not contradictory duplicate dimensions (123.936492ms)
+✔ reordered source arrays preserve the complete plan; changed transient BOM IDs preserve geometric identities (263.725864ms)
+✔ source intent contradictions and missing review evidence remain explicit even with a claimed-valid engineering result (131.366021ms)
+✔ negative, nonparallel, nonoverlapping and unsupported camera relationships produce no invented values (123.988934ms)
+✔ unknown engineering adapters are explicitly unsupported, including functional-only export selection (121.747539ms)
+✔ reference preferences change view/station selection only and proposed overrides cannot become implicit datums (126.156296ms)
+✔ unsupported construction contracts and error-bearing geometry results do not gain inferred functional values (129.807386ms)
+✔ plans and geometry are immutable and changed model/profile/revision inputs invalidate cached relationships (267.996634ms)
+✔ furniture-workshop / first-angle / A4: true reference-edge projections, readable placements and no clipping (402.679571ms)
+✖ furniture-workshop / first-angle / A3: true reference-edge projections, readable placements and no clipping (122.3318ms)
+✔ furniture-workshop / first-angle / A2: true reference-edge projections, readable placements and no clipping (236.88002ms)
+✔ furniture-workshop / first-angle / A1: true reference-edge projections, readable placements and no clipping (287.832823ms)
+✔ furniture-workshop / third-angle / A4: true reference-edge projections, readable placements and no clipping (453.222125ms)
+✖ furniture-workshop / third-angle / A3: true reference-edge projections, readable placements and no clipping (135.515956ms)
+✔ furniture-workshop / third-angle / A2: true reference-edge projections, readable placements and no clipping (248.483769ms)
+✔ furniture-workshop / third-angle / A1: true reference-edge projections, readable placements and no clipping (227.38991ms)
+✔ engineering / first-angle / A4: true reference-edge projections, readable placements and no clipping (403.740707ms)
+✖ engineering / first-angle / A3: true reference-edge projections, readable placements and no clipping (117.741004ms)
+✔ engineering / first-angle / A2: true reference-edge projections, readable placements and no clipping (231.198194ms)
+✔ engineering / first-angle / A1: true reference-edge projections, readable placements and no clipping (338.964867ms)
+✔ engineering / third-angle / A4: true reference-edge projections, readable placements and no clipping (401.483178ms)
+✖ engineering / third-angle / A3: true reference-edge projections, readable placements and no clipping (144.708072ms)
+✔ engineering / third-angle / A2: true reference-edge projections, readable placements and no clipping (230.889094ms)
+✔ engineering / third-angle / A1: true reference-edge projections, readable placements and no clipping (221.998531ms)
+✔ zero separation is a linked coincident-face note and never a fake zero-length dimension (275.578429ms)
+✔ an over-constrained detail reports deferred placement with every required occurrence still traceable (107.460729ms)
+✔ optional functional sheets persist safely and old profiles retain their earlier output (329.111448ms)
+✔ by-sheet-kind: functional-only subset retains source data and correct unique numbering (34.136174ms)
+✔ sequential: functional-only subset retains source data and correct unique numbering (33.819025ms)
+✔ render/PDF boundaries reject altered references, values, source intent, crops, placements and missing coverage (1493.85584ms)
+✔ furniture-workshop / first-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (1057.674926ms)
+✔ furniture-workshop / third-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (957.720635ms)
+✔ engineering / first-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (1059.044221ms)
+✔ engineering / third-angle: PDF/browser parity for reference edges, dimension paths, values and reference labels (966.959652ms)
+ℹ tests 195
+ℹ suites 0
+ℹ pass 190
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20151.519216
+
+✖ failing tests:
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:358:25
+✖ expanded title blocks preserve section frames, labels and mandatory functional coverage (241.593397ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  22 !== 26
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/contextualSections.test.js:366:26)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 26,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ furniture-workshop / first-angle / A3: true reference-edge projections, readable placements and no clipping (122.3318ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ furniture-workshop / third-angle / A3: true reference-edge projections, readable placements and no clipping (135.515956ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ engineering / first-angle / A3: true reference-edge projections, readable placements and no clipping (117.741004ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:275:37
+✖ engineering / third-angle / A3: true reference-edge projections, readable placements and no clipping (144.708072ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  4 !== 0
+  
+      at TestContext.<anonymous> (/private/tmp/draftelm-9c-tests/tests/functionalDimensions.test.js:281:34)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:911:18)
+      at Test.postRun (node:internal/test_runner/test:1465:19)
+      at Test.run (node:internal/test_runner/test:1390:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 4,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

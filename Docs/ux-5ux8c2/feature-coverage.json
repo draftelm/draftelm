@@ -1,0 +1,2792 @@
+{
+  "phase": "5UX.8C.2",
+  "contractEntries": 116,
+  "relocatedControlFamilies": 37,
+  "entries": [
+    {
+      "id": "P01",
+      "feature": "Light/original workspace choice",
+      "previousLocation": "Project tools / explicit compatibility URL",
+      "previousSteps": "Project tools \u2192 Use original workspace; Try light workspace; ?workspace=legacy",
+      "stateOwner": "P",
+      "dependencies": "Same session",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Project tools / explicit compatibility URL",
+      "accessPath": "Project tools \u2192 Use original workspace; Try light workspace; ?workspace=legacy",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Feature bar",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Default/URL precedence automated test; production compatibility and same-session checks",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P02",
+      "feature": "Project naming",
+      "previousLocation": "Application project toolbar",
+      "previousSteps": "Project name field",
+      "stateOwner": "P/F",
+      "dependencies": "J for save",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Application project toolbar",
+      "accessPath": "Project name field",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Project toolbar captures; real unsaved-name editing in navigation protection check",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P03",
+      "feature": "New reference project",
+      "previousLocation": "Application project toolbar",
+      "previousSteps": "New (accessible name New project)",
+      "stateOwner": "F/P",
+      "dependencies": "Replacement safeguards",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Application project toolbar",
+      "accessPath": "New (accessible name New project)",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Production New / Keep current work guard and original owner retained",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P04",
+      "feature": "Open project",
+      "previousLocation": "Application project toolbar",
+      "previousSteps": "Open (accessible name Open project) \u2192 file review/Replace",
+      "stateOwner": "F/P/M",
+      "dependencies": "J,G,B,K",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Application project toolbar",
+      "accessPath": "Open (accessible name Open project) \u2192 file review/Replace",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Valid schema-v1 recovery/import and invalid schema rejection",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P05",
+      "feature": "Save applied project",
+      "previousLocation": "Application project toolbar",
+      "previousSteps": "Save project \u2192 actual downloaded file",
+      "stateOwner": "F/P/M",
+      "dependencies": "J,G,B,K",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Application project toolbar",
+      "accessPath": "Save project \u2192 actual downloaded file",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Real downloads checked before/after Apply and library operations",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P06",
+      "feature": "Include pending draft recovery",
+      "previousLocation": "Application project toolbar / recovery disclosure",
+      "previousSteps": "Save options & recovery \u2192 Include pending panel drafts",
+      "stateOwner": "F/M/E",
+      "dependencies": "J,Q; no implicit Apply",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Application project toolbar / recovery disclosure",
+      "accessPath": "Save options & recovery \u2192 Include pending panel drafts",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Save options & recovery",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Real draft recovery Save/Open; recovered consent resets",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P07",
+      "feature": "File status/revision/messages",
+      "previousLocation": "Application project toolbar status",
+      "previousSteps": "Read file revision, unsaved/current state and messages",
+      "stateOwner": "F",
+      "dependencies": "Captured change key,J",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Application project toolbar status",
+      "accessPath": "Read file revision, unsaved/current state and messages",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Project files bar",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Actual save/dirty state, computed contrast and matched captures",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P08",
+      "feature": "Leave/replace protection",
+      "previousLocation": "Links, browser exit, New/Open dialogs",
+      "previousSteps": "Existing New/Open/leave confirmations; original brand navigation guard",
+      "stateOwner": "F",
+      "dependencies": "Dirty state, drafts",
+      "frequency": "R",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Links, browser exit, New/Open dialogs",
+      "accessPath": "Existing New/Open/leave confirmations; original brand navigation guard",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Links, browser exit, New/Open dialogs",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P09",
+      "feature": "Design/Manufacturing/Inspect/Drawings navigation",
+      "previousLocation": "One workspace navigation row",
+      "previousSteps": "Design / Manufacturing tabs; BOM / inspection and Drawings dialog commands",
+      "stateOwner": "P/M",
+      "dependencies": "Retained selection/session",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "One workspace navigation row",
+      "accessPath": "Design / Manufacturing tabs; BOM / inspection and Drawings dialog commands",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Unified project views; Original has nested workspace/area tabs",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Keyboard navigation, dialog return and same Canvas/session",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P10",
+      "feature": "Layout show/hide/maximise",
+      "previousLocation": "Model toolbar; Manufacturing Advanced",
+      "previousSteps": "Parts / Inspector; Maximise model / Restore layout; Advanced opens the retained large editor",
+      "stateOwner": "P + tree local state",
+      "dependencies": "W, retained state",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Model toolbar; Manufacturing Advanced",
+      "accessPath": "Parts / Inspector; Maximise model / Restore layout; Advanced opens the retained large editor",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Task bar and tree",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Pane/camera workflow; Advanced return/draft/consent checks",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P11",
+      "feature": "Cabinet width/height/depth",
+      "previousLocation": "Left Construction; mobile Parts dialog",
+      "previousSteps": "Direct width/height/depth inputs",
+      "stateOwner": "P",
+      "dependencies": "G,engine validation",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Left Construction; mobile Parts dialog",
+      "accessPath": "Direct width/height/depth inputs",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Left Design dimensions & visibility",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Inputs visible without disclosure; stale-source protection and matched captures",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P12",
+      "feature": "Drawer count",
+      "previousLocation": "Left Construction; mobile Parts dialog",
+      "previousSteps": "Direct Drawer count input",
+      "stateOwner": "P",
+      "dependencies": "G,existing construction rules",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Left Construction; mobile Parts dialog",
+      "accessPath": "Direct Drawer count input",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Same disclosure",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Direct control and unchanged generator validation; existing dynamic-count automated tests",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P13",
+      "feature": "Reset reference design",
+      "previousLocation": "Left Construction notes & reset",
+      "previousSteps": "Construction notes & reset \u2192 Reset design to reference",
+      "stateOwner": "P",
+      "dependencies": "Preserve M/E; source becomes stale as needed",
+      "frequency": "R",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Left Construction notes & reset",
+      "accessPath": "Construction notes & reset \u2192 Reset design to reference",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Same disclosure",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Real confirmation/cancellation; reset command unchanged",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P14",
+      "feature": "Panel visibility by role",
+      "previousLocation": "Model toolbar Layers surface",
+      "previousSteps": "Layers \u2192 four role checkboxes",
+      "stateOwner": "P",
+      "dependencies": "G; display only",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Model toolbar Layers surface",
+      "accessPath": "Layers \u2192 four role checkboxes",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Dimensions > Panel visibility",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Four real controls; hidden-layer selection/reveal and exact highlighted ID",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P15",
+      "feature": "Exact assembly tree",
+      "previousLocation": "Left Assembly; mobile Parts dialog",
+      "previousSteps": "Direct occurrences; meaningful role groups; no repeated single-role wrapper",
+      "stateOwner": "P + tree local state",
+      "dependencies": "G,S",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Left Assembly; mobile Parts dialog",
+      "accessPath": "Direct occurrences; meaningful role groups; no repeated single-role wrapper",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Left Assembly",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "29 unique tree occurrences, real selection sync and side labels",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P16",
+      "feature": "Geometry errors",
+      "previousLocation": "Parameter alert above stage",
+      "previousSteps": "Construction input errors and bounded validation alert; correct the direct Design inputs",
+      "stateOwner": "P/engine",
+      "dependencies": "G validation",
+      "frequency": "R",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Parameter alert above stage",
+      "accessPath": "Construction input errors and bounded validation alert; correct the direct Design inputs",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Parameter alert above stage",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P17",
+      "feature": "Assumptions and limits",
+      "previousLocation": "Engineering assumptions disclosure; manufacturing status",
+      "previousSteps": "BOM / inspection \u2192 Issues \u2192 Unverified / provisional source; Project tools \u2192 Source & revision details; original Engineering assumptions",
+      "stateOwner": "P/M",
+      "dependencies": "Engine issues,B",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Engineering assumptions disclosure; manufacturing status",
+      "accessPath": "BOM / inspection \u2192 Issues \u2192 Unverified / provisional source; Project tools \u2192 Source & revision details; original Engineering assumptions",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Engineering assumptions disclosure; manufacturing status",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "P18",
+      "feature": "Pending draft count",
+      "previousLocation": "Navigation draft status / existing file recovery",
+      "previousSteps": "Pending panel drafts, visible on mobile when pending",
+      "stateOwner": "M/E, reported to P/F",
+      "dependencies": "Q",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Navigation draft status / existing file recovery",
+      "accessPath": "Pending panel drafts, visible on mobile when pending",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Task bar/file messages",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Real staged draft, visible mobile pending count and file recovery",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V01",
+      "feature": "Orbit/pan/zoom",
+      "previousLocation": "Central model",
+      "previousSteps": "Central model / Model tools \u2192 Central model",
+      "stateOwner": "V",
+      "dependencies": "G,W",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Central model",
+      "accessPath": "Central model / Model tools \u2192 Central model",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Central model",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V02",
+      "feature": "Click exact panel",
+      "previousLocation": "Model mesh",
+      "previousSteps": "Central model / Model tools \u2192 Model mesh",
+      "stateOwner": "P/V",
+      "dependencies": "G,S,W",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Model mesh",
+      "accessPath": "Central model / Model tools \u2192 Model mesh",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Model mesh",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V03",
+      "feature": "Selection summaries",
+      "previousLocation": "Contextual Component inspector",
+      "previousSteps": "Select physical part \u2192 applied summary / existing Edit actions",
+      "stateOwner": "P/I",
+      "dependencies": "G,S,B for applied values",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Contextual Component inspector",
+      "accessPath": "Select physical part \u2192 applied summary / existing Edit actions",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Design right inspector; Original ComponentInspector",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Tree/table/raycast synchronization, matched inspector screenshots; original proof guard retained",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V04",
+      "feature": "Fit model/reset camera",
+      "previousLocation": "Model toolbar",
+      "previousSteps": "Fit model / Reset view",
+      "stateOwner": "P/V",
+      "dependencies": "G,W, current display bounds",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Model toolbar",
+      "accessPath": "Fit model / Reset view",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Model header",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Tools/camera workflow and unchanged camera/framing source",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V05",
+      "feature": "Fit selected panel",
+      "previousLocation": "Model tools",
+      "previousSteps": "Central model / Model tools \u2192 Model tools",
+      "stateOwner": "P/V",
+      "dependencies": "S,W",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Model tools",
+      "accessPath": "Central model / Model tools \u2192 Model tools",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Model tools",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V06",
+      "feature": "Model tools overlay layout",
+      "previousLocation": "Model toolbar \u2192 existing floating palette",
+      "previousSteps": "Model tools \u2192 move/resize/collapse/close; Explosion / Drawers",
+      "stateOwner": "V/tools local",
+      "dependencies": "W; contained viewport",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Model toolbar \u2192 existing floating palette",
+      "accessPath": "Model tools \u2192 move/resize/collapse/close; Explosion / Drawers",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Model tools",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Dimensions/pose unchanged on opening/moving/resizing; actual motion checks",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V07",
+      "feature": "Automatic assembly/panel explosion",
+      "previousLocation": "Model tools > Explosion",
+      "previousSteps": "Central model / Model tools \u2192 Model tools > Explosion",
+      "stateOwner": "P/V",
+      "dependencies": "G,W; existing explosion plan",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Model tools > Explosion",
+      "accessPath": "Central model / Model tools \u2192 Model tools > Explosion",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Model tools > Explosion",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V08",
+      "feature": "Reset automatic explosion",
+      "previousLocation": "Explosion or assembly badge",
+      "previousSteps": "Central model / Model tools \u2192 Explosion or assembly badge",
+      "stateOwner": "P/V",
+      "dependencies": "Existing animation settled state",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Explosion or assembly badge",
+      "accessPath": "Central model / Model tools \u2192 Explosion or assembly badge",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Explosion or assembly badge",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V09",
+      "feature": "Drawer group selection",
+      "previousLocation": "Model tools > Drawers",
+      "previousSteps": "Central model / Model tools \u2192 Model tools > Drawers",
+      "stateOwner": "P",
+      "dependencies": "G,S",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Model tools > Drawers",
+      "accessPath": "Central model / Model tools \u2192 Model tools > Drawers",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Model tools > Drawers",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V10",
+      "feature": "Drawer opening",
+      "previousLocation": "Drawers",
+      "previousSteps": "Central model / Model tools \u2192 Drawers",
+      "stateOwner": "P/V",
+      "dependencies": "W, demo motion limit, explosion interlock",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawers",
+      "accessPath": "Central model / Model tools \u2192 Drawers",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawers",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V11",
+      "feature": "Demo travel cap and drawer reset",
+      "previousLocation": "Drawers",
+      "previousSteps": "Central model / Model tools \u2192 Drawers",
+      "stateOwner": "P/V",
+      "dependencies": "Finite viewer-only cap",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawers",
+      "accessPath": "Central model / Model tools \u2192 Drawers",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawers",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V12",
+      "feature": "Motion axes/help/status",
+      "previousLocation": "Model footer and tool limit disclosures",
+      "previousSteps": "Model tools \u2192 motion limits; Project tools \u2192 Use original workspace \u2192 model footer for signed world axes",
+      "stateOwner": "V/P",
+      "dependencies": "No verified runner/stability claim",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Model footer and tool limit disclosures",
+      "accessPath": "Model tools \u2192 motion limits; Project tools \u2192 Use original workspace \u2192 model footer for signed world axes",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Model footer and tool limit disclosures",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "V13",
+      "feature": "Renderer failure",
+      "previousLocation": "ViewerBoundary",
+      "previousSteps": "Central model / Model tools \u2192 ViewerBoundary",
+      "stateOwner": "V boundary",
+      "dependencies": "W/G",
+      "frequency": "R",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "ViewerBoundary",
+      "accessPath": "Central model / Model tools \u2192 ViewerBoundary",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "ViewerBoundary",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "M01",
+      "feature": "Group/role/occurrence navigation",
+      "previousLocation": "Manufacturing inspector",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Manufacturing inspector",
+      "stateOwner": "M/P",
+      "dependencies": "G,S,B",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Header \u2192 Choose component \u2192 group / role / exact occurrence; model / left tree / BOM remain equivalent entry points",
+      "accessPath": "Header \u2192 Choose component \u2192 group / role / exact occurrence; model / left tree / BOM remain equivalent entry points",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Manufacturing inspector",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Contextual selector dialog"
+    },
+    {
+      "id": "M02",
+      "feature": "Basic field task navigation",
+      "previousLocation": "Guided manufacturing proposal",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided manufacturing proposal",
+      "stateOwner": "M presentation; E draft",
+      "dependencies": "S,B,Q",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Manufacturing \u2192 Size / Material / Edging / Grain / Faces / Finish / Details",
+      "accessPath": "Manufacturing \u2192 Size / Material / Edging / Grain / Faces / Finish / Details",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Guided manufacturing proposal",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Direct category tabs"
+    },
+    {
+      "id": "M03",
+      "feature": "Interactive physical face/edges",
+      "previousLocation": "Guided or Advanced diagram",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided or Advanced diagram",
+      "stateOwner": "E/M",
+      "dependencies": "S,topology/local frame; stable edge key",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Edging / Grain / Faces / Finish \u2192 physical diagram \u2192 A/B / Rotate / clickable or keyboard edge; Edging \u2192 Physical edge list",
+      "accessPath": "Edging / Grain / Faces / Finish \u2192 physical diagram \u2192 A/B / Rotate / clickable or keyboard edge; Edging \u2192 Physical edge list",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Guided or Advanced diagram",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Contextual; direct diagram"
+    },
+    {
+      "id": "M04",
+      "feature": "Compact physical orientation",
+      "previousLocation": "Guided Physical references and local orientation",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided Physical references and local orientation",
+      "stateOwner": "T/E",
+      "dependencies": "S; requirement draft vs topology clearly distinct",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Details \u2192 inline read-only physical orientation, good-face requirement and all four edge dimensions",
+      "accessPath": "Details \u2192 inline read-only physical orientation, good-face requirement and all four edge dimensions",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Guided Physical references and local orientation",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Contextual, directly visible"
+    },
+    {
+      "id": "M05",
+      "feature": "Seven exact technical references/copy",
+      "previousLocation": "Physical references \u2192 Technical references",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Physical references \u2192 Technical references",
+      "stateOwner": "T",
+      "dependencies": "S,CB; exact original strings",
+      "frequency": "L",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Details \u2192 Technical references \u2192 seven original values / Copy / Copy all; Advanced \u2192 same action",
+      "accessPath": "Details \u2192 Technical references \u2192 seven original values / Copy / Copy all; Advanced \u2192 same action",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Physical references \u2192 Technical references",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Focused dialog"
+    },
+    {
+      "id": "M06",
+      "feature": "Signed axes/U-V-T/normals",
+      "previousLocation": "Technical traceability > local-frame detail",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Technical traceability > local-frame detail",
+      "stateOwner": "T",
+      "dependencies": "S,topology",
+      "frequency": "L",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Details \u2192 Technical references \u2192 Local frame and outward normals",
+      "accessPath": "Details \u2192 Technical references \u2192 Local frame and outward normals",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Technical traceability > local-frame detail",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Technical disclosure in focused dialog"
+    },
+    {
+      "id": "M07",
+      "feature": "Board material proposal",
+      "previousLocation": "Basic Board / Advanced material description",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Board / Advanced material description",
+      "stateOwner": "E/L",
+      "dependencies": "B,Q,K; stock/thickness compatibility",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Material \u2192 existing board selector / direct provisional description; Advanced \u2192 existing full material controls",
+      "accessPath": "Material \u2192 existing board selector / direct provisional description; Advanced \u2192 existing full material controls",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Basic Board / Advanced material description",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Direct contextual category"
+    },
+    {
+      "id": "M08",
+      "feature": "Face appearance and quality",
+      "previousLocation": "Basic Good face or Advanced face fields",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Good face or Advanced face fields",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Faces \u2192 A/B \u2192 role / precise appearance details / good-face quality; Advanced \u2192 same physical face fields",
+      "accessPath": "Faces \u2192 A/B \u2192 role / precise appearance details / good-face quality; Advanced \u2192 same physical face fields",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Basic Good face or Advanced face fields",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Direct contextual category; one detail disclosure"
+    },
+    {
+      "id": "M09",
+      "feature": "Grain direction",
+      "previousLocation": "Basic Grain / Advanced Grain direction",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Grain / Advanced Grain direction",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q,physical frame",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Grain \u2192 existing direction choices / physical arrows",
+      "accessPath": "Grain \u2192 existing direction choices / physical arrows",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Basic Grain / Advanced Grain direction",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Direct contextual category"
+    },
+    {
+      "id": "M10",
+      "feature": "Grain sense",
+      "previousLocation": "Advanced material/grain fields",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced material/grain fields",
+      "stateOwner": "E",
+      "dependencies": "M09,B,Q",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Grain \u2192 Advanced editor \u2192 existing grain direction / direction sense (when directional)",
+      "accessPath": "Grain \u2192 Advanced editor \u2192 existing grain direction / direction sense (when directional)",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced material/grain fields",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Contextual Advanced dialog"
+    },
+    {
+      "id": "M11",
+      "feature": "Explicit cross-part grain requirement",
+      "previousLocation": "Advanced Explicit grain matching requirement",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced Explicit grain matching requirement",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q; remains unverified",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Grain \u2192 Advanced editor \u2192 Explicit grain matching requirement \u2192 original registration fields",
+      "accessPath": "Grain \u2192 Advanced editor \u2192 Explicit grain matching requirement \u2192 original registration fields",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced Explicit grain matching requirement",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Advanced; remains unverified"
+    },
+    {
+      "id": "M12",
+      "feature": "Face finish",
+      "previousLocation": "Basic Finish / Advanced surface finish",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Finish / Advanced surface finish",
+      "stateOwner": "E/L",
+      "dependencies": "S,B,Q,K",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Finish \u2192 A/B \u2192 existing product / none / unknown / own reference",
+      "accessPath": "Finish \u2192 A/B \u2192 existing product / none / unknown / own reference",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Basic Finish / Advanced surface finish",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Direct contextual category"
+    },
+    {
+      "id": "M13",
+      "feature": "Edge treatment and no-treatment distinction",
+      "previousLocation": "Basic Edge banding / Advanced selected edge",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Basic Edge banding / Advanced selected edge",
+      "stateOwner": "E/L",
+      "dependencies": "S,B,Q",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Edging \u2192 exact diagram edge / list \u2192 recorded version / provisional / none / unknown / generic",
+      "accessPath": "Edging \u2192 exact diagram edge / list \u2192 recorded version / provisional / none / unknown / generic",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Basic Edge banding / Advanced selected edge",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Direct contextual category"
+    },
+    {
+      "id": "M14",
+      "feature": "Edge detailed process requirements",
+      "previousLocation": "Advanced selected edge details",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced selected edge details",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q; no allowance calculation",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Edging \u2192 More details about this edge \u2192 type / reference / thickness / material / appearance / process; Advanced retains original fields",
+      "accessPath": "Edging \u2192 More details about this edge \u2192 type / reference / thickness / material / appearance / process; Advanced retains original fields",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced selected edge details",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "One contextual disclosure or Advanced"
+    },
+    {
+      "id": "M15",
+      "feature": "Manufacturer material codes",
+      "previousLocation": "Advanced material details",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced material details",
+      "stateOwner": "E",
+      "dependencies": "B,Q",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Material \u2192 Advanced editor \u2192 Manufacturer material codes",
+      "accessPath": "Material \u2192 Advanced editor \u2192 Manufacturer material codes",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced material details",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Advanced dialog"
+    },
+    {
+      "id": "M16",
+      "feature": "Read-only supplied engineering fields",
+      "previousLocation": "Advanced Supplied grades, matching, process and verification details",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced Supplied grades, matching, process and verification details",
+      "stateOwner": "E/T",
+      "dependencies": "B,K,source evidence",
+      "frequency": "L",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Any category \u2192 Advanced editor \u2192 supplied engineering fields / exact catalogue evidence",
+      "accessPath": "Any category \u2192 Advanced editor \u2192 supplied engineering fields / exact catalogue evidence",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced Supplied grades, matching, process and verification details",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Explicit technical disclosure"
+    },
+    {
+      "id": "M17",
+      "feature": "Undo draft change",
+      "previousLocation": "Shared form actions",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Shared form actions",
+      "stateOwner": "E",
+      "dependencies": "Retained per-panel draft/history",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Inspector draft actions \u2192 Undo draft change; same retained action in Advanced",
+      "accessPath": "Inspector draft actions \u2192 Undo draft change; same retained action in Advanced",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Shared form actions",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Contextual to history"
+    },
+    {
+      "id": "M18",
+      "feature": "Restore applied values",
+      "previousLocation": "Shared form actions",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Shared form actions",
+      "stateOwner": "E",
+      "dependencies": "Current applied baseline",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Inspector draft actions \u2192 Restore applied values; same retained action in Advanced",
+      "accessPath": "Inspector draft actions \u2192 Restore applied values; same retained action in Advanced",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Shared form actions",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Contextual to pending draft"
+    },
+    {
+      "id": "M19",
+      "feature": "Guided exact scope",
+      "previousLocation": "Guided Proposal scope",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided Proposal scope",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q,role scope guard",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Persistent action area \u2192 selected-only / compatible-role choices; Scope & fields \u2192 exact occurrences",
+      "accessPath": "Persistent action area \u2192 selected-only / compatible-role choices; Scope & fields \u2192 exact occurrences",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Guided Proposal scope",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Direct choices plus focused exact scope"
+    },
+    {
+      "id": "M20",
+      "feature": "Guided fields to apply",
+      "previousLocation": "Guided Fields to apply",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Guided Fields to apply",
+      "stateOwner": "E",
+      "dependencies": "B,Q",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Persistent action area \u2192 Scope & fields \u2192 explicit included-field checkboxes",
+      "accessPath": "Persistent action area \u2192 Scope & fields \u2192 explicit included-field checkboxes",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Guided Fields to apply",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Focused dialog"
+    },
+    {
+      "id": "M21",
+      "feature": "Guided review/Apply",
+      "previousLocation": "Manufacturing edit actions",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Manufacturing edit actions",
+      "stateOwner": "E/M",
+      "dependencies": "B,Q,K; changed context invalidates consent",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Persistent action area \u2192 Review changes \u2192 exact comparisons / confirm \u2192 Apply to project",
+      "accessPath": "Persistent action area \u2192 Review changes \u2192 exact comparisons / confirm \u2192 Apply to project",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Manufacturing edit actions",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Direct Review; guarded review dialog"
+    },
+    {
+      "id": "M22",
+      "feature": "Advanced edit entry",
+      "previousLocation": "Manufacturing inspector Basic / Advanced",
+      "previousSteps": "Manufacturing \u2192 Advanced; same retained large editor as former Expand editor",
+      "stateOwner": "M/E",
+      "dependencies": "Shared per-panel draft",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Every property category \u2192 Advanced editor; focused navigation to existing matching property; full retained editor remains",
+      "accessPath": "Every property category \u2192 Advanced editor; focused navigation to existing matching property; full retained editor remains",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Basic/Advanced or Expand editor",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Advanced Undo/Restore, technical child Escape, exact drawing/return and consent",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Contextual dialog"
+    },
+    {
+      "id": "M23",
+      "feature": "Advanced exact bulk scope",
+      "previousLocation": "Advanced Apply to several panels",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced Apply to several panels",
+      "stateOwner": "E",
+      "dependencies": "B,Q; no size-inferred grouping",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Advanced editor \u2192 Apply to several panels \u2192 original exact checkbox set / review bulk changes",
+      "accessPath": "Advanced editor \u2192 Apply to several panels \u2192 original exact checkbox set / review bulk changes",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced Apply to several panels",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Advanced disclosure"
+    },
+    {
+      "id": "M24",
+      "feature": "Advanced review/Apply",
+      "previousLocation": "Advanced edit action bar",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced edit action bar",
+      "stateOwner": "E/M",
+      "dependencies": "B,Q; semantic difference from guided field subset",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Advanced editor \u2192 Review changes \u2192 original all-editable-field review / confirm / Apply",
+      "accessPath": "Advanced editor \u2192 Review changes \u2192 original all-editable-field review / confirm / Apply",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced edit action bar",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Advanced review region"
+    },
+    {
+      "id": "M25",
+      "feature": "Draft retention across navigation",
+      "previousLocation": "Same retained owners across shell; mobile task surfaces",
+      "previousSteps": "Navigate workspaces/dialogs; mobile Model / Component",
+      "stateOwner": "M/E/L",
+      "dependencies": "Stable IDs,source bindings",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Switch categories / panel / dialog and return; forms, product children and existing snapshots stay retained",
+      "accessPath": "Switch categories / panel / dialog and return; forms, product children and existing snapshots stay retained",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Keyed retained forms, snapshots/recovery",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Real per-panel drafts/scopes/consent survive navigation and schema-v1 recovery",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Persistent existing owners"
+    },
+    {
+      "id": "M26",
+      "feature": "Applied/draft/file-save distinction",
+      "previousLocation": "Existing manufacturing bar plus unified file/draft status",
+      "previousSteps": "Read Draft / Applied / file status; explicit Review then Apply then Save",
+      "stateOwner": "E/M/F",
+      "dependencies": "Applied fingerprint,dirty state",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Component applied/draft badge; persistent action area applied / blocked draft / reviewed / applied-unsaved; top Save status",
+      "accessPath": "Component applied/draft badge; persistent action area applied / blocked draft / reviewed / applied-unsaved; top Save status",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Workflow bar + inspector/file status",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Guided transaction, applied-only file and recovered draft assertions",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Direct status; text supplements colour"
+    },
+    {
+      "id": "M27",
+      "feature": "Source-change review/rebase",
+      "previousLocation": "Manufacturing stale alert",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Manufacturing stale alert",
+      "stateOwner": "M",
+      "dependencies": "G,B; pending draft loss explained before carry",
+      "frequency": "R",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Existing stale banner \u2192 original binding review / explicit carry / confirmation; new categories remain inert while stale",
+      "accessPath": "Existing stale banner \u2192 original binding review / explicit carry / confirmation; new categories remain inert while stale",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Manufacturing stale alert",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Contextual blocker unchanged"
+    },
+    {
+      "id": "M28",
+      "feature": "Panel manufacturing drawing shortcut",
+      "previousLocation": "Panel setup bottom",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Panel setup bottom",
+      "stateOwner": "M/D",
+      "dependencies": "S,B,O; scope not silently expanded",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Inspector \u2192 View this panel\u2019s manufacturing drawing \u2192 exact original sheet / truthful unavailable result \u2192 return to invoking category or Advanced",
+      "accessPath": "Inspector \u2192 View this panel\u2019s manufacturing drawing \u2192 exact original sheet / truthful unavailable result \u2192 return to invoking category or Advanced",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Panel setup bottom",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Contextual shortcut"
+    },
+    {
+      "id": "M29",
+      "feature": "Read-only applied requirements summary",
+      "previousLocation": "Contextual Component inspector",
+      "previousSteps": "Design \u2192 selected physical component \u2192 applied fields / Edit",
+      "stateOwner": "I/M",
+      "dependencies": "S,B; always applied values",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Design \u2192 original applied summary / Edit property \u2192 corresponding Manufacturing category",
+      "accessPath": "Design \u2192 original applied summary / Edit property \u2192 corresponding Manufacturing category",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Design right inspector",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Selected inspector follows exact shared ID; same applied owner and issue proof",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Applied read-only inspector preserved"
+    },
+    {
+      "id": "M30",
+      "feature": "Manufacturing status/source diagnostics",
+      "previousLocation": "Contextual source action and Project tools",
+      "previousSteps": "Project tools \u2192 Source & revision details",
+      "stateOwner": "M/T",
+      "dependencies": "B,source revision,fingerprints",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Details \u2192 Source & revision details; Project tools \u2192 same dialog; source/stale status remains visible",
+      "accessPath": "Details \u2192 Source & revision details; Project tools \u2192 same dialog; source/stale status remains visible",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Manufacturing information status",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Real source dialog and stable focus return; unchanged source/revision guards",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Contextual direct action / focused dialog"
+    },
+    {
+      "id": "L01",
+      "feature": "Product browse/search/version choice",
+      "previousLocation": "Board/edging/finish chooser",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Board/edging/finish chooser",
+      "stateOwner": "L/E",
+      "dependencies": "K,B,Q; no automatic latest-version replacement",
+      "frequency": "H",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Material / Edging / Finish \u2192 existing Browse products \u2192 search \u2192 explicit version \u2192 stage",
+      "accessPath": "Material / Edging / Finish \u2192 existing Browse products \u2192 search \u2192 explicit version \u2192 stage",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Board/edging/finish chooser",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Contextual focused picker"
+    },
+    {
+      "id": "L02",
+      "feature": "Pinned definition/evidence inspection",
+      "previousLocation": "Chooser selected product, schedule pin detail",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Chooser selected product, schedule pin detail",
+      "stateOwner": "L/T",
+      "dependencies": "K",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Selected product \u2192 persistent manufacturer / product / range / type / decor / nominal thickness / SKU / version / source status \u2192 More details \u2192 exact evidence",
+      "accessPath": "Selected product \u2192 persistent manufacturer / product / range / type / decor / nominal thickness / SKU / version / source status \u2192 More details \u2192 exact evidence",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Chooser selected product, schedule pin detail",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Persistent facts; focused technical evidence"
+    },
+    {
+      "id": "L03",
+      "feature": "Add structured provisional product",
+      "previousLocation": "Chooser Add provisional board/edging/finish",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Chooser Add provisional board/edging/finish",
+      "stateOwner": "L/E/M",
+      "dependencies": "B,K,Q; unfinished form remains session-only",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Material / Edging / Finish \u2192 Add provisional product \u2192 existing retained known-fact fields \u2192 Use custom in proposal",
+      "accessPath": "Material / Edging / Finish \u2192 Add provisional product \u2192 existing retained known-fact fields \u2192 Use custom in proposal",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Chooser Add provisional board/edging/finish",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Focused dialog; staging only"
+    },
+    {
+      "id": "L04",
+      "feature": "Create reusable versions",
+      "previousLocation": "Advanced catalogue preset picker",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced catalogue preset picker",
+      "stateOwner": "L/M/E",
+      "dependencies": "K,Q; old pins immutable",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Any category \u2192 Advanced editor \u2192 existing Create reusable proposal",
+      "accessPath": "Any category \u2192 Advanced editor \u2192 existing Create reusable proposal",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced catalogue preset picker",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Advanced existing version creator"
+    },
+    {
+      "id": "L05",
+      "feature": "Optional supplied library attributes",
+      "previousLocation": "Advanced catalogue creator",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced catalogue creator",
+      "stateOwner": "L",
+      "dependencies": "K,B; no invented supplier facts",
+      "frequency": "L",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Any category \u2192 Advanced editor \u2192 existing reusable catalogue definition fields / supplied evidence",
+      "accessPath": "Any category \u2192 Advanced editor \u2192 existing reusable catalogue definition fields / supplied evidence",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced catalogue creator",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Advanced existing fields"
+    },
+    {
+      "id": "L06",
+      "feature": "Legacy version preset staging",
+      "previousLocation": "Advanced preset selector",
+      "previousSteps": "Manufacturing \u2192 existing Basic/Advanced controls \u2192 Advanced preset selector",
+      "stateOwner": "L/E",
+      "dependencies": "K,Q",
+      "frequency": "M",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Any category \u2192 Advanced editor \u2192 exact version preset \u2192 Use reviewed preset",
+      "accessPath": "Any category \u2192 Advanced editor \u2192 exact version preset \u2192 Use reviewed preset",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced preset selector",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Advanced compatibility picker"
+    },
+    {
+      "id": "L07",
+      "feature": "Company/project library local Save/Load",
+      "previousLocation": "Project tools \u2192 existing library dialog",
+      "previousSteps": "Company / project library \u2192 Save libraries locally / Load libraries",
+      "stateOwner": "M",
+      "dependencies": "LS,K",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Project tools \u2192 existing library dialog",
+      "accessPath": "Company / project library \u2192 Save libraries locally / Load libraries",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Company / project library dialog",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Real library operations and immutable pinned version assertions",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "L08",
+      "feature": "Legacy simple edging presets",
+      "previousLocation": "Advanced selected edge > Manage local edging presets",
+      "previousSteps": "Manufacturing \u2192 Advanced \u2192 selected edge \u2192 Manage local edging presets",
+      "stateOwner": "E",
+      "dependencies": "LS; distinct from immutable catalogue",
+      "frequency": "L",
+      "disposition": "relocated / consolidated; existing engineering owner preserved",
+      "newLocation": "Edging \u2192 Advanced editor \u2192 Reusable edging preset / Manage local edging presets",
+      "accessPath": "Edging \u2192 Advanced editor \u2192 Reusable edging preset / Manage local edging presets",
+      "verification": {
+        "result": "PRESERVED",
+        "method": "Source/control-family audit; production transactions exercise principal category, scope, draft, trace, product and Advanced paths. Not every optional engineering field was individually edited in Chrome.",
+        "evidence": "after/verification.json; ../5ux8c2-contextual-component-inspector.md; source-control-audit.json"
+      },
+      "auditLocation": "Advanced selected edge > Manage local edging presets",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Advanced legacy compatibility"
+    },
+    {
+      "id": "L09",
+      "feature": "Separate applied-property local save/load",
+      "previousLocation": "Project tools \u2192 existing local compatibility dialog",
+      "previousSteps": "Legacy local tools \u2192 Save applied properties locally / Load saved properties",
+      "stateOwner": "M",
+      "dependencies": "LS,B; pending save blocker",
+      "frequency": "L/R",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Project tools \u2192 existing local compatibility dialog",
+      "accessPath": "Legacy local tools \u2192 Save applied properties locally / Load saved properties",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Legacy local tools dialog",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Actual commands visible/reachable; unchanged storage/replacement owner; automated manufacturing storage coverage",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "L10",
+      "feature": "Reset all panel properties",
+      "previousLocation": "Project tools \u2192 existing local compatibility dialog",
+      "previousSteps": "Legacy local tools \u2192 Reset all panel properties",
+      "stateOwner": "M",
+      "dependencies": "B; explicit draft clearing",
+      "frequency": "R",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Project tools \u2192 existing local compatibility dialog",
+      "accessPath": "Legacy local tools \u2192 Reset all panel properties",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Legacy local tools",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Actual guarded command reachable; unchanged reset/replacement owner",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "L11",
+      "feature": "Synthetic example and restore",
+      "previousLocation": "Project tools \u2192 existing local compatibility dialog",
+      "previousSteps": "Legacy local tools \u2192 Try synthetic example / Exit and restore when active",
+      "stateOwner": "M",
+      "dependencies": "S,B,K; labelled synthetic throughout",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Project tools \u2192 existing local compatibility dialog",
+      "accessPath": "Legacy local tools \u2192 Try synthetic example / Exit and restore when active",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Legacy local tools",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Real example entry accessible; unchanged synthetic/restore engine and automated coverage",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I01",
+      "feature": "Compact BOM dock",
+      "previousLocation": "Bottom dock > BOM",
+      "previousSteps": "Bottom quick dock \u2192 BOM \u2192 exact group/role occurrence",
+      "stateOwner": "I/P",
+      "dependencies": "G,S,B for applied variant",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Bottom dock > BOM",
+      "accessPath": "Bottom quick dock \u2192 BOM \u2192 exact group/role occurrence",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Bottom dock > BOM",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I02",
+      "feature": "Dock resize/collapse/maximise",
+      "previousLocation": "Dock toolbar/separator",
+      "previousSteps": "Bottom quick dock \u2192 Open dock / resize / Maximise / Collapse",
+      "stateOwner": "I",
+      "dependencies": "Retained live model",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Dock toolbar/separator",
+      "accessPath": "Bottom quick dock \u2192 Open dock / resize / Maximise / Collapse",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Dock toolbar/separator",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I03",
+      "feature": "Full inspection workspace",
+      "previousLocation": "Direct top-level BOM / inspection",
+      "previousSteps": "BOM \u2192 full BOM / Schedule / Issues; compact dock retained",
+      "stateOwner": "I/V",
+      "dependencies": "G,B,W",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Direct top-level BOM / inspection",
+      "accessPath": "BOM \u2192 full BOM / Schedule / Issues; compact dock retained",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Open full inspection",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "29 rows, 290 schedule cells, filters, actual raycast/table selection and issue focus",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I04",
+      "feature": "Search and group/role filters",
+      "previousLocation": "Full inspection",
+      "previousSteps": "BOM / inspection \u2192 Full inspection",
+      "stateOwner": "I",
+      "dependencies": "Derived occurrence table,S",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Full inspection",
+      "accessPath": "BOM / inspection \u2192 Full inspection",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Full inspection",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I05",
+      "feature": "Schedule ten manufacturing fields",
+      "previousLocation": "Dock Schedule/full Schedule/Original Schedule",
+      "previousSteps": "BOM / inspection \u2192 Dock Schedule/full Schedule/Original Schedule",
+      "stateOwner": "I/M",
+      "dependencies": "B,manufacturing schedule projection",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Dock Schedule/full Schedule/Original Schedule",
+      "accessPath": "BOM / inspection \u2192 Dock Schedule/full Schedule/Original Schedule",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Dock Schedule/full Schedule/Original Schedule",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I06",
+      "feature": "Group/variant expansion",
+      "previousLocation": "Schedule and BOM",
+      "previousSteps": "BOM / inspection \u2192 Schedule and BOM",
+      "stateOwner": "I/domain",
+      "dependencies": "G,B; no interchangeability assertion",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Schedule and BOM",
+      "accessPath": "BOM / inspection \u2192 Schedule and BOM",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Schedule and BOM",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I07",
+      "feature": "Physical/BOM/variant/payload traceability",
+      "previousLocation": "Dock occurrence detail/full table Identity & source/schedule details",
+      "previousSteps": "BOM / inspection \u2192 Dock occurrence detail/full table Identity & source/schedule details",
+      "stateOwner": "I/T",
+      "dependencies": "S,B,K",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Dock occurrence detail/full table Identity & source/schedule details",
+      "accessPath": "BOM / inspection \u2192 Dock occurrence detail/full table Identity & source/schedule details",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Dock occurrence detail/full table Identity & source/schedule details",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I08",
+      "feature": "Issues by category and exact target",
+      "previousLocation": "Issues view",
+      "previousSteps": "BOM / inspection \u2192 Issues view",
+      "stateOwner": "I/M/E",
+      "dependencies": "B,S,review proof",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Issues view",
+      "accessPath": "BOM / inspection \u2192 Issues view",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Issues view",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I09",
+      "feature": "Drawing-linked issue review",
+      "previousLocation": "Drawing review items",
+      "previousSteps": "BOM / inspection \u2192 Drawing review items",
+      "stateOwner": "D/I",
+      "dependencies": "B,O,proof; no guessed sheet link",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawing review items",
+      "accessPath": "BOM / inspection \u2192 Drawing review items",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing review items",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I10",
+      "feature": "Unverified hardware allowances",
+      "previousLocation": "BOM/full inspection/Original table",
+      "previousSteps": "BOM / inspection \u2192 BOM/full inspection/Original table",
+      "stateOwner": "I/domain",
+      "dependencies": "G,hardware verification",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "BOM/full inspection/Original table",
+      "accessPath": "BOM / inspection \u2192 BOM/full inspection/Original table",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "BOM/full inspection/Original table",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I11",
+      "feature": "Engineering grouped BOM selection",
+      "previousLocation": "Original > Engineering components & nominal BOM",
+      "previousSteps": "Project tools \u2192 Use original workspace \u2192 Manufacturing \u2192 Engineering components & nominal BOM",
+      "stateOwner": "P",
+      "dependencies": "G,S; nominal grouping only",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Original > Engineering components & nominal BOM",
+      "accessPath": "Project tools \u2192 Use original workspace \u2192 Manufacturing \u2192 Engineering components & nominal BOM",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Original > Engineering components & nominal BOM",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I12",
+      "feature": "Mobile inspection table/model switch",
+      "previousLocation": "Existing full inspection mobile switch; retained model host",
+      "previousSteps": "BOM \u2192 Table & issues / Live 3D model",
+      "stateOwner": "I/V",
+      "dependencies": "W,same canvas",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Existing full inspection mobile switch; retained model host",
+      "accessPath": "BOM \u2192 Table & issues / Live 3D model",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Full inspection mobile controls",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Actual mobile model visibility, return context and one active WebGL renderer",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "I13",
+      "feature": "Schedule revision/evidence",
+      "previousLocation": "Schedule revision and applied source",
+      "previousSteps": "BOM / inspection \u2192 Schedule \u2192 Schedule revision and applied source",
+      "stateOwner": "I/T",
+      "dependencies": "B,revision/fingerprints",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Schedule revision and applied source",
+      "accessPath": "BOM / inspection \u2192 Schedule \u2192 Schedule revision and applied source",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Schedule revision and applied source",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D01",
+      "feature": "Drawing review entry/exit",
+      "previousLocation": "Direct top-level Drawings",
+      "previousSteps": "Drawings \u2192 same Drawing Review; Done returns to origin",
+      "stateOwner": "P/M/D",
+      "dependencies": "B,O",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Direct top-level Drawings",
+      "accessPath": "Drawings \u2192 same Drawing Review; Done returns to origin",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawings review task",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "All four viewports; exact sixteen SVG/PDF comparison and return checks",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D02",
+      "feature": "Workshop/Detailed Engineering/Custom",
+      "previousLocation": "Drawing package navigation",
+      "previousSteps": "Drawings \u2192 Drawing package navigation",
+      "stateOwner": "M/D",
+      "dependencies": "B,O,versioned recipe",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawing package navigation",
+      "accessPath": "Drawings \u2192 Drawing package navigation",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing package navigation",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D03",
+      "feature": "Package included/excluded/source summary",
+      "previousLocation": "Package & sheets",
+      "previousSteps": "Drawings \u2192 Package & sheets",
+      "stateOwner": "D",
+      "dependencies": "O,B,K",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Package & sheets",
+      "accessPath": "Drawings \u2192 Package & sheets",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Package & sheets",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D04",
+      "feature": "Sheet selection/navigation resizing",
+      "previousLocation": "Package & sheets and preview/footer",
+      "previousSteps": "Drawings \u2192 Package & sheets and preview/footer",
+      "stateOwner": "D",
+      "dependencies": "O,exact sheet IDs",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Package & sheets and preview/footer",
+      "accessPath": "Drawings \u2192 Package & sheets and preview/footer",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Package & sheets and preview/footer",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D05",
+      "feature": "GA/parallel projections and isometric",
+      "previousLocation": "GA sheet",
+      "previousSteps": "Drawings \u2192 GA sheet",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "G,O; four nominal GA envelope dimensions",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "GA sheet",
+      "accessPath": "Drawings \u2192 GA sheet",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "GA sheet",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D06",
+      "feature": "Root/subassembly assembled/exploded sheets",
+      "previousLocation": "EA/DS/CS sheets",
+      "previousSteps": "Drawings \u2192 EA/DS/CS sheets",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "G,O,assembly hierarchy",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "EA/DS/CS sheets",
+      "accessPath": "Drawings \u2192 EA/DS/CS sheets",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "EA/DS/CS sheets",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D07",
+      "feature": "All nominal component dimensions",
+      "previousLocation": "CP sheets",
+      "previousSteps": "Drawings \u2192 CP sheets",
+      "stateOwner": "Drawing planners/D",
+      "dependencies": "G,O; 87 reference occurrence measurements",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "CP sheets",
+      "accessPath": "Drawings \u2192 CP sheets",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "CP sheets",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D08",
+      "feature": "Functional details and sections",
+      "previousLocation": "FD/contextual section sheets",
+      "previousSteps": "Drawings \u2192 FD/contextual section sheets",
+      "stateOwner": "Drawing planners/D",
+      "dependencies": "G,O; 26 core source relationships",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "FD/contextual section sheets",
+      "accessPath": "Drawings \u2192 FD/contextual section sheets",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "FD/contextual section sheets",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D09",
+      "feature": "Physical manufacturing panel maps/notes",
+      "previousLocation": "MP/MN sheets",
+      "previousSteps": "Drawings \u2192 MP/MN sheets",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "S,B,O,K,face/rotation scope",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "MP/MN sheets",
+      "accessPath": "Drawings \u2192 MP/MN sheets",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "MP/MN sheets",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D10",
+      "feature": "Printed schedule/nominal list/library legend/hardware",
+      "previousLocation": "MS/CL/LC/HW where configured",
+      "previousSteps": "Drawings \u2192 MS/CL/LC/HW where configured",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "G,B,O,K",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "MS/CL/LC/HW where configured",
+      "accessPath": "Drawings \u2192 MS/CL/LC/HW where configured",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "MS/CL/LC/HW where configured",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D11",
+      "feature": "Vector pan/zoom/fit/help",
+      "previousLocation": "Interactive vector drawing toolbar/stage",
+      "previousSteps": "Drawings \u2192 Interactive vector drawing toolbar/stage",
+      "stateOwner": "D viewport",
+      "dependencies": "O; display transform only",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Interactive vector drawing toolbar/stage",
+      "accessPath": "Drawings \u2192 Interactive vector drawing toolbar/stage",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Interactive vector drawing toolbar/stage",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D12",
+      "feature": "Linked model and responsive sizing",
+      "previousLocation": "Existing Drawing Review linked model",
+      "previousSteps": "Inspect in 3D / Hide model; existing size controls remain",
+      "stateOwner": "D/V",
+      "dependencies": "W,RetainedSurface; one active context",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Existing Drawing Review linked model",
+      "accessPath": "Inspect in 3D / Hide model; existing size controls remain",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing review footer",
+      "priorPhaseVerification": {
+        "result": "PASS",
+        "method": "Same Canvas in Advanced-to-drawing workflow; retained drawing workspace source",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D13",
+      "feature": "Generate draft vector PDF",
+      "previousLocation": "Drawing footer; package action also exists in source",
+      "previousSteps": "Drawings \u2192 Drawing footer; package action also exists in source",
+      "stateOwner": "D/PDF engine",
+      "dependencies": "B,O,K; change-during-export cancel, supported text",
+      "frequency": "H",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawing footer; package action also exists in source",
+      "accessPath": "Drawings \u2192 Drawing footer; package action also exists in source",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing footer; package action also exists in source",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D14",
+      "feature": "Advanced drawing settings access",
+      "previousLocation": "Customise / Advanced",
+      "previousSteps": "Drawings \u2192 Customise / Advanced",
+      "stateOwner": "D",
+      "dependencies": "Existing settings owner M",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Customise / Advanced",
+      "accessPath": "Drawings \u2192 Customise / Advanced",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Customise / Advanced",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D15",
+      "feature": "Drawing profile and template",
+      "previousLocation": "Drawing Settings",
+      "previousSteps": "Drawings \u2192 Drawing Settings",
+      "stateOwner": "M/D",
+      "dependencies": "O,profile parsing",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawing Settings",
+      "accessPath": "Drawings \u2192 Drawing Settings",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing Settings",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D16",
+      "feature": "Paper and projection convention",
+      "previousLocation": "Drawing Settings",
+      "previousSteps": "Drawings \u2192 Drawing Settings",
+      "stateOwner": "M/D",
+      "dependencies": "O",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawing Settings",
+      "accessPath": "Drawings \u2192 Drawing Settings",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing Settings",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D17",
+      "feature": "Balloons/parts lists/labels",
+      "previousLocation": "Drawing Settings",
+      "previousSteps": "Drawings \u2192 Drawing Settings",
+      "stateOwner": "M/D",
+      "dependencies": "O,annotation plan",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawing Settings",
+      "accessPath": "Drawings \u2192 Drawing Settings",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing Settings",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D18",
+      "feature": "Sheet content/view inclusion",
+      "previousLocation": "Drawing Settings",
+      "previousSteps": "Drawings \u2192 Drawing Settings",
+      "stateOwner": "M/D",
+      "dependencies": "O; omitted content remains traceable",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawing Settings",
+      "accessPath": "Drawings \u2192 Drawing Settings",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing Settings",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D19",
+      "feature": "Diagnostic functional/wireframe display",
+      "previousLocation": "Drawing Settings > diagnostics",
+      "previousSteps": "Drawings \u2192 Drawing Settings > diagnostics",
+      "stateOwner": "M/D",
+      "dependencies": "O; diagnostic label retained",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawing Settings > diagnostics",
+      "accessPath": "Drawings \u2192 Drawing Settings > diagnostics",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing Settings > diagnostics",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D20",
+      "feature": "Manufacturing property output and scope",
+      "previousLocation": "Settings > Panel property output",
+      "previousSteps": "Drawings \u2192 Settings > Panel property output",
+      "stateOwner": "M/D",
+      "dependencies": "B,O,K; legacy scope semantics preserved",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Settings > Panel property output",
+      "accessPath": "Drawings \u2192 Settings > Panel property output",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Settings > Panel property output",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D21",
+      "feature": "Title/project/company/numbering/revision metadata",
+      "previousLocation": "Settings > Title block and numbering",
+      "previousSteps": "Drawings \u2192 Settings > Title block and numbering",
+      "stateOwner": "M/D",
+      "dependencies": "O,profile validation",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Settings > Title block and numbering",
+      "accessPath": "Drawings \u2192 Settings > Title block and numbering",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Settings > Title block and numbering",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D22",
+      "feature": "Save/load/reset drawing preferences",
+      "previousLocation": "Settings buttons",
+      "previousSteps": "Drawings \u2192 Settings buttons",
+      "stateOwner": "M/D",
+      "dependencies": "LS,O,profile migration",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Settings buttons",
+      "accessPath": "Drawings \u2192 Settings buttons",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Settings buttons",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D23",
+      "feature": "Engineering reconciliation and coverage",
+      "previousLocation": "Engineering checks & source traceability",
+      "previousSteps": "Drawings \u2192 Engineering checks & source traceability",
+      "stateOwner": "D",
+      "dependencies": "O,G,B; reference 29/87/26 not automatic approval",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Engineering checks & source traceability",
+      "accessPath": "Drawings \u2192 Engineering checks & source traceability",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Engineering checks & source traceability",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D24",
+      "feature": "Layout/annotation/visibility diagnostics",
+      "previousLocation": "Same source traceability detail",
+      "previousSteps": "Drawings \u2192 Same source traceability detail",
+      "stateOwner": "D",
+      "dependencies": "O,semantic plans",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Same source traceability detail",
+      "accessPath": "Drawings \u2192 Same source traceability detail",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Same source traceability detail",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "D25",
+      "feature": "Preliminary/status/Unicode/stale protection",
+      "previousLocation": "Drawing header/export error/review",
+      "previousSteps": "Drawings \u2192 Drawing header/export error/review",
+      "stateOwner": "D/M",
+      "dependencies": "B,O,K; `manufacturingReady=false`",
+      "frequency": "H/R",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Drawing header/export error/review",
+      "accessPath": "Drawings \u2192 Drawing header/export error/review",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Drawing header/export error/review",
+      "priorPhaseVerification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H01",
+      "feature": "Mechanical request entry",
+      "previousLocation": "Home `/`",
+      "previousSteps": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "stateOwner": "H",
+      "dependencies": "Independent intent/conversation engine",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Home `/`",
+      "accessPath": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Home `/`",
+      "priorPhaseVerification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H02",
+      "feature": "Question answers/request summary",
+      "previousLocation": "Home DesignChat",
+      "previousSteps": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "stateOwner": "H",
+      "dependencies": "Separate ProjectContext specification",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Home DesignChat",
+      "accessPath": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Home DesignChat",
+      "priorPhaseVerification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H03",
+      "feature": "Blueprint facts/confidence/validation/recommendations/missing questions",
+      "previousLocation": "Home EngineeringBlueprint",
+      "previousSteps": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "stateOwner": "H",
+      "dependencies": "Mechanical rule engines; no furniture geometry",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Home EngineeringBlueprint",
+      "accessPath": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Home EngineeringBlueprint",
+      "priorPhaseVerification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H04",
+      "feature": "Furniture link/brand navigation",
+      "previousLocation": "Home Navbar",
+      "previousSteps": "/ \u2192 Furniture preview \u2192 professional /furniture; original brand navigation guard retained",
+      "stateOwner": "H/P/F",
+      "dependencies": "Routing/dirty protection",
+      "frequency": "M",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Home Navbar",
+      "accessPath": "/ \u2192 Furniture preview \u2192 professional /furniture; original brand navigation guard retained",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Home Navbar",
+      "priorPhaseVerification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H05",
+      "feature": "Inactive product affordances",
+      "previousLocation": "Home Navbar/Hero/complete questionnaire",
+      "previousSteps": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "stateOwner": "H",
+      "dependencies": "No working account/CAD export service",
+      "frequency": "N/A",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "Home Navbar/Hero/complete questionnaire",
+      "accessPath": "/ \u2192 existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "Home Navbar/Hero/complete questionnaire",
+      "priorPhaseVerification": {
+        "result": "EXISTING PLACEHOLDER \u2014 unchanged, no new capability claim",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    },
+    {
+      "id": "H06",
+      "feature": "Original workspace alternative",
+      "previousLocation": "`/furniture` original presentation",
+      "previousSteps": "Project tools \u2192 Use original workspace \u2192 original Design/Manufacturing areas",
+      "stateOwner": "P/M/E/D",
+      "dependencies": "Same domain/session as unified",
+      "frequency": "L",
+      "disposition": "8C.1 access preserved",
+      "newLocation": "`/furniture` original presentation",
+      "accessPath": "Project tools \u2192 Use original workspace \u2192 original Design/Manufacturing areas",
+      "verification": {
+        "result": "PRESERVED_SOURCE",
+        "method": "Owner/component retained; original 8C.1 verification is historical. Relevant shared selection, Save/Open, library, model and drawing paths rerun in 8C.2 production suite.",
+        "evidence": "validation/repository-integrity.json; priorPhaseVerification; after/verification.json"
+      },
+      "auditLocation": "`/furniture` original presentation",
+      "priorPhaseVerification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      },
+      "visibility": "Existing 8C.1 visibility retained"
+    }
+  ],
+  "priorPhaseEvidenceBase": "../ux-5ux8c1/"
+}

@@ -1,0 +1,1979 @@
+{
+  "phase": "5UX.8C.1",
+  "contractEntries": 116,
+  "relocatedOrConsolidated": 31,
+  "entries": [
+    {
+      "id": "P01",
+      "feature": "Light/original workspace choice",
+      "previousLocation": "Feature bar",
+      "previousSteps": "Try light workspace / Use original workspace; query flag also supported",
+      "stateOwner": "P",
+      "dependencies": "Same session",
+      "frequency": "L",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Project tools / explicit compatibility URL",
+      "accessPath": "Project tools → Use original workspace; Try light workspace; ?workspace=legacy",
+      "verification": {
+        "result": "PASS",
+        "method": "Default/URL precedence automated test; production compatibility and same-session checks",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P02",
+      "feature": "Project naming",
+      "previousLocation": "Project files bar",
+      "previousSteps": "Edit Project name",
+      "stateOwner": "P/F",
+      "dependencies": "J for save",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Application project toolbar",
+      "accessPath": "Project name field",
+      "verification": {
+        "result": "PASS",
+        "method": "Project toolbar captures; real unsaved-name editing in navigation protection check",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P03",
+      "feature": "New reference project",
+      "previousLocation": "Project files bar",
+      "previousSteps": "New project → confirm New reference project or cancel",
+      "stateOwner": "F/P",
+      "dependencies": "Replacement safeguards",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Application project toolbar",
+      "accessPath": "New (accessible name New project)",
+      "verification": {
+        "result": "PASS",
+        "method": "Production New / Keep current work guard and original owner retained",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P04",
+      "feature": "Open project",
+      "previousLocation": "Project files bar",
+      "previousSteps": "Open → select file → validate → preview metadata/warnings → Replace current project",
+      "stateOwner": "F/P/M",
+      "dependencies": "J,G,B,K",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Application project toolbar",
+      "accessPath": "Open (accessible name Open project) → file review/Replace",
+      "verification": {
+        "result": "PASS",
+        "method": "Valid schema-v1 recovery/import and invalid schema rejection",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P05",
+      "feature": "Save applied project",
+      "previousLocation": "Project files bar",
+      "previousSteps": "Save project → download; pending draft exclusion requires explicit confirmation",
+      "stateOwner": "F/P/M",
+      "dependencies": "J,G,B,K",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Application project toolbar",
+      "accessPath": "Save project → actual downloaded file",
+      "verification": {
+        "result": "PASS",
+        "method": "Real downloads checked before/after Apply and library operations",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P06",
+      "feature": "Include pending draft recovery",
+      "previousLocation": "Save options & recovery",
+      "previousSteps": "Expand → check Include pending panel drafts → Save",
+      "stateOwner": "F/M/E",
+      "dependencies": "J,Q; no implicit Apply",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Application project toolbar / recovery disclosure",
+      "accessPath": "Save options & recovery → Include pending panel drafts",
+      "verification": {
+        "result": "PASS",
+        "method": "Real draft recovery Save/Open; recovered consent resets",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P07",
+      "feature": "File status/revision/messages",
+      "previousLocation": "Project files bar",
+      "previousSteps": "Read Unsaved / Matches downloaded project, saved revision, download/open errors",
+      "stateOwner": "F",
+      "dependencies": "Captured change key,J",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Application project toolbar status",
+      "accessPath": "Read file revision, unsaved/current state and messages",
+      "verification": {
+        "result": "PASS",
+        "method": "Actual save/dirty state, computed contrast and matched captures",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P08",
+      "feature": "Leave/replace protection",
+      "previousLocation": "Links, browser exit, New/Open dialogs",
+      "previousSteps": "Leave/replace warning → cancel or explicit action",
+      "stateOwner": "F",
+      "dependencies": "Dirty state, drafts",
+      "frequency": "R",
+      "disposition": "retained existing capability",
+      "newLocation": "Links, browser exit, New/Open dialogs",
+      "accessPath": "Existing New/Open/leave confirmations; original brand navigation guard",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "P09",
+      "feature": "Design/Manufacturing/Inspect/Drawings navigation",
+      "previousLocation": "Unified project views; Original has nested workspace/area tabs",
+      "previousSteps": "Choose task; drawings opens review dialog",
+      "stateOwner": "P/M",
+      "dependencies": "Retained selection/session",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "One workspace navigation row",
+      "accessPath": "Design / Manufacturing tabs; BOM / inspection and Drawings dialog commands",
+      "verification": {
+        "result": "PASS",
+        "method": "Keyboard navigation, dialog return and same Canvas/session",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P10",
+      "feature": "Layout show/hide/maximise",
+      "previousLocation": "Task bar and tree",
+      "previousSteps": "Maximise model / Restore; hide/show tree, inspector; tree Hide parts",
+      "stateOwner": "P + tree local state",
+      "dependencies": "W, retained state",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Model toolbar; Manufacturing Advanced",
+      "accessPath": "Parts / Inspector; Maximise model / Restore layout; Advanced opens the retained large editor",
+      "verification": {
+        "result": "PASS",
+        "method": "Pane/camera workflow; Advanced return/draft/consent checks",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P11",
+      "feature": "Cabinet width/height/depth",
+      "previousLocation": "Left Design dimensions & visibility",
+      "previousSteps": "Expand → edit three numbers; invalid input withholds outputs",
+      "stateOwner": "P",
+      "dependencies": "G,engine validation",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Left Construction; mobile Parts dialog",
+      "accessPath": "Direct width/height/depth inputs",
+      "verification": {
+        "result": "PASS",
+        "method": "Inputs visible without disclosure; stale-source protection and matched captures",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P12",
+      "feature": "Drawer count",
+      "previousLocation": "Same disclosure",
+      "previousSteps": "Edit Drawer count; no silent resizing",
+      "stateOwner": "P",
+      "dependencies": "G,existing construction rules",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Left Construction; mobile Parts dialog",
+      "accessPath": "Direct Drawer count input",
+      "verification": {
+        "result": "PASS",
+        "method": "Direct control and unchanged generator validation; existing dynamic-count automated tests",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P13",
+      "feature": "Reset reference design",
+      "previousLocation": "Same disclosure",
+      "previousSteps": "Reset design to reference → confirmation",
+      "stateOwner": "P",
+      "dependencies": "Preserve M/E; source becomes stale as needed",
+      "frequency": "R",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Left Construction notes & reset",
+      "accessPath": "Construction notes & reset → Reset design to reference",
+      "verification": {
+        "result": "PASS",
+        "method": "Real confirmation/cancellation; reset command unchanged",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P14",
+      "feature": "Panel visibility by role",
+      "previousLocation": "Dimensions > Panel visibility",
+      "previousSteps": "Expand → toggle carcass/box/front/back layers",
+      "stateOwner": "P",
+      "dependencies": "G; display only",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Model toolbar Layers surface",
+      "accessPath": "Layers → four role checkboxes",
+      "verification": {
+        "result": "PASS",
+        "method": "Four real controls; hidden-layer selection/reveal and exact highlighted ID",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P15",
+      "feature": "Exact assembly tree",
+      "previousLocation": "Left Assembly",
+      "previousSteps": "Expand group/role → select physical occurrence",
+      "stateOwner": "P + tree local state",
+      "dependencies": "G,S",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Left Assembly; mobile Parts dialog",
+      "accessPath": "Direct occurrences; meaningful role groups; no repeated single-role wrapper",
+      "verification": {
+        "result": "PASS",
+        "method": "29 unique tree occurrences, real selection sync and side labels",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "P16",
+      "feature": "Geometry errors",
+      "previousLocation": "Parameter alert above stage",
+      "previousSteps": "Read error → correct input; BOM/preview/export withheld",
+      "stateOwner": "P/engine",
+      "dependencies": "G validation",
+      "frequency": "R",
+      "disposition": "retained existing capability",
+      "newLocation": "Parameter alert above stage",
+      "accessPath": "Construction input errors and bounded validation alert; correct the direct Design inputs",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "P17",
+      "feature": "Assumptions and limits",
+      "previousLocation": "Engineering assumptions disclosure; manufacturing status",
+      "previousSteps": "Expand/read assumptions; source details for manufacturing",
+      "stateOwner": "P/M",
+      "dependencies": "Engine issues,B",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Engineering assumptions disclosure; manufacturing status",
+      "accessPath": "BOM / inspection → Issues → Unverified / provisional source; Project tools → Source & revision details; original Engineering assumptions",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "P18",
+      "feature": "Pending draft count",
+      "previousLocation": "Task bar/file messages",
+      "previousSteps": "Read count; visit retained panel or save recovery",
+      "stateOwner": "M/E, reported to P/F",
+      "dependencies": "Q",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Navigation draft status / existing file recovery",
+      "accessPath": "Pending panel drafts, visible on mobile when pending",
+      "verification": {
+        "result": "PASS",
+        "method": "Real staged draft, visible mobile pending count and file recovery",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "V01",
+      "feature": "Orbit/pan/zoom",
+      "previousLocation": "Central model",
+      "previousSteps": "Drag/right-drag/wheel; touch one/two fingers",
+      "stateOwner": "V",
+      "dependencies": "G,W",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Central model",
+      "accessPath": "Central model / Model tools → Central model",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "V02",
+      "feature": "Click exact panel",
+      "previousLocation": "Model mesh",
+      "previousSteps": "Click raycast panel → selection; tree/BOM uses same ID",
+      "stateOwner": "P/V",
+      "dependencies": "G,S,W",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Model mesh",
+      "accessPath": "Central model / Model tools → Model mesh",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "V03",
+      "feature": "Selection summaries",
+      "previousLocation": "Design right inspector; Original ComponentInspector",
+      "previousSteps": "Read physical panel/dimensions/BOM links; inspect parent drawer/highlight count in Original",
+      "stateOwner": "P/I",
+      "dependencies": "G,S,B for applied values",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Contextual Component inspector",
+      "accessPath": "Select physical part → applied summary / existing Edit actions",
+      "verification": {
+        "result": "PASS",
+        "method": "Tree/table/raycast synchronization, matched inspector screenshots; original proof guard retained",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "V04",
+      "feature": "Fit model/reset camera",
+      "previousLocation": "Model header",
+      "previousSteps": "Fit model / Reset view; automatic/manual indicator",
+      "stateOwner": "P/V",
+      "dependencies": "G,W, current display bounds",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Model toolbar",
+      "accessPath": "Fit model / Reset view",
+      "verification": {
+        "result": "PASS",
+        "method": "Tools/camera workflow and unchanged camera/framing source",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "V05",
+      "feature": "Fit selected panel",
+      "previousLocation": "Model tools",
+      "previousSteps": "Model tools → Fit selected panel",
+      "stateOwner": "P/V",
+      "dependencies": "S,W",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Model tools",
+      "accessPath": "Central model / Model tools → Model tools",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "V06",
+      "feature": "Model tools overlay layout",
+      "previousLocation": "Model tools",
+      "previousSteps": "Open → drag handle/arrow keys; resize pointer/keys; collapse/expand; Close/Escape",
+      "stateOwner": "V/tools local",
+      "dependencies": "W; contained viewport",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Model toolbar → existing floating palette",
+      "accessPath": "Model tools → move/resize/collapse/close; Explosion / Drawers",
+      "verification": {
+        "result": "PASS",
+        "method": "Dimensions/pose unchanged on opening/moving/resizing; actual motion checks",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "V07",
+      "feature": "Automatic assembly/panel explosion",
+      "previousLocation": "Model tools > Explosion",
+      "previousSteps": "Choose Assembly / Individual Panels → percentage slider",
+      "stateOwner": "P/V",
+      "dependencies": "G,W; existing explosion plan",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Model tools > Explosion",
+      "accessPath": "Central model / Model tools → Model tools > Explosion",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "V08",
+      "feature": "Reset automatic explosion",
+      "previousLocation": "Explosion or assembly badge",
+      "previousSteps": "Reset Explosion / Reset assembly → reassemble",
+      "stateOwner": "P/V",
+      "dependencies": "Existing animation settled state",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Explosion or assembly badge",
+      "accessPath": "Central model / Model tools → Explosion or assembly badge",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "V09",
+      "feature": "Drawer group selection",
+      "previousLocation": "Model tools > Drawers",
+      "previousSteps": "Select one/multiple drawers (checkboxes)",
+      "stateOwner": "P",
+      "dependencies": "G,S",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Model tools > Drawers",
+      "accessPath": "Central model / Model tools → Model tools > Drawers",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "V10",
+      "feature": "Drawer opening",
+      "previousLocation": "Drawers",
+      "previousSteps": "Select drawer → Open/Close or opening slider; paused during explosion",
+      "stateOwner": "P/V",
+      "dependencies": "W, demo motion limit, explosion interlock",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawers",
+      "accessPath": "Central model / Model tools → Drawers",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "V11",
+      "feature": "Demo travel cap and drawer reset",
+      "previousLocation": "Drawers",
+      "previousSteps": "Enter Demo maximum travel; Reset Drawers; read clamped limit/warnings",
+      "stateOwner": "P/V",
+      "dependencies": "Finite viewer-only cap",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawers",
+      "accessPath": "Central model / Model tools → Drawers",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "V12",
+      "feature": "Motion axes/help/status",
+      "previousLocation": "Model footer and tool limit disclosures",
+      "previousSteps": "Read X right/Y up/Z rearward, negative-Z opening, limits/hidden-layer status",
+      "stateOwner": "V/P",
+      "dependencies": "No verified runner/stability claim",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Model footer and tool limit disclosures",
+      "accessPath": "Model tools → motion limits; Project tools → Use original workspace → model footer for signed world axes",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "V13",
+      "feature": "Renderer failure",
+      "previousLocation": "ViewerBoundary",
+      "previousSteps": "Read fallback; non-rendering property/inspection surfaces remain available",
+      "stateOwner": "V boundary",
+      "dependencies": "W/G",
+      "frequency": "R",
+      "disposition": "retained existing capability",
+      "newLocation": "ViewerBoundary",
+      "accessPath": "Central model / Model tools → ViewerBoundary",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M01",
+      "feature": "Group/role/occurrence navigation",
+      "previousLocation": "Manufacturing inspector",
+      "previousSteps": "Change component group → group → role → Inspect a panel select",
+      "stateOwner": "M/P",
+      "dependencies": "G,S,B",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Manufacturing inspector",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Manufacturing inspector",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M02",
+      "feature": "Basic field task navigation",
+      "previousLocation": "Guided manufacturing proposal",
+      "previousSteps": "Board / Edge banding / Good face, grain & finish task → specific question",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Guided manufacturing proposal",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Guided manufacturing proposal",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M03",
+      "feature": "Interactive physical face/edges",
+      "previousLocation": "Guided or Advanced diagram",
+      "previousSteps": "Face A/B or flip → rotate 90° → click/keyboard edge; select alternative edge list",
+      "stateOwner": "E/M",
+      "dependencies": "S,topology/local frame; stable edge key",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Guided or Advanced diagram",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Guided or Advanced diagram",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M04",
+      "feature": "Compact physical orientation",
+      "previousLocation": "Guided Physical references and local orientation",
+      "previousSteps": "Expand → read face/turn, aspect-correct diagram, good-face requirement and edge lengths",
+      "stateOwner": "T/E",
+      "dependencies": "S; requirement draft vs topology clearly distinct",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Guided Physical references and local orientation",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Guided Physical references and local orientation",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M05",
+      "feature": "Seven exact technical references/copy",
+      "previousLocation": "Physical references → Technical references",
+      "previousSteps": "Open dialog → copy occurrence/two faces/four edges or Copy all; Done/Escape",
+      "stateOwner": "T",
+      "dependencies": "S,CB; exact original strings",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Physical references → Technical references",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Physical references → Technical references",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M06",
+      "feature": "Signed axes/U-V-T/normals",
+      "previousLocation": "Technical traceability > local-frame detail",
+      "previousSteps": "Expand local technical detail; read signed frame and dimensions",
+      "stateOwner": "T",
+      "dependencies": "S,topology",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Technical traceability > local-frame detail",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Technical traceability > local-frame detail",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M07",
+      "feature": "Board material proposal",
+      "previousLocation": "Basic Board / Advanced material description",
+      "previousSteps": "Choose recorded product or type description; engineering stock unchanged",
+      "stateOwner": "E/L",
+      "dependencies": "B,Q,K; stock/thickness compatibility",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Basic Board / Advanced material description",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Basic Board / Advanced material description",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M08",
+      "feature": "Face appearance and quality",
+      "previousLocation": "Basic Good face or Advanced face fields",
+      "previousSteps": "Choose role; detailed appearance role/quality text; A/B independent",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Basic Good face or Advanced face fields",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Basic Good face or Advanced face fields",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M09",
+      "feature": "Grain direction",
+      "previousLocation": "Basic Grain / Advanced Grain direction",
+      "previousSteps": "Not specified / local longitudinal/transverse / nondirectional; display-relative arrows",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q,physical frame",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Basic Grain / Advanced Grain direction",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Basic Grain / Advanced Grain direction",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M10",
+      "feature": "Grain sense",
+      "previousLocation": "Advanced material/grain fields",
+      "previousSteps": "Choose either / positive / negative physical direction",
+      "stateOwner": "E",
+      "dependencies": "M09,B,Q",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced material/grain fields",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced material/grain fields",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M11",
+      "feature": "Explicit cross-part grain requirement",
+      "previousLocation": "Advanced Explicit grain matching requirement",
+      "previousSteps": "State → group/order/face/origin U,V/registration turn per occurrence",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q; remains unverified",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced Explicit grain matching requirement",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced Explicit grain matching requirement",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M12",
+      "feature": "Face finish",
+      "previousLocation": "Basic Finish / Advanced surface finish",
+      "previousSteps": "Choose pinned version or Not specified/No finish/reference; independent A/B",
+      "stateOwner": "E/L",
+      "dependencies": "S,B,Q,K",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Basic Finish / Advanced surface finish",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Basic Finish / Advanced surface finish",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M13",
+      "feature": "Edge treatment and no-treatment distinction",
+      "previousLocation": "Basic Edge banding / Advanced selected edge",
+      "previousSteps": "Select exact edge → unknown / explicit none / band/lipping/other + code",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Basic Edge banding / Advanced selected edge",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Basic Edge banding / Advanced selected edge",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M14",
+      "feature": "Edge detailed process requirements",
+      "previousLocation": "Advanced selected edge details",
+      "previousSteps": "Enter thickness/material/appearance/process where treatment specified",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q; no allowance calculation",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced selected edge details",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced selected edge details",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M15",
+      "feature": "Manufacturer material codes",
+      "previousLocation": "Advanced material details",
+      "previousSteps": "Enter manufacturer=code lines",
+      "stateOwner": "E",
+      "dependencies": "B,Q",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced material details",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced material details",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M16",
+      "feature": "Read-only supplied engineering fields",
+      "previousLocation": "Advanced Supplied grades, matching, process and verification details",
+      "previousSteps": "Open payload; read retained values; cannot grant verification/change stock",
+      "stateOwner": "E/T",
+      "dependencies": "B,K,source evidence",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced Supplied grades, matching, process and verification details",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced Supplied grades, matching, process and verification details",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M17",
+      "feature": "Undo draft change",
+      "previousLocation": "Shared form actions",
+      "previousSteps": "Undo last draft edit (up to 40 steps)",
+      "stateOwner": "E",
+      "dependencies": "Retained per-panel draft/history",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Shared form actions",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Shared form actions",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M18",
+      "feature": "Restore applied values",
+      "previousLocation": "Shared form actions",
+      "previousSteps": "Restore applied values; pending comparison refreshes",
+      "stateOwner": "E",
+      "dependencies": "Current applied baseline",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Shared form actions",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Shared form actions",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M19",
+      "feature": "Guided exact scope",
+      "previousLocation": "Guided Proposal scope",
+      "previousSteps": "Choose available exact scope option or explicit occurrences; fields subset retained",
+      "stateOwner": "E",
+      "dependencies": "S,B,Q,role scope guard",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Guided Proposal scope",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Guided Proposal scope",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M20",
+      "feature": "Guided fields to apply",
+      "previousLocation": "Guided Fields to apply",
+      "previousSteps": "Select included proposal fields; skip preserves other values",
+      "stateOwner": "E",
+      "dependencies": "B,Q",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Guided Fields to apply",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Guided Fields to apply",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M21",
+      "feature": "Guided review/Apply",
+      "previousLocation": "Manufacturing edit actions",
+      "previousSteps": "Review changes → inspect before/after + IDs → confirm → Apply to project",
+      "stateOwner": "E/M",
+      "dependencies": "B,Q,K; changed context invalidates consent",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Manufacturing edit actions",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Manufacturing edit actions",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M22",
+      "feature": "Advanced edit entry",
+      "previousLocation": "Basic/Advanced or Expand editor",
+      "previousSteps": "Advanced → retained larger editor; Done closes without Apply",
+      "stateOwner": "M/E",
+      "dependencies": "Shared per-panel draft",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Manufacturing inspector Basic / Advanced",
+      "accessPath": "Manufacturing → Advanced; same retained large editor as former Expand editor",
+      "verification": {
+        "result": "PASS",
+        "method": "Advanced Undo/Restore, technical child Escape, exact drawing/return and consent",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "M23",
+      "feature": "Advanced exact bulk scope",
+      "previousLocation": "Advanced Apply to several panels",
+      "previousSteps": "Check exact occurrence list → review bulk changes/unknown values",
+      "stateOwner": "E",
+      "dependencies": "B,Q; no size-inferred grouping",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced Apply to several panels",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced Apply to several panels",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M24",
+      "feature": "Advanced review/Apply",
+      "previousLocation": "Advanced edit action bar",
+      "previousSteps": "Review changes → before/after + all editable fields/IDs → confirm → Apply",
+      "stateOwner": "E/M",
+      "dependencies": "B,Q; semantic difference from guided field subset",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced edit action bar",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced edit action bar",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M25",
+      "feature": "Draft retention across navigation",
+      "previousLocation": "Keyed retained forms, snapshots/recovery",
+      "previousSteps": "Change panel/task/dialog; return → pending values retained; no closing Apply",
+      "stateOwner": "M/E",
+      "dependencies": "Stable IDs,source bindings",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Same retained owners across shell; mobile task surfaces",
+      "accessPath": "Navigate workspaces/dialogs; mobile Model / Component",
+      "verification": {
+        "result": "PASS",
+        "method": "Real per-panel drafts/scopes/consent survive navigation and schema-v1 recovery",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "M26",
+      "feature": "Applied/draft/file-save distinction",
+      "previousLocation": "Workflow bar + inspector/file status",
+      "previousSteps": "Read Draft / Applied, not saved / matches file; Save separate",
+      "stateOwner": "E/M/F",
+      "dependencies": "Applied fingerprint,dirty state",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Existing manufacturing bar plus unified file/draft status",
+      "accessPath": "Read Draft / Applied / file status; explicit Review then Apply then Save",
+      "verification": {
+        "result": "PASS",
+        "method": "Guided transaction, applied-only file and recovered draft assertions",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "M27",
+      "feature": "Source-change review/rebase",
+      "previousLocation": "Manufacturing stale alert",
+      "previousSteps": "Review surviving IDs/orientation → checkbox → Carry reviewed edits as provisional → confirm",
+      "stateOwner": "M",
+      "dependencies": "G,B; pending draft loss explained before carry",
+      "frequency": "R",
+      "disposition": "retained existing capability",
+      "newLocation": "Manufacturing stale alert",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Manufacturing stale alert",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M28",
+      "feature": "Panel manufacturing drawing shortcut",
+      "previousLocation": "Panel setup bottom",
+      "previousSteps": "View this panel's manufacturing drawing → exact destination or truthful unavailable state",
+      "stateOwner": "M/D",
+      "dependencies": "S,B,O; scope not silently expanded",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Panel setup bottom",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Panel setup bottom",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "M29",
+      "feature": "Read-only applied requirements summary",
+      "previousLocation": "Design right inspector",
+      "previousSteps": "Read nominal size/material/pin/grain/edges/finish → Edit category action",
+      "stateOwner": "I/M",
+      "dependencies": "S,B; always applied values",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Contextual Component inspector",
+      "accessPath": "Design → selected physical component → applied fields / Edit",
+      "verification": {
+        "result": "PASS",
+        "method": "Selected inspector follows exact shared ID; same applied owner and issue proof",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "M30",
+      "feature": "Manufacturing status/source diagnostics",
+      "previousLocation": "Manufacturing information status",
+      "previousSteps": "Source & revision details → outstanding entries, pending IDs, validation diagnostics",
+      "stateOwner": "M/T",
+      "dependencies": "B,source revision,fingerprints",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Contextual source action and Project tools",
+      "accessPath": "Project tools → Source & revision details",
+      "verification": {
+        "result": "PASS",
+        "method": "Real source dialog and stable focus return; unchanged source/revision guards",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "L01",
+      "feature": "Product browse/search/version choice",
+      "previousLocation": "Board/edging/finish chooser",
+      "previousSteps": "Browse products → search attributes/codes → read version → Select/use in proposal",
+      "stateOwner": "L/E",
+      "dependencies": "K,B,Q; no automatic latest-version replacement",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Board/edging/finish chooser",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Board/edging/finish chooser",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "L02",
+      "feature": "Pinned definition/evidence inspection",
+      "previousLocation": "Chooser selected product, schedule pin detail",
+      "previousSteps": "More details → product facts → exact version/evidence",
+      "stateOwner": "L/T",
+      "dependencies": "K",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Chooser selected product, schedule pin detail",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Chooser selected product, schedule pin detail",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "L03",
+      "feature": "Add structured provisional product",
+      "previousLocation": "Chooser Add provisional board/edging/finish",
+      "previousSteps": "Fill known manufacturer/product/range/type/decor/SKU fields; edging kind/thickness → Use custom in proposal",
+      "stateOwner": "L/E/M",
+      "dependencies": "B,K,Q; unfinished form remains session-only",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Chooser Add provisional board/edging/finish",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Chooser Add provisional board/edging/finish",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "L04",
+      "feature": "Create reusable versions",
+      "previousLocation": "Advanced catalogue preset picker",
+      "previousSteps": "Create reusable proposal → name/scope/owner → create higher version",
+      "stateOwner": "L/M/E",
+      "dependencies": "K,Q; old pins immutable",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced catalogue preset picker",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced catalogue preset picker",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "L05",
+      "feature": "Optional supplied library attributes",
+      "previousLocation": "Advanced catalogue creator",
+      "previousSteps": "Fill grade/appearance/manufacturer/supplier codes; stock axis/reversal or process",
+      "stateOwner": "L",
+      "dependencies": "K,B; no invented supplier facts",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced catalogue creator",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced catalogue creator",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "L06",
+      "feature": "Legacy version preset staging",
+      "previousLocation": "Advanced preset selector",
+      "previousSteps": "Select library version → inspect replacement and evidence → Use reviewed preset → staged only",
+      "stateOwner": "L/E",
+      "dependencies": "K,Q",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced preset selector",
+      "accessPath": "Manufacturing → existing Basic/Advanced controls → Advanced preset selector",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "L07",
+      "feature": "Company/project library local Save/Load",
+      "previousLocation": "Company / project library dialog",
+      "previousSteps": "Save libraries locally / Load libraries → merge versions; pins/drafts unchanged",
+      "stateOwner": "M",
+      "dependencies": "LS,K",
+      "frequency": "L",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Project tools → existing library dialog",
+      "accessPath": "Company / project library → Save libraries locally / Load libraries",
+      "verification": {
+        "result": "PASS",
+        "method": "Real library operations and immutable pinned version assertions",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "L08",
+      "feature": "Legacy simple edging presets",
+      "previousLocation": "Advanced selected edge > Manage local edging presets",
+      "previousSteps": "Choose preset or save scope/name treatment; load saved; same name replaces old simple preset",
+      "stateOwner": "E",
+      "dependencies": "LS; distinct from immutable catalogue",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Advanced selected edge > Manage local edging presets",
+      "accessPath": "Manufacturing → Advanced → selected edge → Manage local edging presets",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "L09",
+      "feature": "Separate applied-property local save/load",
+      "previousLocation": "Legacy local tools dialog",
+      "previousSteps": "Save applied properties locally / Load saved properties → replacement confirmation",
+      "stateOwner": "M",
+      "dependencies": "LS,B; pending save blocker",
+      "frequency": "L/R",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Project tools → existing local compatibility dialog",
+      "accessPath": "Legacy local tools → Save applied properties locally / Load saved properties",
+      "verification": {
+        "result": "PASS",
+        "method": "Actual commands visible/reachable; unchanged storage/replacement owner; automated manufacturing storage coverage",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "L10",
+      "feature": "Reset all panel properties",
+      "previousLocation": "Legacy local tools",
+      "previousSteps": "Reset all panel properties → confirm; local saves untouched",
+      "stateOwner": "M",
+      "dependencies": "B; explicit draft clearing",
+      "frequency": "R",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Project tools → existing local compatibility dialog",
+      "accessPath": "Legacy local tools → Reset all panel properties",
+      "verification": {
+        "result": "PASS",
+        "method": "Actual guarded command reachable; unchanged reset/replacement owner",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "L11",
+      "feature": "Synthetic example and restore",
+      "previousLocation": "Legacy local tools",
+      "previousSteps": "Try synthetic example on selected panel → confirm; Exit and restore → confirm",
+      "stateOwner": "M",
+      "dependencies": "S,B,K; labelled synthetic throughout",
+      "frequency": "L",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Project tools → existing local compatibility dialog",
+      "accessPath": "Legacy local tools → Try synthetic example / Exit and restore when active",
+      "verification": {
+        "result": "PASS",
+        "method": "Real example entry accessible; unchanged synthetic/restore engine and automated coverage",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "I01",
+      "feature": "Compact BOM dock",
+      "previousLocation": "Bottom dock > BOM",
+      "previousSteps": "Open dock/tab → group/role → exact occurrence; auto-reveal external selection",
+      "stateOwner": "I/P",
+      "dependencies": "G,S,B for applied variant",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Bottom dock > BOM",
+      "accessPath": "Bottom quick dock → BOM → exact group/role occurrence",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I02",
+      "feature": "Dock resize/collapse/maximise",
+      "previousLocation": "Dock toolbar/separator",
+      "previousSteps": "Drag or keyboard resize, Open/Collapse, Maximise/Restore",
+      "stateOwner": "I",
+      "dependencies": "Retained live model",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Dock toolbar/separator",
+      "accessPath": "Bottom quick dock → Open dock / resize / Maximise / Collapse",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I03",
+      "feature": "Full inspection workspace",
+      "previousLocation": "Open full inspection",
+      "previousSteps": "Open → BOM/Schedule/Issues; linked same live model",
+      "stateOwner": "I/V",
+      "dependencies": "G,B,W",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Direct top-level BOM / inspection",
+      "accessPath": "BOM → full BOM / Schedule / Issues; compact dock retained",
+      "verification": {
+        "result": "PASS",
+        "method": "29 rows, 290 schedule cells, filters, actual raycast/table selection and issue focus",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "I04",
+      "feature": "Search and group/role filters",
+      "previousLocation": "Full inspection",
+      "previousSteps": "Search part/product/dimension/ID; filter group and role; external selection clears excluding filters",
+      "stateOwner": "I",
+      "dependencies": "Derived occurrence table,S",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Full inspection",
+      "accessPath": "BOM / inspection → Full inspection",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I05",
+      "feature": "Schedule ten manufacturing fields",
+      "previousLocation": "Dock Schedule/full Schedule/Original Schedule",
+      "previousSteps": "Select Schedule; grouped role → occurrence → Full details, or full flat table",
+      "stateOwner": "I/M",
+      "dependencies": "B,manufacturing schedule projection",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Dock Schedule/full Schedule/Original Schedule",
+      "accessPath": "BOM / inspection → Dock Schedule/full Schedule/Original Schedule",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I06",
+      "feature": "Group/variant expansion",
+      "previousLocation": "Schedule and BOM",
+      "previousSteps": "Expand role/variant to exact occurrences; unknown/provisional variants remain separate",
+      "stateOwner": "I/domain",
+      "dependencies": "G,B; no interchangeability assertion",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Schedule and BOM",
+      "accessPath": "BOM / inspection → Schedule and BOM",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I07",
+      "feature": "Physical/BOM/variant/payload traceability",
+      "previousLocation": "Dock occurrence detail/full table Identity & source/schedule details",
+      "previousSteps": "Open exact identity/source/payload and catalogue pins",
+      "stateOwner": "I/T",
+      "dependencies": "S,B,K",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Dock occurrence detail/full table Identity & source/schedule details",
+      "accessPath": "BOM / inspection → Dock occurrence detail/full table Identity & source/schedule details",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I08",
+      "feature": "Issues by category and exact target",
+      "previousLocation": "Issues view",
+      "previousSteps": "Choose category → issue → affected occurrence and property action; revision proof rechecked",
+      "stateOwner": "I/M/E",
+      "dependencies": "B,S,review proof",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Issues view",
+      "accessPath": "BOM / inspection → Issues view",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I09",
+      "feature": "Drawing-linked issue review",
+      "previousLocation": "Drawing review items",
+      "previousSteps": "Category → occurrence/property review or referenced sheet",
+      "stateOwner": "D/I",
+      "dependencies": "B,O,proof; no guessed sheet link",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawing review items",
+      "accessPath": "BOM / inspection → Drawing review items",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I10",
+      "feature": "Unverified hardware allowances",
+      "previousLocation": "BOM/full inspection/Original table",
+      "previousSteps": "Expand hardware or read original rows; approved purchase quantity 0, not 3D panels",
+      "stateOwner": "I/domain",
+      "dependencies": "G,hardware verification",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "BOM/full inspection/Original table",
+      "accessPath": "BOM / inspection → BOM/full inspection/Original table",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I11",
+      "feature": "Engineering grouped BOM selection",
+      "previousLocation": "Original > Engineering components & nominal BOM",
+      "previousSteps": "Expand → Highlight line's exact componentIds (may select several)",
+      "stateOwner": "P",
+      "dependencies": "G,S; nominal grouping only",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Original > Engineering components & nominal BOM",
+      "accessPath": "Project tools → Use original workspace → Manufacturing → Engineering components & nominal BOM",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "I12",
+      "feature": "Mobile inspection table/model switch",
+      "previousLocation": "Full inspection mobile controls",
+      "previousSteps": "Table & issues / Live 3D model; selection retained",
+      "stateOwner": "I/V",
+      "dependencies": "W,same canvas",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Existing full inspection mobile switch; retained model host",
+      "accessPath": "BOM → Table & issues / Live 3D model",
+      "verification": {
+        "result": "PASS",
+        "method": "Actual mobile model visibility, return context and one active WebGL renderer",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "I13",
+      "feature": "Schedule revision/evidence",
+      "previousLocation": "Schedule revision and applied source",
+      "previousSteps": "Expand proof/technical record",
+      "stateOwner": "I/T",
+      "dependencies": "B,revision/fingerprints",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Schedule revision and applied source",
+      "accessPath": "BOM / inspection → Schedule → Schedule revision and applied source",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D01",
+      "feature": "Drawing review entry/exit",
+      "previousLocation": "Drawings review task",
+      "previousSteps": "Open Drawing review; Done/Close/Escape returns; state retained",
+      "stateOwner": "P/M/D",
+      "dependencies": "B,O",
+      "frequency": "H",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Direct top-level Drawings",
+      "accessPath": "Drawings → same Drawing Review; Done returns to origin",
+      "verification": {
+        "result": "PASS",
+        "method": "All four viewports; exact sixteen SVG/PDF comparison and return checks",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "D02",
+      "feature": "Workshop/Detailed Engineering/Custom",
+      "previousLocation": "Drawing package navigation",
+      "previousSteps": "Choose package radio → contents update; Custom retains supported settings",
+      "stateOwner": "M/D",
+      "dependencies": "B,O,versioned recipe",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawing package navigation",
+      "accessPath": "Drawings → Drawing package navigation",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D03",
+      "feature": "Package included/excluded/source summary",
+      "previousLocation": "Package & sheets",
+      "previousSteps": "Read contents/count/revision; expand Excluded / Project source & output scope",
+      "stateOwner": "D",
+      "dependencies": "O,B,K",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Package & sheets",
+      "accessPath": "Drawings → Package & sheets",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D04",
+      "feature": "Sheet selection/navigation resizing",
+      "previousLocation": "Package & sheets and preview/footer",
+      "previousSteps": "Choose included sheet or Drawing sheet selector; Previous/Next sheet; hide/show navigation; drag/keyboard width control",
+      "stateOwner": "D",
+      "dependencies": "O,exact sheet IDs",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Package & sheets and preview/footer",
+      "accessPath": "Drawings → Package & sheets and preview/footer",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D05",
+      "feature": "GA/parallel projections and isometric",
+      "previousLocation": "GA sheet",
+      "previousSteps": "Select GA; front/top/right/isometric from authoritative geometry, hidden-line view",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "G,O; four nominal GA envelope dimensions",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "GA sheet",
+      "accessPath": "Drawings → GA sheet",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D06",
+      "feature": "Root/subassembly assembled/exploded sheets",
+      "previousLocation": "EA/DS/CS sheets",
+      "previousSteps": "Select root explosion, carcass or drawer sheets and parts lists",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "G,O,assembly hierarchy",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "EA/DS/CS sheets",
+      "accessPath": "Drawings → EA/DS/CS sheets",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D07",
+      "feature": "All nominal component dimensions",
+      "previousLocation": "CP sheets",
+      "previousSteps": "Select grouped component sheet; linked L/W/T measurements",
+      "stateOwner": "Drawing planners/D",
+      "dependencies": "G,O; 87 reference occurrence measurements",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "CP sheets",
+      "accessPath": "Drawings → CP sheets",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D08",
+      "feature": "Functional details and sections",
+      "previousLocation": "FD/contextual section sheets",
+      "previousSteps": "Select closed-front detail, horizontal C-C, vertical A-A/detail B",
+      "stateOwner": "Drawing planners/D",
+      "dependencies": "G,O; 26 core source relationships",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "FD/contextual section sheets",
+      "accessPath": "Drawings → FD/contextual section sheets",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D09",
+      "feature": "Physical manufacturing panel maps/notes",
+      "previousLocation": "MP/MN sheets",
+      "previousSteps": "Select panel property sheet/continuation; grain/face/finish/edge keys",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "S,B,O,K,face/rotation scope",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "MP/MN sheets",
+      "accessPath": "Drawings → MP/MN sheets",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D10",
+      "feature": "Printed schedule/nominal list/library legend/hardware",
+      "previousLocation": "MS/CL/LC/HW where configured",
+      "previousSteps": "Select sheet; only used pins create legend; nominal/unverified labelling retained",
+      "stateOwner": "Drawing engines/D",
+      "dependencies": "G,B,O,K",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "MS/CL/LC/HW where configured",
+      "accessPath": "Drawings → MS/CL/LC/HW where configured",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D11",
+      "feature": "Vector pan/zoom/fit/help",
+      "previousLocation": "Interactive vector drawing toolbar/stage",
+      "previousSteps": "Drag/pan, wheel/pointer zoom, Fit page/width, 100%, Reset; keyboard arrows/+/-/F/W/0/R",
+      "stateOwner": "D viewport",
+      "dependencies": "O; display transform only",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Interactive vector drawing toolbar/stage",
+      "accessPath": "Drawings → Interactive vector drawing toolbar/stage",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D12",
+      "feature": "Linked model and responsive sizing",
+      "previousLocation": "Drawing review footer",
+      "previousSteps": "Inspect in 3D → expand/compact/hide; resize; mobile drawing/model switch",
+      "stateOwner": "D/V",
+      "dependencies": "W,RetainedSurface; one active context",
+      "frequency": "M",
+      "disposition": "relocated or consolidated",
+      "newLocation": "Existing Drawing Review linked model",
+      "accessPath": "Inspect in 3D / Hide model; existing size controls remain",
+      "verification": {
+        "result": "PASS",
+        "method": "Same Canvas in Advanced-to-drawing workflow; retained drawing workspace source",
+        "evidence": "after/verification.json; physical-traceability/verification.json"
+      }
+    },
+    {
+      "id": "D13",
+      "feature": "Generate draft vector PDF",
+      "previousLocation": "Drawing footer; package action also exists in source",
+      "previousSteps": "Visible Download draft PDF → captured/current inputs validated → whole-package download or truthful error",
+      "stateOwner": "D/PDF engine",
+      "dependencies": "B,O,K; change-during-export cancel, supported text",
+      "frequency": "H",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawing footer; package action also exists in source",
+      "accessPath": "Drawings → Drawing footer; package action also exists in source",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D14",
+      "feature": "Advanced drawing settings access",
+      "previousLocation": "Customise / Advanced",
+      "previousSteps": "Open settings; Expand/Compact settings",
+      "stateOwner": "D",
+      "dependencies": "Existing settings owner M",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Customise / Advanced",
+      "accessPath": "Drawings → Customise / Advanced",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D15",
+      "feature": "Drawing profile and template",
+      "previousLocation": "Drawing Settings",
+      "previousSteps": "Choose Workshop/Engineering profile or workshop/engineering template",
+      "stateOwner": "M/D",
+      "dependencies": "O,profile parsing",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawing Settings",
+      "accessPath": "Drawings → Drawing Settings",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D16",
+      "feature": "Paper and projection convention",
+      "previousLocation": "Drawing Settings",
+      "previousSteps": "A4/A3/A2/A1 landscape; first-/third-angle",
+      "stateOwner": "M/D",
+      "dependencies": "O",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawing Settings",
+      "accessPath": "Drawings → Drawing Settings",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D17",
+      "feature": "Balloons/parts lists/labels",
+      "previousLocation": "Drawing Settings",
+      "previousSteps": "Toggle balloons/compact assembly list; GA callout level; occurrence display; numeric/P-prefix",
+      "stateOwner": "M/D",
+      "dependencies": "O,annotation plan",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawing Settings",
+      "accessPath": "Drawings → Drawing Settings",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D18",
+      "feature": "Sheet content/view inclusion",
+      "previousLocation": "Drawing Settings",
+      "previousSteps": "Toggle component/cutting list/hardware/exploded/drawer/carcass/functional/sections; choose front/top/right/isometric; CL placement",
+      "stateOwner": "M/D",
+      "dependencies": "O; omitted content remains traceable",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawing Settings",
+      "accessPath": "Drawings → Drawing Settings",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D19",
+      "feature": "Diagnostic functional/wireframe display",
+      "previousLocation": "Drawing Settings > diagnostics",
+      "previousSteps": "Contextual/isolated-edge presentation; transparent diagnostic isometric",
+      "stateOwner": "M/D",
+      "dependencies": "O; diagnostic label retained",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawing Settings > diagnostics",
+      "accessPath": "Drawings → Drawing Settings > diagnostics",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D20",
+      "feature": "Manufacturing property output and scope",
+      "previousLocation": "Settings > Panel property output",
+      "previousSteps": "Toggle maps/tables/schedule/keys/legend; selected vs selected-and-edited scope",
+      "stateOwner": "M/D",
+      "dependencies": "B,O,K; legacy scope semantics preserved",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Settings > Panel property output",
+      "accessPath": "Drawings → Settings > Panel property output",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D21",
+      "feature": "Title/project/company/numbering/revision metadata",
+      "previousLocation": "Settings > Title block and numbering",
+      "previousSteps": "Project/company/prefix/revision/scheme/start; add/remove up to three label/value fields",
+      "stateOwner": "M/D",
+      "dependencies": "O,profile validation",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Settings > Title block and numbering",
+      "accessPath": "Drawings → Settings > Title block and numbering",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D22",
+      "feature": "Save/load/reset drawing preferences",
+      "previousLocation": "Settings buttons",
+      "previousSteps": "Save preferences locally / Load saved / Reset defaults (guarded where needed)",
+      "stateOwner": "M/D",
+      "dependencies": "LS,O,profile migration",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Settings buttons",
+      "accessPath": "Drawings → Settings buttons",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D23",
+      "feature": "Engineering reconciliation and coverage",
+      "previousLocation": "Engineering checks & source traceability",
+      "previousSteps": "Expand coverage, measured relationships/intent, omitted/unsupported/deferred diagnostics",
+      "stateOwner": "D",
+      "dependencies": "O,G,B; reference 29/87/26 not automatic approval",
+      "frequency": "M",
+      "disposition": "retained existing capability",
+      "newLocation": "Engineering checks & source traceability",
+      "accessPath": "Drawings → Engineering checks & source traceability",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D24",
+      "feature": "Layout/annotation/visibility diagnostics",
+      "previousLocation": "Same source traceability detail",
+      "previousSteps": "Read unplaced balloons, root concealment, composition/utilisation and assembly scope",
+      "stateOwner": "D",
+      "dependencies": "O,semantic plans",
+      "frequency": "L",
+      "disposition": "retained existing capability",
+      "newLocation": "Same source traceability detail",
+      "accessPath": "Drawings → Same source traceability detail",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "D25",
+      "feature": "Preliminary/status/Unicode/stale protection",
+      "previousLocation": "Drawing header/export error/review",
+      "previousSteps": "Read pending draft warning; output withheld on stale/invalid binding/unsupported PDF text",
+      "stateOwner": "D/M",
+      "dependencies": "B,O,K; `manufacturingReady=false`",
+      "frequency": "H/R",
+      "disposition": "retained existing capability",
+      "newLocation": "Drawing header/export error/review",
+      "accessPath": "Drawings → Drawing header/export error/review",
+      "verification": {
+        "result": "RETAINED / SOURCE AND REGRESSION COVERAGE",
+        "method": "Existing editor/domain source unchanged where applicable; automated and focused production regression coverage. This row is not a claim of individual browser testing of every advanced field.",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "H01",
+      "feature": "Mechanical request entry",
+      "previousLocation": "Home `/`",
+      "previousSteps": "Type part request → Engineer my part",
+      "stateOwner": "H",
+      "dependencies": "Independent intent/conversation engine",
+      "frequency": "L",
+      "disposition": "retained separate compatibility/prototype surface",
+      "newLocation": "Home `/`",
+      "accessPath": "/ → existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "H02",
+      "feature": "Question answers/request summary",
+      "previousLocation": "Home DesignChat",
+      "previousSteps": "Choose answer options → next question; original request retained",
+      "stateOwner": "H",
+      "dependencies": "Separate ProjectContext specification",
+      "frequency": "L",
+      "disposition": "retained separate compatibility/prototype surface",
+      "newLocation": "Home DesignChat",
+      "accessPath": "/ → existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "H03",
+      "feature": "Blueprint facts/confidence/validation/recommendations/missing questions",
+      "previousLocation": "Home EngineeringBlueprint",
+      "previousSteps": "Read inferred/user values, confidence, validation, recommendations and missing info",
+      "stateOwner": "H",
+      "dependencies": "Mechanical rule engines; no furniture geometry",
+      "frequency": "L",
+      "disposition": "retained separate compatibility/prototype surface",
+      "newLocation": "Home EngineeringBlueprint",
+      "accessPath": "/ → existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "H04",
+      "feature": "Furniture link/brand navigation",
+      "previousLocation": "Home Navbar",
+      "previousSteps": "Furniture preview → furniture route; brand → home (dirty guard in furniture)",
+      "stateOwner": "H/P/F",
+      "dependencies": "Routing/dirty protection",
+      "frequency": "M",
+      "disposition": "retained separate compatibility/prototype surface",
+      "newLocation": "Home Navbar",
+      "accessPath": "/ → Furniture preview → professional /furniture; original brand navigation guard retained",
+      "verification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "H05",
+      "feature": "Inactive product affordances",
+      "previousLocation": "Home Navbar/Hero/complete questionnaire",
+      "previousSteps": "How it works/Examples/Pricing anchors; Sign in and Generate 3D design have no implemented action; STL/STEP/3MF is marketing text",
+      "stateOwner": "H",
+      "dependencies": "No working account/CAD export service",
+      "frequency": "N/A",
+      "disposition": "retained separate compatibility/prototype surface",
+      "newLocation": "Home Navbar/Hero/complete questionnaire",
+      "accessPath": "/ → existing independent mechanical-part prototype (unchanged)",
+      "verification": {
+        "result": "EXISTING PLACEHOLDER — unchanged, no new capability claim",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    },
+    {
+      "id": "H06",
+      "feature": "Original workspace alternative",
+      "previousLocation": "`/furniture` original presentation",
+      "previousSteps": "Design/Manufacturing → Panel setup/Schedule/Drawings & PDF; legacy inspectors/BOM/tool disclosures",
+      "stateOwner": "P/M/E/D",
+      "dependencies": "Same domain/session as unified",
+      "frequency": "L",
+      "disposition": "retained separate compatibility/prototype surface",
+      "newLocation": "`/furniture` original presentation",
+      "accessPath": "Project tools → Use original workspace → original Design/Manufacturing areas",
+      "verification": {
+        "result": "SOURCE RETAINED",
+        "method": "Unchanged source hashes and historical 8B live evidence; not a new end-to-end prototype test",
+        "evidence": "validation/verification.json; original feature-inventory source links"
+      }
+    }
+  ]
+}

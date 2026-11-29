@@ -1,0 +1,134 @@
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 1
+Received: 0
+
+Call Log:
+- Timeout 5000ms exceeded while waiting on the predicate
+Project name
+
+Matches downloaded project · revision 2
+
+New
+Open
+Save project
+Save options & recovery
+
+Downloaded revision 2: Chest of drawers. 1 uncommitted draft(s) included; no Apply was performed. Keep the downloaded file for recovery.
+
+Design
+Manufacturing
+BOM
+Drawings
+◇
+Preliminary
+1 pending panel drafts · not applied
+Project tools
+⌄
+Model
+Component
+Manufacturing
+
+Selected component requirements
+
+29 panels need manufacturing informationNot approved for manufacture.
+
+1 panel draft(s) retained in this session. Drawings and schedules show applied values only.
+
+Source & revision details
+
+Applied provisional properties to 1 explicitly selected panel in this project. Use Save project to download the full project.
+
+Panel setup
+Basic
+Advanced
+Change component group
+Inspect a panel from this group
+Choose a panel
+Carcass / Inset square-cut back
+
+Current nominal model · 864 × 814 × 6 mm
+
+Draft change — not applied
+Review changes
+
+Choose the Basic fields to include, or review the remaining draft in Advanced.
+
+Inset square-cut back
+
+Back panel · 1 occurrence · 1 targets
+
+Proposal · not applied
+Face A
+Face B
+↻ 90°
+Face A
+Top
+Bottom
+Left
+Right
+Face A · 0°
+Decorative, visible in use
+· 864 × 814 mm face · 6 mm thick
+Apply scope · 1 panel
+Selected panel only
+Choose occurrences · 1 selected
+
+Click an edge or choose below. Flipping and rotation keep the same physical edges. Grain: Not specified.
+
+Selected physical edge
+Left · 814 mm · Not specified
+Right · 814 mm · Not specified
+Bottom · 864 mm · No treatment
+Top · 864 mm · Not specified
+Physical references and local orientation
+Face A
+Top
+Bottom
+Left
+Right
+
+Face A · 0°
+
+Good face: Decorative, visible in use · SYNTHETIC retained face requirement
+
+Left edge
+814 mm
+Right edge
+814 mm
+Bottom edge
+864 mm
+Top edge
+864 mm
+Technical references
+Physical face, edge diagram & scope
+Board material
+SYNTHETIC retained Advanced description
+Edge banding
+bottom: No treatment
+Good face, grain & finish
+Face A · Not specified
+What belongs on the bottom edge?
+
+No edging catalogue records loaded. Continue unresolved or supply a provisional product. No company approval is assumed.
+
+Browse edging products (0)
+Add provisional edging
+No treatment
+Not specified
+Propose generic banding
+
+Explicitly no treatment. No banding allowance or compatibility is calculated.
+
+More details about this edge
+Applied role information still needs review
+Review your proposal · 1 panel
+Board material
+
+No fields selected. Choose a product or a visual requirement; skipping never clears values.
+
+Drawings and schedules use applied values. Save project downloads applied values, with optional uncommitted draft recovery.
+
+Undo draft change
+Restore applied values
+View this panel's manufacturing drawing

@@ -1,0 +1,5 @@
+import type { CustomerSheet } from "../../drawings/customer/types";
+
+export default function CustomerSheetPreview({sheet}:{sheet:CustomerSheet}){
+  return <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label={`${sheet.id}: ${sheet.title}`} data-customer-sheet={sheet.id} viewBox={`0 0 ${sheet.widthMm} ${sheet.heightMm}`} className="h-auto w-full bg-white"><title>{`${sheet.title} — Design proposal, not for manufacture`}</title>{sheet.entities.map((e,i)=>e.kind==="line"?<line key={i} x1={e.from.x} y1={e.from.y} x2={e.to.x} y2={e.to.y} stroke={e.colour} strokeWidth={e.width} data-component-id={e.componentId}/>:e.kind==="polygon"?<path key={i} d={(e.contours??[e.points]).map(points=>points.map((p,j)=>`${j?"L":"M"} ${p.x} ${p.y}`).join(" ")+" Z").join(" ")} fill={e.colour} data-component-id={e.componentId}/>:<text key={i} x={e.at.x} y={e.at.y} fontFamily="Arial, Helvetica, sans-serif" fontSize={e.size} fontWeight={e.bold?700:400} textAnchor={e.align==="middle"?"middle":e.align==="right"?"end":"start"} transform={e.rotation?`rotate(${e.rotation} ${e.at.x} ${e.at.y})`:undefined} fill={e.colour}>{e.text}</text>)}</svg>;
+}

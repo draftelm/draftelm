@@ -1,0 +1,36 @@
+Captured 1590-design.png
+Captured 1590-toolbar.png
+Captured 1590-construction.png
+Captured 1590-inspector.png
+Captured 1590-model-tools.png
+Captured 1590-manufacturing.png
+Captured 1590-bom.png
+Captured 1590-drawings.png
+PASS: 16 exact Custom SVG strings and decoded PDF streams; Workshop 11 / Detailed Engineering 15 PDF streams captured
+PASS: 1590: matched surfaces, tools do not change canvas/pose, dialog return and one retained WebGL context
+Captured 1440-design.png
+Captured 1440-toolbar.png
+Captured 1440-construction.png
+Captured 1440-inspector.png
+Captured 1440-model-tools.png
+Captured 1440-manufacturing.png
+Captured 1440-bom.png
+Captured 1440-drawings.png
+PASS: 1440: matched surfaces, tools do not change canvas/pose, dialog return and one retained WebGL context
+Captured 1024-design.png
+Captured 1024-toolbar.png
+Captured 1024-construction.png
+Captured 1024-inspector.png
+Captured 1024-model-tools.png
+Captured 1024-manufacturing.png
+Captured 1024-bom.png
+Captured 1024-drawings.png
+PASS: 1024: matched surfaces, tools do not change canvas/pose, dialog return and one retained WebGL context
+Captured 390-design.png
+Captured 390-toolbar.png
+Captured 390-construction.png
+Captured 390-model-tools.png
+Captured 390-manufacturing.png
+Captured 390-bom.png
+Captured 390-drawings.png
+PASS: 390: matched surfaces, tools do not change canvas/pose, dialog return and one retained WebGL context

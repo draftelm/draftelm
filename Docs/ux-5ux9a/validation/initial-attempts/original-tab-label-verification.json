@@ -1,0 +1,555 @@
+{
+  "phase": "5UX.9A",
+  "before": false,
+  "buildId": "XKc1MVzVYSFGM27edGHE5",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "1590: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context",
+    "1440: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context",
+    "1024: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context",
+    "390: audience navigation/ARIA/keyboard, honest Customer availability, unchanged 16/11/15 packages, exact request forces Manufacturing and returns to editor; no overflow and one WebGL context",
+    "F: selected sheet, exact SVG and manual view survive audience round trips; 25–400%, Fit page/width, pointer and keyboard pan do not change vector output",
+    "G: existing linked live model and non-modal Model Tools survive audience navigation with retained camera, canvas dimensions and one active WebGL context",
+    "I/J: audience navigation does not change applied data, settings, pins or pending recovery; schema-v1 Save/Open restores values and starts on Manufacturing",
+    "H: changed engineering revision withholds stale Manufacturing preview/export and Customer current-source claims",
+    "D/E: exact unavailable component destination forces Manufacturing and gives a missing-sheet explanation without silent GA substitution",
+    "Export: Manufacturing→Customer→Manufacturing during held lazy PDF generation cancels the old intent with zero downloads"
+  ],
+  "captures": [
+    {
+      "name": "custom",
+      "file": "1590-custom.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "customer",
+      "file": "1590-customer.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "workshop-controls",
+      "file": "1590-workshop-controls.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "workshop",
+      "file": "1590-workshop.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "detailed-controls",
+      "file": "1590-detailed-controls.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "detailed",
+      "file": "1590-detailed.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "zoomed",
+      "file": "1590-zoomed.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "selected-panel",
+      "file": "1590-selected-panel.png",
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "width": 1590,
+      "height": 990,
+      "vw": 1590,
+      "vh": 990,
+      "webgl": 1
+    },
+    {
+      "name": "custom",
+      "file": "1440-custom.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "customer",
+      "file": "1440-customer.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "workshop-controls",
+      "file": "1440-workshop-controls.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "workshop",
+      "file": "1440-workshop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "detailed-controls",
+      "file": "1440-detailed-controls.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "detailed",
+      "file": "1440-detailed.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "zoomed",
+      "file": "1440-zoomed.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "selected-panel",
+      "file": "1440-selected-panel.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "custom",
+      "file": "1024-custom.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "customer",
+      "file": "1024-customer.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "workshop-controls",
+      "file": "1024-workshop-controls.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "workshop",
+      "file": "1024-workshop.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "detailed-controls",
+      "file": "1024-detailed-controls.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "detailed",
+      "file": "1024-detailed.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "zoomed",
+      "file": "1024-zoomed.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "selected-panel",
+      "file": "1024-selected-panel.png",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "width": 1024,
+      "height": 768,
+      "vw": 1024,
+      "vh": 768,
+      "webgl": 1
+    },
+    {
+      "name": "custom",
+      "file": "390-custom.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "customer",
+      "file": "390-customer.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "workshop-controls",
+      "file": "390-workshop-controls.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "workshop",
+      "file": "390-workshop.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "detailed-controls",
+      "file": "390-detailed-controls.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "detailed",
+      "file": "390-detailed.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "zoomed",
+      "file": "390-zoomed.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "selected-panel",
+      "file": "390-selected-panel.png",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "width": 390,
+      "height": 844,
+      "vw": 390,
+      "vh": 844,
+      "webgl": 1
+    },
+    {
+      "name": "customer-linked-inspection",
+      "file": "1440-customer-linked-inspection.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "stale-manufacturing",
+      "file": "1440-stale-manufacturing.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "stale-customer-source",
+      "file": "1440-stale-customer-source.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "unavailable-selected-panel",
+      "file": "1440-unavailable-selected-panel.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    },
+    {
+      "name": "cancelled-audience-export",
+      "file": "1440-cancelled-audience-export.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "width": 1440,
+      "height": 900,
+      "vw": 1440,
+      "vh": 900,
+      "webgl": 1
+    }
+  ],
+  "packages": {},
+  "errors": [
+    "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.",
+    "Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+  ],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "audienceContrast": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(224, 239, 235)",
+      "ratio": 10.706612666858407
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(224, 239, 235)",
+      "ratio": 10.706612666858407
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(224, 239, 235)",
+      "ratio": 10.706612666858407
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "foreground": "rgb(36, 52, 70)",
+      "background": "rgb(224, 239, 235)",
+      "ratio": 10.706612666858407
+    }
+  ],
+  "result": "FAIL",
+  "failure": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('tablist', { name: 'Furniture workspaces', exact: true }).getByRole('tab', { name: 'Manufacturing', exact: true })\u001b[22m\n"
+}

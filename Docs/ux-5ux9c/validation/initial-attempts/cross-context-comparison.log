@@ -1,0 +1,84 @@
+Captured 1590-manufacturing-GA-001.png
+Captured 1590-manufacturing-EA-001.png
+Captured 1590-manufacturing-DS-001.png
+Captured 1590-manufacturing-CS-001.png
+Captured 1590-manufacturing-SC-001.png
+Captured 1590-manufacturing-FC-001.png
+Captured 1590-manufacturing-FC-002.png
+Captured 1590-manufacturing-CP-001.png
+Captured 1590-manufacturing-CP-002.png
+Captured 1590-manufacturing-CP-003.png
+Captured 1590-manufacturing-MP-001.png
+Captured 1590-manufacturing-MS-001.png
+Captured 1590-manufacturing-MS-002.png
+Captured 1590-manufacturing-MS-003.png
+Captured 1590-manufacturing-MS-004.png
+Captured 1590-manufacturing-HW-001.png
+Captured 1590-third-angle-arrangement.png
+PASS: Manufacturing: changing projection moves the real named views and printed convention together; sixteen A3 PDF pages downloaded
+PASS: 1590: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context
+Captured 1440-manufacturing-GA-001.png
+Captured 1440-manufacturing-MP-001.png
+Captured 1440-manufacturing-MS-004.png
+PASS: 1440: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context
+Captured 1024-manufacturing-GA-001.png
+Captured 1024-manufacturing-MP-001.png
+Captured 1024-manufacturing-MS-004.png
+PASS: 1024: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context
+Captured 390-manufacturing-GA-001.png
+Captured 390-manufacturing-MP-001.png
+Captured 390-manufacturing-MS-004.png
+PASS: 390: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  [
+    [
+      '608d3bcd86801e73c2266bc6b48ceb9b9707612de8a529445c6930904fa697c3'
+    ],
+    [
+...
+    [
++     '7855b21f1cef0660faafdbb47e65d008a5e42625aeb57e88b2a61e0987a84f98'
+-     'cd59ad89837bcd4ac1929a7b87032cfdeef7caaad0db43b3ab1a83a5991377bc'
+    ],
+    [
+      '469a25e919ed299a7fa8a8bee17997f28454f2ef991766a542416161f4874360'
+    ],
+    [
+...
+    [
++     '725237e681bf11a3737f50da2e5988839327800708b088d5a84a3ebf3d3d7597'
+-     'f9fc1a85af94ddf62381310cc2d59d8d87dff8209f972c0311086b17c42217fa'
+    ],
+    [
++     '9806076012a119d62d4d79ce43f7be6a3b7a2b5a2a310637ed6d7dc627916323'
+-     'a50c4259d57cec9f7694fdb87ad6965be47226357bacaaf95a92a34313c89b43'
+    ],
+    [
++     '5af1b8ce584eb6596b4c5c846f211c49f49e453cd3d866155a0fec668d67a5b5'
+-     'a6a3c62b3df789ab45030a39e52f75731ddccc31d68ec94d9ce065fcff6bad22'
+    ],
+    [
++     'daedb4de018fc7bb32e8d95c2f1c0fad3dc3c1cce685bfceed9f2b587e72f63b'
+-     '3ab01ef6cbc5aa6c26fab89dfb946ad80d127094955ad622cca065d702d30c86'
+    ],
+    [
++     '3bb166a6811fa255e77324408561eb5ffec679a0090275719267f1ae84e28dcd'
+-     '2df61f66a237cddc6648644bbddb683b5dd4d361102b393d4dc9c90767d1afe8'
+    ],
+    [
++     'f204089a8f0de02eff4c41272bd128bc4516482e03e153d8c558617a44e0b661'
+-     'c73e2aa7b80a7b9d0898a475dde6efaa4dd5634a0b8b0747a8480fbe56ae07de'
+    ]
+  ]
+
+    at file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-manufacturing-presentation.mjs:30:495 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [Array],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

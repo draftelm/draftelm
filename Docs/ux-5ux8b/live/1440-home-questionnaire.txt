@@ -1,0 +1,59 @@
+DRAFTELM
+How it works
+Examples
+Pricing
+Furniture preview
+Sign in
+Your request
+Design a wall bracket for a household tool
+DRAFTELM Mechanical Design Engineer
+
+I understand this as: General bracket
+
+I’ll ask only the key details needed to complete the engineering blueprint.
+
+Next question
+
+What type of bracket or part do you need?
+
+Shelf bracket
+Wall bracket
+Corner bracket
+Mounting bracket
+Engineering Blueprint
+Confidence
+45%
+Part type
+General bracket
+ai
+Purpose
+Missing
+unknown
+Load
+Missing
+unknown
+Mounting surface
+Missing
+unknown
+Material
+Missing
+unknown
+Fasteners
+Missing
+unknown
+Thickness
+Missing
+unknown
+Validation
+Mounting surface missing
+
+The mounting surface has not yet been specified.
+
+Load unknown
+
+The expected load is required before engineering decisions can be made.
+
+Recommendations
+No recommendations yet.
+Missing information
+• What type of bracket or part do you need?

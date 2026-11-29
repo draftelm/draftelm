@@ -1,0 +1,346 @@
+{
+  "key": "reference-a4",
+  "project": {
+    "id": "SYNTHETIC-customer-fixture",
+    "name": "Chest of drawers"
+  },
+  "preferences": {
+    "schemaVersion": 1,
+    "selectedSheets": [
+      "CD-001",
+      "CD-002",
+      "CD-003"
+    ],
+    "paper": "A4",
+    "colourMode": "colour",
+    "metadata": {
+      "title": "",
+      "company": "",
+      "customer": "",
+      "reference": "",
+      "revision": "A",
+      "notes": ""
+    },
+    "colours": {}
+  },
+  "envelope": {
+    "width": 900,
+    "height": 850,
+    "depth": 518,
+    "units": "mm",
+    "status": "nominal-closed-panel-envelope"
+  },
+  "carcass": {
+    "width": 900,
+    "height": 850,
+    "depth": 500
+  },
+  "drawerCount": 4,
+  "sourceLabel": "13A26F3B",
+  "materialSummaries": [
+    {
+      "label": "Carcass",
+      "panelIds": [
+        "chest/carcass/base",
+        "chest/carcass/top",
+        "chest/carcass/left",
+        "chest/carcass/right"
+      ],
+      "text": "Material: demo-sheet (provisional)\nFinish A: Not specified; B: Not specified"
+    },
+    {
+      "label": "Back",
+      "panelIds": [
+        "chest/carcass/back"
+      ],
+      "text": "Material: demo-plywood (provisional)\nFinish A: Not specified; B: Not specified"
+    },
+    {
+      "label": "Drawer boxes",
+      "panelIds": [
+        "chest/drawer-1/bottom",
+        "chest/drawer-1/left",
+        "chest/drawer-1/right",
+        "chest/drawer-1/box-front",
+        "chest/drawer-1/rear",
+        "chest/drawer-2/bottom",
+        "chest/drawer-2/left",
+        "chest/drawer-2/right",
+        "chest/drawer-2/box-front",
+        "chest/drawer-2/rear",
+        "chest/drawer-3/bottom",
+        "chest/drawer-3/left",
+        "chest/drawer-3/right",
+        "chest/drawer-3/box-front",
+        "chest/drawer-3/rear",
+        "chest/drawer-4/bottom",
+        "chest/drawer-4/left",
+        "chest/drawer-4/right",
+        "chest/drawer-4/box-front",
+        "chest/drawer-4/rear"
+      ],
+      "text": "Material: demo-plywood (provisional)\nFinish A: Not specified; B: Not specified"
+    },
+    {
+      "label": "Drawer fronts",
+      "panelIds": [
+        "chest/drawer-1/front",
+        "chest/drawer-2/front",
+        "chest/drawer-3/front",
+        "chest/drawer-4/front"
+      ],
+      "text": "Material: demo-sheet (provisional)\nFinish A: Not specified; B: Not specified"
+    }
+  ],
+  "sheets": [
+    {
+      "id": "CD-001",
+      "page": 1,
+      "total": 3,
+      "widthMm": 297,
+      "heightMm": 210,
+      "entitySha256": "5fef50edf7f5a255b63fe0ab6d21cbef0dc791da3521fcaf6960f6798766c24c",
+      "svgSha256": "7eeb59dffc37fa3dd07fecec4d09cf97c16c822ce9573f131ec6769036bc308d",
+      "views": [
+        {
+          "id": "CD-001-isometric-1",
+          "projection": "isometric",
+          "frame": {
+            "x": 12,
+            "y": 47.25,
+            "width": 177.45000000000002,
+            "height": 96.75
+          },
+          "scale": 0.07300455451257704,
+          "panelIds": [
+            "chest/carcass/base",
+            "chest/carcass/top",
+            "chest/carcass/left",
+            "chest/carcass/right",
+            "chest/carcass/back",
+            "chest/drawer-1/bottom",
+            "chest/drawer-1/left",
+            "chest/drawer-1/right",
+            "chest/drawer-1/box-front",
+            "chest/drawer-1/rear",
+            "chest/drawer-1/front",
+            "chest/drawer-2/bottom",
+            "chest/drawer-2/left",
+            "chest/drawer-2/right",
+            "chest/drawer-2/box-front",
+            "chest/drawer-2/rear",
+            "chest/drawer-2/front",
+            "chest/drawer-3/bottom",
+            "chest/drawer-3/left",
+            "chest/drawer-3/right",
+            "chest/drawer-3/box-front",
+            "chest/drawer-3/rear",
+            "chest/drawer-3/front",
+            "chest/drawer-4/bottom",
+            "chest/drawer-4/left",
+            "chest/drawer-4/right",
+            "chest/drawer-4/box-front",
+            "chest/drawer-4/rear",
+            "chest/drawer-4/front"
+          ],
+          "omittedPanelIds": []
+        }
+      ]
+    },
+    {
+      "id": "CD-002",
+      "page": 2,
+      "total": 3,
+      "widthMm": 297,
+      "heightMm": 210,
+      "entitySha256": "bb97917617e62971f09e03512e8716747f13e704b81f88e03cd070bcaf945a79",
+      "svgSha256": "e49fbb7e6f2d4ac4da64e89f6da99c18ab849c5b4c1f0741029f85e16ff0eeeb",
+      "views": [
+        {
+          "id": "CD-002-top-1",
+          "projection": "top",
+          "frame": {
+            "x": 26,
+            "y": 50.25,
+            "width": 138.33999999999997,
+            "height": 42.5525
+          },
+          "scale": 0.05,
+          "panelIds": [
+            "chest/carcass/base",
+            "chest/carcass/top",
+            "chest/carcass/left",
+            "chest/carcass/right",
+            "chest/carcass/back",
+            "chest/drawer-1/bottom",
+            "chest/drawer-1/left",
+            "chest/drawer-1/right",
+            "chest/drawer-1/box-front",
+            "chest/drawer-1/rear",
+            "chest/drawer-1/front",
+            "chest/drawer-2/bottom",
+            "chest/drawer-2/left",
+            "chest/drawer-2/right",
+            "chest/drawer-2/box-front",
+            "chest/drawer-2/rear",
+            "chest/drawer-2/front",
+            "chest/drawer-3/bottom",
+            "chest/drawer-3/left",
+            "chest/drawer-3/right",
+            "chest/drawer-3/box-front",
+            "chest/drawer-3/rear",
+            "chest/drawer-3/front",
+            "chest/drawer-4/bottom",
+            "chest/drawer-4/left",
+            "chest/drawer-4/right",
+            "chest/drawer-4/box-front",
+            "chest/drawer-4/rear",
+            "chest/drawer-4/front"
+          ],
+          "omittedPanelIds": []
+        },
+        {
+          "id": "CD-002-front-2",
+          "projection": "front",
+          "frame": {
+            "x": 26,
+            "y": 113.80250000000001,
+            "width": 138.33999999999997,
+            "height": 53.19749999999999
+          },
+          "scale": 0.05,
+          "panelIds": [
+            "chest/carcass/base",
+            "chest/carcass/top",
+            "chest/carcass/left",
+            "chest/carcass/right",
+            "chest/carcass/back",
+            "chest/drawer-1/bottom",
+            "chest/drawer-1/left",
+            "chest/drawer-1/right",
+            "chest/drawer-1/box-front",
+            "chest/drawer-1/rear",
+            "chest/drawer-1/front",
+            "chest/drawer-2/bottom",
+            "chest/drawer-2/left",
+            "chest/drawer-2/right",
+            "chest/drawer-2/box-front",
+            "chest/drawer-2/rear",
+            "chest/drawer-2/front",
+            "chest/drawer-3/bottom",
+            "chest/drawer-3/left",
+            "chest/drawer-3/right",
+            "chest/drawer-3/box-front",
+            "chest/drawer-3/rear",
+            "chest/drawer-3/front",
+            "chest/drawer-4/bottom",
+            "chest/drawer-4/left",
+            "chest/drawer-4/right",
+            "chest/drawer-4/box-front",
+            "chest/drawer-4/rear",
+            "chest/drawer-4/front"
+          ],
+          "omittedPanelIds": []
+        },
+        {
+          "id": "CD-002-right-3",
+          "projection": "right",
+          "frame": {
+            "x": 184.33999999999997,
+            "y": 113.80250000000001,
+            "width": 90.66000000000003,
+            "height": 53.19749999999999
+          },
+          "scale": 0.05,
+          "panelIds": [
+            "chest/carcass/base",
+            "chest/carcass/top",
+            "chest/carcass/left",
+            "chest/carcass/right",
+            "chest/carcass/back",
+            "chest/drawer-1/bottom",
+            "chest/drawer-1/left",
+            "chest/drawer-1/right",
+            "chest/drawer-1/box-front",
+            "chest/drawer-1/rear",
+            "chest/drawer-1/front",
+            "chest/drawer-2/bottom",
+            "chest/drawer-2/left",
+            "chest/drawer-2/right",
+            "chest/drawer-2/box-front",
+            "chest/drawer-2/rear",
+            "chest/drawer-2/front",
+            "chest/drawer-3/bottom",
+            "chest/drawer-3/left",
+            "chest/drawer-3/right",
+            "chest/drawer-3/box-front",
+            "chest/drawer-3/rear",
+            "chest/drawer-3/front",
+            "chest/drawer-4/bottom",
+            "chest/drawer-4/left",
+            "chest/drawer-4/right",
+            "chest/drawer-4/box-front",
+            "chest/drawer-4/rear",
+            "chest/drawer-4/front"
+          ],
+          "omittedPanelIds": []
+        }
+      ]
+    },
+    {
+      "id": "CD-003",
+      "page": 3,
+      "total": 3,
+      "widthMm": 297,
+      "heightMm": 210,
+      "entitySha256": "2726ebadc5bea5a6d593dfd5f892616332c87b470aabf0a3fde92706549ffde5",
+      "svgSha256": "56fde2b673498706799527eff44b23d731baa02f49f412bbfcf713c284fb3946",
+      "views": [
+        {
+          "id": "CD-003-isometric-1",
+          "projection": "isometric",
+          "frame": {
+            "x": 12,
+            "y": 47.25,
+            "width": 174.72,
+            "height": 107.75
+          },
+          "scale": 0.08294208903843169,
+          "panelIds": [
+            "chest/carcass/base",
+            "chest/carcass/left",
+            "chest/carcass/back",
+            "chest/drawer-1/bottom",
+            "chest/drawer-1/left",
+            "chest/drawer-1/box-front",
+            "chest/drawer-1/rear",
+            "chest/drawer-2/bottom",
+            "chest/drawer-2/left",
+            "chest/drawer-2/box-front",
+            "chest/drawer-2/rear",
+            "chest/drawer-3/bottom",
+            "chest/drawer-3/left",
+            "chest/drawer-3/box-front",
+            "chest/drawer-3/rear",
+            "chest/drawer-4/bottom",
+            "chest/drawer-4/left",
+            "chest/drawer-4/box-front",
+            "chest/drawer-4/rear"
+          ],
+          "omittedPanelIds": [
+            "chest/carcass/top",
+            "chest/carcass/right",
+            "chest/drawer-1/right",
+            "chest/drawer-1/front",
+            "chest/drawer-2/right",
+            "chest/drawer-2/front",
+            "chest/drawer-3/right",
+            "chest/drawer-3/front",
+            "chest/drawer-4/right",
+            "chest/drawer-4/front"
+          ]
+        }
+      ]
+    }
+  ]
+}

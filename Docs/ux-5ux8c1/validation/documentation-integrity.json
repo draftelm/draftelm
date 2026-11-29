@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "docs": [
+    "Docs/5ux8c1-professional-workspace-shell.md",
+    "Docs/feature-preservation-matrix.md",
+    "Docs/ux-5ux8c1/README.md"
+  ],
+  "links": 134,
+  "tables": 13,
+  "inventoryEntries": 116,
+  "implementedRelocations": 31,
+  "afterCaptures": 35,
+  "problems": []
+}

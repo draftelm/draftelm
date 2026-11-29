@@ -1,0 +1,186 @@
+TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('dialog').getByRole('button', { name: 'Cancel', exact: true })[22m
+
+D
+DRAFTELM
+Furniture workspace
+Project name
+
+Matches downloaded project · revision 4
+
+New
+Open
+Save project
+Save options & recovery
+
+Downloaded revision 4: Chest of drawers. Applied project only; pending drafts are excluded. Keep the downloaded file for recovery.
+
+Project schema 999 is unsupported. This application opens version 1 only; no migration was attempted.
+
+Design
+Manufacturing
+BOM
+Drawings
+◇
+Preliminary
+0 pending panel drafts · not applied
+Project tools
+⌄
+Construction
+Carcass width (mm)
+Carcass height (mm)
+Carcass depth (mm)
+Drawer count (drawers)
+Construction notes & reset
+Assembly
+Collapse
+
+Exact occurrences · 29 panels
+
+Drawer fronts 4
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+Carcass panels 4
+Sides 2
+Carcass / Carcass side
+Carcass / Carcass side
+Top & base 2
+Carcass / Carcass base
+Carcass / Carcass top
+Back panel 1
+Carcass / Inset square-cut back
+Drawer boxes 20
+Sides 8
+Drawer 1 (bottom to top) / Drawer side
+Drawer 1 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer side
+Fronts & rears 8
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Drawer box front/rear
+Bottoms 4
+Drawer 1 (bottom to top) / Drawer bottom
+Drawer 2 (bottom to top) / Drawer bottom
+Drawer 3 (bottom to top) / Drawer bottom
+Drawer 4 (bottom to top) / Drawer bottom
+29 physical panels · Automatic fit
+Parts
+Inspector
+Layers
+⌄
+Model tools
+Fit model
+Reset view
+Maximise model
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+Manufacturing
+
+Selected component requirements
+
+29 panels need manufacturing informationNot approved for manufacture.Source & revision details
+
+Applied provisional properties to 1 explicitly selected panel in this project. Use Save project to download the full project.
+
+Panel setup
+Basic
+Advanced
+Change component group
+Inspect a panel from this group
+Choose a panel
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+
+Current nominal model · 896 × 209.25 × 18 mm
+
+Applied specification · matches downloaded project
+
+Choose a manufacturing property to create a draft.
+
+Separate drawer front
+
+Drawer fronts · 4 occurrences · 1 targets
+
+Applied project values
+Face A
+Face B
+↻ 90°
+Apply scope · 1 panel
+Selected front only
+All 4 drawer fronts
+Choose occurrences · 1 selected
+Face A
+Top
+Bottom
+Left
+Right
+Face A · 0°
+Not specified
+· 896 × 209.25 mm face · 18 mm thick
+
+Click an edge or choose below. Flipping and rotation keep the same physical edges. Grain: Non-directional.
+
+Selected physical edge
+Left · 209.25 mm · Not specified
+Right · 209.25 mm · Not specified
+Bottom · 896 mm · Not specified
+Top · 896 mm · Not specified
+Physical references and local orientation
+Physical face, edge diagram & scope
+Board material
+SYNTHETIC shell board
+Edge banding
+bottom: Not specified
+Good face, grain & finish
+Face A · Non-directional
+Choose the board product
+SYNTHETIC shell board
+
+v1 · provisional
+
+SYNTHETIC workshop fixture
+
+More details about selected board
+Browse board products (1)
+Add provisional board
+Use a provisional description instead
+
+Nominal board: 18 mm. Source stock is fixed; product selection does not resize panels.
+
+Applied role information still needs review
+Review your proposal · 1 panel
+
+No fields selected. Choose a product or a visual requirement; skipping never clears values.
+
+Drawings and schedules use applied values. Save project downloads applied values, with optional uncommitted draft recovery.
+
+Undo draft change
+Restore applied values
+View this panel's manufacturing drawing
+BOM
+Schedule
+Issues
+Open full inspection
+Open dock
+Start a new project?
+
+Start a new chest of drawers at 900 × 850 × 500 mm with four drawers, unspecified manufacturing properties and default drawings. This replaces all current project data and pending drafts. Download Save project first if you need to recover this work.
+
+Keep current work
+New reference project

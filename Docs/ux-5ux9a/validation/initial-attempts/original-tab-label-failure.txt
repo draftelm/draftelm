@@ -1,0 +1,106 @@
+TimeoutError: locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('tablist', { name: 'Furniture workspaces', exact: true }).getByRole('tab', { name: 'Manufacturing', exact: true })[22m
+
+DRAFTELM
+How it works
+Examples
+Pricing
+Furniture preview
+Sign in
+Try light workspace
+
+DRAFTELM / Furniture project
+
+Chest of drawers
+
+One project · single drawer column · millimetres
+
+Preliminary design — not manufacturing-ready
+
+Materials, hardware, fixings, loads and stability remain unverified.
+
+Project name
+
+Unsaved changes · revision 0
+
+New project
+Open project
+Save project
+Save options & recovery
+Design
+Size, arrangement and inspection
+Manufacturing
+Panel requirements, schedules and drawings
+
+Design and Manufacturing share the same panels and engineering model. Save project downloads a complete applied snapshot.
+
+Shape your cabinet
+
+Set the carcass size, then inspect the assembly.
+
+Set up manufacturing
+Dimensions
+Carcass width (mm)
+Carcass height (mm)
+Carcass depth (mm)
+Drawer count (drawers)
+
+Four drawers is the default. Other counts must pass engine validation with the current box height and hardware settings. Parts are never silently resized.
+
+Depth is the carcass. The reference's closed fronts project another 18 mm. Changing design inputs may require manufacturing review.
+
+Reset design to reference
+Panel visibility
+29 physical panels
+Reset view
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+World axes: X right · Y up · Z rearward. Drawers open along negative Z. Hardware allowances are listed in the BOM, not modelled as physical parts.
+
+Inspect a panel
+
+Click the model, choose a component, or select a BOM line.
+
+Component
+Choose a panel
+Carcass / Carcass base
+Carcass / Carcass top
+Carcass / Carcass side
+Carcass / Carcass side
+Carcass / Inset square-cut back
+Drawer 1 (bottom to top) / Drawer bottom
+Drawer 1 (bottom to top) / Drawer side
+Drawer 1 (bottom to top) / Drawer side
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 1 (bottom to top) / Drawer box front/rear
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Drawer bottom
+Drawer 2 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer side
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Drawer box front/rear
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Drawer bottom
+Drawer 3 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer side
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Drawer box front/rear
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Drawer bottom
+Drawer 4 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer side
+Drawer 4 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Drawer box front/rear
+Drawer 4 (bottom to top) / Separate drawer front
+
+Parent drawer highlighted: Drawer 1 (bottom to top)
+
+Separate drawer front
+
+Drawer 1 (bottom to top)
+
+Panel dimensions & engineering references
+Inspect movement & exploded assembly
+Engineering assumptions & limitations (8)

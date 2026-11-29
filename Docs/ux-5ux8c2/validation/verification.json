@@ -1,0 +1,373 @@
+{
+  "phase": "5UX.8C.2",
+  "result": "PASS",
+  "date": "2026-11-28",
+  "head": "0af93f1",
+  "baselineBuild": "ST78jCyLk8CJclnMwUJTH",
+  "finalBuild": "m0KbH6UIrOsoX4p-yYqlD",
+  "baselineTests": 1099,
+  "automatedTests": {
+    "passed": 1099,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0
+  },
+  "typescript": "PASS",
+  "lint": "PASS \u2014 no warnings",
+  "productionWebpackBuild": "PASS",
+  "productionBrowser": {
+    "groups": 16,
+    "checks": [
+      "1590: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context",
+      "1440: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context",
+      "1024: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context",
+      "390: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context",
+      "A\u2013D: front\u2192carcass side\u2192drawer bottom preserves compatible category; provisional edging and Material/Finish drafts remain separate from applied values",
+      "E/I: exact trace clipboard/category navigation preserve valid consent; individual edge Apply leaves other fields, occurrences and unrelated pending drafts unchanged",
+      "K: schema-v1 Save/Open restores exact applied pin and optional unrelated pending fields, without restoring consent",
+      "H: all eight physical face/rotation views retain the same selected edge ID and applied treatment",
+      "I/J: Advanced Undo/history and nested trace survive; exact selected-panel drawing returns to Advanced or contextual category without changing the draft",
+      "F/G: reviewed compatible four-front scope applies only grain and preserves the individual Face A exception",
+      "Material/L: all seven product facts remain visible; unfinished custom fields survive category and original/professional workspace changes; immutable applied v1 pins survive library Save/Load",
+      "M: exact assembly-tree selection synchronises with the inspector; BOM/Schedule/Issues remain accessible with 29 panels and 290 cells",
+      "M/N: real raycast\u2194BOM selection, hidden-filter reveal, hardware purchasing zero, proof-checked Issues\u2192Grain focus, non-modal tools, explosion/drawer movement and source dialog retained",
+      "H: imported mirrored signed frame, keyboard physical-edge selection and trace identity agree through both faces / four rotations",
+      "F/G/N: incompatible recovered scope is retained visibly and blocked; only an explicit narrower choice enables a new unconfirmed review",
+      "16 exact Custom SVG strings and decoded PDF streams; Workshop 11 / Detailed Engineering 15 PDF streams unchanged"
+    ],
+    "errors": [],
+    "consoleErrors": [],
+    "networkErrors": [],
+    "oneActiveWebGLContext": true,
+    "requiredViewports": [
+      {
+        "viewport": {
+          "width": 1590,
+          "height": 990
+        },
+        "controls": [
+          {
+            "label": "Size",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(86, 55, 133)",
+            "background": "rgb(241, 237, 248)"
+          },
+          {
+            "label": "Material",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Edging",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Grain",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Faces",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Finish",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Details",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          }
+        ]
+      },
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "controls": [
+          {
+            "label": "Size",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(86, 55, 133)",
+            "background": "rgb(241, 237, 248)"
+          },
+          {
+            "label": "Material",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Edging",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Grain",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Faces",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Finish",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Details",
+            "width": 81,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          }
+        ]
+      },
+      {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "controls": [
+          {
+            "label": "Size",
+            "width": 69.75,
+            "height": 53,
+            "color": "rgb(86, 55, 133)",
+            "background": "rgb(241, 237, 248)"
+          },
+          {
+            "label": "Material",
+            "width": 69.75,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Edging",
+            "width": 69.75,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Grain",
+            "width": 69.75,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Faces",
+            "width": 69.75,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Finish",
+            "width": 69.75,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Details",
+            "width": 69.75,
+            "height": 53,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          }
+        ]
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "controls": [
+          {
+            "label": "Size",
+            "width": 80.5,
+            "height": 44,
+            "color": "rgb(86, 55, 133)",
+            "background": "rgb(241, 237, 248)"
+          },
+          {
+            "label": "Material",
+            "width": 80.5,
+            "height": 44,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Edging",
+            "width": 80.5,
+            "height": 44,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Grain",
+            "width": 80.5,
+            "height": 44,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Faces",
+            "width": 80.5,
+            "height": 44,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Finish",
+            "width": 80.5,
+            "height": 44,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          },
+          {
+            "label": "Details",
+            "width": 80.5,
+            "height": 44,
+            "color": "rgb(82, 98, 118)",
+            "background": "rgb(255, 255, 255)"
+          }
+        ]
+      }
+    ]
+  },
+  "screenshots": {
+    "before": 36,
+    "after": 61,
+    "matchingPairs": 36,
+    "gallery": "../index.html",
+    "visuallyInspected": [
+      "default / contextual categories",
+      "nominal Size boundaries",
+      "physical edging and tall side labels",
+      "persistent product facts",
+      "Advanced and traceability",
+      "exact review / scope",
+      "mobile default and scrolled working surfaces"
+    ]
+  },
+  "contrast": {
+    "samples": 8,
+    "minimumRatio": 6.236187923658727,
+    "requiredRatio": 4.5
+  },
+  "inventory": {
+    "entries": 116,
+    "relocatedControlFamilies": 37,
+    "method": "Full control-family source coverage; principal real browser tasks. Optional engineering fields were not all individually edited."
+  },
+  "interactionTasks": {
+    "before": [
+      7,
+      8
+    ],
+    "after": [
+      6,
+      7
+    ],
+    "tasks": [
+      "provisional material description / single-front reviewed Apply",
+      "physical Left edge / explicit no treatment / single-front reviewed Apply"
+    ]
+  },
+  "invariants": {
+    "referencePhysicalPanels": 29,
+    "referenceNominalMeasurements": 87,
+    "referenceFunctionalRelationships": 26,
+    "customSVGStringsUnchanged": 16,
+    "customDecodedPDFPagesUnchanged": 16,
+    "workshopPDFPagesUnchanged": 11,
+    "detailedEngineeringPDFPagesUnchanged": 15,
+    "manufacturingReady": false,
+    "unverifiedHardwareApprovedPurchasingQuantity": 0,
+    "projectSchema": 1,
+    "rawPDFMetadataByteParityClaimed": false
+  },
+  "sourceIntegrity": {
+    "initialFilesChecked": 1058,
+    "initialFilesMissing": [],
+    "protectedDomainFiles": 81,
+    "protectedViewerFiles": 10,
+    "existingTestFilesUnchanged": 37,
+    "originalCommandAndGuardFunctionsUnchanged": 19,
+    "additionalAuthorityChecks": [
+      {
+        "file": "FurniturePreview.tsx",
+        "name": "FurnitureProjectSession",
+        "kind": "function",
+        "result": "UNCHANGED",
+        "sha256": "80a52c548ae0d7c915c8b15c5bb16b1422f0e3276b00081ceed6821b34eeb63b"
+      },
+      {
+        "file": "PanelManufacturingEditor.tsx",
+        "name": "capture",
+        "kind": "variable",
+        "result": "UNCHANGED",
+        "sha256": "44fc8bd51c8ff88dfd08cd111464d4fa4d9be6c0a02d0d534182ea4eb3008898"
+      },
+      {
+        "file": "PanelPropertyForm.tsx",
+        "name": "onCommit",
+        "kind": "jsx",
+        "result": "UNCHANGED",
+        "sha256": "260d838c24dc2caab5cc407b4ccafff472c99600209fc0aa8792bfb78d5ba509"
+      },
+      {
+        "file": "GuidedPanelSetup.tsx",
+        "name": "context",
+        "kind": "variable",
+        "result": "UNCHANGED",
+        "sha256": "48cf7c315c3496c7af2a56e3bd6b309dd07ef272e23b208234c6505c1160d9f1"
+      }
+    ],
+    "applicationInputsChangedSinceBuild": []
+  },
+  "commitOrPushPerformed": false,
+  "limitations": [
+    "Local hydrated production artifacts; no deployed-host verification.",
+    "Chrome mobile emulation and keyboard checks; no physical-device / assistive-technology trial.",
+    "Full Advanced editor retained; field-specific and all-fields commands remain separate.",
+    "Size/Details tab state is session-only; existing schema-v1 pending recovery retains supported property questions.",
+    "Nominal sizes only; verified cutting/finished sizes and manufacturing approval unavailable.",
+    "BS 8888:2025 verification against licensed sources remains pending; no conformity claim."
+  ]
+}

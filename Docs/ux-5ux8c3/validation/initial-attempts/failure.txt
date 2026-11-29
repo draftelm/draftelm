@@ -1,0 +1,266 @@
+AssertionError [ERR_ASSERTION]: Issue list obeys the physical filter
+D
+DRAFTELM
+Furniture workspace
+Project name
+
+Unsaved changes · revision 0
+
+New
+Open
+Save project
+Save options & recovery
+Design
+Manufacturing
+BOM
+Drawings
+◇
+Preliminary
+1 pending panel drafts · not applied
+Project tools
+⌄
+Construction
+Carcass width (mm)
+Carcass height (mm)
+Carcass depth (mm)
+Drawer count (drawers)
+Construction notes & reset
+Assembly
+Collapse
+
+Exact occurrences · 29 panels
+
+Drawer fronts 4
+Drawer 1 (bottom to top) / Separate drawer front
+Drawer 2 (bottom to top) / Separate drawer front
+Drawer 3 (bottom to top) / Separate drawer front
+Drawer 4 (bottom to top) / Separate drawer front
+Carcass panels 4
+Sides 2
+Carcass / Carcass side · Left
+Carcass / Carcass side · Right
+Top & base 2
+Carcass / Carcass base
+Carcass / Carcass top
+Back panel 1
+Carcass / Inset square-cut back
+Drawer boxes 20
+Sides 8
+Drawer 1 (bottom to top) / Drawer side · Left
+Drawer 1 (bottom to top) / Drawer side · Right
+Drawer 2 (bottom to top) / Drawer side · Left
+Drawer 2 (bottom to top) / Drawer side · Right
+Drawer 3 (bottom to top) / Drawer side · Left
+Drawer 3 (bottom to top) / Drawer side · Right
+Drawer 4 (bottom to top) / Drawer side · Left
+Drawer 4 (bottom to top) / Drawer side · Right
+Fronts & rears 8
+Drawer 1 (bottom to top) / Drawer box front/rear · Front
+Drawer 1 (bottom to top) / Drawer box front/rear · Rear
+Drawer 2 (bottom to top) / Drawer box front/rear · Front
+Drawer 2 (bottom to top) / Drawer box front/rear · Rear
+Drawer 3 (bottom to top) / Drawer box front/rear · Front
+Drawer 3 (bottom to top) / Drawer box front/rear · Rear
+Drawer 4 (bottom to top) / Drawer box front/rear · Front
+Drawer 4 (bottom to top) / Drawer box front/rear · Rear
+Bottoms 4
+Drawer 1 (bottom to top) / Drawer bottom
+Drawer 2 (bottom to top) / Drawer bottom
+Drawer 3 (bottom to top) / Drawer bottom
+Drawer 4 (bottom to top) / Drawer bottom
+Manufacturing
+
+Selected component requirements
+
+Choose component
+29 panels need reviewNot approved for manufacture.
+
+1 panel draft(s) retained in this session. Drawings and schedules show applied values only.
+
+Panel setup
+
+Reviewing material. Applied specifications, drafts and target scope are retained.
+
+Drawer 1 / Drawer front
+
+896 × 209.25 × 18 mm nominal panel
+
+Pending draft
+Size
+Material
+Edging
+Grain
+Faces
+Finish
+Details
+Choose the board product
+
+No board catalogue records loaded. Continue unresolved or supply a provisional product. No company approval is assumed.
+
+Browse board products (0)
+Add provisional board
+Use a provisional description instead
+Material description
+
+No grade, grain or approval is inferred.
+
+Nominal board: 18 mm. Source stock is fixed; product selection does not resize panels.
+
+Advanced editor · Material details
+Selected front only
+All 4 drawer fronts
+Scope & fields · 4 panels · 0 fields
+Draft blocked — not applied
+Review changes
+
+Choose the fields to include in Scope & fields, or review the remaining draft in Advanced.
+
+Undo draft change
+Restore applied values
+View this panel's manufacturing drawing
+BOM
+Schedule
+Issues
+Open full inspection
+Open dock
+Full manufacturing inspection
+
+Applied specifications · nominal blanks · Preliminary / not approved for manufacture
+
+Close
+BOM
+Schedule
+Issues
+
+Engineering blockers, missing specifications, provisional sources and informational notes.
+
+Focus table
+Selected component details
+Search physical parts
+Group
+All groups
+Drawer fronts · 4
+Carcass panels · 4
+Back panel · 1
+Drawer boxes · 20
+Role
+All roles
+Back panel · 1
+
+1 of 29 physical occurrences · quantities and variant identities retained. Group membership does not establish interchangeability.
+
+Manufacturing issues
+
+29 physical occurrences · 29 panels
+
+Applied specifications only · preliminary · not approved for manufacture or purchasing.
+
+Sizes are nominal blanks, L × W × T in millimetres. Verified cutting allowances and finished sizes are not established. Role summaries retain individual specifications; they do not establish interchangeability.
+
+Review items
+Engineering blockers · 0 items
+Unverified / provisional source · 8 items / 29 panels
+Specifications to review · 11 items / 29 panels
+Informational notes · 3 items / 29 panels
+
+Missing or provisional information is a review item, not a geometry blocker. Optional matching and additional requirements are informational unless the domain reports an actual error.
+
+Material grade needs specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens material. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Stock orientation needs review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Generic review: no exact editable field is established, or the source/binding is not current.
+
+Review Carcass / Inset square-cut back · panel context
+Review source and panel context
+Diagnostic evidence and source references · 29
+Grain direction needs specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens grain. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Face A appearance requirements need specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens face on face A. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Face A finish needs specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens finish on face A. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Face B appearance requirements need specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens face on face B. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Face B finish needs specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens finish on face B. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Physical edge 1 treatment needs specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens edge for physical edge u-min. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Physical edge 2 treatment needs specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens edge for physical edge u-max. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Physical edge 3 treatment needs specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens edge for physical edge v-min. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Physical edge 4 treatment needs specification review · 29 affected panels
+
+Showing 1 matching occurrences of 29 affected. Filters do not change the diagnostic or any proposal target set.
+
+Opens edge for physical edge v-max. Choose the exact occurrence; opening changes no specification.
+
+Review Carcass / Inset square-cut back
+Diagnostic evidence and source references · 29
+Schedule revision and applied source
+Source & revision status
+29 physical panels · Automatic fit
+Model tools
+Fit model
+Reset view
+
+Drag to orbit · right-drag to pan · scroll to zoom · touch: one finger orbit, two fingers pan/zoom.
+
+Done

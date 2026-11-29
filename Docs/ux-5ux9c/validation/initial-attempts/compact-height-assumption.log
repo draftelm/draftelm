@@ -1,0 +1,61 @@
+Captured 1590-manufacturing.png
+Captured 1590-customer.png
+Captured 1590-cd-002.png
+Captured 1590-cd-003.png
+Captured 1590-customer-settings.png
+Captured 1590-monochrome.png
+PASS: 1590: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer
+Captured 1440-manufacturing.png
+Captured 1440-customer.png
+Captured 1440-cd-002.png
+Captured 1440-cd-003.png
+Captured 1440-customer-settings.png
+Captured 1440-monochrome.png
+PASS: 1440: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer
+Captured 1024-manufacturing.png
+Captured 1024-customer.png
+Captured 1024-cd-002.png
+Captured 1024-cd-003.png
+Captured 1024-customer-settings.png
+Captured 1024-monochrome.png
+PASS: 1024: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer
+Captured 390-manufacturing.png
+Captured 390-customer.png
+Captured 390-cd-002.png
+Captured 390-cd-003.png
+Captured 390-customer-settings.png
+Captured 390-monochrome.png
+PASS: 390: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer
+Captured 1440-customer-metadata.png
+PASS: E/G/L/M: applied summaries and pending draft isolation; Customer metadata persists in explicit optional v1 fields while exact engineering draft/scope/consent are preserved before file replacement
+Captured 1440-a4-preview.png
+PASS: F/H/I/J: selected-sheet PDF count and physical A4 size match actual output; unsupported PDF glyphs stay visible and block export explicitly
+Captured 1440-three-drawer-product.png
+Captured 1440-three-drawer-interior.png
+Captured 1440-five-drawer-product.png
+Captured 1440-five-drawer-interior.png
+PASS: B/C/D: 720×740×430 / three drawers and 1100×1120×620 / five drawers generate source-bound product/interior sheets and real PDFs
+ExpectError: expect(received).toBeLessThan(expected)
+
+Expected: < 300
+Received:   554.484375
+
+Call Log:
+- Timeout 5000ms exceeded while waiting on the predicate
+    at captureRawStack (/private/tmp/draftelm-9c-tools/node_modules/playwright-core/lib/coreBundle.js:9551:17)
+    at callMatcherAsStep (/private/tmp/draftelm-9c-tools/node_modules/playwright/lib/matchers/expect.js:13342:57)
+    at Object.toBeLessThan (/private/tmp/draftelm-9c-tools/node_modules/playwright/lib/matchers/expect.js:13334:23)
+    at verifyCustomerDrawings (/Users/robertadzimidaite/Desktop/draftelm/scripts/verify-customer-protection-9c.mjs:37:321)
+    at async file:///Users/robertadzimidaite/Desktop/draftelm/scripts/check-manufacturing-presentation.mjs:29:13 {
+  matcherResult: {
+    pass: false,
+    message: 'expect(received).toBeLessThan(expected)\n' +
+      '\n' +
+      'Expected: < 300\n' +
+      'Received:   554.484375\n' +
+      '\n' +
+      'Call Log:\n' +
+      '- Timeout 5000ms exceeded while waiting on the predicate',
+    name: 'toBeLessThan'
+  }
+}

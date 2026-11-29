@@ -1,0 +1,166 @@
+{
+  "method": "Actual same-capture browser SVG line coordinates and encoded text against actual downloaded PDF; vector coordinates compared to six decimal points in PDF pt, source measurements remain exact in independent invariants",
+  "records": [
+    {
+      "id": "GA-001",
+      "page": 1,
+      "svgLinesMatched": 198,
+      "svgTextRecordsMatched": 53,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "EA-001",
+      "page": 2,
+      "svgLinesMatched": 287,
+      "svgTextRecordsMatched": 75,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "DS-001",
+      "page": 3,
+      "svgLinesMatched": 218,
+      "svgTextRecordsMatched": 78,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "CS-001",
+      "page": 4,
+      "svgLinesMatched": 194,
+      "svgTextRecordsMatched": 69,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "SC-001",
+      "page": 5,
+      "svgLinesMatched": 527,
+      "svgTextRecordsMatched": 43,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "FC-001",
+      "page": 6,
+      "svgLinesMatched": 105,
+      "svgTextRecordsMatched": 51,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "FC-002",
+      "page": 7,
+      "svgLinesMatched": 386,
+      "svgTextRecordsMatched": 41,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "CP-001",
+      "page": 8,
+      "svgLinesMatched": 50,
+      "svgTextRecordsMatched": 51,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "CP-002",
+      "page": 9,
+      "svgLinesMatched": 50,
+      "svgTextRecordsMatched": 51,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "CP-003",
+      "page": 10,
+      "svgLinesMatched": 30,
+      "svgTextRecordsMatched": 32,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "MP-001",
+      "page": 11,
+      "svgLinesMatched": 30,
+      "svgTextRecordsMatched": 50,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "MS-001",
+      "page": 12,
+      "svgLinesMatched": 380,
+      "svgTextRecordsMatched": 218,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "MS-002",
+      "page": 13,
+      "svgLinesMatched": 340,
+      "svgTextRecordsMatched": 197,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "MS-003",
+      "page": 14,
+      "svgLinesMatched": 340,
+      "svgTextRecordsMatched": 198,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "MS-004",
+      "page": 15,
+      "svgLinesMatched": 340,
+      "svgTextRecordsMatched": 197,
+      "paperMm": [
+        420,
+        297
+      ]
+    },
+    {
+      "id": "HW-001",
+      "page": 16,
+      "svgLinesMatched": 116,
+      "svgTextRecordsMatched": 97,
+      "paperMm": [
+        420,
+        297
+      ]
+    }
+  ],
+  "rasterImages": 0
+}

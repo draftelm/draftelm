@@ -1,9 +1,10 @@
+import { MANUFACTURING_PRESENTATION as PRESENTATION } from "./presentation";
 import type { DrawingDimension, DrawingProfile, DrawingSheet, DrawingViewport, Rect } from "./types";
 import type { ContextMeasurementDisplay, FunctionalContextPlan, FunctionalContextPresentation, FunctionalContextViewDefinition } from "./planning/functionalContextTypes";
 import type { FunctionalDimensionPlan } from "./planning/functionalTypes";
 import { FUNCTIONAL_FRONT_ID } from "./planning/functionalContext";
 import { positionViewport } from "./viewports";
-import { modelToSheet, plotDimension } from "./dimensionPlot";
+import { formatDimension, modelToSheet, plotDimension } from "./dimensionPlot";
 import { contextualViewCollisions } from "./contextualSections";
 import { DEFAULT_COMPONENT_DIMENSION_STYLE as STYLE } from "./componentDimensionLayout";
 import { overlaps, primitiveBounds } from "./annotationGeometry";
@@ -19,7 +20,7 @@ export function functionalContextCollisions(view: DrawingViewport): string[] {
     if (overlaps(primitiveBounds(e), primitiveBounds(other), 0.35)) issues.push(`Context reference labels collide: ${view.id}.`);
   }
   const { heading, notes } = viewportText(view);
-  if (heading.length * 3.3 + notes.length * 2.8 + 8 > view.frame.height) issues.push(`Context heading/notes cannot fit: ${view.id}.`);
+  if (heading.length * PRESENTATION.headingPitch + notes.length * PRESENTATION.notePitch + 8 > view.frame.height) issues.push(`Context heading/notes cannot fit: ${view.id}.`);
   return [...new Set(issues)];
 }
 export function fitFunctionalContextView(view: DrawingViewport, displays: ContextMeasurementDisplay[], extraReserved: Rect[] = []): DrawingViewport {
@@ -35,7 +36,7 @@ export function fitFunctionalContextView(view: DrawingViewport, displays: Contex
     } else {
       const a = modelToSheet(placed, display.from), b = modelToSheet(placed, display.to), min = modelToSheet(placed, placed.bounds.min), max = modelToSheet(placed, placed.bounds.max);
       const prefix = `${display.requestIds.length > 1 ? `${display.requestIds.length}x ` : ""}REF `;
-      const textWidth = `${prefix}${Number(display.valueMm.toFixed(6))}`.length * STYLE.textSizeMm;
+      const textWidth = `${prefix}${formatDimension(display.valueMm)}`.length * STYLE.textSizeMm;
       const span = Math.hypot(a.x - b.x, a.y - b.y);
       const sides = display.axis === "horizontal" ? ["top", "bottom"] as const : ["left", "right"] as const;
       for (const side of sides) {

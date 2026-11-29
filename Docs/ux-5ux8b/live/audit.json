@@ -1,0 +1,455 @@
+{
+  "phase": "5UX.8B",
+  "date": "2026-11-28",
+  "head": "0af93f1fac0235bbc1aefc9d0b0d2aa3a94b285b",
+  "buildId": "4aA6GdTNWitILiLmYpDxC",
+  "method": "Interactive Chrome, local request routing to existing .next production HTML/JS/CSS; no server/rebuild; isolated browser contexts; software WebGL.",
+  "captures": [
+    {
+      "name": "main-workspace",
+      "file": "1440-main-workspace.png",
+      "text": "1440-main-workspace.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "construction-inputs",
+      "file": "1440-construction-inputs.png",
+      "text": "1440-construction-inputs.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "automatic-explosion",
+      "file": "1440-automatic-explosion.png",
+      "text": "1440-automatic-explosion.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "manufacturing-basic",
+      "file": "1440-manufacturing-basic.png",
+      "text": "1440-manufacturing-basic.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "board-picker-empty",
+      "file": "1440-board-picker-empty.png",
+      "text": "1440-board-picker-empty.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "technical-traceability",
+      "file": "1440-technical-traceability.png",
+      "text": "1440-technical-traceability.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "manufacturing-advanced",
+      "file": "1440-manufacturing-advanced.png",
+      "text": "1440-manufacturing-advanced.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "bom-full",
+      "file": "1440-bom-full.png",
+      "text": "1440-bom-full.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "schedule-full",
+      "file": "1440-schedule-full.png",
+      "text": "1440-schedule-full.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "issues-full",
+      "file": "1440-issues-full.png",
+      "text": "1440-issues-full.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "drawings-custom",
+      "file": "1440-drawings-custom.png",
+      "text": "1440-drawings-custom.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "drawings-workshop",
+      "file": "1440-drawings-workshop.png",
+      "text": "1440-drawings-workshop.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "drawings-detailed",
+      "file": "1440-drawings-detailed.png",
+      "text": "1440-drawings-detailed.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "drawing-settings",
+      "file": "1440-drawing-settings.png",
+      "text": "1440-drawing-settings.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "drawing-linked-model",
+      "file": "1440-drawing-linked-model.png",
+      "text": "1440-drawing-linked-model.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "main-workspace",
+      "file": "390-main-workspace.png",
+      "text": "390-main-workspace.txt",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "height": 844
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "manufacturing-basic",
+      "file": "390-manufacturing-basic.png",
+      "text": "390-manufacturing-basic.txt",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "height": 844
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "drawings-custom",
+      "file": "390-drawings-custom.png",
+      "text": "390-drawings-custom.txt",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "height": 844
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "original-workspace",
+      "file": "1440-original-workspace.png",
+      "text": "1440-original-workspace.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 1425
+      },
+      "activeWebGL": 1,
+      "canvases": 1
+    },
+    {
+      "name": "home-prototype",
+      "file": "1440-home-prototype.png",
+      "text": "1440-home-prototype.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 900
+      },
+      "activeWebGL": 0,
+      "canvases": 0
+    },
+    {
+      "name": "home-questionnaire",
+      "file": "1440-home-questionnaire.png",
+      "text": "1440-home-questionnaire.txt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "height": 1482
+      },
+      "activeWebGL": 0,
+      "canvases": 0
+    }
+  ],
+  "packages": {
+    "custom": {
+      "sheets": 16,
+      "labels": [
+        "1. Drawer chest - General assemblyDRF-CD-GA-001 · A3 · 420 × 297 mm",
+        "2. Exploded assembly - carcass panels and rigid drawer groupsDRF-CD-EA-001 · A3 · 420 × 297 mm",
+        "3. Drawer subassembly - qty 4DRF-CD-DS-001 · A3 · 420 × 297 mm",
+        "4. Carcass subassembly - qty 1DRF-CD-CS-001 · A3 · 420 × 297 mm",
+        "5. SC-001 - Assembly section A-A and contextual detailDRF-CD-SC-001 · A3 · 420 × 297 mm",
+        "6. FC-001 - Contextual functional relationshipsDRF-CD-FC-001 · A3 · 420 × 297 mm",
+        "7. FC-002 - Contextual functional relationshipsDRF-CD-FC-002 · A3 · 420 × 297 mm",
+        "8. Carcass componentsDRF-CD-CP-001 · A3 · 420 × 297 mm",
+        "9. Panel componentsDRF-CD-CP-002 · A3 · 420 × 297 mm",
+        "10. Panel componentsDRF-CD-CP-003 · A3 · 420 × 297 mm",
+        "11. Manufacturing panel: chest/drawer-1/frontDRF-CD-MP-001 · A3 · 420 × 297 mm",
+        "12. Panel manufacturing schedule - preliminaryDRF-CD-MS-001 · A3 · 420 × 297 mm",
+        "13. Panel manufacturing schedule - preliminaryDRF-CD-MS-002 · A3 · 420 × 297 mm",
+        "14. Panel manufacturing schedule - preliminaryDRF-CD-MS-003 · A3 · 420 × 297 mm",
+        "15. Panel manufacturing schedule - preliminaryDRF-CD-MS-004 · A3 · 420 × 297 mm",
+        "16. UNVERIFIED hardware allowancesDRF-CD-HW-001 · A3 · 420 × 297 mm"
+      ],
+      "svgHashes": [
+        {
+          "sheet": "GA-001",
+          "sha256": "6ca32f745059b25cc962aa7aeaae72beb73beab07013123cc327a892a9dd417e"
+        },
+        {
+          "sheet": "EA-001",
+          "sha256": "3a95d44230ab7c0e941c3ecc77f41a6f7eb1aaabf223362ce99ea8faf88b63f7"
+        },
+        {
+          "sheet": "DS-001",
+          "sha256": "5ac4d6e16ef273a824395b310aafa58613cbcdfb9a89653d1a6a9605b72c884d"
+        },
+        {
+          "sheet": "CS-001",
+          "sha256": "7d67609f162c22a7105ca7b6faa74baaa91093f2660fb326e7278b1d6a7e49b1"
+        },
+        {
+          "sheet": "SC-001",
+          "sha256": "3c71b4f5d5231d67c188e6ce19f49850c0f44fd35570f99b868354f5b403670c"
+        },
+        {
+          "sheet": "FC-001",
+          "sha256": "5d789f6b42160c6c9e49b15d023bb430d70f4002f7242750c8198d45cb10e629"
+        },
+        {
+          "sheet": "FC-002",
+          "sha256": "ca8a8a94f61a1b3661b67e216259268316fa283f62ccc9e8863016920caf52ba"
+        },
+        {
+          "sheet": "CP-001",
+          "sha256": "571508bb2f3509c4f97fa678b09b7534e4d548bf8427e10efeeb5e965c47ed06"
+        },
+        {
+          "sheet": "CP-002",
+          "sha256": "7599feb58e6c2ce0131eff01eba8be5465f5a1187d7256839c478cea5e1a81d0"
+        },
+        {
+          "sheet": "CP-003",
+          "sha256": "366d10bfe0a5770e19002e35c46432d40f438f6afb2483c11fa2814fba123846"
+        },
+        {
+          "sheet": "MP-001",
+          "sha256": "bddc3079055159382213326a0662db1fb11f6225f40b1df86eb7acf587cf7b3d"
+        },
+        {
+          "sheet": "MS-001",
+          "sha256": "b54ed47569b6dfcdae6a2531564658d23df272a558b3ea7a0fcb1654ba562da7"
+        },
+        {
+          "sheet": "MS-002",
+          "sha256": "a8e4330e65331a690947a3b2b0d718dc2c84458a85023321d535428213e5154d"
+        },
+        {
+          "sheet": "MS-003",
+          "sha256": "7d5b7320f658b1e77498ae80e9174ad085a7dc2c08d2b1439d4a8b3cb19d8cd1"
+        },
+        {
+          "sheet": "MS-004",
+          "sha256": "373124f7def5f8a73571dd9993ea1c604fda3f966d9af86ec1031febaa0114a3"
+        },
+        {
+          "sheet": "HW-001",
+          "sha256": "985abd6e15a13a446373370b35cd111b7769a53513b66f74cbe78b8865a99737"
+        }
+      ],
+      "pdfPages": 16
+    },
+    "workshop": {
+      "sheets": 11,
+      "labels": [
+        "1. Drawer chest - General assemblyDRF-CD-GA-001 · A3 · 420 × 297 mm",
+        "2. Exploded assembly - carcass panels and rigid drawer groupsDRF-CD-EA-001 · A3 · 420 × 297 mm",
+        "3. Drawer subassembly - qty 4DRF-CD-DS-001 · A3 · 420 × 297 mm",
+        "4. Carcass subassembly - qty 1DRF-CD-CS-001 · A3 · 420 × 297 mm",
+        "5. Carcass componentsDRF-CD-CP-001 · A3 · 420 × 297 mm",
+        "6. Panel componentsDRF-CD-CP-002 · A3 · 420 × 297 mm",
+        "7. Panel componentsDRF-CD-CP-003 · A3 · 420 × 297 mm",
+        "8. Panel manufacturing schedule - preliminaryDRF-CD-MS-001 · A3 · 420 × 297 mm",
+        "9. Panel manufacturing schedule - preliminaryDRF-CD-MS-002 · A3 · 420 × 297 mm",
+        "10. Panel manufacturing schedule - preliminaryDRF-CD-MS-003 · A3 · 420 × 297 mm",
+        "11. Panel manufacturing schedule - preliminaryDRF-CD-MS-004 · A3 · 420 × 297 mm"
+      ]
+    },
+    "detailed": {
+      "sheets": 15,
+      "labels": [
+        "1. Drawer chest - General assemblyDRF-CD-GA-001 · A3 · 420 × 297 mm",
+        "2. Exploded assembly - carcass panels and rigid drawer groupsDRF-CD-EA-001 · A3 · 420 × 297 mm",
+        "3. Drawer subassembly - qty 4DRF-CD-DS-001 · A3 · 420 × 297 mm",
+        "4. Carcass subassembly - qty 1DRF-CD-CS-001 · A3 · 420 × 297 mm",
+        "5. SC-001 - Assembly section A-A and contextual detailDRF-CD-SC-001 · A3 · 420 × 297 mm",
+        "6. FC-001 - Contextual functional relationshipsDRF-CD-FC-001 · A3 · 420 × 297 mm",
+        "7. FC-002 - Contextual functional relationshipsDRF-CD-FC-002 · A3 · 420 × 297 mm",
+        "8. Carcass componentsDRF-CD-CP-001 · A3 · 420 × 297 mm",
+        "9. Panel componentsDRF-CD-CP-002 · A3 · 420 × 297 mm",
+        "10. Panel componentsDRF-CD-CP-003 · A3 · 420 × 297 mm",
+        "11. Panel manufacturing schedule - preliminaryDRF-CD-MS-001 · A3 · 420 × 297 mm",
+        "12. Panel manufacturing schedule - preliminaryDRF-CD-MS-002 · A3 · 420 × 297 mm",
+        "13. Panel manufacturing schedule - preliminaryDRF-CD-MS-003 · A3 · 420 × 297 mm",
+        "14. Panel manufacturing schedule - preliminaryDRF-CD-MS-004 · A3 · 420 × 297 mm",
+        "15. UNVERIFIED hardware allowancesDRF-CD-HW-001 · A3 · 420 × 297 mm"
+      ]
+    }
+  },
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "browser": "158.0.8127.37",
+  "result": "CAPTURED"
+}

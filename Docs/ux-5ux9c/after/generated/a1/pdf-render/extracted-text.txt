@@ -1,0 +1,433 @@
+   DRAFTELM - manufacturing documentation
+ISOMETRIC | 1:5
+RIGHT SIDE | 1:5
+FRONT | 1:5
+               Carcass 500 850
+                        Parallel isometric; solid panel hidden edges removed.
+Nominal closed geometry only. No tolerances or manufacturing instructions supplied.
+2
+1
+Assembly parts list - scoped quantities
+Item Description
+1 Carcass assembly Sheet CS-001
+2 Drawer assembly Sheet DS-001
+TOP | 1:5
+Overall 518
+900
+Qty
+1
+4
+BOM / size / material
+Assembly (5 panels each)
+Assembly (6 panels each)
+   PROJECT
+DRAWING TITLE
+DRAWING NUMBER
+DRAFTELM
+Drawer chest - General assembly
+DRF-CD-GA-001
+ REVISION UNITS SCALE
+PROJECTION / GA
+SHEET FORMAT
+A mm iso 1:5 primary; 1:5 orthographic
+FIRST-ANGLE
+1/11 A1 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+APPROVAL: Not recorded
+Nominal only; finished/cutting sizes unverified.
+ISSUE DATE: Not recorded
+ 
+   DRAFTELM - manufacturing documentation
+ASSEMBLED ISOMETRIC | 1:2.5
+Assembly parts list - scoped quantities
+  Item Description
+1 Drawer bottom - bottom
+2 Drawer box front/rear - front
+3 Separate drawer front - front
+4 Drawer side - left
+5 Drawer box front/rear - rear
+6 Drawer side - right
+DETAIL I - LEFT BOX / CARCASS SPACE | 1:1
+Qty BOM / size / material
+      1 bom-6
+838.6 x 400 x 6 mm
+demo-plywood
+1 bom-8
+814.6 x 124 x 12 mm
+demo-plywood
+1 bom-9
+896 x 209.25 x 18 mm
+demo-sheet
+1 bom-7
+400 x 124 x 12 mm
+demo-plywood
+1 bom-8
+814.6 x 124 x 12 mm
+demo-plywood
+1 bom-7
+400 x 124 x 12 mm
+                       demo-plywood
+   4x REF 12.7
+            Crop limits are not physical edges. Outer: carcass side. Inner: drawer side. From C-C: FC-001.
+DETAIL J - RIGHT BOX / CARCASS SPACE | 1:1
+4x REF 12.7
+      EXPLODED ISOMETRIC | 1:5
+    4
+2
+Crop limits are not physical edges. Outer: carcass side. Inner: drawer side. From C-C: FC-001.
+5
+              1
+6
+  Presentation offsets only; 0 balloons unplaced; 0 unresolved visibility/overlap diagnostics.
+Qty 4 existing panel-layout equivalents; list quantities are per drawer. No fixing or machining details.
+3
+ PROJECT
+DRAWING TITLE
+DRAWING NUMBER
+DRAFTELM
+Drawer subassembly - qty 4
+DRF-CD-DS-001
+ REVISION UNITS SCALE
+PROJECTION / GA
+SHEET FORMAT
+A mm See individual views
+FIRST-ANGLE
+3/11 A1 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+APPROVAL: Not recorded
+Nominal only; finished/cutting sizes unverified.
+ISSUE DATE: Not recorded
+ 
+   DRAFTELM - manufacturing documentation
+CLOSED FRONT - CONTEXT REFERENCES | 1:10
+SECTION C-C - LOOKING DOWN (-Y) | 1:5
+             D
+                 Cut C-C looks down; enlarged references on FC sheets. D: FC-001; E: FC-001; F: FC-001; C-C: FC-001
+DETAIL D - FRONT GAP | 1:1
+Cut material hatched; uncut edges thin. I: DS-001; J: DS-001
+         REF 2
+3x REF 3
+REF 2
+Crop limits are not physical edges.
+Closed assembly; measured reveals / gaps. From FRONT: FC-001.
+Measured geometry; shared REF values link verified equal source relationships. No tolerances, datums or hardware installation specification. 0 functional annotation placements deferred on this sheet.
+Crop limits are not physical edges.
+Closed assembly; measured reveals / gaps. From FRONT: FC-001.
+Crop limits are not physical edges.
+Closed assembly; measured reveals / gaps. From FRONT: FC-001.
+F
+CC
+E
+J
+DETAIL E - LOWER LEFT REVEALS | 1:1
+DETAIL F - UPPER RIGHT REVEALS | 1:1
+4x REF 2
+I
+ 4x REF 2
+ PROJECT
+DRAWING TITLE
+DRAWING NUMBER
+DRAFTELM
+FC-001 - Contextual functional relationships
+DRF-CD-FC-001
+ REVISION UNITS SCALE
+PROJECTION / GA
+SHEET FORMAT
+A mm See individual views
+FIRST-ANGLE
+5/11 A1 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+APPROVAL: Not recorded
+Nominal only; finished/cutting sizes unverified.
+ISSUE DATE: Not recorded
+ 
+   DRAFTELM - manufacturing documentation
+Panel manufacturing schedule - preliminary
+Part number
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Description / occurrence
+Inset square-cut back chest/carcass/back BOM bom-3
+Carcass base chest/carcass/base BOM bom-1
+Carcass side chest/carcass/left BOM bom-2
+Carcass side chest/carcass/right BOM bom-2
+Carcass top chest/carcass/top BOM bom-1
+Drawer bottom chest/drawer-1/bottom BOM bom-6
+Drawer box front/rear chest/drawer-1/box-front BOM bom-8
+Separate drawer front chest/drawer-1/front BOM bom-9
+Drawer side chest/drawer-1/left BOM bom-7
+Drawer box front/rear chest/drawer-1/rear BOM bom-8
+Drawer side chest/drawer-1/right BOM bom-7
+Drawer bottom chest/drawer-2/bottom BOM bom-6
+Drawer box front/rear chest/drawer-2/box-front BOM bom-8
+Separate drawer front chest/drawer-2/front BOM bom-9
+Drawer side chest/drawer-2/left BOM bom-7
+Drawer box front/rear chest/drawer-2/rear BOM bom-8
+Drawer side chest/drawer-2/right BOM bom-7
+Drawer bottom chest/drawer-3/bottom BOM bom-6
+Drawer box front/rear chest/drawer-3/box-front BOM bom-8
+Separate drawer front chest/drawer-3/front BOM bom-9
+Drawer side chest/drawer-3/left BOM bom-7
+Drawer box front/rear chest/drawer-3/rear BOM bom-8
+Drawer side chest/drawer-3/right BOM bom-7
+Drawer bottom chest/drawer-4/bottom BOM bom-6
+Drawer box front/rear chest/drawer-4/box-front BOM bom-8
+Separate drawer front chest/drawer-4/front BOM bom-9
+Drawer side chest/drawer-4/left BOM bom-7
+Drawer box front/rear chest/drawer-4/rear BOM bom-8
+Drawer side chest/drawer-4/right BOM bom-7
+Qty L x W x T (mm)
+Material / code
+Grain direction
+Edge banding / treatments
+Finished dimensions
+Surface finish
+Manufacturing notes
+                           1 864 x 814 x 6
+1 900 x 500 x 18
+1 814 x 500 x 18
+1 814 x 500 x 18
+1 900 x 500 x 18
+1 838.6 x 400 x 6
+1 814.6 x 124 x 12
+1 896 x 209.25 x 18
+1 400 x 124 x 12
+1 814.6 x 124 x 12
+1 400 x 124 x 12
+1 838.6 x 400 x 6
+1 814.6 x 124 x 12
+1 896 x 209.25 x 18
+1 400 x 124 x 12
+1 814.6 x 124 x 12
+1 400 x 124 x 12
+1 838.6 x 400 x 6
+1 814.6 x 124 x 12
+1 896 x 209.25 x 18
+1 400 x 124 x 12
+1 814.6 x 124 x 12
+1 400 x 124 x 12
+1 838.6 x 400 x 6
+1 814.6 x 124 x 12
+1 896 x 209.25 x 18
+1 400 x 124 x 12
+1 814.6 x 124 x 12
+1 400 x 124 x 12
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-sheet; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+demo-plywood; Code: Not specified; Grade: Not specified [P]
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Not specified
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+Good face: Not specified Unverified / preliminary
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 P = provisional / unverified; V = supplied verification record only. No manufacturing or purchasing approval. Finished dimensions: Not specified.
+ PROJECT
+DRAWING TITLE
+DRAWING NUMBER
+DRAFTELM
+Panel manufacturing schedule - preliminary
+DRF-CD-MS-001
+ REVISION UNITS SCALE
+PROJECTION / GA
+SHEET FORMAT
+A mm Not to scale
+FIRST-ANGLE
+10/11 A1 landscape
+ PRELIMINARY - NOT FOR MANUFACTURE
+APPROVAL: Not recorded
+Nominal only; finished/cutting sizes unverified.
+ISSUE DATE: Not recorded
+ 

@@ -1,0 +1,75 @@
+{
+  "result": "PASS",
+  "cases": [
+    {
+      "case": "reference-a3",
+      "exactPreferencesAndProject": true,
+      "sourceBindingVersion": 1,
+      "pinnedDefinitions": 0,
+      "pages": 3,
+      "images": 0,
+      "attachment": "DRAFTELM-customer-source.json",
+      "viewIdentityPolicyMatchesManifest": true
+    },
+    {
+      "case": "reference-a4",
+      "exactPreferencesAndProject": true,
+      "sourceBindingVersion": 1,
+      "pinnedDefinitions": 0,
+      "pages": 3,
+      "images": 0,
+      "attachment": "DRAFTELM-customer-source.json",
+      "viewIdentityPolicyMatchesManifest": true
+    },
+    {
+      "case": "three-drawers",
+      "exactPreferencesAndProject": true,
+      "sourceBindingVersion": 1,
+      "pinnedDefinitions": 0,
+      "pages": 3,
+      "images": 0,
+      "attachment": "DRAFTELM-customer-source.json",
+      "viewIdentityPolicyMatchesManifest": true
+    },
+    {
+      "case": "five-drawers",
+      "exactPreferencesAndProject": true,
+      "sourceBindingVersion": 1,
+      "pinnedDefinitions": 0,
+      "pages": 3,
+      "images": 0,
+      "attachment": "DRAFTELM-customer-source.json",
+      "viewIdentityPolicyMatchesManifest": true
+    },
+    {
+      "case": "monochrome",
+      "exactPreferencesAndProject": true,
+      "sourceBindingVersion": 1,
+      "pinnedDefinitions": 0,
+      "pages": 3,
+      "images": 0,
+      "attachment": "DRAFTELM-customer-source.json",
+      "viewIdentityPolicyMatchesManifest": true
+    },
+    {
+      "case": "metadata",
+      "exactPreferencesAndProject": true,
+      "sourceBindingVersion": 1,
+      "pinnedDefinitions": 0,
+      "pages": 3,
+      "images": 0,
+      "attachment": "DRAFTELM-customer-source.json",
+      "viewIdentityPolicyMatchesManifest": true
+    },
+    {
+      "case": "applied-material",
+      "exactPreferencesAndProject": true,
+      "sourceBindingVersion": 1,
+      "pinnedDefinitions": 1,
+      "pages": 3,
+      "images": 0,
+      "attachment": "DRAFTELM-customer-source.json",
+      "viewIdentityPolicyMatchesManifest": true
+    }
+  ]
+}

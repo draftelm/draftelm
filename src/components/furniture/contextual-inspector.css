@@ -1,0 +1,69 @@
+/* Phase 8C.2: contextual presentation only; engineering editors retain their owners. */
+.unified-workspace .manufacturing-setup-zone:has(.contextual-component-inspector) { padding:12px; }
+.unified-workspace .manufacturing-setup-zone:has(.contextual-component-inspector) > .context-inspector-heading { margin-bottom:8px; }
+.unified-workspace .manufacturing-setup-zone:has(.contextual-component-inspector) [aria-label="Manufacturing information status"] { margin-bottom:8px; font-size:12px; }
+.unified-workspace .manufacturing-setup-zone:has(.contextual-component-inspector) [aria-label="Panel manufacturing properties"] { padding:0; border:none; background:transparent; }
+.inspector-selection-actions { display:flex; justify-content:flex-end; margin:0 0 8px; }
+.inspector-component-summary { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:start; gap:8px; margin-bottom:12px; }
+.inspector-component-summary h3 { font-size:15px; font-weight:650; line-height:1.4; }
+.inspector-component-summary p { margin-top:4px; font-size:12px; color:var(--ws-muted); }
+.inspector-draft-badge { padding:3px 7px; border:1px solid var(--ws-border); border-radius:5px; font-size:11px; background:var(--ws-surface-muted); color:var(--ws-ink); }
+.inspector-categories { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:5px; margin-bottom:12px; }
+.unified-workspace .inspector-categories button { display:flex; flex-direction:column; align-items:center; gap:4px; min-height:53px; padding:6px 3px; border:1px solid var(--ws-border); border-radius:6px; background:var(--ws-surface); color:var(--ws-muted); font-size:12px; line-height:1.3; }
+.unified-workspace .inspector-categories button[aria-selected=true] { color:#563785; background:var(--ws-manufacturing-tint); border-color:var(--ws-manufacturing); box-shadow:inset 0 -2px var(--ws-manufacturing); font-weight:650; }
+.inspector-category-content { min-width:0; }
+.inspector-category-content h4 { font-size:14px; font-weight:650; }
+.inspector-category-content p { font-size:12px; line-height:1.5; margin-top:8px; }
+.unified-workspace .inspector-property-editor > .rounded-xl { padding:12px; border-color:var(--ws-border); background:var(--ws-surface); }
+.inspector-physical-panel { padding:10px; background:var(--ws-surface-muted); border:1px solid var(--ws-border); border-radius:7px; margin-bottom:10px; }
+.inspector-face-controls { display:flex; flex-wrap:wrap; align-items:center; gap:5px; }
+.inspector-face-controls span { font-size:11px; color:var(--ws-muted); }
+.unified-workspace .inspector-face-controls button { padding:4px 8px; min-height:30px; font-size:12px; }
+.inspector-physical-panel > svg { max-height:180px; margin-top:6px; }
+.inspector-physical-panel label { display:block; margin-top:8px; font-size:12px; }
+.inspector-physical-panel label select { margin-top:4px; }
+.inspector-facts { margin:12px 0; }
+.inspector-facts dt { font-size:12px; color:var(--ws-muted); margin-top:10px; }
+.inspector-facts dd { font-size:14px; margin:3px 0; font-weight:500; }
+.inspector-product-facts { display:grid; gap:5px; margin-top:10px; }
+.inspector-product-facts > div { display:grid; grid-template-columns:minmax(100px,.9fr) minmax(0,1.1fr); gap:8px; font-size:12px; }
+.inspector-product-facts dt { color:var(--ws-muted); }
+.inspector-product-facts dd { overflow-wrap:anywhere; }
+.unified-workspace .inspector-advanced-link { margin-top:10px; font-size:12px; text-align:left; width:100%; }
+.inspector-diagnostic-link { width:100%; margin-top:8px; text-align:left; font-size:12px; }
+.inspector-proposal-actions { position:sticky; bottom:-12px; z-index:5; margin-top:12px; padding:8px 0 0; background:var(--ws-surface); border-top:1px solid var(--ws-border); }
+.inspector-proposal-actions > button { width:100%; margin-bottom:6px; text-align:left; font-size:12px; }
+.inspector-proposal-actions .manufacturing-workflow-bar { position:static; margin-bottom:0; }
+.unified-workspace .contextual-component-inspector [hidden] { display:none!important; }
+@media(max-width:540px) {
+ .inspector-categories { grid-template-columns:repeat(4,minmax(0,1fr)); }
+ .inspector-product-facts > div { grid-template-columns:minmax(100px,.9fr) minmax(0,1.1fr); }
+ .inspector-proposal-actions { bottom:-12px; }
+}
+.inspector-scope-choices { display:flex; flex-wrap:wrap; gap:5px; margin:0 0 6px; }
+.unified-workspace .inspector-scope-choices button { flex:1 1 130px; padding:5px 7px; font-size:12px; min-height:32px; }
+.unified-workspace .manufacturing-setup-zone:has(.contextual-component-inspector) > .context-inspector-heading { flex-wrap:wrap; gap:8px; }
+.unified-workspace .inspector-choose-component { margin-left:auto; font-size:12px; padding:5px 7px; }
+.unified-workspace .manufacturing-setup-zone:has(.contextual-component-inspector) [aria-label="Manufacturing information status"] { padding:6px 8px; }
+.inspector-physical-panel > svg { max-height:140px; }
+.inspector-categories { position:sticky; top:0; z-index:4; padding:5px 0; background:var(--ws-surface); }
+.inspector-proposal-actions [data-workflow-state="applied"] p,.inspector-proposal-actions [data-workflow-state="applied-unsaved"] p { display:none; }
+/* Compact identity leaves room for the selected editor, particularly on phones. */
+.inspector-component-summary { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; }
+.inspector-component-summary > div { min-width:0; }
+.inspector-component-summary h3 { font-size:14px; }
+.inspector-component-summary p { font-size:11px; }
+.inspector-physical-panel svg text { font-size:19px; }
+@media(max-width:760px) {
+ .contextual-component-inspector .inspector-categories button { min-height:44px; gap:2px; padding:4px 3px; }
+ .inspector-categories .workspace-icon { width:15px; height:15px; }
+ .manufacturing-setup-zone:has(.contextual-component-inspector) > .context-inspector-heading p { display:none; }
+ .inspector-component-summary { margin-bottom:8px; }
+}
+.inspector-category-navigation { position:sticky; top:0; z-index:4; background:var(--ws-surface); padding-top:3px; }
+.inspector-category-navigation .inspector-categories { position:static; }
+/* Native focus/scroll must leave controls between the retained heading and actions. */
+.unified-workspace #workspace-manufacturing-editor { scroll-padding-top:180px; scroll-padding-bottom:190px; }
+.inspector-category-content :is(input,button,select,textarea,summary) { scroll-margin-block:8px; }
+.inspector-physical-panel > svg[viewBox="0 0 520 350"] { max-height:210px; }
+.inspector-physical-panel > svg[viewBox="0 0 520 350"] text { font-size:22px; }

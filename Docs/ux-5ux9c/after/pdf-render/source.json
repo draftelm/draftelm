@@ -1,0 +1,8 @@
+{
+  "sourcePDF": "../../final-focused/reference-browser-first-angle.pdf",
+  "sourceSHA256": "84020d8db14be5d70e16dcbe31d94b7114ef46d042c04dcf7af3671667969d5e",
+  "buildId": "4LhRKjBDDpnHMzM-zwwW3",
+  "renderer": "CoreGraphics CGPDFDocument / PDFKit, 144 dpi",
+  "pages": 16,
+  "inspection": "All sixteen actual final Chrome PDF pages opened for review; see ../audit.md. No physical print or owner approval claimed."
+}
