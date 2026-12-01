@@ -9,7 +9,7 @@ import { emptyProcessConfiguration, effectiveProcessAssignment, parseProcessConf
 import { captureProcessDimensionInput } from "../process/calculations";
 import { calculateManufacturingDimensions } from "./engine";
 import { resolvePanelManufacturing } from "../variants";
-import { manufacturingFingerprint as fingerprint } from "../canonical";
+import { manufacturingFingerprint as fingerprint, equalManufacturingData } from "../canonical";
 
 export interface AppliedDimensionOccurrence {
   occurrenceId: string; quantity: number; sourceBomId: string; variantId: string;
@@ -20,6 +20,23 @@ export interface AppliedManufacturingProjection {
   policy: "applied-manufacturing-1"; projectId: string; engineeringRevision: string;
   sourceIdentity: string; occurrences: AppliedDimensionOccurrence[];
   variants: ManufacturingGroup[]; quantity: number; manufacturingReady: false;
+}
+// Factory-owned weak receipts: exact detached inputs, never a digest or revision-only
+// cache key. Collection of the projection releases its receipt. Deserialized or
+// caller-created projections have no receipt and require full recalculation.
+const projectionSources = new WeakMap<AppliedManufacturingProjection, {
+  source: FurnitureResult; document: PanelManufacturingDocument;
+  configuration: ProcessConfiguration; projectId: string;
+}>();
+export function verifyAppliedManufacturingProjection(source: FurnitureResult, document: PanelManufacturingDocument, configuration: ProcessConfiguration, projectId: string, projection: AppliedManufacturingProjection): AppliedManufacturingProjection {
+  const receipt = projectionSources.get(projection);
+  if (receipt) {
+    if (receipt.projectId !== projectId || !equalManufacturingData(receipt.source, source) || !equalManufacturingData(receipt.document, document) || !equalManufacturingData(receipt.configuration, configuration)) throw new Error("Stale applied manufacturing projection.");
+    return projection;
+  }
+  const current = createAppliedManufacturingProjection(source, document, configuration, projectId);
+  if (!equalManufacturingData(current, projection)) throw new Error("Stale or altered applied manufacturing projection.");
+  return current;
 }
 function freeze<T>(v: T): T { if (v && typeof v === "object") { Object.values(v).forEach(freeze); Object.freeze(v); } return v; }
 /** Complete compatibility plus the existing physical requirements partition.
@@ -66,5 +83,7 @@ export function createAppliedManufacturingProjection(source: FurnitureResult, do
   const ids = variants.flatMap(v=>v.componentIds), expected = source.components.filter(c=>c.kind==="panel");
   const quantity = occurrences.reduce((n,r)=>n+r.quantity,0);
   if (new Set(ids).size!==ids.length || ids.length!==expected.length || expected.some(p=>!ids.includes(p.id)) || variants.reduce((n,v)=>n+v.quantity,0)!==quantity || expected.reduce((n,p)=>n+p.quantity,0)!==quantity) throw new Error("Manufacturing partition lost or duplicated a physical panel.");
-  return freeze({policy:"applied-manufacturing-1",projectId,engineeringRevision:source.specificationRevision,sourceIdentity,occurrences,variants,quantity,manufacturingReady:false});
+  const projection: AppliedManufacturingProjection = freeze({policy:"applied-manufacturing-1",projectId,engineeringRevision:source.specificationRevision,sourceIdentity,occurrences,variants,quantity,manufacturingReady:false});
+  projectionSources.set(projection, structuredClone({source, document, configuration, projectId}));
+  return projection;
 }

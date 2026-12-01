@@ -13,7 +13,7 @@ export function renderPlanningEvidence(job: PlanningJob, result: PlanningResult,
   const stock = job.stocks.find(s => s.identity.id === sheet.stockId)!, region = usable(stock, job.settings);
   const scale = 640 / Math.max(stock.sheetU, stock.sheetV), offsetX = 24, offsetY = 150;
   const height = Math.max(850, offsetY + stock.sheetV * scale + 100, 240 + sheet.nodes.length * 17 + sheet.placements.length * 22);
-  const parts: string[] = [`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="${height}" viewBox="0 0 1200 ${height}" role="img" aria-label="Validated illustrative guillotine planning evidence">`,
+  const parts: string[] = [`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="${height}" viewBox="0 0 1200 ${height}" role="img" aria-label="Validated illustrative beam saw cutting optimisation evidence">`,
     '<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto"><path d="M0,0 L4,2 L0,4" fill="none" stroke="#143d62"/></marker></defs>',
     '<rect width="100%" height="100%" fill="#fff"/>', '<g font-family="sans-serif" fill="#162a3b">'];
   const text = (x: number, y: number, s: string, size = 13) => parts.push(`<text x="${x}" y="${y}" font-size="${size}">${escape(s)}</text>`);
@@ -49,7 +49,7 @@ export function renderPlanningEvidence(job: PlanningJob, result: PlanningResult,
     text(700, y, label, 10); y += 17;
   }
   text(24, offsetY + stock.sheetV * scale + 30, "Grey = residual (reuse unassessed); rust = internal kerf; pink = perimeter exclusion.");
-  text(24, offsetY + stock.sheetV * scale + 52, "Generic guillotine feasibility only. No machine program, postprocessor or production approval.");
+  text(24, offsetY + stock.sheetV * scale + 52, "Generic recursive straight-cut feasibility only. No machine program, postprocessor or production approval.");
   y += 15;
   for (const u of result.unplaced) { text(700, y, `Unplaced ${u.occurrenceId}: ${u.diagnostics.map(d => d.code).join(", ")}`, 10); y += 17; }
   parts.push("</g></svg>");

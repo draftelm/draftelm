@@ -6,9 +6,8 @@ import type { CatalogueReference } from "../catalogue";
 import type { DimensionBinding, DimensionsMm, PhysicalDimensionFrame, Requirement, VersionPin } from "./contracts";
 import type { AppliedManufacturingProjection } from "./applied";
 import type { NestingStockEvidence } from "./eligibility";
-import { createAppliedManufacturingProjection } from "./applied";
-import { equalManufacturingData } from "../canonical";
-import { assessNestingEligibility } from "./eligibility";
+import { verifyAppliedManufacturingProjection } from "./applied";
+import { describePlanningNestingBlockers } from "./eligibility";
 export interface PlanningCandidate {
   kind:"calculated-planning-candidate"; productionEligible:false; manufacturingReady:false;
   exactOccurrenceIds:[string]; quantity:number; variantId:string; binding:DimensionBinding;
@@ -30,8 +29,7 @@ export interface PlanningAssembly {
   machineRequirements:readonly string[];
 }
 export function assemblePlanningCandidates(source:FurnitureResult,document:PanelManufacturingDocument,config:ProcessConfiguration,projectId:string,projection:AppliedManufacturingProjection,stockByOccurrence:Record<string,Requirement<NestingStockEvidence>>={}):PlanningAssembly {
-  const current=createAppliedManufacturingProjection(source,document,config,projectId);
-  if(!equalManufacturingData(current,projection))throw new Error("Stale or altered applied dimension projection. Recompute from the current project before candidate assembly.");
+  const current=verifyAppliedManufacturingProjection(source,document,config,projectId,projection);
   const candidates:PlanningCandidate[]=[],excluded:PlanningAssembly["excluded"]=[];
   for(const o of current.occurrences){
     const {input:i,result:r}=o;
@@ -40,7 +38,7 @@ export function assemblePlanningCandidates(source:FurnitureResult,document:Panel
     }
     const record=document.panels.find(p=>p.componentId===o.occurrenceId)!;
     const stock=stockByOccurrence[o.occurrenceId]??{state:"missing",reason:"Exact stock identity/version, sheet dimensions and source are not supplied."};
-    const admission=assessNestingEligibility(r,i,i.binding,stock);
+    const admission={status:"blocked" as const,reasons:describePlanningNestingBlockers(r,i,stock)};
     const blockers=r.unresolved.filter(d=>d.code!=="unapproved-rule").map(d=>`${d.path}: ${d.message}`);
     if(record.stockOrientation.status==="unassigned")blockers.push("Explicit physical stock orientation is required before placement.");
     if(record.grainMatching.status==="unassigned"||record.grainMatching.value.kind==="specified")blockers.push("Grain matching/registration requirements need explicit layout support and review.");

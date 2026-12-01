@@ -1,0 +1,2735 @@
+{
+  "phase": "5N.1A.1",
+  "completed": "2026-12-01",
+  "timezone": "Europe/London",
+  "startingHead": "6bb3007",
+  "initialWorkingTree": "clean",
+  "earlierManufacturingCheckpoint": "96761c8",
+  "committed": false,
+  "pushed": false,
+  "terminology": {
+    "customerFacing": "Beam Saw / Panel Saw Cutting Optimisation",
+    "algorithm": "guillotine-separable recursive rectangular straight-cut partitions; not a physical guillotine machine",
+    "ownerSuppliedMdfKerfContextMm": [
+      3.0,
+      4.4
+    ],
+    "universalMachineSpecification": false,
+    "assumedProductionKerf": null,
+    "analyticalKerfsMm": [
+      0,
+      3,
+      3.2,
+      3.5,
+      4,
+      4.4,
+      6.25
+    ],
+    "activatedMaterialFamily": "rectangular-prefaced-mfc-1 only"
+  },
+  "environment": {
+    "node": "v24.18.0",
+    "platform": "darwin",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+    "logicalCpus": 12,
+    "totalMemory": 17179869184,
+    "freeMemory": 2188525568,
+    "execArgv": [
+      "--max-old-space-size=1024"
+    ],
+    "heapLimit": 1275068416
+  },
+  "benchmarks": {
+    "method": "Original fixtures and exact settings; three fresh sequential processes per successful final case. No concurrent task test/build/browser runs during timing trials. Host applications and OS pressure uncontrolled. Full pipeline matches historical capture/job/solve/current-validation scope; compact serialization/clone/expansion exercise separately timed. No same-process warm-run claim.",
+    "settings": {
+      "maxWork": 1000000,
+      "maxComponents": 1000,
+      "maxSheets": 1000,
+      "strategies": 8
+    },
+    "historical": {
+      "environment": {
+        "node": "v24.18.0",
+        "platform": "darwin",
+        "arch": "x64",
+        "cpu": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+        "logicalCpus": 12,
+        "memoryBytes": 17179869184
+      },
+      "method": "One final observed run per target, each in a fresh Node process. 11/29/100 used a 4096 MiB old-space cap; 500 required 6144 MiB after two 4096 MiB failures. No concurrent task build/browser/test execution. Other host applications were not controlled. Durations include actual applied engine capture and current-source validation; not capacity guarantees. End RSS is not peak memory.",
+      "cases": [
+        {
+          "targetComponents": 11,
+          "actualComponents": 11,
+          "assignmentMode": "exact-individual-assignments",
+          "nodeExecArgv": [
+            "--max-old-space-size=4096"
+          ],
+          "heapLimitBytes": 4496293888,
+          "captureMs": 1204.540811,
+          "jobPreparationMs": 702.4022649999999,
+          "solveWithCurrentRevalidationMs": 693.2290400000002,
+          "independentCurrentValidationMs": 715.4850819999997,
+          "totalMs": 3315.657198,
+          "metrics": {
+            "rawArea": 12960000,
+            "usableArea": 12960000,
+            "placedArea": 3811972.8,
+            "trimArea": 0,
+            "kerfArea": 50523,
+            "residualArea": 9097504.2,
+            "rawUtilisation": 0.2941337037037037,
+            "usableUtilisation": 0.2941337037037037,
+            "sheets": 3,
+            "placed": 11,
+            "unplaced": 0
+          },
+          "search": {
+            "strategy": "area/horizontal-first",
+            "attempted": 8,
+            "work": 390,
+            "limitReached": false,
+            "optimality": "not-proven"
+          },
+          "rssBytes": 493056000,
+          "validation": "PASS",
+          "trials": 1
+        },
+        {
+          "targetComponents": 29,
+          "actualComponents": 29,
+          "assignmentMode": "exact-individual-assignments",
+          "nodeExecArgv": [
+            "--max-old-space-size=4096"
+          ],
+          "heapLimitBytes": 4496293888,
+          "captureMs": 2709.7276399999996,
+          "jobPreparationMs": 1885.8853600000002,
+          "solveWithCurrentRevalidationMs": 1916.863695,
+          "independentCurrentValidationMs": 1740.3089819999996,
+          "totalMs": 8252.785677,
+          "metrics": {
+            "rawArea": 12960000,
+            "usableArea": 12960000,
+            "placedArea": 5713891.2,
+            "trimArea": 0,
+            "kerfArea": 112563.59999999999,
+            "residualArea": 7133545.199999999,
+            "rawUtilisation": 0.4408866666666667,
+            "usableUtilisation": 0.4408866666666667,
+            "sheets": 3,
+            "placed": 29,
+            "unplaced": 0
+          },
+          "search": {
+            "strategy": "area/vertical-first",
+            "attempted": 8,
+            "work": 1514,
+            "limitReached": false,
+            "optimality": "not-proven"
+          },
+          "rssBytes": 940273664,
+          "validation": "PASS",
+          "trials": 1
+        },
+        {
+          "targetComponents": 100,
+          "actualComponents": 100,
+          "assignmentMode": "explicit-shared-project-profile",
+          "nodeExecArgv": [
+            "--max-old-space-size=4096"
+          ],
+          "heapLimitBytes": 4496293888,
+          "captureMs": 6627.377794,
+          "jobPreparationMs": 5272.214059999999,
+          "solveWithCurrentRevalidationMs": 5493.147895000002,
+          "independentCurrentValidationMs": 5119.1696919999995,
+          "totalMs": 22511.909441,
+          "metrics": {
+            "rawArea": 21600000,
+            "usableArea": 21600000,
+            "placedArea": 19133635,
+            "trimArea": 0,
+            "kerfArea": 443801.25,
+            "residualArea": 2022563.75,
+            "rawUtilisation": 0.8858164351851852,
+            "usableUtilisation": 0.8858164351851852,
+            "sheets": 5,
+            "placed": 100,
+            "unplaced": 0
+          },
+          "search": {
+            "strategy": "physical-v/horizontal-first",
+            "attempted": 8,
+            "work": 72128,
+            "limitReached": false,
+            "optimality": "not-proven"
+          },
+          "rssBytes": 1060560896,
+          "validation": "PASS",
+          "trials": 1
+        },
+        {
+          "targetComponents": 500,
+          "actualComponents": 500,
+          "assignmentMode": "explicit-shared-project-profile",
+          "nodeExecArgv": [
+            "--max-old-space-size=6144"
+          ],
+          "heapLimitBytes": 6643777536,
+          "captureMs": 42750.157745000004,
+          "jobPreparationMs": 38521.999048,
+          "solveWithCurrentRevalidationMs": 42740.742621,
+          "independentCurrentValidationMs": 39388.18644600001,
+          "totalMs": 163401.08586,
+          "metrics": {
+            "rawArea": 112320000,
+            "usableArea": 112320000,
+            "placedArea": 94794995,
+            "trimArea": 0,
+            "kerfArea": 2242745.25,
+            "residualArea": 15282259.75,
+            "rawUtilisation": 0.8439725338319088,
+            "usableUtilisation": 0.8439725338319088,
+            "sheets": 26,
+            "placed": 500,
+            "unplaced": 0
+          },
+          "search": {
+            "strategy": "area/horizontal-first",
+            "attempted": 4,
+            "work": 1000000,
+            "limitReached": true,
+            "optimality": "not-proven"
+          },
+          "rssBytes": 4577107968,
+          "validation": "PASS",
+          "trials": 1
+        }
+      ],
+      "earlierFailedAttempts": [
+        {
+          "targetComponents": 500,
+          "status": "process-heap-limit",
+          "exitCode": 134,
+          "oldSpaceMiB": 4096,
+          "stage": "current-source revalidation during solve",
+          "usableLayoutExposed": false,
+          "log": {
+            "path": "/private/tmp/draftelm-5n1a/benchmark-500-initial-heap-failure.log",
+            "sha256": "22e2bcafbbae1e739caac422f672231af908c421ed7b795e51862aa73708de12"
+          }
+        },
+        {
+          "targetComponents": 500,
+          "status": "process-heap-limit",
+          "exitCode": 134,
+          "oldSpaceMiB": 4096,
+          "stage": "current-source revalidation during solve",
+          "usableLayoutExposed": false,
+          "log": {
+            "path": "/private/tmp/draftelm-5n1a/benchmark-500-after-release-heap-failure.log",
+            "sha256": "e3509064e73b7b11ffef678a038637a23b77ab06ea43f7ec0143f49ec834e596"
+          }
+        }
+      ]
+    },
+    "freshBefore11": [
+      {
+        "targetComponents": 11,
+        "actualComponents": 11,
+        "assignmentMode": "exact-individual-assignments",
+        "nodeExecArgv": [
+          "--max-old-space-size=2048",
+          "--cpu-prof",
+          "--cpu-prof-dir=/private/tmp/draftelm-5n1a1"
+        ],
+        "heapLimitBytes": 2348810240,
+        "captureMs": 1102.31198,
+        "jobPreparationMs": 743.8483620000002,
+        "solveWithCurrentRevalidationMs": 743.9778470000001,
+        "independentCurrentValidationMs": 730.6422189999998,
+        "totalMs": 3320.780408,
+        "metrics": {
+          "rawArea": 12960000,
+          "usableArea": 12960000,
+          "placedArea": 3811972.8,
+          "trimArea": 0,
+          "kerfArea": 50523,
+          "residualArea": 9097504.2,
+          "rawUtilisation": 0.2941337037037037,
+          "usableUtilisation": 0.2941337037037037,
+          "sheets": 3,
+          "placed": 11,
+          "unplaced": 0
+        },
+        "search": {
+          "strategy": "area/horizontal-first",
+          "attempted": 8,
+          "work": 390,
+          "limitReached": false,
+          "optimality": "not-proven"
+        },
+        "rssBytes": 497364992,
+        "validation": "PASS",
+        "trials": 1
+      }
+    ],
+    "freshBefore29": {
+      "totalMs": 8353.020118,
+      "captureMs": 2699.859583,
+      "jobMs": 1936.4806640000002,
+      "solveMs": 1941.7852809999995,
+      "acceptanceMs": 1774.8945899999999,
+      "memory": [
+        {
+          "stage": "start",
+          "rss": 39247872,
+          "heapTotal": 7843840,
+          "heapUsed": 5655272,
+          "external": 2031498,
+          "arrayBuffers": 137679,
+          "peakRssBytes": 39256064
+        },
+        {
+          "stage": "capture",
+          "rss": 518320128,
+          "heapTotal": 447651840,
+          "heapUsed": 322956264,
+          "external": 2031502,
+          "arrayBuffers": 137643,
+          "peakRssBytes": 554668032
+        },
+        {
+          "stage": "job",
+          "rss": 535543808,
+          "heapTotal": 444592128,
+          "heapUsed": 298637920,
+          "external": 2031502,
+          "arrayBuffers": 137643,
+          "peakRssBytes": 680108032
+        },
+        {
+          "stage": "solve",
+          "rss": 684650496,
+          "heapTotal": 597782528,
+          "heapUsed": 489367360,
+          "external": 2031502,
+          "arrayBuffers": 137643,
+          "peakRssBytes": 724779008
+        },
+        {
+          "stage": "acceptance",
+          "rss": 941793280,
+          "heapTotal": 856403968,
+          "heapUsed": 743388272,
+          "external": 2031502,
+          "arrayBuffers": 137643,
+          "peakRssBytes": 941793280
+        }
+      ],
+      "endingMemory": {
+        "rss": 941875200,
+        "heapTotal": 856403968,
+        "heapUsed": 743439112,
+        "external": 2031502,
+        "arrayBuffers": 137643
+      },
+      "peakRssBytes": 941875200,
+      "stages": {
+        "manufacturingFingerprint": {
+          "calls": 78690,
+          "inclusiveMs": 5320.134937999972,
+          "selfMs": 5320.134937999972
+        },
+        "calculateManufacturingDimensions": {
+          "calls": 406,
+          "inclusiveMs": 2763.481347000006,
+          "selfMs": 298.25729800000397
+        },
+        "createAppliedManufacturingProjection": {
+          "calls": 5,
+          "inclusiveMs": 4708.256656,
+          "selfMs": 1513.2492980000181
+        },
+        "equalManufacturingData": {
+          "calls": 6,
+          "inclusiveMs": 114.41495999999961,
+          "selfMs": 114.41495999999961
+        },
+        "assemblePlanningCandidates": {
+          "calls": 4,
+          "inclusiveMs": 5587.539129000001,
+          "selfMs": 36.43756200000007
+        },
+        "candidateDiagnostics": {
+          "calls": 348,
+          "inclusiveMs": 8.504860000002736,
+          "selfMs": 1.4994920000235652
+        },
+        "orientations": {
+          "calls": 609,
+          "inclusiveMs": 1.4104860000106783,
+          "selfMs": 1.4104860000106783
+        },
+        "createPlanningJob": {
+          "calls": 1,
+          "inclusiveMs": 1936.3562000000002,
+          "selfMs": 356.4689259999964
+        },
+        "assertCurrentPlanningJob": {
+          "calls": 2,
+          "inclusiveMs": 3549.1168129999996,
+          "selfMs": 628.4285919999975
+        },
+        "layoutMetrics": {
+          "calls": 8,
+          "inclusiveMs": 0.690746999998737,
+          "selfMs": 0.690746999998737
+        },
+        "sheetMetrics": {
+          "calls": 24,
+          "inclusiveMs": 0.26970299999902636,
+          "selfMs": 0.26970299999902636
+        },
+        "jobBinding": {
+          "calls": 9,
+          "inclusiveMs": 0.015601999999489635,
+          "selfMs": 0.015601999999489635
+        },
+        "validatePlanningResult": {
+          "calls": 8,
+          "inclusiveMs": 133.30601299999944,
+          "selfMs": 37.16363999999339
+        }
+      }
+    },
+    "after": {
+      "11": {
+        "trials": [
+          {
+            "count": 11,
+            "captureMs": 437.316623,
+            "jobMs": 183.85792800000002,
+            "solveMs": 52.594742999999994,
+            "acceptanceMs": 9.289300000000026,
+            "totalMs": 683.058594,
+            "metrics": {
+              "rawArea": 12960000,
+              "usableArea": 12960000,
+              "placedArea": 3811972.8,
+              "trimArea": 0,
+              "kerfArea": 50523,
+              "residualArea": 9097504.2,
+              "rawUtilisation": 0.2941337037037037,
+              "usableUtilisation": 0.2941337037037037,
+              "sheets": 3,
+              "placed": 11,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "area/horizontal-first",
+              "attempted": 8,
+              "work": 390,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "memory": [
+              {
+                "stage": "start",
+                "rss": 39653376,
+                "heapTotal": 8368128,
+                "heapUsed": 5749968,
+                "external": 2031498,
+                "arrayBuffers": 137679,
+                "peakRssBytes": 39657472
+              },
+              {
+                "stage": "capture",
+                "rss": 139194368,
+                "heapTotal": 128598016,
+                "heapUsed": 78655184,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 139198464
+              },
+              {
+                "stage": "job",
+                "rss": 168493056,
+                "heapTotal": 139534336,
+                "heapUsed": 76958856,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 177831936
+              },
+              {
+                "stage": "solve",
+                "rss": 195698688,
+                "heapTotal": 141893632,
+                "heapUsed": 75763968,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 195698688
+              },
+              {
+                "stage": "acceptance",
+                "rss": 195952640,
+                "heapTotal": 141893632,
+                "heapUsed": 89158784,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 195952640
+              }
+            ],
+            "endingMemory": {
+              "rss": 204664832,
+              "heapTotal": 222871552,
+              "heapUsed": 103200248,
+              "external": 2031502,
+              "arrayBuffers": 137643
+            },
+            "peakRssBytes": 222609408,
+            "transfer": {
+              "prepareMs": 70.0768129999999,
+              "jsonMs": 1.1651790000000801,
+              "structuredCloneMs": 4.798188999999979,
+              "expandMs": 181.03288499999996,
+              "jsonBytes": 119835,
+              "records": 1318
+            }
+          },
+          {
+            "count": 11,
+            "captureMs": 453.83527900000007,
+            "jobMs": 183.04996899999992,
+            "solveMs": 53.330310000000054,
+            "acceptanceMs": 9.254381999999964,
+            "totalMs": 699.46994,
+            "metrics": {
+              "rawArea": 12960000,
+              "usableArea": 12960000,
+              "placedArea": 3811972.8,
+              "trimArea": 0,
+              "kerfArea": 50523,
+              "residualArea": 9097504.2,
+              "rawUtilisation": 0.2941337037037037,
+              "usableUtilisation": 0.2941337037037037,
+              "sheets": 3,
+              "placed": 11,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "area/horizontal-first",
+              "attempted": 8,
+              "work": 390,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "memory": [
+              {
+                "stage": "start",
+                "rss": 39747584,
+                "heapTotal": 7843840,
+                "heapUsed": 5749968,
+                "external": 2031498,
+                "arrayBuffers": 137679,
+                "peakRssBytes": 39751680
+              },
+              {
+                "stage": "capture",
+                "rss": 138702848,
+                "heapTotal": 128598016,
+                "heapUsed": 78655184,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 138706944
+              },
+              {
+                "stage": "job",
+                "rss": 164835328,
+                "heapTotal": 139272192,
+                "heapUsed": 77019184,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 174174208
+              },
+              {
+                "stage": "solve",
+                "rss": 192851968,
+                "heapTotal": 141369344,
+                "heapUsed": 75859456,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 192851968
+              },
+              {
+                "stage": "acceptance",
+                "rss": 193015808,
+                "heapTotal": 141631488,
+                "heapUsed": 89259224,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 193015808
+              }
+            ],
+            "endingMemory": {
+              "rss": 203571200,
+              "heapTotal": 222871552,
+              "heapUsed": 103200248,
+              "external": 2031502,
+              "arrayBuffers": 137643
+            },
+            "peakRssBytes": 218005504,
+            "transfer": {
+              "prepareMs": 77.96536200000003,
+              "jsonMs": 1.2425190000000157,
+              "structuredCloneMs": 5.107710999999995,
+              "expandMs": 187.6176129999999,
+              "jsonBytes": 119835,
+              "records": 1318
+            }
+          },
+          {
+            "count": 11,
+            "captureMs": 423.01191400000005,
+            "jobMs": 177.34834399999994,
+            "solveMs": 51.75091700000007,
+            "acceptanceMs": 9.678061999999954,
+            "totalMs": 661.789237,
+            "metrics": {
+              "rawArea": 12960000,
+              "usableArea": 12960000,
+              "placedArea": 3811972.8,
+              "trimArea": 0,
+              "kerfArea": 50523,
+              "residualArea": 9097504.2,
+              "rawUtilisation": 0.2941337037037037,
+              "usableUtilisation": 0.2941337037037037,
+              "sheets": 3,
+              "placed": 11,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "area/horizontal-first",
+              "attempted": 8,
+              "work": 390,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "memory": [
+              {
+                "stage": "start",
+                "rss": 40124416,
+                "heapTotal": 10727424,
+                "heapUsed": 5448792,
+                "external": 2031498,
+                "arrayBuffers": 137679,
+                "peakRssBytes": 40124416
+              },
+              {
+                "stage": "capture",
+                "rss": 139468800,
+                "heapTotal": 128598016,
+                "heapUsed": 78655184,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 139472896
+              },
+              {
+                "stage": "job",
+                "rss": 165326848,
+                "heapTotal": 139272192,
+                "heapUsed": 77184312,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 174665728
+              },
+              {
+                "stage": "solve",
+                "rss": 193114112,
+                "heapTotal": 141369344,
+                "heapUsed": 75954896,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 193114112
+              },
+              {
+                "stage": "acceptance",
+                "rss": 193622016,
+                "heapTotal": 141369344,
+                "heapUsed": 89351032,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 193622016
+              }
+            ],
+            "endingMemory": {
+              "rss": 206381056,
+              "heapTotal": 222871552,
+              "heapUsed": 103200248,
+              "external": 2031502,
+              "arrayBuffers": 137643
+            },
+            "peakRssBytes": 220282880,
+            "transfer": {
+              "prepareMs": 69.2829989999999,
+              "jsonMs": 1.128669000000059,
+              "structuredCloneMs": 4.591985000000022,
+              "expandMs": 182.487214,
+              "jsonBytes": 119835,
+              "records": 1318
+            }
+          }
+        ],
+        "summary": {
+          "captureMs": 437.316623,
+          "jobMs": 183.04996899999992,
+          "solveMs": 52.594742999999994,
+          "acceptanceMs": 9.289300000000026,
+          "totalMs": 683.058594,
+          "peakRssBytes": 220282880,
+          "rangeMs": [
+            661.789237,
+            699.46994
+          ],
+          "pipelinePeakRssRangeBytes": [
+            193015808,
+            195952640
+          ],
+          "pipelineEndingRssRangeBytes": [
+            193015808,
+            195952640
+          ],
+          "representativeStrategyMeasurements": [
+            {
+              "stage": "cut-tree",
+              "strategy": 1,
+              "milliseconds": 0.6487160000000358
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 1,
+              "milliseconds": 0.30783699999972214
+            },
+            {
+              "stage": "strategy",
+              "strategy": 1,
+              "milliseconds": 2.224864000000025
+            },
+            {
+              "stage": "validation",
+              "strategy": 1,
+              "milliseconds": 6.769535000000019
+            },
+            {
+              "stage": "selection",
+              "strategy": 1,
+              "milliseconds": 0.000849000000016531
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 2,
+              "milliseconds": 0.2279039999999668
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 2,
+              "milliseconds": 0.0939619999999195
+            },
+            {
+              "stage": "strategy",
+              "strategy": 2,
+              "milliseconds": 0.726148999999964
+            },
+            {
+              "stage": "validation",
+              "strategy": 2,
+              "milliseconds": 4.281973999999991
+            },
+            {
+              "stage": "selection",
+              "strategy": 2,
+              "milliseconds": 0.1098859999999604
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 3,
+              "milliseconds": 0.19886899999971774
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 3,
+              "milliseconds": 0.07845999999995001
+            },
+            {
+              "stage": "strategy",
+              "strategy": 3,
+              "milliseconds": 0.5977570000000014
+            },
+            {
+              "stage": "validation",
+              "strategy": 3,
+              "milliseconds": 3.909289000000058
+            },
+            {
+              "stage": "selection",
+              "strategy": 3,
+              "milliseconds": 0.011580000000094515
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 4,
+              "milliseconds": 0.18750199999999495
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 4,
+              "milliseconds": 0.07862499999987449
+            },
+            {
+              "stage": "strategy",
+              "strategy": 4,
+              "milliseconds": 0.5308750000000373
+            },
+            {
+              "stage": "validation",
+              "strategy": 4,
+              "milliseconds": 4.077866999999969
+            },
+            {
+              "stage": "selection",
+              "strategy": 4,
+              "milliseconds": 0.010429999999928441
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 5,
+              "milliseconds": 0.1950939999998127
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 5,
+              "milliseconds": 0.07976200000018707
+            },
+            {
+              "stage": "strategy",
+              "strategy": 5,
+              "milliseconds": 0.5405850000000783
+            },
+            {
+              "stage": "validation",
+              "strategy": 5,
+              "milliseconds": 3.623719000000051
+            },
+            {
+              "stage": "selection",
+              "strategy": 5,
+              "milliseconds": 0.02894200000002911
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 6,
+              "milliseconds": 0.18569800000000214
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 6,
+              "milliseconds": 0.07420900000022357
+            },
+            {
+              "stage": "strategy",
+              "strategy": 6,
+              "milliseconds": 0.5205869999999777
+            },
+            {
+              "stage": "validation",
+              "strategy": 6,
+              "milliseconds": 3.549066000000039
+            },
+            {
+              "stage": "selection",
+              "strategy": 6,
+              "milliseconds": 0.022964999999999236
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 7,
+              "milliseconds": 0.20567600000026687
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 7,
+              "milliseconds": 0.07473399999992125
+            },
+            {
+              "stage": "strategy",
+              "strategy": 7,
+              "milliseconds": 0.5486410000000888
+            },
+            {
+              "stage": "validation",
+              "strategy": 7,
+              "milliseconds": 4.645526000000018
+            },
+            {
+              "stage": "selection",
+              "strategy": 7,
+              "milliseconds": 0.004301000000054955
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 8,
+              "milliseconds": 0.1383859999999686
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 8,
+              "milliseconds": 0.04930600000011509
+            },
+            {
+              "stage": "strategy",
+              "strategy": 8,
+              "milliseconds": 0.36672999999996136
+            },
+            {
+              "stage": "validation",
+              "strategy": 8,
+              "milliseconds": 3.5948909999999614
+            },
+            {
+              "stage": "selection",
+              "strategy": 8,
+              "milliseconds": 0.0049579999999878055
+            }
+          ]
+        }
+      },
+      "29": {
+        "trials": [
+          {
+            "count": 29,
+            "captureMs": 1056.756592,
+            "jobMs": 476.5202079999999,
+            "solveMs": 120.635043,
+            "acceptanceMs": 23.51132400000006,
+            "totalMs": 1677.423167,
+            "metrics": {
+              "rawArea": 12960000,
+              "usableArea": 12960000,
+              "placedArea": 5713891.2,
+              "trimArea": 0,
+              "kerfArea": 112563.59999999999,
+              "residualArea": 7133545.199999999,
+              "rawUtilisation": 0.4408866666666667,
+              "usableUtilisation": 0.4408866666666667,
+              "sheets": 3,
+              "placed": 29,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "area/vertical-first",
+              "attempted": 8,
+              "work": 1514,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "memory": [
+              {
+                "stage": "start",
+                "rss": 40263680,
+                "heapTotal": 10727424,
+                "heapUsed": 5439368,
+                "external": 2031498,
+                "arrayBuffers": 137679,
+                "peakRssBytes": 40267776
+              },
+              {
+                "stage": "capture",
+                "rss": 240611328,
+                "heapTotal": 253718528,
+                "heapUsed": 138132752,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 286318592
+              },
+              {
+                "stage": "job",
+                "rss": 295866368,
+                "heapTotal": 299634688,
+                "heapUsed": 168938960,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 321208320
+              },
+              {
+                "stage": "solve",
+                "rss": 354537472,
+                "heapTotal": 300158976,
+                "heapUsed": 181359040,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 354537472
+              },
+              {
+                "stage": "acceptance",
+                "rss": 355053568,
+                "heapTotal": 300158976,
+                "heapUsed": 215890792,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 355053568
+              }
+            ],
+            "endingMemory": {
+              "rss": 419471360,
+              "heapTotal": 366948352,
+              "heapUsed": 291063432,
+              "external": 2031502,
+              "arrayBuffers": 137643
+            },
+            "peakRssBytes": 419471360,
+            "transfer": {
+              "prepareMs": 205.96481400000016,
+              "jsonMs": 2.2517629999999826,
+              "structuredCloneMs": 8.29176799999982,
+              "expandMs": 511.7881319999999,
+              "jsonBytes": 216399,
+              "records": 2226
+            }
+          },
+          {
+            "count": 29,
+            "captureMs": 1042.8767420000001,
+            "jobMs": 468.7862789999999,
+            "solveMs": 113.45206699999994,
+            "acceptanceMs": 22.48863100000017,
+            "totalMs": 1647.6037190000002,
+            "metrics": {
+              "rawArea": 12960000,
+              "usableArea": 12960000,
+              "placedArea": 5713891.2,
+              "trimArea": 0,
+              "kerfArea": 112563.59999999999,
+              "residualArea": 7133545.199999999,
+              "rawUtilisation": 0.4408866666666667,
+              "usableUtilisation": 0.4408866666666667,
+              "sheets": 3,
+              "placed": 29,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "area/vertical-first",
+              "attempted": 8,
+              "work": 1514,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "memory": [
+              {
+                "stage": "start",
+                "rss": 39743488,
+                "heapTotal": 7843840,
+                "heapUsed": 5733304,
+                "external": 2031498,
+                "arrayBuffers": 137679,
+                "peakRssBytes": 39747584
+              },
+              {
+                "stage": "capture",
+                "rss": 242704384,
+                "heapTotal": 258338816,
+                "heapUsed": 146698904,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 278388736
+              },
+              {
+                "stage": "job",
+                "rss": 300978176,
+                "heapTotal": 301862912,
+                "heapUsed": 175855440,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 326320128
+              },
+              {
+                "stage": "solve",
+                "rss": 355205120,
+                "heapTotal": 301862912,
+                "heapUsed": 187943880,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 355205120
+              },
+              {
+                "stage": "acceptance",
+                "rss": 355614720,
+                "heapTotal": 301862912,
+                "heapUsed": 222481392,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 355614720
+              }
+            ],
+            "endingMemory": {
+              "rss": 390144000,
+              "heapTotal": 339709952,
+              "heapUsed": 242703376,
+              "external": 2031502,
+              "arrayBuffers": 137643
+            },
+            "peakRssBytes": 420687872,
+            "transfer": {
+              "prepareMs": 190.048904,
+              "jsonMs": 2.093177000000196,
+              "structuredCloneMs": 8.429974999999786,
+              "expandMs": 471.82828900000027,
+              "jsonBytes": 216399,
+              "records": 2226
+            }
+          },
+          {
+            "count": 29,
+            "captureMs": 1170.610757,
+            "jobMs": 564.227118,
+            "solveMs": 115.00295600000004,
+            "acceptanceMs": 24.418030000000044,
+            "totalMs": 1874.258861,
+            "metrics": {
+              "rawArea": 12960000,
+              "usableArea": 12960000,
+              "placedArea": 5713891.2,
+              "trimArea": 0,
+              "kerfArea": 112563.59999999999,
+              "residualArea": 7133545.199999999,
+              "rawUtilisation": 0.4408866666666667,
+              "usableUtilisation": 0.4408866666666667,
+              "sheets": 3,
+              "placed": 29,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "area/vertical-first",
+              "attempted": 8,
+              "work": 1514,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "memory": [
+              {
+                "stage": "start",
+                "rss": 40239104,
+                "heapTotal": 10465280,
+                "heapUsed": 5434984,
+                "external": 2031498,
+                "arrayBuffers": 137679,
+                "peakRssBytes": 40239104
+              },
+              {
+                "stage": "capture",
+                "rss": 266641408,
+                "heapTotal": 261042176,
+                "heapUsed": 149148488,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 297975808
+              },
+              {
+                "stage": "job",
+                "rss": 317014016,
+                "heapTotal": 303108096,
+                "heapUsed": 177216072,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 342355968
+              },
+              {
+                "stage": "solve",
+                "rss": 359071744,
+                "heapTotal": 303370240,
+                "heapUsed": 189489632,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 359071744
+              },
+              {
+                "stage": "acceptance",
+                "rss": 359505920,
+                "heapTotal": 303370240,
+                "heapUsed": 224024832,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 359505920
+              }
+            ],
+            "endingMemory": {
+              "rss": 392941568,
+              "heapTotal": 341217280,
+              "heapUsed": 244037600,
+              "external": 2031502,
+              "arrayBuffers": 137643
+            },
+            "peakRssBytes": 423796736,
+            "transfer": {
+              "prepareMs": 213.34244899999976,
+              "jsonMs": 2.402925000000323,
+              "structuredCloneMs": 8.969745999999759,
+              "expandMs": 493.89083100000016,
+              "jsonBytes": 216399,
+              "records": 2226
+            }
+          }
+        ],
+        "summary": {
+          "captureMs": 1056.756592,
+          "jobMs": 476.5202079999999,
+          "solveMs": 115.00295600000004,
+          "acceptanceMs": 23.51132400000006,
+          "totalMs": 1677.423167,
+          "peakRssBytes": 420687872,
+          "rangeMs": [
+            1647.6037190000002,
+            1874.258861
+          ],
+          "pipelinePeakRssRangeBytes": [
+            355053568,
+            359505920
+          ],
+          "pipelineEndingRssRangeBytes": [
+            355053568,
+            359505920
+          ],
+          "representativeStrategyMeasurements": [
+            {
+              "stage": "cut-tree",
+              "strategy": 1,
+              "milliseconds": 0.9408809999997629
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 1,
+              "milliseconds": 0.4737760000000435
+            },
+            {
+              "stage": "strategy",
+              "strategy": 1,
+              "milliseconds": 3.20135399999981
+            },
+            {
+              "stage": "validation",
+              "strategy": 1,
+              "milliseconds": 13.170726000000059
+            },
+            {
+              "stage": "selection",
+              "strategy": 1,
+              "milliseconds": 0.0007470000000466825
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 2,
+              "milliseconds": 0.4606120000012197
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 2,
+              "milliseconds": 0.1910089999998945
+            },
+            {
+              "stage": "strategy",
+              "strategy": 2,
+              "milliseconds": 1.3426140000001396
+            },
+            {
+              "stage": "validation",
+              "strategy": 2,
+              "milliseconds": 10.069340000000011
+            },
+            {
+              "stage": "selection",
+              "strategy": 2,
+              "milliseconds": 0.11738200000013421
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 3,
+              "milliseconds": 0.435577999999623
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 3,
+              "milliseconds": 0.1990980000007312
+            },
+            {
+              "stage": "strategy",
+              "strategy": 3,
+              "milliseconds": 1.3535870000000614
+            },
+            {
+              "stage": "validation",
+              "strategy": 3,
+              "milliseconds": 10.443242999999939
+            },
+            {
+              "stage": "selection",
+              "strategy": 3,
+              "milliseconds": 0.0149180000000797
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 4,
+              "milliseconds": 0.4391830000001846
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 4,
+              "milliseconds": 0.19976699999983794
+            },
+            {
+              "stage": "strategy",
+              "strategy": 4,
+              "milliseconds": 1.181677000000036
+            },
+            {
+              "stage": "validation",
+              "strategy": 4,
+              "milliseconds": 9.909339000000045
+            },
+            {
+              "stage": "selection",
+              "strategy": 4,
+              "milliseconds": 0.010459999999966385
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 5,
+              "milliseconds": 0.37952700000050754
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 5,
+              "milliseconds": 0.14292199999931654
+            },
+            {
+              "stage": "strategy",
+              "strategy": 5,
+              "milliseconds": 0.9301980000000185
+            },
+            {
+              "stage": "validation",
+              "strategy": 5,
+              "milliseconds": 7.426983000000064
+            },
+            {
+              "stage": "selection",
+              "strategy": 5,
+              "milliseconds": 0.016772000000173648
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 6,
+              "milliseconds": 0.3057760000003782
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 6,
+              "milliseconds": 0.11871099999962098
+            },
+            {
+              "stage": "strategy",
+              "strategy": 6,
+              "milliseconds": 0.821138000000019
+            },
+            {
+              "stage": "validation",
+              "strategy": 6,
+              "milliseconds": 6.705367000000024
+            },
+            {
+              "stage": "selection",
+              "strategy": 6,
+              "milliseconds": 0.03040699999996832
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 7,
+              "milliseconds": 0.3240350000005492
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 7,
+              "milliseconds": 0.12854099999981372
+            },
+            {
+              "stage": "strategy",
+              "strategy": 7,
+              "milliseconds": 0.7441510000001017
+            },
+            {
+              "stage": "validation",
+              "strategy": 7,
+              "milliseconds": 7.211281999999983
+            },
+            {
+              "stage": "selection",
+              "strategy": 7,
+              "milliseconds": 0.0031730000000607106
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 8,
+              "milliseconds": 0.31658199999901626
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 8,
+              "milliseconds": 0.12973700000065946
+            },
+            {
+              "stage": "strategy",
+              "strategy": 8,
+              "milliseconds": 0.7512650000001031
+            },
+            {
+              "stage": "validation",
+              "strategy": 8,
+              "milliseconds": 6.576054999999997
+            },
+            {
+              "stage": "selection",
+              "strategy": 8,
+              "milliseconds": 0.002464000000145461
+            }
+          ]
+        }
+      },
+      "100": {
+        "trials": [
+          {
+            "count": 100,
+            "captureMs": 2682.34033,
+            "jobMs": 1526.0505479999997,
+            "solveMs": 238.982121,
+            "acceptanceMs": 56.95043900000019,
+            "totalMs": 4504.323437999999,
+            "metrics": {
+              "rawArea": 21600000,
+              "usableArea": 21600000,
+              "placedArea": 19133635,
+              "trimArea": 0,
+              "kerfArea": 443801.25,
+              "residualArea": 2022563.75,
+              "rawUtilisation": 0.8858164351851852,
+              "usableUtilisation": 0.8858164351851852,
+              "sheets": 5,
+              "placed": 100,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "physical-v/horizontal-first",
+              "attempted": 8,
+              "work": 72128,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "memory": [
+              {
+                "stage": "start",
+                "rss": 40185856,
+                "heapTotal": 10465280,
+                "heapUsed": 5444568,
+                "external": 2031498,
+                "arrayBuffers": 137679,
+                "peakRssBytes": 40189952
+              },
+              {
+                "stage": "capture",
+                "rss": 443772928,
+                "heapTotal": 396120064,
+                "heapUsed": 310881040,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 443772928
+              },
+              {
+                "stage": "job",
+                "rss": 586121216,
+                "heapTotal": 484532224,
+                "heapUsed": 352299168,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 586223616
+              },
+              {
+                "stage": "solve",
+                "rss": 593104896,
+                "heapTotal": 484241408,
+                "heapUsed": 378728192,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 593870848
+              },
+              {
+                "stage": "acceptance",
+                "rss": 593584128,
+                "heapTotal": 484241408,
+                "heapUsed": 401677896,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 593870848
+              }
+            ],
+            "endingMemory": {
+              "rss": 575705088,
+              "heapTotal": 515317760,
+              "heapUsed": 428751872,
+              "external": 2031502,
+              "arrayBuffers": 137643
+            },
+            "peakRssBytes": 661676032,
+            "transfer": {
+              "prepareMs": 777.6478950000001,
+              "jsonMs": 5.405420000000049,
+              "structuredCloneMs": 24.704289000000244,
+              "expandMs": 1582.8428059999997,
+              "jsonBytes": 609629,
+              "records": 6136
+            }
+          },
+          {
+            "count": 100,
+            "captureMs": 2689.294008,
+            "jobMs": 1518.4759239999998,
+            "solveMs": 243.85456700000032,
+            "acceptanceMs": 55.25710100000015,
+            "totalMs": 4506.881600000001,
+            "metrics": {
+              "rawArea": 21600000,
+              "usableArea": 21600000,
+              "placedArea": 19133635,
+              "trimArea": 0,
+              "kerfArea": 443801.25,
+              "residualArea": 2022563.75,
+              "rawUtilisation": 0.8858164351851852,
+              "usableUtilisation": 0.8858164351851852,
+              "sheets": 5,
+              "placed": 100,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "physical-v/horizontal-first",
+              "attempted": 8,
+              "work": 72128,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "memory": [
+              {
+                "stage": "start",
+                "rss": 40165376,
+                "heapTotal": 10727424,
+                "heapUsed": 5450304,
+                "external": 2031498,
+                "arrayBuffers": 137679,
+                "peakRssBytes": 40169472
+              },
+              {
+                "stage": "capture",
+                "rss": 443019264,
+                "heapTotal": 396382208,
+                "heapUsed": 310923248,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 443019264
+              },
+              {
+                "stage": "job",
+                "rss": 584556544,
+                "heapTotal": 483221504,
+                "heapUsed": 352106088,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 584667136
+              },
+              {
+                "stage": "solve",
+                "rss": 591749120,
+                "heapTotal": 483454976,
+                "heapUsed": 378500064,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 592572416
+              },
+              {
+                "stage": "acceptance",
+                "rss": 592216064,
+                "heapTotal": 484241408,
+                "heapUsed": 401464904,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 592572416
+              }
+            ],
+            "endingMemory": {
+              "rss": 577531904,
+              "heapTotal": 515055616,
+              "heapUsed": 428504840,
+              "external": 2031502,
+              "arrayBuffers": 137643
+            },
+            "peakRssBytes": 662777856,
+            "transfer": {
+              "prepareMs": 799.2306580000004,
+              "jsonMs": 5.3710110000001805,
+              "structuredCloneMs": 25.200238999999783,
+              "expandMs": 1599.5309980000002,
+              "jsonBytes": 609629,
+              "records": 6136
+            }
+          },
+          {
+            "count": 100,
+            "captureMs": 2536.64689,
+            "jobMs": 1530.1263239999998,
+            "solveMs": 240.93311799999992,
+            "acceptanceMs": 55.46402600000056,
+            "totalMs": 4363.170358,
+            "metrics": {
+              "rawArea": 21600000,
+              "usableArea": 21600000,
+              "placedArea": 19133635,
+              "trimArea": 0,
+              "kerfArea": 443801.25,
+              "residualArea": 2022563.75,
+              "rawUtilisation": 0.8858164351851852,
+              "usableUtilisation": 0.8858164351851852,
+              "sheets": 5,
+              "placed": 100,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "physical-v/horizontal-first",
+              "attempted": 8,
+              "work": 72128,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "memory": [
+              {
+                "stage": "start",
+                "rss": 39489536,
+                "heapTotal": 7843840,
+                "heapUsed": 5750856,
+                "external": 2031498,
+                "arrayBuffers": 137679,
+                "peakRssBytes": 39489536
+              },
+              {
+                "stage": "capture",
+                "rss": 401326080,
+                "heapTotal": 354897920,
+                "heapUsed": 232969000,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 477544448
+              },
+              {
+                "stage": "job",
+                "rss": 503742464,
+                "heapTotal": 446799872,
+                "heapUsed": 342553360,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 551563264
+              },
+              {
+                "stage": "solve",
+                "rss": 512180224,
+                "heapTotal": 447033344,
+                "heapUsed": 367901720,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 551563264
+              },
+              {
+                "stage": "acceptance",
+                "rss": 513585152,
+                "heapTotal": 447033344,
+                "heapUsed": 324330792,
+                "external": 2031502,
+                "arrayBuffers": 137643,
+                "peakRssBytes": 551563264
+              }
+            ],
+            "endingMemory": {
+              "rss": 585564160,
+              "heapTotal": 516354048,
+              "heapUsed": 379116376,
+              "external": 2031502,
+              "arrayBuffers": 137643
+            },
+            "peakRssBytes": 585568256,
+            "transfer": {
+              "prepareMs": 745.9025790000005,
+              "jsonMs": 5.193750999999793,
+              "structuredCloneMs": 25.099777999999787,
+              "expandMs": 1659.5816430000004,
+              "jsonBytes": 609629,
+              "records": 6136
+            }
+          }
+        ],
+        "summary": {
+          "captureMs": 2682.34033,
+          "jobMs": 1526.0505479999997,
+          "solveMs": 240.93311799999992,
+          "acceptanceMs": 55.46402600000056,
+          "totalMs": 4504.323437999999,
+          "peakRssBytes": 661676032,
+          "rangeMs": [
+            4363.170358,
+            4506.881600000001
+          ],
+          "pipelinePeakRssRangeBytes": [
+            551563264,
+            593870848
+          ],
+          "pipelineEndingRssRangeBytes": [
+            513585152,
+            593584128
+          ],
+          "representativeStrategyMeasurements": [
+            {
+              "stage": "cut-tree",
+              "strategy": 1,
+              "milliseconds": 2.463065999999344
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 1,
+              "milliseconds": 0.8320100000000821
+            },
+            {
+              "stage": "strategy",
+              "strategy": 1,
+              "milliseconds": 7.458099999999831
+            },
+            {
+              "stage": "validation",
+              "strategy": 1,
+              "milliseconds": 24.68170000000009
+            },
+            {
+              "stage": "selection",
+              "strategy": 1,
+              "milliseconds": 0.0007169999998950516
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 2,
+              "milliseconds": 1.6734420000011596
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 2,
+              "milliseconds": 0.4931090000009135
+            },
+            {
+              "stage": "strategy",
+              "strategy": 2,
+              "milliseconds": 4.482312999999522
+            },
+            {
+              "stage": "validation",
+              "strategy": 2,
+              "milliseconds": 21.698225000000093
+            },
+            {
+              "stage": "selection",
+              "strategy": 2,
+              "milliseconds": 0.12629199999992125
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 3,
+              "milliseconds": 1.1878939999924114
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 3,
+              "milliseconds": 0.42120300000260613
+            },
+            {
+              "stage": "strategy",
+              "strategy": 3,
+              "milliseconds": 3.068242000000282
+            },
+            {
+              "stage": "validation",
+              "strategy": 3,
+              "milliseconds": 21.303469999999834
+            },
+            {
+              "stage": "selection",
+              "strategy": 3,
+              "milliseconds": 0.010365999999521591
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 4,
+              "milliseconds": 0.9656970000005458
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 4,
+              "milliseconds": 0.3840349999982209
+            },
+            {
+              "stage": "strategy",
+              "strategy": 4,
+              "milliseconds": 2.8057070000004387
+            },
+            {
+              "stage": "validation",
+              "strategy": 4,
+              "milliseconds": 19.833675000000767
+            },
+            {
+              "stage": "selection",
+              "strategy": 4,
+              "milliseconds": 0.011527999999998428
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 5,
+              "milliseconds": 0.9582509999954709
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 5,
+              "milliseconds": 0.3697810000012396
+            },
+            {
+              "stage": "strategy",
+              "strategy": 5,
+              "milliseconds": 2.4970350000003236
+            },
+            {
+              "stage": "validation",
+              "strategy": 5,
+              "milliseconds": 19.89961299999959
+            },
+            {
+              "stage": "selection",
+              "strategy": 5,
+              "milliseconds": 0.021660999999767228
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 6,
+              "milliseconds": 0.9826080000048023
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 6,
+              "milliseconds": 0.39645999999538617
+            },
+            {
+              "stage": "strategy",
+              "strategy": 6,
+              "milliseconds": 2.886757000000216
+            },
+            {
+              "stage": "validation",
+              "strategy": 6,
+              "milliseconds": 20.662688000000344
+            },
+            {
+              "stage": "selection",
+              "strategy": 6,
+              "milliseconds": 0.03142299999944953
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 7,
+              "milliseconds": 0.9724240000014106
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 7,
+              "milliseconds": 0.3759390000031999
+            },
+            {
+              "stage": "strategy",
+              "strategy": 7,
+              "milliseconds": 2.8795749999999316
+            },
+            {
+              "stage": "validation",
+              "strategy": 7,
+              "milliseconds": 19.754417000000103
+            },
+            {
+              "stage": "selection",
+              "strategy": 7,
+              "milliseconds": 0.011303000000225438
+            },
+            {
+              "stage": "cut-tree",
+              "strategy": 8,
+              "milliseconds": 0.9478409999983342
+            },
+            {
+              "stage": "materialisation",
+              "strategy": 8,
+              "milliseconds": 0.37051200000405515
+            },
+            {
+              "stage": "strategy",
+              "strategy": 8,
+              "milliseconds": 2.650144999999611
+            },
+            {
+              "stage": "validation",
+              "strategy": 8,
+              "milliseconds": 19.82015700000011
+            },
+            {
+              "stage": "selection",
+              "strategy": 8,
+              "milliseconds": 0.00798300000042218
+            }
+          ]
+        }
+      }
+    },
+    "after500": {
+      "status": "resource-limit-exceeded",
+      "oldSpaceMiB": 1024,
+      "validResult": false,
+      "baselineHighHeapReproductionSkipped": true,
+      "checkpoint": {
+        "lastCompletedStage": "start",
+        "memory": [
+          {
+            "stage": "start",
+            "rss": 40095744,
+            "heapTotal": 10727424,
+            "heapUsed": 5448280,
+            "external": 2031498,
+            "arrayBuffers": 137679,
+            "peakRssBytes": 40099840
+          }
+        ],
+        "atMs": 78.726803
+      },
+      "fatalLogPath": "/private/tmp/draftelm-5n1a1/final500.log",
+      "measuredPeakRssBytes": null
+    }
+  },
+  "profile": {
+    "method": "Inclusive/exclusive CommonJS export wrappers plus explicit solver hooks; same-module private calls may not be intercepted. Inclusive times overlap.",
+    "before29": {
+      "manufacturingFingerprint": {
+        "calls": 78690,
+        "inclusiveMs": 5320.134937999972,
+        "selfMs": 5320.134937999972
+      },
+      "calculateManufacturingDimensions": {
+        "calls": 406,
+        "inclusiveMs": 2763.481347000006,
+        "selfMs": 298.25729800000397
+      },
+      "createAppliedManufacturingProjection": {
+        "calls": 5,
+        "inclusiveMs": 4708.256656,
+        "selfMs": 1513.2492980000181
+      },
+      "equalManufacturingData": {
+        "calls": 6,
+        "inclusiveMs": 114.41495999999961,
+        "selfMs": 114.41495999999961
+      },
+      "assemblePlanningCandidates": {
+        "calls": 4,
+        "inclusiveMs": 5587.539129000001,
+        "selfMs": 36.43756200000007
+      },
+      "candidateDiagnostics": {
+        "calls": 348,
+        "inclusiveMs": 8.504860000002736,
+        "selfMs": 1.4994920000235652
+      },
+      "orientations": {
+        "calls": 609,
+        "inclusiveMs": 1.4104860000106783,
+        "selfMs": 1.4104860000106783
+      },
+      "createPlanningJob": {
+        "calls": 1,
+        "inclusiveMs": 1936.3562000000002,
+        "selfMs": 356.4689259999964
+      },
+      "assertCurrentPlanningJob": {
+        "calls": 2,
+        "inclusiveMs": 3549.1168129999996,
+        "selfMs": 628.4285919999975
+      },
+      "layoutMetrics": {
+        "calls": 8,
+        "inclusiveMs": 0.690746999998737,
+        "selfMs": 0.690746999998737
+      },
+      "sheetMetrics": {
+        "calls": 24,
+        "inclusiveMs": 0.26970299999902636,
+        "selfMs": 0.26970299999902636
+      },
+      "jobBinding": {
+        "calls": 9,
+        "inclusiveMs": 0.015601999999489635,
+        "selfMs": 0.015601999999489635
+      },
+      "validatePlanningResult": {
+        "calls": 8,
+        "inclusiveMs": 133.30601299999944,
+        "selfMs": 37.16363999999339
+      }
+    },
+    "after29": {
+      "manufacturingFingerprint": {
+        "calls": 13223,
+        "inclusiveMs": 661.3488050000069,
+        "selfMs": 661.3488050000069
+      },
+      "calculateManufacturingDimensions": {
+        "calls": 58,
+        "inclusiveMs": 419.4750929999998,
+        "selfMs": 51.91775699999744
+      },
+      "createAppliedManufacturingProjection": {
+        "calls": 1,
+        "inclusiveMs": 1064.05578,
+        "selfMs": 393.08683099999996
+      },
+      "equalManufacturingData": {
+        "calls": 1327,
+        "inclusiveMs": 67.81427699999904,
+        "selfMs": 67.81427699999904
+      },
+      "verifyAppliedManufacturingProjection": {
+        "calls": 4,
+        "inclusiveMs": 24.08439300000009,
+        "selfMs": 0.15809699999908844
+      },
+      "assemblePlanningCandidates": {
+        "calls": 2,
+        "inclusiveMs": 15.827225999999882,
+        "selfMs": 2.948850999999877
+      },
+      "candidateDiagnostics": {
+        "calls": 290,
+        "inclusiveMs": 10.713106000000835,
+        "selfMs": 1.7405909999997675
+      },
+      "orientations": {
+        "calls": 551,
+        "inclusiveMs": 1.2871139999990646,
+        "selfMs": 1.2871139999990646
+      },
+      "createPlanningJob": {
+        "calls": 1,
+        "inclusiveMs": 469.856849,
+        "selfMs": 456.9226700000013
+      },
+      "assertCurrentPlanningJob": {
+        "calls": 2,
+        "inclusiveMs": 43.26628300000016,
+        "selfMs": 0.11307200000010198
+      },
+      "jobBinding": {
+        "calls": 10,
+        "inclusiveMs": 0.01771599999983664,
+        "selfMs": 0.01771599999983664
+      },
+      "layoutMetrics": {
+        "calls": 8,
+        "inclusiveMs": 0.8078800000002957,
+        "selfMs": 0.8078800000002957
+      },
+      "sheetMetrics": {
+        "calls": 24,
+        "inclusiveMs": 0.28166700000019773,
+        "selfMs": 0.28166700000019773
+      },
+      "validatePlanningResult": {
+        "calls": 8,
+        "inclusiveMs": 73.268505,
+        "selfMs": 38.84023799999727
+      }
+    },
+    "after29Strategies": [
+      {
+        "stage": "cut-tree",
+        "strategy": 1,
+        "milliseconds": 0.965930000000526
+      },
+      {
+        "stage": "materialisation",
+        "strategy": 1,
+        "milliseconds": 0.44373499999983324
+      },
+      {
+        "stage": "strategy",
+        "strategy": 1,
+        "milliseconds": 3.1784560000000965
+      },
+      {
+        "stage": "validation",
+        "strategy": 1,
+        "milliseconds": 13.448405000000093
+      },
+      {
+        "stage": "selection",
+        "strategy": 1,
+        "milliseconds": 0.0005759999999099819
+      },
+      {
+        "stage": "cut-tree",
+        "strategy": 2,
+        "milliseconds": 0.4391930000008415
+      },
+      {
+        "stage": "materialisation",
+        "strategy": 2,
+        "milliseconds": 0.1856529999997747
+      },
+      {
+        "stage": "strategy",
+        "strategy": 2,
+        "milliseconds": 1.2884509999998954
+      },
+      {
+        "stage": "validation",
+        "strategy": 2,
+        "milliseconds": 10.183238999999958
+      },
+      {
+        "stage": "selection",
+        "strategy": 2,
+        "milliseconds": 0.1253030000000308
+      },
+      {
+        "stage": "cut-tree",
+        "strategy": 3,
+        "milliseconds": 0.5030659999997624
+      },
+      {
+        "stage": "materialisation",
+        "strategy": 3,
+        "milliseconds": 0.2300950000001194
+      },
+      {
+        "stage": "strategy",
+        "strategy": 3,
+        "milliseconds": 1.6009420000000318
+      },
+      {
+        "stage": "validation",
+        "strategy": 3,
+        "milliseconds": 10.604523999999856
+      },
+      {
+        "stage": "selection",
+        "strategy": 3,
+        "milliseconds": 0.013984000000164087
+      },
+      {
+        "stage": "cut-tree",
+        "strategy": 4,
+        "milliseconds": 0.4361730000002808
+      },
+      {
+        "stage": "materialisation",
+        "strategy": 4,
+        "milliseconds": 0.18740199999933793
+      },
+      {
+        "stage": "strategy",
+        "strategy": 4,
+        "milliseconds": 1.1513339999999062
+      },
+      {
+        "stage": "validation",
+        "strategy": 4,
+        "milliseconds": 10.129217000000153
+      },
+      {
+        "stage": "selection",
+        "strategy": 4,
+        "milliseconds": 0.012026000000105341
+      },
+      {
+        "stage": "cut-tree",
+        "strategy": 5,
+        "milliseconds": 0.33361999999988257
+      },
+      {
+        "stage": "materialisation",
+        "strategy": 5,
+        "milliseconds": 0.1336620000010953
+      },
+      {
+        "stage": "strategy",
+        "strategy": 5,
+        "milliseconds": 0.865195999999969
+      },
+      {
+        "stage": "validation",
+        "strategy": 5,
+        "milliseconds": 7.048759999999902
+      },
+      {
+        "stage": "selection",
+        "strategy": 5,
+        "milliseconds": 0.055634000000054584
+      },
+      {
+        "stage": "cut-tree",
+        "strategy": 6,
+        "milliseconds": 0.28575500000079046
+      },
+      {
+        "stage": "materialisation",
+        "strategy": 6,
+        "milliseconds": 0.11464999999930114
+      },
+      {
+        "stage": "strategy",
+        "strategy": 6,
+        "milliseconds": 0.7490690000001905
+      },
+      {
+        "stage": "validation",
+        "strategy": 6,
+        "milliseconds": 7.463644999999815
+      },
+      {
+        "stage": "selection",
+        "strategy": 6,
+        "milliseconds": 0.033805000000029395
+      },
+      {
+        "stage": "cut-tree",
+        "strategy": 7,
+        "milliseconds": 0.32563699999968776
+      },
+      {
+        "stage": "materialisation",
+        "strategy": 7,
+        "milliseconds": 0.13549100000045655
+      },
+      {
+        "stage": "strategy",
+        "strategy": 7,
+        "milliseconds": 0.7695020000001023
+      },
+      {
+        "stage": "validation",
+        "strategy": 7,
+        "milliseconds": 7.065415999999914
+      },
+      {
+        "stage": "selection",
+        "strategy": 7,
+        "milliseconds": 0.002576000000090062
+      },
+      {
+        "stage": "cut-tree",
+        "strategy": 8,
+        "milliseconds": 0.32230999999933374
+      },
+      {
+        "stage": "materialisation",
+        "strategy": 8,
+        "milliseconds": 0.12371400000074573
+      },
+      {
+        "stage": "strategy",
+        "strategy": 8,
+        "milliseconds": 0.7866070000000036
+      },
+      {
+        "stage": "validation",
+        "strategy": 8,
+        "milliseconds": 7.3471370000002025
+      },
+      {
+        "stage": "selection",
+        "strategy": 8,
+        "milliseconds": 0.0027340000001458975
+      }
+    ],
+    "legacySerialized100ExampleBytes": {
+      "input": 478062,
+      "result": 1136315,
+      "inputFingerprint": 717575,
+      "variantFingerprint": 723453
+    },
+    "remainingBottleneck": "Expanded legacy per-occurrence canonical input and unresolved variant fingerprint strings still embed repeated escaped project/source records. A 500-panel capture exceeds the deliberate 1 GiB old-space cap."
+  },
+  "cache": {
+    "ownership": "Factory-owned WeakMap receipts for frozen projections/jobs",
+    "key": "Exact detached complete applied source/document/process/project inputs; stock/settings/reviews/exclusions separately compared for jobs",
+    "lifecycle": "Receipt collected with projection/job, no unbounded global cache",
+    "importedProjection": "Recalculate and compare",
+    "trustedProductionAdapter": "Retains independent recalculation; planning explanatory helper cannot mint trusted items"
+  },
+  "compact": {
+    "protocol": 1,
+    "format": "Immutable finite-JSON record DAG, stable object keys, exact JSON-valued strings, indexed candidate evidence in results",
+    "maxRecords": 250000,
+    "maxDepth": 80,
+    "maxEstimatedExpandedBytes": 268435456,
+    "hash": "Existing four noncryptographic 32-bit FNV-style lanes over canonical UTF-16 JSON; exact stream-equivalent candidate refs; preparation binding over canonical compact capture",
+    "approvalAuthority": false,
+    "sourceChecks": "Exact full-data comparison, never digest alone"
+  },
+  "worker": {
+    "preferred": "PreparedPlanningClient",
+    "execution": "One active worker; preparation/solve then terminate; fresh worker reconstructs authoritative demand and independently validates submitted job/result; main owner rechecks exact applied capture",
+    "cancel": "Worker termination, reject cancelled promise, no partial publication",
+    "replacement": "Terminate/reject old job; active-owner and unique job checks reject late callbacks",
+    "progress": "Preparation, actual strategy/work counts, candidate independent validation, selection, source acceptance; no percentage",
+    "fallback": "No synchronous fallback",
+    "timeoutPerStageMs": 120000,
+    "browserMaxPhysicalPanels": 100,
+    "pureNodeCapsChanged": false,
+    "lifecycle": [
+      "cancel",
+      "replacement",
+      "completion",
+      "failure",
+      "New/Open invalidate",
+      "workspace unmount dispose",
+      "pagehide",
+      "initialization failure"
+    ],
+    "mainThreadCurrency": "Current applied-only getter; excludes drafts and viewer XYZ offsets"
+  },
+  "verification": {
+    "typescript": "PASS",
+    "lint": "PASS --max-warnings=0",
+    "webpack": "PASS",
+    "buildId": "Xjo2vTc_he8QS5TtgRgm0",
+    "automated": {
+      "tests": 1621,
+      "passed": 1621,
+      "failures": 0,
+      "additionalAgainst1564": 57
+    },
+    "browser": {
+      "version": "158.0.8127.89",
+      "workerGroups": 12,
+      "checks": [
+        "1440: production worker startup, actual applied-demand optimisation, independent rebuilt-source acceptance, progress, interaction and heartbeat",
+        "Actual active 100-component strategy cancellation terminates worker and accepts no partial result",
+        "Applied saw-setting change during actual execution rejects late result",
+        "Replacement job releases previous worker and only replacement completes",
+        "Actual independent acceptance worker rejects corrupted returned layout",
+        "Malformed real worker request produces structured execution failure and cleanup",
+        "Worker initialization unavailable is explicit, with no synchronous fallback",
+        "Three repeated real jobs release all worker instances",
+        "100-component actual production browser solve and independent acceptance complete",
+        "Browser 100-panel resource envelope refuses 500-panel demand before starting optimisation",
+        "Disposed owner cannot restart a worker",
+        "390: production worker startup, actual applied-demand optimisation, independent rebuilt-source acceptance, progress, interaction and heartbeat"
+      ],
+      "runs": [
+        {
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "timings": {
+            "synchronousStartMs": 33.5,
+            "firstStrategyMs": 1672,
+            "acceptancePresentationMs": 0.10000002384185791,
+            "totalMs": 4080.100000023842
+          },
+          "summary": {
+            "metrics": {
+              "rawArea": 12960000,
+              "usableArea": 12960000,
+              "placedArea": 5713891.2,
+              "trimArea": 0,
+              "kerfArea": 112563.59999999999,
+              "residualArea": 7133545.199999999,
+              "rawUtilisation": 0.4408866666666667,
+              "usableUtilisation": 0.4408866666666667,
+              "sheets": 3,
+              "placed": 29,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "area/vertical-first",
+              "attempted": 8,
+              "work": 1514,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "reconciliation": {
+              "total": 29,
+              "included": 29,
+              "blocked": 0,
+              "excluded": 0,
+              "placed": 29,
+              "unplaced": 0
+            },
+            "productionEligible": false,
+            "manufacturingReady": false,
+            "records": 2226
+          },
+          "heartbeat": {
+            "transfer-preparation": {
+              "samples": 4,
+              "maximumGapMs": 36.200000047683716,
+              "medianGapMs": 21.349999964237213
+            },
+            "preparation": {
+              "samples": 99,
+              "maximumGapMs": 17,
+              "medianGapMs": 15.900000035762787
+            },
+            "validation": {
+              "samples": 5,
+              "maximumGapMs": 16.69999998807907,
+              "medianGapMs": 16.600000023841858
+            },
+            "completed": {
+              "samples": 16,
+              "maximumGapMs": 35.5,
+              "medianGapMs": 15.849999964237213
+            },
+            "acceptance": {
+              "samples": 128,
+              "maximumGapMs": 17.399999976158142,
+              "medianGapMs": 16.0
+            }
+          },
+          "maximumGapMs": 36.200000047683716,
+          "longTasks": [],
+          "mainThreadHeapSnapshot": {
+            "usedSize": 8989972,
+            "totalSize": 17702912,
+            "embedderHeapUsedSize": 4512800,
+            "backingStorageSize": 580454
+          },
+          "workers": {
+            "created": 3,
+            "terminated": 3,
+            "active": 0,
+            "maxActive": 1
+          },
+          "fixturePreparation": {
+            "timings": {
+              "fixtureMs": 65.20000004768372
+            },
+            "maxGapMs": 16.19999998807907,
+            "longTasks": []
+          }
+        },
+        {
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "timings": {
+            "synchronousStartMs": 33,
+            "firstStrategyMs": 4310.5,
+            "acceptancePresentationMs": 0.09999996423721313,
+            "totalMs": 11072.199999988079
+          },
+          "summary": {
+            "metrics": {
+              "rawArea": 21600000,
+              "usableArea": 21600000,
+              "placedArea": 19133635,
+              "trimArea": 0,
+              "kerfArea": 443801.25,
+              "residualArea": 2022563.75,
+              "rawUtilisation": 0.8858164351851852,
+              "usableUtilisation": 0.8858164351851852,
+              "sheets": 5,
+              "placed": 100,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "physical-v/horizontal-first",
+              "attempted": 8,
+              "work": 72128,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "reconciliation": {
+              "total": 100,
+              "included": 100,
+              "blocked": 0,
+              "excluded": 0,
+              "placed": 100,
+              "unplaced": 0
+            },
+            "productionEligible": false,
+            "manufacturingReady": false,
+            "records": 6136
+          },
+          "heartbeat": {
+            "transfer-preparation": {
+              "samples": 4,
+              "maximumGapMs": 41.09999996423721,
+              "medianGapMs": 14.5
+            },
+            "preparation": {
+              "samples": 264,
+              "maximumGapMs": 17.5,
+              "medianGapMs": 15.900000035762787
+            },
+            "strategy": {
+              "samples": 1,
+              "maximumGapMs": 15.400000035762787,
+              "medianGapMs": 15.400000035762787
+            },
+            "validation": {
+              "samples": 10,
+              "maximumGapMs": 17.399999976158142,
+              "medianGapMs": 16.19999998807907
+            },
+            "selection": {
+              "samples": 1,
+              "maximumGapMs": 16.899999976158142,
+              "medianGapMs": 16.899999976158142
+            },
+            "completed": {
+              "samples": 62,
+              "maximumGapMs": 33.69999998807907,
+              "medianGapMs": 16.0
+            },
+            "acceptance": {
+              "samples": 347,
+              "maximumGapMs": 18.599999964237213,
+              "medianGapMs": 16
+            }
+          },
+          "maximumGapMs": 41.09999996423721,
+          "longTasks": [],
+          "mainThreadHeapSnapshot": {
+            "usedSize": 14878436,
+            "totalSize": 46800896,
+            "embedderHeapUsedSize": 1615992,
+            "backingStorageSize": 580851
+          },
+          "workers": {
+            "created": 23,
+            "terminated": 23,
+            "active": 0,
+            "maxActive": 1
+          },
+          "fixturePreparation": {
+            "timings": {
+              "synchronousStartMs": 12.900000035762787,
+              "firstStrategyMs": 672.3000000119209,
+              "acceptancePresentationMs": 0.10000002384185791,
+              "totalMs": 1773.1000000238419,
+              "fixtureMs": 48.39999997615814
+            },
+            "maxGapMs": 16.799999952316284,
+            "longTasks": []
+          }
+        },
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "timings": {
+            "synchronousStartMs": 22.19999998807907,
+            "firstStrategyMs": 697.3000000119209,
+            "acceptancePresentationMs": 0.10000002384185791,
+            "totalMs": 1652
+          },
+          "summary": {
+            "metrics": {
+              "rawArea": 12960000,
+              "usableArea": 12960000,
+              "placedArea": 3811972.8,
+              "trimArea": 0,
+              "kerfArea": 50523,
+              "residualArea": 9097504.2,
+              "rawUtilisation": 0.2941337037037037,
+              "usableUtilisation": 0.2941337037037037,
+              "sheets": 3,
+              "placed": 11,
+              "unplaced": 0
+            },
+            "search": {
+              "strategy": "area/horizontal-first",
+              "attempted": 8,
+              "work": 390,
+              "limitReached": false,
+              "optimality": "not-proven"
+            },
+            "reconciliation": {
+              "total": 11,
+              "included": 11,
+              "blocked": 0,
+              "excluded": 0,
+              "placed": 11,
+              "unplaced": 0
+            },
+            "productionEligible": false,
+            "manufacturingReady": false,
+            "records": 1318
+          },
+          "heartbeat": {
+            "transfer-preparation": {
+              "samples": 3,
+              "maximumGapMs": 31.100000023841858,
+              "medianGapMs": 18.69999998807907
+            },
+            "preparation": {
+              "samples": 40,
+              "maximumGapMs": 17.5,
+              "medianGapMs": 15.800000011920929
+            },
+            "strategy": {
+              "samples": 1,
+              "maximumGapMs": 15.5,
+              "medianGapMs": 15.5
+            },
+            "validation": {
+              "samples": 1,
+              "maximumGapMs": 16.30000001192093,
+              "medianGapMs": 16.30000001192093
+            },
+            "completed": {
+              "samples": 8,
+              "maximumGapMs": 16.599999964237213,
+              "medianGapMs": 16.0
+            },
+            "acceptance": {
+              "samples": 49,
+              "maximumGapMs": 17.30000001192093,
+              "medianGapMs": 15.900000035762787
+            }
+          },
+          "maximumGapMs": 31.100000023841858,
+          "longTasks": [],
+          "mainThreadHeapSnapshot": {
+            "usedSize": 8901228,
+            "totalSize": 15867904,
+            "embedderHeapUsedSize": 3154552,
+            "backingStorageSize": 579995
+          },
+          "workers": {
+            "created": 3,
+            "terminated": 3,
+            "active": 0,
+            "maxActive": 1
+          },
+          "fixturePreparation": {
+            "timings": {
+              "fixtureMs": 49
+            },
+            "maxGapMs": 16.80000001192093,
+            "longTasks": []
+          }
+        }
+      ],
+      "errors": [],
+      "consoleErrors": [],
+      "networkErrors": [],
+      "wholeBrowserPeakMemory": "Not measured; CDP main-thread heap snapshots exclude worker/process peaks.",
+      "mobile": "Desktop Chrome viewport emulation only"
+    },
+    "existingWorkflows": {
+      "buildId": "Xjo2vTc_he8QS5TtgRgm0",
+      "groups": 17,
+      "checks": [
+        "Inspector exposes exact applied finished/prepared/blank U/V/T and non-production status",
+        "Compact BOM has accessible manufacturing details and exact occurrence selection",
+        "Conservative applied variants preserve all 29 exact physical identities",
+        "BOM selected details and existing schedule show the identical applied stages",
+        "Dimension blockers retain exact-occurrence process navigation and trusted approval boundary",
+        "Draft override leaves applied outputs unchanged; reviewed Apply recomputes the shared source",
+        "Process Undo/Restore recomputes the appropriate applied results",
+        "Save/Open retains pins and recomputes stage results without serializing derived dimensions",
+        "Workshop: exact occurrence component map, stage-labelled information and actual exported PDF",
+        "Detailed Engineering: exact occurrence component map, stage-labelled information and actual exported PDF",
+        "Actual Customer CD-001/002/003, A4 monochrome, notes and PDF remain available without internal process information",
+        "1440px: inspector, compact BOM, linked selected details, readable controls and one retained WebGL context",
+        "1024px: inspector, compact BOM, linked selected details, readable controls and one retained WebGL context",
+        "390px: inspector, compact BOM, linked selected details, readable controls and one retained WebGL context",
+        "Case A: 4 drawers and non-default cabinet dimensions show consistent applied sizes",
+        "Case B: 3 drawers and non-default cabinet dimensions show consistent applied sizes",
+        "Case C: 5 drawers and non-default cabinet dimensions show consistent applied sizes"
+      ],
+      "captures": 27,
+      "errors": [],
+      "consoleErrors": [],
+      "networkErrors": [],
+      "result": "PASS"
+    },
+    "layoutQuality": [
+      {
+        "file": "analytical-grid-result.json",
+        "byteIdentical": true,
+        "sha256": "32cecb03a719ec9e26edd881d35deb4777f814c08fd6802eaad0cf6e9d611d53"
+      },
+      {
+        "file": "configured-reference-result.json",
+        "byteIdentical": true,
+        "sha256": "1b403a53edf747c197a8c508f4423107e1017e577dd95f999d6481f4d075c732"
+      },
+      {
+        "file": "grain-and-oversize-result.json",
+        "byteIdentical": true,
+        "sha256": "f5b34900a1e75395138ff844af1b4cc445ac9ce4139b23662dcad88ad59a14ac"
+      },
+      {
+        "file": "partial-reference-result.json",
+        "byteIdentical": true,
+        "sha256": "b1c74aac8b095beb04ccc47b993a457c1e07d7f1233d0ac21ea2cc0aa587d7d2"
+      },
+      {
+        "file": "unresolved-reference-result.json",
+        "byteIdentical": true,
+        "sha256": "dba131516b009be2dedb9255cf3803bd6790fdae065e8f623740658f671dcd03"
+      }
+    ],
+    "benchmarkMetricsMatchHistorical": {
+      "counts": [
+        11,
+        29,
+        100
+      ],
+      "match": true,
+      "after500": "No accepted result under the resource cap"
+    },
+    "drawingFixturesChanged": false,
+    "furnitureDrawingProjectOrExistingUiSourcesChanged": false
+  },
+  "limits": [
+    "Browser maximum 100 physical panels, including blocked demand; representative fixtures only, no physical-mobile capacity qualification.",
+    "500-panel current expanded provenance exceeds a 1 GiB old-space cap; historical successful baseline ending RSS was not a measured peak.",
+    "Main-thread heap observations are snapshots, not whole-browser or worker peak memory.",
+    "Generic recursive straight-cut feasibility cannot certify machine clamps, pressure beam, minimum strips, permitted recuts, handling or a controller program.",
+    "No trusted manufacturing approval, production exports, MDF process activation or machine profiles."
+  ],
+  "planningOnly": true,
+  "productionEligible": false,
+  "manufacturingReady": false,
+  "next": "Phase 5N.1B Visual Beam Saw Sheet Nester within the measured operating envelope; wire applied lifecycle/getters and retain one existing WebGL context.",
+  "evidenceOutsideGit": "/private/tmp/draftelm-5n1a1",
+  "regeneration": "See Docs/5n1a1-sheet-optimisation-performance.md and scripts/benchmark-sheet-performance.mjs, check-sheet-workers.mjs, check-manufacturing-outputs.mjs"
+}

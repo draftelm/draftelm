@@ -1,11 +1,12 @@
 import type { FurnitureResult } from "../../furniture";
 import type { PanelManufacturingDocument } from "../types";
 import type { ProcessConfiguration } from "../process/assignments";
+import { verifyAppliedManufacturingProjection } from "../dimensions/applied";
 import type { AppliedManufacturingProjection } from "../dimensions/applied";
 import { assemblePlanningCandidates } from "../dimensions/planning";
 import { catalogueReferenceIssues } from "../catalogue";
 import { manufacturingFingerprint as fingerprint, compareManufacturingText as compare, equalManufacturingData } from "../canonical";
-import { dimensionReference } from "../dimensions/references";
+import { dimensionReference, canonicalDimensionReference } from "../dimensions/references";
 import { SOLVER_VERSION, PlanningInputError } from "./contracts";
 import type { Diagnostic, PlanningConstraintReview, PlanningJob, PlanningSettings, PlanningStock } from "./contracts";
 import { candidateDiagnostics, diagnostic, orientations, usable } from "./constraints";
@@ -22,8 +23,19 @@ const text = (v: unknown): v is string => typeof v === "string" && !!v.trim();
 // Only internally captured, recursively frozen jobs enter this cache. Mutable or
 // deserialized jobs always recompute; cached values never hide an input edit.
 const frozenBindings = new WeakMap<PlanningJob, string>();
-function freeze<T>(value: T): T {
-  if (value && typeof value === "object" && !Object.isFrozen(value)) { Object.values(value).forEach(freeze); Object.freeze(value); }
+const jobInputs = new WeakMap<PlanningJob, Pick<PlanningJobInputs, "projection" | "projectId" | "stocks" | "settings" | "reviews" | "exclusions">>();
+/** Detach/freeze an imported capture only after recomputing its consistency
+ * binding. This conveys no live-source knowledge and no production authority. */
+export function sealPlanningJob(job: PlanningJob): PlanningJob {
+  if (job.binding !== jobBinding(job)) throw new Error("Invalid planning capture binding.");
+  freeze(job);
+  frozenBindings.set(job, job.binding);
+  return job;
+}
+function freeze<T>(value: T, seen=new WeakSet<object>()): T {
+  if (value && typeof value === "object" && !seen.has(value)) {
+    seen.add(value);Object.values(value).forEach(child=>freeze(child,seen));Object.freeze(value);
+  }
   return value;
 }
 function sourceValid(s: PlanningStock["provenance"]) { return s && text(s.reference) && text(s.revision) && ["manufacturer-product-property", "company-process-setting", "project-override", "illustrative", "unverified-user-input", "manufacturer-supplied-evidence"].includes(s.kind); }
@@ -64,7 +76,7 @@ export function jobBinding(job: Omit<PlanningJob, "binding"> | PlanningJob): str
   const references = new Map<PlanningJob["assembly"]["candidates"][number], string>();
   const reference = (c: PlanningJob["assembly"]["candidates"][number]) => {
     let ref = references.get(c);
-    if (!ref) { ref = dimensionReference(fingerprint(c)); references.set(c, ref); }
+    if (!ref) { ref = canonicalDimensionReference(c); references.set(c, ref); }
     return ref;
   };
   return dimensionReference(fingerprint({ ...rest, assembly: { ...assembly, candidates: assembly.candidates.map(reference) }, included: included.map(c => ({ ...c, candidate: reference(c.candidate), review: { ...c.review, inputFingerprint: dimensionReference(c.review.inputFingerprint) } })) }));
@@ -120,10 +132,19 @@ export function createPlanningJob(inputs: PlanningJobInputs): PlanningJob {
   job.binding = jobBinding(job);
   freeze(job);
   frozenBindings.set(job, job.binding);
+  jobInputs.set(job, {projection, projectId, ...structuredClone({stocks: inputs.stocks, settings: inputs.settings, reviews: inputs.reviews, exclusions: inputs.exclusions})});
   return job;
 }
 /** Re-run at the consumer boundary with the live applied source and settings.
  * Draft forms and viewer-only offsets never enter PlanningJobInputs. */
 export function assertCurrentPlanningJob(job: PlanningJob, current: PlanningJobInputs): void {
+  const receipt = jobInputs.get(job);
+  if (receipt) {
+    try {
+      verifyAppliedManufacturingProjection(current.source, current.document, current.config, current.projectId, receipt.projection);
+      if (current.projectId !== receipt.projectId || !equalManufacturingData(current.projection, receipt.projection) || !equalManufacturingData(current.stocks, receipt.stocks) || !equalManufacturingData(current.settings, receipt.settings) || !equalManufacturingData(current.reviews, receipt.reviews) || !equalManufacturingData(current.exclusions, receipt.exclusions)) throw new Error("Changed planning configuration.");
+      return;
+    } catch { throw new PlanningInputError([diagnostic("stale-source", null, "Applied source or planning configuration changed; recompute.")]); }
+  }
   if (!equalManufacturingData(job, createPlanningJob(current))) throw new PlanningInputError([diagnostic("stale-source", null, "Planning inputs changed; the result is historic and must be recomputed.")]);
 }

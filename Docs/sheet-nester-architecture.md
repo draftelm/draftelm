@@ -1,4 +1,13 @@
-# Sheet Nester architecture — through Phase 5N.1A
+# Beam Saw / Panel Saw Sheet Nester architecture — through Phase 5N.1A
+
+**Current performance and execution foundation — Phase 5N.1A.1 (1 December 2026):** [Implementation, operating limits and regeneration](5n1a1-sheet-optimisation-performance.md), [machine-readable evidence](5n1a1-validation.json). This supersedes earlier worker/performance proposals below. The source-bound preparation client moves manufacturing projection, candidate assembly, eight-strategy search, compact evidence preparation and independent source reconstruction/acceptance into browser workers. A session runs one worker at a time; the solve worker is terminated before a fresh acceptance worker starts. The main thread compares exact detached applied-source/settings snapshots before retaining an immutable indexed result. Cancellation terminates the active worker, replacement rejects the old promise, and dispose/New/Open/navigation owners release workers and listeners. No synchronous fallback or public toolbar entry is added. The ready-job worker client remains available for already prepared, verified captures; use the preparation client for the future workspace to avoid large main-thread encoding/expansion.
+
+**Manufacturing terminology:** the intended equipment is an industrial CNC beam saw or dimensional panel saw. The internal guillotine-separable algorithm names a mathematical class of recursive rectangular straight-cut partitions; it does not describe a physical guillotine machine. Each cut spans its current parent region and preserves component blanks. Generic straight-cut feasibility does not certify clamps, pressure beams, minimum strips, permitted recuts, handling or an executable machine program. Those require future verified machine profiles; no such limits are invented here.
+
+**Saw kerf:** the product owner supplies **3.0–4.4 mm when cutting MDF** as typical industry context, not a universally verified machine specification or default. Actual kerf must be explicitly configured for the applicable blade and setup, preserving decimal millimetres. Positive values outside that range remain valid. Analytical zero is supported as a deliberate mathematical fixture, not a physically established saw configuration. Kerf is distinct from blade body thickness, component edge compensation and pre-milling. Perimeter trim includes its boundary-cut allowance; internal cut strips are accounted once. The dimension engine remains limited to the established rectangular pre-faced MFC family. MDF, painted MDF, plywood, veneered and laminated panels and additional verified boards need their own dimension/process evidence before activation.
+
+**5N.1B boundary:** use immutable compact evidence references and exact occurrence IDs for a 2D workspace, wire the live applied source getter and invalidate/dispose hooks, show truthful stages/counts and current/stale prior results. Start conservatively with the measured 11/29/100 fixtures; 500 remains outside the supported envelope because inherited expanded dimension/provenance strings exceed a 1 GiB Node heap during preparation. Desktop mobile emulation is not physical-device capacity evidence. All layouts remain `productionEligible=false`, `manufacturingReady=false`; no production exports or controller program.
+
 
 **Current implementation — 5N.1A (1 December 2026):** [Rectangular optimisation engine](5n1a-sheet-optimisation-engine.md) supersedes historical no-solver/combined-5N.1 statements below. Current applied initial blanks enter an explicit planning-only job with exact occurrence reconciliation, stock product/version/thickness/face/grain compatibility, source-bound supplemental layout reviews and explicit stock/kerf/trim/work settings. Up to eight bounded deterministic best-fit guillotine strategies retain a recursive binary cut tree and topological cut order. An independent validator rejects invalid geometry, kerf, stock, identity, source and area partitions. No full workspace, production admission, machine program, CNC or offcut inventory is implemented; readiness remains false. See [actual validation and performance](5n1a-validation.json). Phase 5N.1B must keep expensive source revalidation/solve work off the UI thread and reject stale/cancelled results.
 
@@ -32,7 +41,7 @@ Even after verified cuts are implemented, current project `manufacturingReady=fa
 
 ```text
 ┌ Sheet Nester · Chest of drawers · revision [Details]       Preliminary ┐
-│ [Panel saw / guillotine] [CNC: future]    [Validate inputs] [Optimise]   │
+│ [Beam saw / panel saw] [Contour nesting: future]    [Validate inputs] [Optimise]   │
 ├────────────────────┬──────────────────────────────┬────────────────────┤
 │ MATERIAL / STOCK   │ Sheet 1 / exact stock board  │ SELECTED PART      │
 │ Board version ...  │ [Fit] [Zoom] [Select] [Move]  │ physical occurrence│
@@ -107,11 +116,11 @@ Keep the original finished manufacturing variant IDs even where two different pa
 
 Empty values stay Not supplied/Not verified. No supplier inventory API, sheet-price database or machine catalogue exists in the current app. The workspace may author provisional records in a future phase, but entering them is not verification. A reviewer must establish applicability to the actual job/process.
 
-## Guillotine/panel-saw optimisation versus CNC nesting
+## Beam saw / panel saw cutting optimisation versus contour nesting
 
-The first candidate optimiser is **rectangular guillotine/panel-saw optimisation**. Its result includes an ordered cut tree/sequence whose cuts pass fully across the current rectangular subpiece, account for actual kerf/trims, obey the supplied process constraints and reconcile every placed part. Rectangle packing alone is not proof a panel saw can cut the layout. A first implementation may support a bounded guillotine strategy and explicitly report more complex cut sequences as unsupported.
+The first candidate optimiser is **Beam Saw / Panel Saw Cutting Optimisation**. Its result includes an ordered cut tree/sequence whose cuts pass fully across the current rectangular subpiece, account for actual kerf/trims, obey the supplied process constraints and reconcile every placed part. Rectangle packing alone is not proof a panel saw can cut the layout. The mathematical strategy may use bounded guillotine-separable partitions and explicitly report more complex cut sequences as unsupported.
 
-**CNC nesting is a different future workflow.** It can require nonrectangular contours, cutter/tool clearances, hold-down/clamps/vacuum, lead-ins, drilling, tabs, machining order, compensation, machine coordinates and validated postprocessing. None is implied by drawing rectangles on sheets. No CNC toolpaths, G-code or machine-ready export is in this plan's initial scope. Reserve a clearly unavailable future process option rather than implying the guillotine result works for CNC.
+**CNC nesting is a different future workflow.** It can require nonrectangular contours, cutter/tool clearances, hold-down/clamps/vacuum, lead-ins, drilling, tabs, machining order, compensation, machine coordinates and validated postprocessing. None is implied by drawing rectangles on sheets. No CNC toolpaths, G-code or machine-ready export is in this plan's initial scope. Reserve a clearly unavailable future process option rather than implying a straight-cut layout is an executable CNC beam saw or contour program.
 
 Algorithm choice is deferred to an implementation experiment using original synthetic verified inputs. Record solver/version, deterministic seed where relevant, objective order, elapsed limit and reason for termination. Describe results as **best candidate found**, not globally optimal, unless optimality is actually proven. Report sheet count and material yield; do not optimise unspecified cost or machine time. Long solves run in a worker with cancellation and a captured input fingerprint; a late stale result must never replace the current job.
 
@@ -152,7 +161,7 @@ Initial prototypes may keep job/results session-local. Durable stock/nest/offcut
 | Eligibility workspace | Shows per-occurrence missing cutting/stock/process evidence and exact identity; production solve/PDF/list disabled; no real-job nominal nesting calculations |
 | Phase 5D.5 contract | Verified cutting rules/evidence and stale invalidation; distinguish nominal/finished/cut; approved test fixtures from engineering review; preserve original nominal references |
 | Verified stock/process input | Exact board/version grouping, all required values explicitly supplied with basis; conflicting/unknown grain, edging/kerf/trim/spacing blocks correctly |
-| Guillotine solver | Deterministic original rectangular fixtures, feasible cut tree, no overlap/trim/kerf/grain violations, quantity/area conservation, honest unplaced and timeout states; no optimality/CNC claim |
+| Beam saw / panel saw solver | Deterministic original rectangular fixtures, feasible cut tree, no overlap/trim/kerf/grain violations, quantity/area conservation, honest unplaced and timeout states; no optimality/CNC claim |
 | Manual layout | Pointer/numeric moves revalidate all geometry/process/sequence constraints; invalid moves cannot export; undo/reset do not alter source geometry/BOM/variants |
 | PDF/list export | Same captured validated result and provenance, exact labels/quantities, stale cancellation; current readiness false and hardware exclusion retained |
 

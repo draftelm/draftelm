@@ -13,6 +13,8 @@ import { createAppliedManufacturingProjection } from "../src/manufacturing/dimen
 import { assemblePlanningCandidates } from "../src/manufacturing/dimensions/planning";
 import { manufacturingFingerprint as fingerprint } from "../src/manufacturing/canonical";
 import { EDGE_KEYS } from "../src/manufacturing/topology";
+import { preparePlanningInputs } from "../src/manufacturing/nesting/preparation";
+import type { PlanningPreparationInputs } from "../src/manufacturing/nesting/preparation";
 import type { PlanningJobInputs, PlanningSettings, PlanningStock } from "../src/manufacturing/nesting";
 export interface TestPart { u: number; v: number; t?: number; material?: string; preparation?: number }
 export const plainFace = () => ({ decorative: false, reverse: false, visibleInService: false, goodFaceRequirements: [] });
@@ -22,6 +24,9 @@ export function rectangularTestSource(parts: TestPart[]): FurnitureResult {
   return { specificationRevision: fingerprint({ policy: "illustrative-rectangular-source-1", parts }), assemblies: [{ id: "illustrative", parentId: null, name: "Illustrative test demand", position: { x: 0, y: 0, z: 0 }, componentIds: components.map(p => p.id) }], components, bom: generateFurnitureBOM(components), issues: [], geometryValid: true, assumptionsVerified: false, manufacturingReady: false };
 }
 export function planningFixture(parts: TestPart[] = [{ u: 600, v: 400 }], sheetU = 1220, sheetV = 2440, suppliedSource?: FurnitureResult, sharedProjectProfile = false): PlanningJobInputs {
+  return preparePlanningInputs(planningPreparationFixture(parts,sheetU,sheetV,suppliedSource,sharedProjectProfile));
+}
+export function planningPreparationFixture(parts: TestPart[] = [{ u: 600, v: 400 }], sheetU = 1220, sheetV = 2440, suppliedSource?: FurnitureResult, sharedProjectProfile = false): PlanningPreparationInputs {
   const source = suppliedSource ?? rectangularTestSource(parts), projectId = "illustrative-planning-project";
   const document = createPanelManufacturingDocument(source), config: ProcessConfiguration = { schemaVersion: 1, assignments: [] };
   const stocks: PlanningStock[] = [];
@@ -52,10 +57,8 @@ export function planningFixture(parts: TestPart[] = [{ u: 600, v: 400 }], sheetU
     if (profiles.size !== 1) throw new Error("Shared illustrative default requires one exact common process/material/thickness.");
     config.assignments = [{ ...config.assignments[0], scope: { kind: "project", key: "default", componentIds: source.components.filter(p => p.kind === "panel").map(p => p.id) } }];
   }
-  const projection = createAppliedManufacturingProjection(source, document, config, projectId);
-  const assembly = assemblePlanningCandidates(source, document, config, projectId, projection);
-  const reviews = assembly.candidates.map(c => ({ occurrenceId: c.exactOccurrenceIds[0], appliedSourceIdentity: projection.sourceIdentity, inputFingerprint: c.inputFingerprint, stockId: stocks.find(s => fingerprint(s.material) === fingerprint(c.material))!.identity.id, rotations: [0, 90] as (0 | 90)[], activeFace: "a" as const, source: { kind: "illustrative" as const, reference: "Explicit invented layout review", revision: "1" } }));
-  return { source, document, config, projectId, projection, stocks, settings: testSettings(), reviews, exclusions: [] };
+  const selections=document.panels.map(p=>({occurrenceId:p.componentId,stockId:stocks.find(s=>p.material.status!=="unassigned"&&fingerprint(s.material)===fingerprint(p.material.value.catalogue))!.identity.id,rotations:[0,90] as (0|90)[],activeFace:"a" as const,source:{kind:"illustrative" as const,reference:"Explicit invented layout review",revision:"1"}}));
+  return {source, document, config, projectId, stocks, settings:testSettings(), selections, exclusions:[]};
 }
 export function refreshFixture(f: PlanningJobInputs): void {
   f.projection = createAppliedManufacturingProjection(f.source, f.document, f.config, f.projectId);

@@ -1,6 +1,6 @@
 /** Pure, deliberately fail-closed future nester admission boundary. No production
  * authority resolver is installed in 5B, so no trusted item can be minted here. */
-import { manufacturingFingerprint as fingerprint } from "../canonical";
+import { manufacturingFingerprint as fingerprint, equalManufacturingData } from "../canonical";
 import { catalogueReferenceIssues } from "../catalogue";
 import type { CatalogueReference } from "../catalogue";
 import type { DimensionBinding, DimensionCalculationInput, DimensionCalculationOutput, Requirement, RuleSource, TrustedNestingComponent, VersionPin } from "./contracts";
@@ -25,8 +25,18 @@ export function assessNestingEligibility(result: DimensionCalculationOutput, cur
   const reasons: string[] = [];
   const current = calculateManufacturingDimensions(currentInput, currentBinding);
   try {
-    if (fingerprint(result) !== fingerprint(current)) reasons.push("Calculation, source revision, process/rule pins, parameters or approval assertions are stale or altered.");
+    if (!equalManufacturingData(result,current)) reasons.push("Calculation, source revision, process/rule pins, parameters or approval assertions are stale or altered.");
   } catch { reasons.push("Invalid result data cannot establish a cutting blank."); }
+  reasons.push(...describePlanningNestingBlockers(current,currentInput,stock));
+  return { component: { state: "unresolved", reason: reasons.join(" ") }, reasons, manufacturingReady: false };
+}
+
+/** Explanatory planning blockers only. The planning assembler has independently
+ * checked the complete factory projection against exact applied inputs. This
+ * helper cannot produce a trusted component; the public admission API above
+ * retains its independent recalculation and result comparison. */
+export function describePlanningNestingBlockers(current:DimensionCalculationOutput,currentInput:DimensionCalculationInput,stock:Requirement<NestingStockEvidence>):string[] {
+  const reasons:string[]=[];
   if (current.calculation === "blocked" || current.cuttingBlank.state !== "known") reasons.push("Unresolved or nominal-only dimensions are not cutting blanks.");
   if (current.calculation === "illustrative" || current.sources.some(s => s.kind === "illustrative")) reasons.push("Illustrative fixtures are never production cutting evidence.");
   if (current.unresolved.length) reasons.push(...current.unresolved.map(d => `${d.code}: ${d.path}`));
@@ -43,5 +53,5 @@ export function assessNestingEligibility(result: DimensionCalculationOutput, cur
       || grain.value.direction === "longitudinal" && s.grainAlong !== "u" || grain.value.direction === "transverse" && s.grainAlong !== "v") reasons.push("Stock grain is missing or incompatible with local panel requirements.");
   }
   reasons.push("No trusted current approval resolver exists: authority, evidence, applicability, exact scope and revocation cannot be verified. Production cutting remains blocked.");
-  return { component: { state: "unresolved", reason: reasons.join(" ") }, reasons, manufacturingReady: false };
+  return reasons;
 }
