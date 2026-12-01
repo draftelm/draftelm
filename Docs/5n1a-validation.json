@@ -1,0 +1,793 @@
+{
+  "phase": "5N.1A",
+  "completed": "2026-12-01",
+  "timezone": "Europe/London",
+  "head": "e0cac2491946e6e0d4c4dd1f3415d7db7d43a2fe",
+  "initialWorkingTree": "clean",
+  "committed": false,
+  "pushed": false,
+  "baseline": {
+    "tests": 1485,
+    "failures": 0,
+    "testLog": "/private/tmp/draftelm-5n1a-baseline.log",
+    "testLogSHA256": "8a54d6aa4aff57a78c4a0868fde5461ff7b23787bff4f6f8f1b6bb158929463b"
+  },
+  "final": {
+    "tests": 1564,
+    "addedTests": 79,
+    "failures": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "typeScript": "PASS",
+    "lint": "PASS (zero warnings)",
+    "productionWebpack": "PASS",
+    "buildId": "pfjOfxt19d8J0FhPJG_E1",
+    "browserGroups": 79,
+    "browserCaptures": 122,
+    "browserReports": {
+      "outputs": {
+        "result": "PASS",
+        "groups": 17,
+        "captures": 27,
+        "buildId": "pfjOfxt19d8J0FhPJG_E1",
+        "browser": "158.0.8127.89",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "checks": [
+          "Inspector exposes exact applied finished/prepared/blank U/V/T and non-production status",
+          "Compact BOM has accessible manufacturing details and exact occurrence selection",
+          "Conservative applied variants preserve all 29 exact physical identities",
+          "BOM selected details and existing schedule show the identical applied stages",
+          "Dimension blockers retain exact-occurrence process navigation and trusted approval boundary",
+          "Draft override leaves applied outputs unchanged; reviewed Apply recomputes the shared source",
+          "Process Undo/Restore recomputes the appropriate applied results",
+          "Save/Open retains pins and recomputes stage results without serializing derived dimensions",
+          "Workshop: exact occurrence component map, stage-labelled information and actual exported PDF",
+          "Detailed Engineering: exact occurrence component map, stage-labelled information and actual exported PDF",
+          "Actual Customer CD-001/002/003, A4 monochrome, notes and PDF remain available without internal process information",
+          "1440px: inspector, compact BOM, linked selected details, readable controls and one retained WebGL context",
+          "1024px: inspector, compact BOM, linked selected details, readable controls and one retained WebGL context",
+          "390px: inspector, compact BOM, linked selected details, readable controls and one retained WebGL context",
+          "Case A: 4 drawers and non-default cabinet dimensions show consistent applied sizes",
+          "Case B: 3 drawers and non-default cabinet dimensions show consistent applied sizes",
+          "Case C: 5 drawers and non-default cabinet dimensions show consistent applied sizes"
+        ],
+        "receipt": "/private/tmp/draftelm-5n1a/browser-outputs-final/verification.json",
+        "sha256": "73ff7a264704742ce0ed44c02f2abf6781909dba86fb99bb7e16c8d05c725576"
+      },
+      "process": {
+        "result": "PASS",
+        "groups": 24,
+        "captures": 19,
+        "buildId": "W0VP0DrpWchIOXTLZH_xy",
+        "browser": "158.0.8127.89",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "checks": [
+          "unfinished profile form survives closing, library navigation and reopening",
+          "missing preparation is unresolved; explicit zero restores the deterministic blank",
+          "draft profile creation, explicit family/source/zero inputs, independent E1-E4 rules and immutable library save",
+          "library save and draft preview do not create an applied manufacturing specification",
+          "Basic exact individual assignment requires review and explicit consent; geometry and unrelated fields unchanged",
+          "unrelated pending material draft survives process Apply and opt-in Save recovery",
+          "group scope preserves exact individual exception and reports all affected physical occurrences",
+          "shrinking an existing assignment reviews every removed occurrence and fallback before consent; Undo restores membership",
+          "mixed incompatible material/thickness project scope is rejected with conflicts",
+          "explicit Advanced project subset supports project/group/individual precedence without expanding scope",
+          "Undo/Restore changes only process assignment history and retains exact pins",
+          "creating v2 preserves all applied v1 profile/rule pins",
+          "changing scope invalidates review consent before Apply",
+          "profile version migration is explicit and reviewed",
+          "Advanced project override uses exact rule replacement and persists unverified source provenance",
+          "Save/Open restores immutable process/rule pins and overrides; calculations recompute and remain unverified",
+          "loaded explicit overrides are inspectable, removable through review and restorable with Undo",
+          "existing browser library Save/Load retains process versions alongside product entries",
+          "modified project approval claims reject atomically and preserve current work",
+          "process issue navigation selects the exact affected occurrence and retains existing issue categories",
+          "UI rejects overlapping registered group/role assignment before consent or project mutation",
+          "1440px responsive Basic/Advanced/library, Save/Open, exact pins and one retained WebGL context",
+          "1024px responsive Basic/Advanced/library, Save/Open, exact pins and one retained WebGL context",
+          "390px responsive Basic/Advanced/library, Save/Open, exact pins and one retained WebGL context"
+        ],
+        "receipt": "/private/tmp/draftelm-5n1a/browser-process/verification.json",
+        "sha256": "1c67d55fa1ff60f21b127a12568f88305b5b71fa8b428c6f58b9c406d877cb7e"
+      },
+      "pointer": {
+        "result": "PASS",
+        "groups": 25,
+        "captures": 44,
+        "buildId": "W0VP0DrpWchIOXTLZH_xy",
+        "browser": "158.0.8127.89",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "checks": [
+          "real positive and negative XYZ pointer drags, one-axis constraint, camera/picking lock, attached gizmo and actual world positions",
+          "independent physical occurrences and numeric synchronization through shared validated state",
+          "Escape rolls back only the dragged occurrence, releases capture and restores camera",
+          "pointer cancellation rolls back only the dragged occurrence, releases capture and restores camera",
+          "focus loss rolls back only the dragged occurrence, releases capture and restores camera",
+          "capture loss rolls back only the dragged occurrence, releases capture and restores camera",
+          "tool deactivation rolls back only the dragged occurrence, releases capture and restores camera",
+          "selection change rolls back only the dragged occurrence, releases capture and restores camera",
+          "workspace switch rolls back only the dragged occurrence, releases capture and restores camera",
+          "dialog opening rolls back only the dragged occurrence, releases capture and restores camera",
+          "canvas relocation rolls back only the dragged occurrence, releases capture and restores camera",
+          "pointer release outside canvas commits a bounded finite offset and releases locks",
+          "actual pointer movement clamps both signed 10000 mm bounds",
+          "real XYZ pointer drags after orbit, pan and zoom retain project/world directions",
+          "end-on Z axis hidden safely; no NaN or screen-axis fallback",
+          "selected and all manual resets preserve their established scopes",
+          "real dragging composes once with drawer opening and panel explosion; saved drawer opening restores",
+          "unchanged authoritative engineering schema/revision and geometry; combined assembly reset",
+          "Open/New dialogs roll back active transactions before explicit session replacement and clear offsets",
+          "active-drag geometry regeneration and removal discard obsolete offsets without rollback resurrection",
+          "1440: unchanged canvas size, keyboard focus, real XYZ dragging with collapsed controls",
+          "1024: unchanged canvas size, keyboard focus, real XYZ dragging with collapsed controls",
+          "390: unchanged canvas size, keyboard focus, numeric mobile fallback; no physical touch claim",
+          "real BOM-linked and Drawing-linked gizmo drags use shared exact selection/state and the one retained Canvas",
+          "original workspace supports actual XYZ dragging with restored original camera controls"
+        ],
+        "receipt": "/private/tmp/draftelm-5n1a/browser-pointer/verification.json",
+        "sha256": "e772ead8fc338ae093720bf44289bac481f7e0c5ca6f86d4ee8ca25cd91d3003"
+      },
+      "numeric": {
+        "result": "PASS",
+        "groups": 13,
+        "captures": 32,
+        "buildId": "qm8eUUlx5vzcRTab-lhdg",
+        "browser": "158.0.8127.89",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "checks": [
+          "1590: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+          "1590: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+          "exact selected-panel drawing navigation, linked-model editing and drawing return retain manual offsets and one Canvas",
+          "Open/New clear offsets, geometry regeneration clears surviving IDs, removed panels disappear and three-drawer source supports XYZ",
+          "1440: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+          "1440: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+          "1024: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+          "1024: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+          "390: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+          "390: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+          "automatic Assembly/Individual Panels explosion, drawer suspend/restore, separate resets, real 3D picking/tree selection, layers, camera/maximise and combined Reset assembly",
+          "original workspace retains numeric inspection and camera reset without changing geometry",
+          "all 16/12/17 Manufacturing SVGs and PDF streams plus Customer SVG/PDF content are identical before/after displacement"
+        ],
+        "receipt": "/private/tmp/draftelm-5n1a/browser-numeric-final/verification.json",
+        "sha256": "4ec79388c06ac8eab869b2974a35b1f5ac2354f7be5b901cd27d0dfc84f8e195"
+      }
+    },
+    "allBrowserReportsUseFinalBuild": false,
+    "browserBuildNote": "Process/pointer ran on the first production build; numeric and complete exact SVG/decoded-PDF displacement isolation ran on the second production build. Applied-output regression ran on the final production build after the temporary-allocation change. UI/geometry/drawing source is byte-identical to baseline. Build IDs are recorded individually; identical generated assets are not claimed.",
+    "activeWebGLContextsPerCapture": 1,
+    "logs": {
+      "tests": {
+        "path": "/private/tmp/draftelm-5n1a/full-tests-final.log",
+        "sha256": "5a6b390543208d5e380631135f8f183251fc961984c88866eecc9fbfe48bec97"
+      },
+      "compile": {
+        "path": "/private/tmp/draftelm-5n1a/compile-final.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "types": {
+        "path": "/private/tmp/draftelm-5n1a/types-final.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "lint": {
+        "path": "/private/tmp/draftelm-5n1a/lint-final.log",
+        "sha256": "4c0aaa5291000f59097f93b0b4701106a4f435e1338d4e99b03ca2fcc4e38bdf"
+      },
+      "webpack": {
+        "path": "/private/tmp/draftelm-5n1a/build-final.log",
+        "sha256": "c4c720252cf7ade84b0200620355223a65a23e17d396195986cf25b024807ecf"
+      },
+      "examples": {
+        "path": "/private/tmp/draftelm-5n1a/evidence-final.log",
+        "sha256": "ea3698857d84f3278dcbc770a54253ccbe5e8122d7385ca66da8617ab984fd27"
+      }
+    },
+    "drawingIsolation": {
+      "equal": true,
+      "receipt": "/private/tmp/draftelm-5n1a/browser-numeric-final/drawing-isolation.json",
+      "sha256": "2dea032c004f46c8cb3428585f7d6afef944de0bcefb12e3fcb174b261ca1063"
+    },
+    "setupAndRetries": [
+      "Sandbox Chrome launch was denied by local execution restrictions; the authorized temporary-profile unsandboxed launches succeeded.",
+      "Initial concurrent numeric run timed out awaiting Canvas during linked drawing inspection, with no page/console/network errors. The complete isolated rerun passed on the final production build.",
+      "Initial combined evidence/benchmark process was stopped before the 100-component case completed; final cases ran in separate processes after other task checks finished. The 500-component case twice exceeded a 4 GiB old-space cap during revalidation (before/after releasing old temporary results); the final 6 GiB run passed. Both failed attempts are retained."
+    ]
+  },
+  "engine": {
+    "algorithm": "deterministic best-fit free-leaf recursive guillotine partitioning",
+    "version": "guillotine-planning-1",
+    "strategyPortfolio": [
+      "area/vertical-first",
+      "area/horizontal-first",
+      "max-span/vertical-first",
+      "max-span/horizontal-first",
+      "physical-u/vertical-first",
+      "physical-u/horizontal-first",
+      "physical-v/vertical-first",
+      "physical-v/horizontal-first"
+    ],
+    "objectives": [
+      "maximise included occurrences placed",
+      "minimise sheets used",
+      "maximise placed initial-blank area",
+      "minimise raw area minus placed area",
+      "minimise cut count",
+      "ordinal strategy tie-breaker"
+    ],
+    "optimality": "not proven",
+    "units": "mm",
+    "coordinateConvention": "raw top-left; X=stock U right; Y=stock V down",
+    "trimConvention": "total perimeter exclusion including any boundary-cut allowance; internal kerf charged separately",
+    "rotation": "reviewed 0/90 only, physical Face A up, no flip/mirror; signed grain projected into stock axes",
+    "independentValidator": "complete graph/partition/leaf/cut-order validation, exact occurrence reconciliation, current material/process/face/stock/source pins, thickness, grain, usable bounds, pairwise overlap, finite stock and independent area reconstruction",
+    "precision": "unchanged binary64 component blank inputs; layout add/subtract exact shortest-decimal integer arithmetic then Number; strict rectangle comparisons; areas use 16*Number.EPSILON*max(1,abs(a),abs(b))*terms, conservation four such bounds; no manufacturing tolerance",
+    "hardWorkCaps": {
+      "work": 10000000,
+      "components": 2000,
+      "sheets": 2000,
+      "strategies": 8
+    },
+    "worker": "pure serializable domain boundary; no worker/UI execution added; source capture/revalidation is outside placement work accounting",
+    "trust": {
+      "planningOnly": true,
+      "manufacturingReady": false,
+      "productionEligible": false,
+      "trustedProductionItems": [],
+      "approvalInfrastructureAdded": false,
+      "machineVerificationClaimed": false
+    }
+  },
+  "memoryOutputEquivalence": {
+    "allFiveResultFilesByteIdentical": true,
+    "receipt": "/private/tmp/draftelm-5n1a/memory-output-equivalence.json",
+    "sha256": "d68ca5aa2874f733c44028e024058a47642c22f863638c9e323d19da33d6ca72"
+  },
+  "focusedMemoryRegression": {
+    "tests": 115,
+    "pass": 115,
+    "log": {
+      "path": "/private/tmp/draftelm-5n1a/memory-regression.log",
+      "sha256": "4526936d3dc46cbc3467d2a54168e0440571e2c635e87ecf6bf3dace122cf823"
+    }
+  },
+  "examples": [
+    {
+      "name": "analytical-grid",
+      "scope": "complete-project",
+      "reconciliation": {
+        "total": 4,
+        "included": 4,
+        "blocked": 0,
+        "excluded": 0,
+        "placed": 4,
+        "unplaced": 0
+      },
+      "groups": 1,
+      "metrics": {
+        "rawArea": 966009,
+        "usableArea": 966009,
+        "placedArea": 960000,
+        "trimArea": 0,
+        "kerfArea": 6009,
+        "residualArea": 0,
+        "rawUtilisation": 0.9937795610599901,
+        "usableUtilisation": 0.9937795610599901,
+        "sheets": 1,
+        "placed": 4,
+        "unplaced": 0
+      },
+      "search": {
+        "strategy": "area/horizontal-first",
+        "attempted": 8,
+        "work": 80,
+        "limitReached": false,
+        "optimality": "not-proven"
+      },
+      "validation": "PASS",
+      "blockedCodes": [],
+      "stock": [
+        {
+          "identity": "invented-mfc-18",
+          "u": 1203,
+          "v": 803,
+          "thickness": 18,
+          "grain": "non-directional"
+        }
+      ]
+    },
+    {
+      "name": "grain-and-oversize",
+      "scope": "complete-project",
+      "reconciliation": {
+        "total": 3,
+        "included": 3,
+        "blocked": 0,
+        "excluded": 0,
+        "placed": 2,
+        "unplaced": 1
+      },
+      "groups": 1,
+      "metrics": {
+        "rawArea": 1400000,
+        "usableArea": 1342600,
+        "placedArea": 370860.25,
+        "trimArea": 57400,
+        "kerfArea": 8375.25,
+        "residualArea": 963364.5,
+        "rawUtilisation": 0.26490017857142856,
+        "usableUtilisation": 0.2762254208252644,
+        "sheets": 1,
+        "placed": 2,
+        "unplaced": 1
+      },
+      "search": {
+        "strategy": "area/horizontal-first",
+        "attempted": 8,
+        "work": 24,
+        "limitReached": false,
+        "optimality": "not-proven"
+      },
+      "validation": "PASS",
+      "blockedCodes": [],
+      "stock": [
+        {
+          "identity": "invented-mfc-18",
+          "u": 1000,
+          "v": 1400,
+          "thickness": 18,
+          "grain": "v"
+        }
+      ]
+    },
+    {
+      "name": "configured-reference",
+      "scope": "complete-project",
+      "reconciliation": {
+        "total": 29,
+        "included": 29,
+        "blocked": 0,
+        "excluded": 0,
+        "placed": 29,
+        "unplaced": 0
+      },
+      "groups": 3,
+      "metrics": {
+        "rawArea": 12960000,
+        "usableArea": 12960000,
+        "placedArea": 5713891.2,
+        "trimArea": 0,
+        "kerfArea": 112563.59999999999,
+        "residualArea": 7133545.199999999,
+        "rawUtilisation": 0.4408866666666667,
+        "usableUtilisation": 0.4408866666666667,
+        "sheets": 3,
+        "placed": 29,
+        "unplaced": 0
+      },
+      "search": {
+        "strategy": "area/vertical-first",
+        "attempted": 8,
+        "work": 1514,
+        "limitReached": false,
+        "optimality": "not-proven"
+      },
+      "validation": "PASS",
+      "blockedCodes": [],
+      "stock": [
+        {
+          "identity": "demo-plywood-12",
+          "u": 1800,
+          "v": 2400,
+          "thickness": 12,
+          "grain": "non-directional"
+        },
+        {
+          "identity": "demo-plywood-6",
+          "u": 1800,
+          "v": 2400,
+          "thickness": 6,
+          "grain": "non-directional"
+        },
+        {
+          "identity": "demo-sheet-18",
+          "u": 1800,
+          "v": 2400,
+          "thickness": 18,
+          "grain": "non-directional"
+        }
+      ]
+    },
+    {
+      "name": "partial-reference",
+      "scope": "partial-project",
+      "reconciliation": {
+        "total": 29,
+        "included": 4,
+        "blocked": 25,
+        "excluded": 0,
+        "placed": 4,
+        "unplaced": 0
+      },
+      "groups": 1,
+      "metrics": {
+        "rawArea": 4320000,
+        "usableArea": 4320000,
+        "placedArea": 749952,
+        "trimArea": 0,
+        "kerfArea": 17952,
+        "residualArea": 3552096,
+        "rawUtilisation": 0.1736,
+        "usableUtilisation": 0.1736,
+        "sheets": 1,
+        "placed": 4,
+        "unplaced": 0
+      },
+      "search": {
+        "strategy": "area/vertical-first",
+        "attempted": 8,
+        "work": 120,
+        "limitReached": false,
+        "optimality": "not-proven"
+      },
+      "validation": "PASS",
+      "blockedCodes": [
+        "missing-dimensions"
+      ],
+      "stock": [
+        {
+          "identity": "demo-plywood-12",
+          "u": 1800,
+          "v": 2400,
+          "thickness": 12,
+          "grain": "non-directional"
+        },
+        {
+          "identity": "demo-plywood-6",
+          "u": 1800,
+          "v": 2400,
+          "thickness": 6,
+          "grain": "non-directional"
+        },
+        {
+          "identity": "demo-sheet-18",
+          "u": 1800,
+          "v": 2400,
+          "thickness": 18,
+          "grain": "non-directional"
+        }
+      ]
+    },
+    {
+      "name": "unresolved-reference",
+      "scope": "partial-project",
+      "reconciliation": {
+        "total": 29,
+        "included": 0,
+        "blocked": 29,
+        "excluded": 0,
+        "placed": 0,
+        "unplaced": 0
+      },
+      "groups": 0,
+      "metrics": {
+        "rawArea": 0,
+        "usableArea": 0,
+        "placedArea": 0,
+        "trimArea": 0,
+        "kerfArea": 0,
+        "residualArea": 0,
+        "rawUtilisation": 0,
+        "usableUtilisation": 0,
+        "sheets": 0,
+        "placed": 0,
+        "unplaced": 0
+      },
+      "search": {
+        "strategy": "area/horizontal-first",
+        "attempted": 8,
+        "work": 0,
+        "limitReached": false,
+        "optimality": "not-proven"
+      },
+      "validation": "PASS",
+      "blockedCodes": [
+        "missing-dimensions"
+      ],
+      "stock": [
+        {
+          "identity": "demo-plywood-12",
+          "u": 1800,
+          "v": 2400,
+          "thickness": 12,
+          "grain": "non-directional"
+        },
+        {
+          "identity": "demo-plywood-6",
+          "u": 1800,
+          "v": 2400,
+          "thickness": 6,
+          "grain": "non-directional"
+        },
+        {
+          "identity": "demo-sheet-18",
+          "u": 1800,
+          "v": 2400,
+          "thickness": 18,
+          "grain": "non-directional"
+        }
+      ]
+    }
+  ],
+  "benchmarks": {
+    "environment": {
+      "node": "v24.18.0",
+      "platform": "darwin",
+      "arch": "x64",
+      "cpu": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+      "logicalCpus": 12,
+      "memoryBytes": 17179869184
+    },
+    "method": "One final observed run per target, each in a fresh Node process. 11/29/100 used a 4096 MiB old-space cap; 500 required 6144 MiB after two 4096 MiB failures. No concurrent task build/browser/test execution. Other host applications were not controlled. Durations include actual applied engine capture and current-source validation; not capacity guarantees. End RSS is not peak memory.",
+    "cases": [
+      {
+        "targetComponents": 11,
+        "actualComponents": 11,
+        "assignmentMode": "exact-individual-assignments",
+        "nodeExecArgv": [
+          "--max-old-space-size=4096"
+        ],
+        "heapLimitBytes": 4496293888,
+        "captureMs": 1204.540811,
+        "jobPreparationMs": 702.4022649999999,
+        "solveWithCurrentRevalidationMs": 693.2290400000002,
+        "independentCurrentValidationMs": 715.4850819999997,
+        "totalMs": 3315.657198,
+        "metrics": {
+          "rawArea": 12960000,
+          "usableArea": 12960000,
+          "placedArea": 3811972.8,
+          "trimArea": 0,
+          "kerfArea": 50523,
+          "residualArea": 9097504.2,
+          "rawUtilisation": 0.2941337037037037,
+          "usableUtilisation": 0.2941337037037037,
+          "sheets": 3,
+          "placed": 11,
+          "unplaced": 0
+        },
+        "search": {
+          "strategy": "area/horizontal-first",
+          "attempted": 8,
+          "work": 390,
+          "limitReached": false,
+          "optimality": "not-proven"
+        },
+        "rssBytes": 493056000,
+        "validation": "PASS",
+        "trials": 1
+      },
+      {
+        "targetComponents": 29,
+        "actualComponents": 29,
+        "assignmentMode": "exact-individual-assignments",
+        "nodeExecArgv": [
+          "--max-old-space-size=4096"
+        ],
+        "heapLimitBytes": 4496293888,
+        "captureMs": 2709.7276399999996,
+        "jobPreparationMs": 1885.8853600000002,
+        "solveWithCurrentRevalidationMs": 1916.863695,
+        "independentCurrentValidationMs": 1740.3089819999996,
+        "totalMs": 8252.785677,
+        "metrics": {
+          "rawArea": 12960000,
+          "usableArea": 12960000,
+          "placedArea": 5713891.2,
+          "trimArea": 0,
+          "kerfArea": 112563.59999999999,
+          "residualArea": 7133545.199999999,
+          "rawUtilisation": 0.4408866666666667,
+          "usableUtilisation": 0.4408866666666667,
+          "sheets": 3,
+          "placed": 29,
+          "unplaced": 0
+        },
+        "search": {
+          "strategy": "area/vertical-first",
+          "attempted": 8,
+          "work": 1514,
+          "limitReached": false,
+          "optimality": "not-proven"
+        },
+        "rssBytes": 940273664,
+        "validation": "PASS",
+        "trials": 1
+      },
+      {
+        "targetComponents": 100,
+        "actualComponents": 100,
+        "assignmentMode": "explicit-shared-project-profile",
+        "nodeExecArgv": [
+          "--max-old-space-size=4096"
+        ],
+        "heapLimitBytes": 4496293888,
+        "captureMs": 6627.377794,
+        "jobPreparationMs": 5272.214059999999,
+        "solveWithCurrentRevalidationMs": 5493.147895000002,
+        "independentCurrentValidationMs": 5119.1696919999995,
+        "totalMs": 22511.909441,
+        "metrics": {
+          "rawArea": 21600000,
+          "usableArea": 21600000,
+          "placedArea": 19133635,
+          "trimArea": 0,
+          "kerfArea": 443801.25,
+          "residualArea": 2022563.75,
+          "rawUtilisation": 0.8858164351851852,
+          "usableUtilisation": 0.8858164351851852,
+          "sheets": 5,
+          "placed": 100,
+          "unplaced": 0
+        },
+        "search": {
+          "strategy": "physical-v/horizontal-first",
+          "attempted": 8,
+          "work": 72128,
+          "limitReached": false,
+          "optimality": "not-proven"
+        },
+        "rssBytes": 1060560896,
+        "validation": "PASS",
+        "trials": 1
+      },
+      {
+        "targetComponents": 500,
+        "actualComponents": 500,
+        "assignmentMode": "explicit-shared-project-profile",
+        "nodeExecArgv": [
+          "--max-old-space-size=6144"
+        ],
+        "heapLimitBytes": 6643777536,
+        "captureMs": 42750.157745000004,
+        "jobPreparationMs": 38521.999048,
+        "solveWithCurrentRevalidationMs": 42740.742621,
+        "independentCurrentValidationMs": 39388.18644600001,
+        "totalMs": 163401.08586,
+        "metrics": {
+          "rawArea": 112320000,
+          "usableArea": 112320000,
+          "placedArea": 94794995,
+          "trimArea": 0,
+          "kerfArea": 2242745.25,
+          "residualArea": 15282259.75,
+          "rawUtilisation": 0.8439725338319088,
+          "usableUtilisation": 0.8439725338319088,
+          "sheets": 26,
+          "placed": 500,
+          "unplaced": 0
+        },
+        "search": {
+          "strategy": "area/horizontal-first",
+          "attempted": 4,
+          "work": 1000000,
+          "limitReached": true,
+          "optimality": "not-proven"
+        },
+        "rssBytes": 4577107968,
+        "validation": "PASS",
+        "trials": 1
+      }
+    ],
+    "earlierFailedAttempts": [
+      {
+        "targetComponents": 500,
+        "status": "process-heap-limit",
+        "exitCode": 134,
+        "oldSpaceMiB": 4096,
+        "stage": "current-source revalidation during solve",
+        "usableLayoutExposed": false,
+        "log": {
+          "path": "/private/tmp/draftelm-5n1a/benchmark-500-initial-heap-failure.log",
+          "sha256": "22e2bcafbbae1e739caac422f672231af908c421ed7b795e51862aa73708de12"
+        }
+      },
+      {
+        "targetComponents": 500,
+        "status": "process-heap-limit",
+        "exitCode": 134,
+        "oldSpaceMiB": 4096,
+        "stage": "current-source revalidation during solve",
+        "usableLayoutExposed": false,
+        "log": {
+          "path": "/private/tmp/draftelm-5n1a/benchmark-500-after-release-heap-failure.log",
+          "sha256": "e3509064e73b7b11ffef678a038637a23b77ab06ea43f7ec0143f49ec834e596"
+        }
+      }
+    ]
+  },
+  "preservation": {
+    "initialHashScope": [
+      "src",
+      "tests",
+      "Docs",
+      "scripts"
+    ],
+    "initialFiles": 2803,
+    "missing": [],
+    "changedInheritedFiles": [
+      "src/manufacturing/canonical.ts",
+      "src/manufacturing/dimensions/planning.ts",
+      "src/manufacturing/dimensions/applied.ts",
+      "Docs/next-development-roadmap.md",
+      "Docs/sheet-nester-architecture.md",
+      "Docs/feature-preservation-matrix.md"
+    ],
+    "drawingSourceAndFixturesChanged": false,
+    "uiSourceChanged": false,
+    "sourceGeometryEngineChanged": false,
+    "componentDimensionEngineChanged": false,
+    "appliedProjectionTemporaryMemoryHandlingChanged": true,
+    "referencePhysicalPanels": 29,
+    "nominalMeasurements": 87,
+    "coreFunctionalRelationships": 26,
+    "defaultUnresolvedVariants": 29,
+    "acceptedReferenceA3Packages": {
+      "workshop": 13,
+      "detailedEngineering": 18,
+      "custom": 17
+    },
+    "illustrativeDFrontA3Packages": {
+      "workshop": 18,
+      "detailedEngineering": 27,
+      "custom": 18
+    },
+    "unverifiedHardwarePurchasingExcluded": true,
+    "reviewedApplyDraftIsolationProcessUndoRestoreSaveOpenPreserved": true,
+    "numericDraggableCameraCancellationPreserved": true,
+    "gitResetDiscardCommitPushPerformed": false
+  },
+  "visualEvidence": {
+    "selected": [
+      "Docs/5n1a/analytical-grid.svg",
+      "Docs/5n1a/grain-and-oversize.svg"
+    ],
+    "agentInspectedRenderedPNGs": true,
+    "allLayouts": "/private/tmp/draftelm-5n1a/engine-evidence/index.html",
+    "labels": "Illustrative planning only; not authorised workshop instructions",
+    "offcuts": "residual rectangles only, reuse unassessed"
+  },
+  "limitations": [
+    "Heuristic result; global optimality is not proven.",
+    "One selected stock format per stock identity/compatibility group; no automatic mixed-format optimisation.",
+    "Face A up only; no flipping, mirroring, 180/270-degree orientation or continuous grain registration.",
+    "No machine clamping, minimum-strip, stage or handling constraints are verified; generic guillotine feasibility is not a saw program.",
+    "Source capture, exact pin binding and current revalidation are expensive. 500 failed at 4 GiB and passed only at 6 GiB; memory reduction plus off-thread execution are prerequisites for a browser-scale capacity claim in 5N.1B.",
+    "No complete Sheet Nester UI, manual placement, persistent offcut inventory/reuse, prices, purchasing, CNC, toolpaths, machine export or production authorisation.",
+    "Physical machine, printed/manufacturer acceptance and physical-device verification are not claimed."
+  ],
+  "next": {
+    "5N.1B": "Provenance-memory reduction and visual Sheet Nester workspace with explicit stock/machine/review authoring, material groups, 2D canvas, navigation, linked exact selection, zoom/pan, metrics and blocked/unplaced views; worker execution, source tokens/cancellation and stale-result rejection required.",
+    "5N.1C": "Linked inspection, labels and planning reports.",
+    "5N.2": "Advanced/mixed-format optimisation, offcuts and independently validated manual editing."
+  },
+  "deferredDrawingBacklog": [
+    "Better drawing sheet-space utilisation and largest suitable conventional scales",
+    "Improved global balloon clearance",
+    "Fewer unnecessary manufacturing schedule continuation pages",
+    "Compatible process-information sharing without lost traceability",
+    "Later Customer Drawing improvements",
+    "Configured illustrative Detailed Engineering 27-sheet package retained for future documentation-density review"
+  ]
+}

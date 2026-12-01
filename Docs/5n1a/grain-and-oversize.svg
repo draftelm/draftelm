@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="890" viewBox="0 0 1200 890" role="img" aria-label="Validated illustrative guillotine planning evidence">
+<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4" refY="2" orient="auto"><path d="M0,0 L4,2 L0,4" fill="none" stroke="#143d62"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="sans-serif" fill="#162a3b">
+<text x="24" y="30" font-size="18">ILLUSTRATIVE PLANNING ONLY — NOT AUTHORISED WORKSHOP INSTRUCTIONS</text>
+<text x="24" y="55" font-size="13">sheet-1 · locally-configured-illustrative/invented-mfc-18 · 1000 × 1400 × 18 mm</text>
+<text x="24" y="77" font-size="13">Scope: complete-project; project 3; included 3; blocked 0; excluded 0; placed 2; unplaced 1</text>
+<text x="24" y="99" font-size="13">Raw/usable yield: 26.49% / 27.62%; blank 370860.250; trim 57400.000; kerf 8375.250; residual 963364.500 mm²</text>
+<text x="24" y="121" font-size="13">Kerf 3.25 mm; trims L/R/T/B 7.5 / 12.5 / 10 / 20 mm; stock grain v/positive. X→ stock U; Y↓ stock V.</text>
+<g transform="translate(24 150) scale(0.45714285714285713)">
+<rect width="1000" height="1400" fill="#f4dfe2" stroke="#162a3b" stroke-width="2.1875"/>
+<rect x="7.5" y="10" width="980" height="1370" fill="#f6f7f8" stroke="#576d7e" stroke-dasharray="10.9375 6.5625" stroke-width="2.1875"/>
+<rect x="7.5" y="610.25" width="980" height="3.25" fill="#c64b10"><title>sheet-1/n0: full parent y cut at 610.25, kerf 3.25</title></rect>
+<rect x="408" y="10" width="3.25" height="600.25" fill="#c64b10"><title>sheet-1/n1: full parent x cut at 408, kerf 3.25</title></rect>
+<rect x="7.5" y="613.5" width="980" height="766.5" fill="#e3e7eb" stroke="#aab4bd" stroke-width="1.09375"><title>sheet-1/n2: residual, reuse unassessed</title></rect>
+<rect x="411.25" y="430.5" width="576.25" height="3.25" fill="#c64b10"><title>sheet-1/n4: full parent y cut at 430.5, kerf 3.25</title></rect>
+<rect x="721.5" y="10" width="3.25" height="420.5" fill="#c64b10"><title>sheet-1/n5: full parent x cut at 721.5, kerf 3.25</title></rect>
+<rect x="411.25" y="433.75" width="576.25" height="176.5" fill="#e3e7eb" stroke="#aab4bd" stroke-width="1.09375"><title>sheet-1/n6: residual, reuse unassessed</title></rect>
+<rect x="724.75" y="10" width="262.75" height="420.5" fill="#e3e7eb" stroke="#aab4bd" stroke-width="1.09375"><title>sheet-1/n8: residual, reuse unassessed</title></rect>
+<rect x="7.5" y="10" width="400.5" height="600.25" fill="#dbe8cf" stroke="#294e64" stroke-width="1.53125"><title>illustrative/panel-0001; 600.25×400.5×18; 90°; sheet-1/n3</title></rect>
+<text x="18.4375" y="45" font-size="26.25">P1: 400.5×600.25 (90°)</text>
+<path d="M207.75,310.125 l0,133.5" stroke="#143d62" stroke-width="3.28125" marker-end="url(#arrow)"/>
+<rect x="411.25" y="10" width="310.25" height="420.5" fill="#cfdfec" stroke="#294e64" stroke-width="1.53125"><title>illustrative/panel-0002; 420.5×310.25×18; 90°; sheet-1/n7</title></rect>
+<text x="422.1875" y="45" font-size="26.25">P2: 310.25×420.5 (90°)</text>
+<path d="M566.375,220.25 l0,103.41666666666667" stroke="#143d62" stroke-width="3.28125" marker-end="url(#arrow)"/>
+</g>
+<text x="700" y="155" font-size="15">Exact physical occurrences / calculated blanks</text>
+<text x="700" y="179" font-size="11">P1 illustrative/panel-0001</text>
+<text x="710" y="196" font-size="10">600.25 × 400.5 × 18 mm; leaf sheet-1/n3; grain y</text>
+<text x="700" y="218" font-size="11">P2 illustrative/panel-0002</text>
+<text x="710" y="235" font-size="10">420.5 × 310.25 × 18 mm; leaf sheet-1/n7; grain y</text>
+<text x="700" y="269" font-size="14">Cut tree (parent → children; cut order is topological)</text>
+<text x="700" y="291" font-size="10">sheet-1/n0 → sheet-1/n1, sheet-1/n2 | y=610.25; k=3.25</text>
+<text x="700" y="308" font-size="10">sheet-1/n1 → sheet-1/n3, sheet-1/n4 | x=408; k=3.25</text>
+<text x="700" y="325" font-size="10">sheet-1/n2 residual 980.000×766.500</text>
+<text x="700" y="342" font-size="10">sheet-1/n3 component 1</text>
+<text x="700" y="359" font-size="10">sheet-1/n4 → sheet-1/n5, sheet-1/n6 | y=430.5; k=3.25</text>
+<text x="700" y="376" font-size="10">sheet-1/n5 → sheet-1/n7, sheet-1/n8 | x=721.5; k=3.25</text>
+<text x="700" y="393" font-size="10">sheet-1/n6 residual 576.250×176.500</text>
+<text x="700" y="410" font-size="10">sheet-1/n7 component 2</text>
+<text x="700" y="427" font-size="10">sheet-1/n8 residual 262.750×420.500</text>
+<text x="24" y="820" font-size="13">Grey = residual (reuse unassessed); rust = internal kerf; pink = perimeter exclusion.</text>
+<text x="24" y="842" font-size="13">Generic guillotine feasibility only. No machine program, postprocessor or production approval.</text>
+<text x="700" y="459" font-size="10">Unplaced illustrative/panel-0003: blank-too-large</text>
+</g></svg>

@@ -7,7 +7,7 @@ import type { DimensionBinding, DimensionsMm, PhysicalDimensionFrame, Requiremen
 import type { AppliedManufacturingProjection } from "./applied";
 import type { NestingStockEvidence } from "./eligibility";
 import { createAppliedManufacturingProjection } from "./applied";
-import { manufacturingFingerprint as fingerprint } from "../canonical";
+import { equalManufacturingData } from "../canonical";
 import { assessNestingEligibility } from "./eligibility";
 export interface PlanningCandidate {
   kind:"calculated-planning-candidate"; productionEligible:false; manufacturingReady:false;
@@ -31,7 +31,7 @@ export interface PlanningAssembly {
 }
 export function assemblePlanningCandidates(source:FurnitureResult,document:PanelManufacturingDocument,config:ProcessConfiguration,projectId:string,projection:AppliedManufacturingProjection,stockByOccurrence:Record<string,Requirement<NestingStockEvidence>>={}):PlanningAssembly {
   const current=createAppliedManufacturingProjection(source,document,config,projectId);
-  if(fingerprint(current)!==fingerprint(projection))throw new Error("Stale or altered applied dimension projection. Recompute from the current project before candidate assembly.");
+  if(!equalManufacturingData(current,projection))throw new Error("Stale or altered applied dimension projection. Recompute from the current project before candidate assembly.");
   const candidates:PlanningCandidate[]=[],excluded:PlanningAssembly["excluded"]=[];
   for(const o of current.occurrences){
     const {input:i,result:r}=o;

@@ -1,4 +1,10 @@
-# Sheet Nester architecture — Phase 5UX.8B
+# Sheet Nester architecture — through Phase 5N.1A
+
+**Current implementation — 5N.1A (1 December 2026):** [Rectangular optimisation engine](5n1a-sheet-optimisation-engine.md) supersedes historical no-solver/combined-5N.1 statements below. Current applied initial blanks enter an explicit planning-only job with exact occurrence reconciliation, stock product/version/thickness/face/grain compatibility, source-bound supplemental layout reviews and explicit stock/kerf/trim/work settings. Up to eight bounded deterministic best-fit guillotine strategies retain a recursive binary cut tree and topological cut order. An independent validator rejects invalid geometry, kerf, stock, identity, source and area partitions. No full workspace, production admission, machine program, CNC or offcut inventory is implemented; readiness remains false. See [actual validation and performance](5n1a-validation.json). Phase 5N.1B must keep expensive source revalidation/solve work off the UI thread and reject stale/cancelled results.
+
+The trim convention is total perimeter exclusion **including boundary-cut allowance**; internal kerf is charged separately from actual parent cuts. Raw yield is initial-blank area / raw used stock area; usable yield uses the trimmed region. Residual leaves are reuse-unassessed rectangles. Blocked/excluded project demand stays visible and partial planning is never a complete project estimate. Production remains behind the existing absent authenticated approval/evidence/scope/revocation service. Planning arithmetic does not relax that gate.
+
+The measured 500-component case placed all 500 on 26 sheets at 84.3973% raw utilisation under a one-million-work budget, but required a 6 GiB Node old-space cap after two 4 GiB failures during revalidation. Its full pipeline took 163.401 s on the recorded laptop. This is neither a capacity guarantee nor browser readiness: repeated source/process pin data needs memory reduction, alongside worker execution and cancellation, before a visual workspace promises large jobs.
 
 **Current phase:** [5D.5C.2 applied manufacturing output integration](5d5c2-manufacturing-output-integration.md). The phase section below supersedes earlier output-integration handoffs; production eligibility and release remain blocked.
 

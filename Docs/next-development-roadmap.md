@@ -1,4 +1,15 @@
-# Next development roadmap — through Phase 5D.5C.1
+# Next development roadmap — through Phase 5N.1A
+
+**Current milestone — Phase 5N.1A, 1 December 2026:** [Rectangular sheet optimisation engine](5n1a-sheet-optimisation-engine.md), [fresh receipt](5n1a-validation.json). This supersedes the historical combined Visual Sheet Nester milestone and no-solver handoffs below. Planning-only guillotine packing consumes actual applied initial blanks, exact demand and explicit stock/settings/review inputs; independent cut-tree/identity/area validation protects output. Trusted production admission and manufacturing release remain unavailable; `manufacturingReady=false`.
+
+| Stage | Scope and boundary |
+| --- | --- |
+| **5N.1A — Rectangular optimisation engine** | Implemented: explicit stock/job contracts, partial demand, bounded deterministic strategies, guillotine cut trees, independent validator, metrics, diagnostics, source binding and illustrative evidence/benchmarks. See receipt for actual performance limitations. |
+| **5N.1B — Visual Sheet Nester workspace** | Next: functional toolbar entry, stock/machine authoring, groups, central 2D canvas, navigation, exact selection, zoom/pan, utilisation and blocked/unplaced views. Provenance-memory reduction, worker execution, cancellation, source tokens and responsive revalidation are requirements. The observed 500-component run required 6 GiB after 4 GiB failures; no browser capacity promise. Keep one furniture WebGL context. |
+| **5N.1C — Linked inspection, labels and planning reports** | Bind physical axes/edges/faces, exact occurrence/variant/process labels and read-only reports to current validated planning results. No production-authority conversion. |
+| **5N.2 — Advanced optimisation, offcuts and manual editing** | Mixed formats, stronger bounded search, minimum reusable-offcut policies, persistent offcut inventory/reuse and manual editing with independent guillotine revalidation. Continuous grain needs a separate supported feasibility contract. |
+
+Drawing backlog remains separate: available-space utilisation/largest suitable conventional scales, global balloon clearance, unnecessary manufacturing-schedule continuations, compatible process-information sharing with exact traceability, then Customer improvements. The illustrative D Detailed Engineering package's **27 sheets** is a future documentation-density review, not grounds to delete necessary manufacturing information. Existing fixtures and accepted outputs stay unchanged in 5N.1A.
 
 **Current phase:** [5D.5C.2 applied manufacturing output integration](5d5c2-manufacturing-output-integration.md). The phase section below supersedes earlier output-integration handoffs; production eligibility and release remain blocked.
 

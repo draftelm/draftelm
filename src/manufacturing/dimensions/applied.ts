@@ -52,12 +52,16 @@ export function createAppliedManufacturingProjection(source: FurnitureResult, do
       input, result:calculateManufacturingDimensions(input,input.binding), requirements:plan.variants.find(v=>v.componentIds.includes(p.componentId))! };
   });
   const variants = partitionAppliedCalculations(captured);
-  const occurrences = captured.map(({requirements:_requirements,...row}):AppliedDimensionOccurrence=>{
-    void _requirements;
+  const occurrences = captured.map((row):AppliedDimensionOccurrence=>{
     const variantId = variants.find(v=>v.componentIds.includes(row.occurrenceId))!.id;
     row.input.binding.manufacturingVariantId = variantId;
     row.input.overrides.forEach(o=>{o.binding={...row.input.binding};});
-    return {...row,variantId,result:calculateManufacturingDimensions(row.input,row.input.binding)};
+    // Release the pre-partition result as each exact variant-bound result is
+    // calculated. Keeping both full fingerprint generations for every panel
+    // until the end doubles temporary memory during large-job revalidation.
+    row.result = calculateManufacturingDimensions(row.input,row.input.binding);
+    const {requirements:_requirements,...occurrence}=row; void _requirements;
+    return {...occurrence,variantId};
   });
   const ids = variants.flatMap(v=>v.componentIds), expected = source.components.filter(c=>c.kind==="panel");
   const quantity = occurrences.reduce((n,r)=>n+r.quantity,0);
