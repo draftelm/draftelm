@@ -1,6 +1,29 @@
-# Next development roadmap — through Phase 5UX.10A
+# Next development roadmap — through Phase 5D.5C.1
 
-**Current scope:** the product owner has visually accepted [5UX.9C.1 Manufacturing corrections](5ux9c1-manufacturing-drawing-corrections.md). [5UX.10A](5ux10a-manual-component-inspection.md) implements numeric, session-only component inspection. Direct draggable world-axis gizmos remain Phase 5UX.10B. This current section supersedes historical acceptance gates below.
+**Current phase:** [5D.5C.2 applied manufacturing output integration](5d5c2-manufacturing-output-integration.md). The phase section below supersedes earlier output-integration handoffs; production eligibility and release remain blocked.
+
+**Current handoff — 5D.5C.1, 30 November 2026:** [Process configuration foundation](5d5c1-manufacturing-process-configuration.md) implements local reusable immutable process libraries, Basic/Advanced exact assignments and overrides, deterministic previews, reviewed consent, precedence/conflict handling, process-only Undo/Restore and validated optional v1 persistence. It reuses the actual 5B solver and preserves authoritative geometry and accepted outputs. This supersedes the prior combined 5C scope below.
+
+| Stage | Current outcome / remaining gate |
+| --- | --- |
+| 5D.5C.1 — Process configuration/workflow | Implemented; [fresh automated/browser receipt](5d5c1-validation.json). Company namespaces/local evidence remain unauthenticated; calculations unverified and cutting blocked |
+| **5D.5C.2 — Manufacturing output integration** | Next: explicit finished/prepared/initial-cut partitions; variant refinements; BOM/schedule and Workshop/Detailed drawing integration; cutting-eligibility presentation; deliberate printed legacy terminology/fixture migration; trusted nester input assembly |
+| Trusted approval infrastructure | Missing authenticated authority, evidence/currentness, scope, expiry and revocation service. The new resolver contract cannot be implemented with editable project assertions or a frontend checkbox |
+| 5N.1 — Visual Sheet Nester | Still deferred until eligible inputs plus exact stock, face/grain/rotation and job/process evidence; no nominal geometry or unverified process preview handoff |
+
+Maintain the current 29/87/26 source invariants, original feature ledgers, exact physical identities, active grouping, pins/drafts/review/recovery, Customer and accepted 9C.1 outputs, XYZ/camera/cancellation and one WebGL context. No CNC, DXF/DWG, drilling/routing, permanent component movement or release. `manufacturingReady=false`. Manufacturer walkthroughs, physical devices and licensed standards assessment remain separate acceptance/infrastructure work.
+
+
+**Current scope, 30 November 2026:** [5D.5B deterministic engine](5d5b-manufacturing-dimension-engine.md) implements the isolated rectangular pre-faced MFC sequence using the existing 5A contracts. The owner selected **Option B, finished component geometry**, only with explicit supported construction/convention applicability. No numerical geometry or legacy load changes. Independent per-edge effective build-up and preparation produce finished/prepared/initial-cut stages; missing values remain unresolved. No verified production defaults, live calculation fields or nester are active. This section supersedes historical next-phase wording below.
+
+| Stage | Outcome / next gate |
+| --- | --- |
+| 5D.5A — Manufacturing dimension architecture | Preserved audit, typed contracts and preflight; [original report](5d5a-manufacturing-dimension-architecture.md) |
+| 5D.5B — Deterministic calculation engine | Pure supported solver, A–D and adversarial fixtures, explanation/compatibility contracts and fail-closed future nester admission; [fresh receipt](5d5b-validation.json). Arithmetic is illustrative/unverified, never production approval |
+| **5D.5C — Manufacturing workflow integration** | Obtain actual applicable process/product values and trusted current approval/revocation; design validated schema/migration/profile pins and overrides; bind existing reviewed Apply; recompute/invalidate derived results; introduce dimension partitions and clear stage-labelled inspector/BOM/schedule/drawing/export fields; migrate misleading legacy cutSize wording |
+| 5N.1 — Visual Sheet Nester | Only after 5C and exact approved stock/grain/face/rotation/job evidence; reconcile occurrence quantities, admit trusted initial blanks, keep sheet trims and saw kerf out of component sizes |
+
+5B arithmetic verification does not satisfy the umbrella verified-cutting prerequisite. Existing projects remain production-ineligible; no authority resolver or verified company process defaults exist. Current geometry, active BOM/variants, catalogue pins, schema-v1, Customer and accepted 9C.1 Manufacturing outputs, numeric/direct draggable inspection and one WebGL context remain protected. `manufacturingReady=false`, release unavailable and unverified hardware purchasing exclusions remain. No company administration UI, machining, nesting or workflow integration is authorised by 5B. Group viewer movement, drawing presentation and licensed standards retain separate scopes.
 
 29 November 2026 · current implementation boundary and subsequent proposals. The owner separately authorised 5UX.8C.1–8C.3 and 5UX.9A–9B. No commit, push or deployment is part of these phases.
 
@@ -18,7 +41,7 @@ Advanced still uses its existing **all editable fields** review, explicitly incl
 
 Licensed verification against BS 8888:2025 and applicable referenced standards remains pending in the [standards register](standards/drawing-standard-register.md). Existing conventions are retained without a conformity claim. Do not copy protected standard text, tables, illustrations or the owner's PDF into the repository. Durable customer-review data remains D2 and needs an explicit persistence/identity/schema decision; do not add unvalidated review keys to project schema v1. The 9B preferences extension is explicit and contains no approval record.
 
-Numeric single-panel manual inspection is implemented in 10A; direct dragging and explicit group movement remain future work. Production cutting, machining and nesting remain future work. **Phase 5D.5** is still required before verified cutting dimensions and production nester eligibility. Exact stock/process evidence must precede a guillotine solver; no supplier or machine defaults are inferred from nominal dimensions.
+Numeric single-panel manual inspection is implemented in 10A; direct dragging is implemented in 10B and explicit group movement remains future work. Production cutting, machining and nesting remain future work. **Phase 5D.5** is still required before verified cutting dimensions and production nester eligibility. Exact stock/process evidence must precede a guillotine solver; no supplier or machine defaults are inferred from nominal dimensions.
 
 ## Ordering and dependency map
 
@@ -145,3 +168,18 @@ The owner's accepted 9C.1 output may later improve drawing-space utilisation by 
 A future **global balloon policy** should give slightly greater outline clearance in physical paper millimetres, consider placements around each view perimeter, avoid annotation/unrelated-geometry overlaps and crossing leaders, and retain exact item identities across relevant assembly drawings. This must be geometry-dependent across configurations, not a patch for one reference cabinet. Record the policy in [drawing presentation policy](standards/draftelm-drawing-presentation-policy.md); do not implement it in 10A or change regression fixtures.
 
 Customer Drawing presentation improvements remain deferred. Licensed standards assessment, physical printed/manufacturer acceptance, verified cutting-size Phase 5D.5, production nesting and manufacturing release retain their separate prerequisites. `manufacturingReady=false` and unverified hardware purchasing exclusions remain.
+
+## Phase 5UX.10B completion and Phase 5D.5 handoff
+
+30 November 2026. V2 direct mouse XYZ inspection is implemented; see [architecture, verification and limitations](5ux10b-draggable-component-inspection.md). One original labelled gizmo follows the rendered exact component, uses world ray/plane maths and the existing validated offset setter, synchronizes numeric controls and supports exact cancellation/camera restoration. Collapsing controls retains Move for smaller desktop views. Touch uses the numeric fallback. Independent single-panel offsets, additive explosion/drawers, reset families, source lifecycle, engineering isolation and one retained Canvas remain.
+
+Explicit group movement (V3), optional snapping, direct touch translation and permanent positioning are not part of the completed scope. Accepted 9C.1 drawing refinements remain deferred: larger suitable conventional scales and space utilisation, global paper-mm balloon clearance, then later Customer presentation work. No fixture is rewritten.
+
+**Next engineering scope: Phase 5D.5 manufacturing dimension intelligence.** Preserve nominal source geometry/BOM and introduce verified nominal→finished→cutting semantics only with actual construction/material/process rules, provenance and competent review. Unknown/conflicting evidence blocks derived production values. The viewer's 0.01 mm display precision and ±10,000 mm bounds are inspection implementation choices, never manufacturing tolerances or travel limits. Nesting, machining, exports and release retain their separate gates; `manufacturingReady=false` and unverified purchasing exclusions remain.
+
+
+## Phase 5D.5C.2 completion and Phase 5N.1 boundary
+
+[Manufacturing output integration](5d5c2-manufacturing-output-integration.md) connects applied 5B calculations to the existing Size inspector, compact BOM details, schedule/issues, conservative manufacturing variants and purpose-specific Manufacturing Drawings. The planning candidate assembler preserves exact demand and blockers, distinct from the still-blocked trusted production adapter. Customer output and authoritative engineering geometry remain protected; no nesting is implemented here.
+
+**Next: Phase 5N.1 planning-only Visual Sheet Nester foundation.** Add explicit validated pinned stock identities/sheet dimensions and separate machine configuration; author/validate grain, active-face/reversal and rotation restrictions; expose current candidate/exclusion/quantity/blocker state. A later solver must independently validate packing, guillotine sequence, kerf/trims, cancellation and stale results. No nominal cutSize fallback or production authority may enter that route. Authenticated scoped approval/evidence/revocation remains a separate prerequisite for trusted production cutting and release. No real stock/machine defaults or supplier inventory are supplied by 5D.5C.2.

@@ -1,5 +1,8 @@
 # Complete project saving and recovery — Phase 5UX.4
 
+**5D.5C.1 process configuration update:** [Process workflow and persistence](5d5c1-manufacturing-process-configuration.md) adds saved process profiles to the existing catalogue and applied exact assignments/overrides to the manufacturing session. Save/Open retains immutable historical pins and recomputes calculations without approval. Old schema-v1 files remain supported; previous strict applications reject extension-bearing files safely. Panel draft recovery and atomic replacement remain unchanged. Unfinished process profile/assignment forms are retained within the current session but are explicitly excluded from file recovery, alongside existing unfinished library forms and undo/consent history.
+
+
 **Phase 5UX.5D.2:** [Purpose-based drawing packages](purpose-based-drawing-packages.md) adds Workshop / Detailed Engineering / Custom, exact generated contents and linked review. Original output remains available; project schema v1 and drawing engines remain unchanged.
 
 **Phase 5UX.5D.1 update:** [Workshop Schedule and issue navigation](intelligent-manufacturing-schedule.md) adds concise role summaries, exact occurrence detail/actions and evidence-backed review links. The original ten-field dataset, manufacturing variants, drawing/PDF engines and project schema v1 remain unchanged. Earlier descriptions of the dense screen table are historical.

@@ -18,6 +18,7 @@ export default function ManualMovementControls({ panels, labels, selectedIds, of
   }
   const values = draft.values;
   return <section aria-label="Manual component movement" className="manual-movement-controls">
+    <p>Drag a labelled X / Y / Z axis. Collapse controls for more space; close or switch tools to leave Move.</p>
     <p className="manual-inspection-notice"><strong>Visual inspection only</strong> · session positions.</p>
     <label>Physical component<select aria-label="Move exact physical component" title={selected ? labels[selected.component.id] : "Choose one physical panel"} value={selected?.component.id ?? ""} onChange={e => onSelect(e.target.value ? [e.target.value] : [])}>
       <option value="">{selectedIds.length > 1 ? "Choose one panel from the selection" : "No component selected"}</option>
@@ -34,6 +35,6 @@ export default function ManualMovementControls({ panels, labels, selectedIds, of
     </form>
     <div className="manual-reset-actions"><button type="button" disabled={!movedCount} onClick={onResetAll}>Reset all manual offsets</button><span>{movedCount} independently displaced panel{movedCount === 1 ? "" : "s"}</span></div>
     <p role="status">{status}</p>
-    <details id="manual-movement-policy"><summary>Movement and reset behaviour</summary><p>Engineering, drawings and BOM are unchanged. Offsets add to the current explosion or drawer position. Explosion suspends drawer opening and restores saved openings on reassembly. Zero means no manual displacement. Resets here retain explosion, drawers, selection and camera. Reset assembly clears all presentation movement.</p><p>±{MANUAL_OFFSET_LIMIT_MM.toLocaleString("en-GB")} mm per world axis; this is a visual interaction bound. Fit includes visible displaced panels. New/Open and geometry changes clear offsets. Close tools to keep positions. Axis indicator only; direct dragging follows in Phase 10B.</p></details>
+    <details id="manual-movement-policy"><summary>Movement and reset behaviour</summary><p>Engineering, drawings and BOM are unchanged. Offsets add to the current explosion or drawer position. Explosion suspends drawer opening and restores saved openings on reassembly. Zero means no manual displacement. Resets here retain explosion, drawers, selection and camera. Reset assembly clears all presentation movement.</p><p>±{MANUAL_OFFSET_LIMIT_MM.toLocaleString("en-GB")} mm per world axis; this is a visual interaction bound. Fit includes visible displaced panels. New/Open and geometry changes clear offsets. Close tools to keep positions. Drag a labelled axis in the model to move one component; release to keep, Escape to cancel. End-on axes are hidden: orbit or use these fields. Mouse dragging is supported; use numeric movement on touch devices.</p></details>
   </section>;
 }

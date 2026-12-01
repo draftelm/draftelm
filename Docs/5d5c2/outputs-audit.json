@@ -1,0 +1,1339 @@
+{
+  "phase": "5D.5C.2",
+  "engineering": {
+    "equal": true,
+    "panels": 29,
+    "nominal": 87,
+    "core": 26
+  },
+  "cases": [
+    {
+      "key": "before-reference",
+      "packages": {
+        "custom": {
+          "count": 16,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "994a93a2b6644dd7ba1b7ee1feb1e305c80ef8ccd0afb6fcff9fdaa9167d6ee9"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "96ad1752a379de7bbc0bf6513ff4c61ed4d1ae946220500d97e0c3ccffb31da5"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "464c53b13ed3b9e17631b8700e2eb017446f5a7e99be60c411e1a539e7fb15d5"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "59c8470e8e147781a1b4024c31b69308b255ff388832b99a03e657a8f67858f6"
+            },
+            {
+              "id": "SC-001",
+              "entitySha256": "1fd5cccab78ba1869b966296274a3ac20056c41a62c7a0e636b40f543fa2b061"
+            },
+            {
+              "id": "FC-001",
+              "entitySha256": "5ddf5abb2b190411e471fda6035681e761d1a94c7615b07647351abfdd128a3a"
+            },
+            {
+              "id": "FC-002",
+              "entitySha256": "e389198c2739e3d7ca1bb0d837f2d1ee200df47bae457039d4497befe1ff0f56"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "63179ece45975e084c383ba5e586b628932e7fc0fee27ebaaa8278fa096459c2"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "a89dd25b1bef4d36dfa9fec3f755b058a023e05ee3253e506477fc2dff9962dd"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "f5b51d95ad8a238be871d71985467ae9732843e1677865739fa1f164585bdf05"
+            },
+            {
+              "id": "MP-001",
+              "entitySha256": "a54a3b0dfe68fd6d1a16bfe4817a53c4f794bdb9b49bc391ed8e16562e95f5d3"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "fb12bd1f73a04443b604b56b3430329ab06e1e84d6843ff34d80de90bc490b9f"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "13fb7e456c75e8b89df25a4d7ad854c28545fbfaca0e73332657deac6613527d"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "0c3e1e86a17251d121520fee36ad1cecab249211c8715b0b97e39791b83cf418"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "fc81b57fe61f5ead84840ea6b3f051a82a1452f3781e072ada16a37ed1f074fd"
+            },
+            {
+              "id": "HW-001",
+              "entitySha256": "207a4072b736e1c18f450ecea6ae464fb5046b8c8265ef50176a805fae0509a9"
+            }
+          ]
+        },
+        "workshop": {
+          "count": 12,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "7304853df1aaa021ec4a83330aa0118aa5f7258decdcc9a0bbf0dc8194054f7f"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "be83b4334798017902bb59d798add25cbcb5aa4ae276f9a929c5e6eadaa990a3"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "3433cd434338f984a76c7980c137458e95cc8153c276ffe471d794325a861cbf"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "8f050fef4b142d459539145f1768a6336ad2b272562d6cb6ed3571d82ce616cc"
+            },
+            {
+              "id": "WR-001",
+              "entitySha256": "78df6cc6be3e16eecad8f1d7910ca5cfa07e7597940367d91f060f409bbe102b"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "12a6ef2cbda438cb5b783ab37316c1be409df3691f6f7f33fb823511f867efdf"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "bcdafbfc65d96d5db228f106ae2839dbc6f7bdb0e2a2d6717dc5537c371d71c0"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "dea7aa57aaf22d3d4db68398ac481d7c95def79f91978f3d08eeb0bbd635ec55"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "0522adb68430091973c8fe34c0f5d25e2565c0458bfcdb3bde58e14fbab3f178"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "19fb3ad028812d2d3003871b87c34afe5cf7a56a83c8e5a26894a114c2c8e699"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "04ff617bbd93c9c1f1ce112e47efaed862d1bba8419095d101bac102c1ca78d9"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "ee795f537cc4c76ec720c8c7a1f37a1553133bbb03ac05846b39fdb92fe1259c"
+            }
+          ]
+        },
+        "detailed": {
+          "count": 17,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "af77f4bfcbaf13e7344ea10e7397244ce598dae01d5b955a354c3cdb7d1f0ae6"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "fdc8cbc6ff36b2c778aedf6251e8a3fda542913272b6d529af164697616241bc"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "b22c36adbf8104d68c0827758bf25790a4ad69bff1efa4a7acbaa23e22833b8c"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "81679cc90ea4d866da765fbd27a642efd64a9ea2703424785375fb2e02db8fd3"
+            },
+            {
+              "id": "ED-001",
+              "entitySha256": "43d99f7d5c286a308e4ac5fbfc529df2bb8770d34340a41fb49457caf64d5bbb"
+            },
+            {
+              "id": "ED-002",
+              "entitySha256": "8a8222615b7393c186b74de9fd6a085c116b5131803064f329566fc7e6e836f0"
+            },
+            {
+              "id": "SC-001",
+              "entitySha256": "f216ebb854a6534de9673a8f7bc197390ef56c51370fa3e2b4a65862dc23c1a5"
+            },
+            {
+              "id": "FC-001",
+              "entitySha256": "348c0fac2cd0af20cdb83faeea6fe5db5b6b6d783cbc3aae8014eda3611adc54"
+            },
+            {
+              "id": "FC-002",
+              "entitySha256": "70d53693431912ecbc807f6a09cdd6182ea9e8942bd50ca10869c2627f1fc27a"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "f719453a505e290d002d01f1fdc0d372b1c423b5bae97fb773f1f53a58cf2e03"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "b4a2262baf1c5c7403ec4d2adc8a6788fb5b36e787542b3de0651b71e2ee52c5"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "2fe69fdac7c6ceeb8da3e568c59849f3dd0775c7da262cb4bd59a095b20dfbdb"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "e9f981e7065bd2993f79f25932d63f38c5777296809a8615ccf8ef38d657912d"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "1405c91ddf7a17d354543a0ede59c64414a53a609591fb21f4ab1ccc4e3eea31"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "4172409e6c01f311e731e0062828d00d025f44767e05e2f90efc7a0d2025a5d6"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "fa23f0a543ff6bbf1d15b4a7a2f4d4be46275d98c9d8777c01cd59267e4d64df"
+            },
+            {
+              "id": "HW-001",
+              "entitySha256": "149e876ca99cb547357fdccd538ea8025d24a0a26a75a47e2668907e57835710"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "after-legacy-reference",
+      "packages": {
+        "custom": {
+          "count": 16,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "27c353c8386a9db1bfc6d32a2fdd8cf6a9ef55b44958ff0e9c322d2074fbf51a"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "873a63e8aee46ad2cc6226e35a1d0b054c88ccbe122d5d3fa54fd07fbb89c772"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "3cec54e3af223c2ffb2d428b13a9b798730079b69df741441a6d5c46210d018e"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "c201f73c183622432cf8d0e9f48c197070621ab6adb08303d7c115a431aadac4"
+            },
+            {
+              "id": "SC-001",
+              "entitySha256": "c6a008321eec01f45777017cb277008c0f16257844ce350654a5963199e66e23"
+            },
+            {
+              "id": "FC-001",
+              "entitySha256": "046e22bb1a2d600622782ffbe89d43033c540a05042dd11112ae801d8f0e29e7"
+            },
+            {
+              "id": "FC-002",
+              "entitySha256": "8b2de50e04cdd699af7a17dcbf0622de47aae9a5a04b92302cb47e44762466b8"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "d45f7e0e355b58cceeadb256490bf3d2c1cdc9f63adc6fc988721f34016dbf53"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "782b64aeaf568b734756b478d98b642ae2777db4cdd97f932986fcdc80a7e687"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "10c3407b610007c18aaa89f99e33773c736dd9146ad04b112345901391f8f0ee"
+            },
+            {
+              "id": "MP-001",
+              "entitySha256": "7b10e4c9937ec3484dab47820a7b726127c5d7ee145b0db05cfd9400a52a3636"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "6e50e5988f1a213574d3d0a8a5c24714cb3529a3259a75e2d194a9c2db26da9d"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "b16bd4fcdffc509202884e217074883fbcf59159972a32f14988feecca885c72"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "411c0f8e06c155cb5676b5ce942910ed8f65aa424aa17284fd614bb5ad0aec54"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "681633e913c17c059e5ff0b45ef804fad3d0dec4b6758f9eabaab9901a4d76d1"
+            },
+            {
+              "id": "HW-001",
+              "entitySha256": "275b6e4aa3e3a4aec6b60eff9b6104fa993b7e23319e4e5ab683663b14b5debe"
+            }
+          ]
+        },
+        "workshop": {
+          "count": 12,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "c1d2769dcaf73804924a2dc79371980817b6516332aa88e92c6f0366e444fa31"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "61056d82c06bff0cb28737579baee99cb7e5059e377d8da17a9f0153e451ba9c"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "d95d5cbdff395e87582f7329111487be8c9ba4952d6a2fb461d50f56337a5c94"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "ddd4a657fcff03612711311e2cbfcf89bbadc95098344471d880b90db74157ad"
+            },
+            {
+              "id": "WR-001",
+              "entitySha256": "95a38cdf13e150065d5ab093126c2bb0b61fb430764dfc16611dd5abc86fbea1"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "72986289ea33930deec96bb341244d34369444897eb3ca300f31177c2d20e5c4"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "17e7fe392796345c7aae431c1d43978752dd7458c36d261f686be7acbb7ebe2a"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "80b92ec525c8608533d9a70af8b2773b5eee26c50448fce120f5d20ec57f0f6d"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "6d452bcd9abfa46a99a90058f0602eca2d0a02ceda055817f015c5b867572ec3"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "076344c38fe6b892a04a0f35a438e3c7547327922608fc7a9a76be5600cc8e98"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "73fad72ec21460c503d1e5e6ac03c36c9798ebdd53cd1ac1dfd208036540c999"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "8f1c89013002bf64628baba4c0f5bd7e0f383088b3a88ed1ca0b730b8b7cd429"
+            }
+          ]
+        },
+        "detailed": {
+          "count": 17,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "1c0bb667226a8553d1ff168884e0279f8aeacd45ace4bad881ddb137912c4bba"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "5599a29f28e5c8af62e79aab49be0c735f8298f31c6b7c9cd68563e60f59ca57"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "b06f8a5df0bebc9e3bf0feb4a016b31218e43582b5f1ba15add04f1de5de8b5f"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "88bea1a0a4e2bcdfd9423f4267d3fc5deb43c47f33b1bbb74b21603337761f05"
+            },
+            {
+              "id": "ED-001",
+              "entitySha256": "f0e14bbb203262138f3d5d4b061866ebdf32bc7046dc1938acd6f0d9b5b8c680"
+            },
+            {
+              "id": "ED-002",
+              "entitySha256": "b7e552955ce3dc7e2152ac61eec9996a8b655bf0ce87f54c162d341a2371c8d9"
+            },
+            {
+              "id": "SC-001",
+              "entitySha256": "514f8a176cb612e93e7e47a47d8db6785324aae6df61e44cc14a3493d5765d9f"
+            },
+            {
+              "id": "FC-001",
+              "entitySha256": "92f7ce3dea4e539184c1d3ec9b1d2927bed2b6930de0ecbb437410523a3ad8fc"
+            },
+            {
+              "id": "FC-002",
+              "entitySha256": "1d592f1b0d61c4599c4a98c310d741c953a72038762ddc9c58b8100c00cfd598"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "916dd841a7621834a30d79747d987be1a92ebc7c3d5a179c4a18e4d9ddaa5098"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "53d25b33c7cf7d02ebd7e6513f1cec0298659e9adbf421dab8351800aead210b"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "4414d727fd51f75ed4bb31465efd7220354fe59899703580b00d5da6a27b0ded"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "4e0632598c5e5add9c8833bfe36aeefc3c19a1a24fc9308f87dab75dc93883fd"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "da550d85c7ce0767110272ecc309de43b1ebe842e82a860e91a83817b3c6dad1"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "e4fa7fedeedc5873094e06cf788171b0660b19bc49eeda09053c4c5b6383a814"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "adb402a3a3b3bacaadbcb0f4d81b074490549c6c5a07f7667352452eea356507"
+            },
+            {
+              "id": "HW-001",
+              "entitySha256": "772fec94c56da6ad62d3860d0404490dd795bb7c24c70baa8b651ba9bb5e8aab"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "after-live-reference",
+      "packages": {
+        "custom": {
+          "count": 17,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "959decba314d54089f887205702a6961a140dd090b398320a1cc35dbf4e4b111"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "ee677c00f10796baa82bb6979392cfa8fe377a0375517cdbe8436a128c7facb9"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "92c25b004d63034a672b49d977dc3d67483c74baffb267a13e1636c48a1969fb"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "52014ffa89b9f6ed93722c8a4d324ca07f2522ae227f7e474fb27cf657357b64"
+            },
+            {
+              "id": "SC-001",
+              "entitySha256": "255d00257b1b370b19a8c9667bb266397c01b44891bd6205c7878d4479ccfdeb"
+            },
+            {
+              "id": "FC-001",
+              "entitySha256": "6792d86564aaf7c4e1061583ed7d518d4d8e2bb31d321f3e1f3f25612e80dcde"
+            },
+            {
+              "id": "FC-002",
+              "entitySha256": "7ca736ada83247669924562629eb700aed95598219d137d342e26ec40de76bde"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "a30d95244e038848e9d1a3f851dd300361fd847a63ba220194591053d4ce7fd7"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "48df9e676893183149e1c0b638ccf76152b741a5cc068b9decc0237e343cc31d"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "1e4dd1125b07fefc0dc701bb927395791357d52e89660d43d7f43c52bceb89d2"
+            },
+            {
+              "id": "MP-001",
+              "entitySha256": "e97ba24075c7d744b2795b201c71b4dd4492f1a852204097b124247127f31333"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "b431a8ba75097352aba3baff744b8ff53ba40661e6ee32c82050acce6645063f"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "1912b05428ca65e8e405baaa9b8131a9d99119b0f910bf04d922ec9da0d70bd5"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "35300fc245e26bb8710fbaa3b36badc9c903a8169c52977cda6f9428af63a132"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "3fe85e92004eb200b9761680aedbda717e3c65149be5927e93fccd235b0223ac"
+            },
+            {
+              "id": "MS-005",
+              "entitySha256": "1a692970c7dfe75a1bb2baa8ee94c52e1975aa98627b4ada318a94eb94d96462"
+            },
+            {
+              "id": "HW-001",
+              "entitySha256": "8e92b3777f5fc23a022f7d3ff345536e466c64c8b02ace25bfbea6a4f827beac"
+            }
+          ]
+        },
+        "workshop": {
+          "count": 13,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "ab0c12e8233d2f4636c9a82f732cd71e52299ea112cdd19bb4d57e7b375ae047"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "542203fae80f7b801c15ad62a3f02bea9e719332ab338f4480bdf5af157678d0"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "c1de4e77669bba921e6430956b3bfec83448402f4d0f0895e18b1a917196febb"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "4a99b4735e224e316ebbc2bc38af5af3157c0653ff52434dfe113e4165517592"
+            },
+            {
+              "id": "WR-001",
+              "entitySha256": "426aeb07346c07eb9878c17eed5834671f2fc265c4d91d5cc0c2b08cd8d7b338"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "f35ecb63aad429880bb17dc69406179ce2098c6156fba435ebb08d8b584371e0"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "fdee0d9b605cac4541edbda8cd068f6d91449b9c108e7a76b368663db83af41e"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "0268dd11ef40429fe6f0dfe210f41bdb848ce42dc5aa75d2f34f80bac2d7d859"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "ea4a16058c319fd71be2ffde9b069f4e85c157a9b4e65c938ac1380e60feabfe"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "c56338afab44dca07b79de7bb9a0036c973bb6846e6a7ed8afd01e7d6c4b8203"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "22bb4f4b7bb7325ef07ae2c7be3a3c5e3f898551b6fdee097da64f06656bcf79"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "02726c3b36c48fb35dac5f3c3a741f8328db5fc08800d4afdae6f411bc24fff8"
+            },
+            {
+              "id": "MS-005",
+              "entitySha256": "502aa0bd18e9b31e02b79ddba7147c5da5a0bb5f844fb2eb72f46883a8cff67e"
+            }
+          ]
+        },
+        "detailed": {
+          "count": 18,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "2d839d747e691a9b080f447220d61b2688a11f3fccf3e307dd674d49943abe46"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "5d80fb566d7947cb0905ffcdf0298691ee51c12c0810a5a3d02cf079e3842491"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "9333de6bc9a7fc0341d059415e40f038622a54727d1d51dc4b272612b17afc9b"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "7c6073b48a33215b154d005ca767a12e8a3d793181832aba255bc5736cf22f79"
+            },
+            {
+              "id": "ED-001",
+              "entitySha256": "314c80e950b3fa964247b1fc723fc33a2f4341b450761bba265ac9bd90f5a144"
+            },
+            {
+              "id": "ED-002",
+              "entitySha256": "0ab8d803ecac77058cd0316778249d32190f14e9b0ecb3e797460531e1656e9d"
+            },
+            {
+              "id": "SC-001",
+              "entitySha256": "7ca4dd72f5a2ee9dc066e1327916c5d62178200780925a73563dacd3a782e55f"
+            },
+            {
+              "id": "FC-001",
+              "entitySha256": "ed716b9785e0bdb47a4ec2f6a919350eb9f6f014fd685cce2897d287f92fbc09"
+            },
+            {
+              "id": "FC-002",
+              "entitySha256": "f42cadded4d974ec18a10fd3f9a6894c975017acffbfd0dde6ea7f2780d8c240"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "dd6f08e0c0b19c92242a17d30ea9ab6f493aff0884aedcd735610cfab0ca3e42"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "3776180ffaf756100caa97e0a0ad6824a543e252758a9972c8b96bbc833ac53b"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "7609fcebe7dc31205ca06cb343285dc5f12ab62bce08ed4366778f65de358a66"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "7f87951dde8febb9c33d366c7f9479addbcfac3b3c01929b4de1ea73f37f1723"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "c6ad25a91f67cded12056e21c7a0ef4f526fb38ed72fb1b7f3398b4d981fa030"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "8d958be6bea12f420a35a8cf758eec4d5812725eb3ac7e496243bde2bbd3d87d"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "dad3f3a68d623f20cb5123ff7125bcdc43b9323055aaae784905ac7c3e6b60e1"
+            },
+            {
+              "id": "MS-005",
+              "entitySha256": "0e340e2c3ea2fb836589ed66431466c3c98c213590532dadc4a7ed2c5be3988a"
+            },
+            {
+              "id": "HW-001",
+              "entitySha256": "e74bc1ba4317493d92239da118febe7c331857c1c301b9de96d79ad6314132c7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "after-applied-D",
+      "packages": {
+        "custom": {
+          "count": 18,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "58bb9efde0d42d61ab94fe8ad02857e7573fdd1050a860d10c94ef00cab75c74"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "792965547bdf5c56331a4fded80651bdf513400a456dab51cb1c977faeb3cb0b"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "bfd2c406d82b337660213aa27d597a79263755eb066a83d7bb7e7f7b04994638"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "7204b7e4e29a32b122dd730ac1e6e7f913a03b9e7eefc30a25cdc51703523810"
+            },
+            {
+              "id": "SC-001",
+              "entitySha256": "96a3e1094b5cbed85bd204720efa3922121e4c8bf13d46b691a81540a3e77256"
+            },
+            {
+              "id": "FC-001",
+              "entitySha256": "0c478a22a0ec29fb0ce5a3c6fadbff0f3007ad203c63096ca636d73588a5d472"
+            },
+            {
+              "id": "FC-002",
+              "entitySha256": "00cb17afbe3d30df7d4783ae314ab6a3db7225381b93e9b6e0b4bd2b62f00750"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "d5e2bec3f0e7aef4ccc735dc3631ed7aa4044d84945f512b1e2091800dba293e"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "379466daf11bec5accc91f9a8a5a11facc8310baf596a30d2e0e7459b000c5a4"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "4b3e1c8b07e593ecefad2ae8924018843ca73579ff2d93bc21d096c0d963a888"
+            },
+            {
+              "id": "MP-001",
+              "entitySha256": "8e38aceccf76228205a8b472f2d894d6b4486bf137ed89b637925ef60d9c5d5e"
+            },
+            {
+              "id": "LC-001",
+              "entitySha256": "64df3d9aed02cce118f2c2cfe9405c62a47c8ddb735ca3ecd74a96514ab3c473"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "8a95c4daef7a256c72e01f0af32b6de3420db2b508b4bbc0584e087c5f1f05e1"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "7fb502efdbf1b0fcc2429b4f4ddedb31c08fa724c8db04c9f25589cff2bd2ca7"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "d844c695f19c1e6426d74435f8c1aebb85d7a3fe95be599b63463dae9364c7b9"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "8db9307957a97d97a9e0e23f6f101d803f6773a5f7b0517862593ff54d57e767"
+            },
+            {
+              "id": "MS-005",
+              "entitySha256": "a4ba62ca65bd88310ed515729975168c8629119e3bbad3f0f86737577d13b1eb"
+            },
+            {
+              "id": "HW-001",
+              "entitySha256": "b89ee7e49a24925dafeb3216fe7d31d949a38e2948766b11c24c2a683577eef2"
+            }
+          ]
+        },
+        "workshop": {
+          "count": 18,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "b5030a78bc556af57af9ea0fbc82d36f7bfd0339a83e938f020e89dd7dd48454"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "dc108c9ccb8e28b2c67e871c4ec716cd100e187a4841c2c84b64db6b61c19c4b"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "ecf8196fc49b18325a015a2ace80e5328a4b3e21422d0676c38e619cabd597c7"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "09b10c3aeaaf3d7fccd2152d7e2f0236bb2fcde70378b20e919132a62c49077f"
+            },
+            {
+              "id": "WR-001",
+              "entitySha256": "e3b4da2e21d325409024c0ad9cd5bec37653861d57a7bff98bb36683fe999596"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "baf74fb1d959648e91028be90e63ffc2658d8748bd9ab1bf54a295d9d4d8873e"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "00451728fc15ef130f542e6f205a341d56c933d65ba2cc21675da0603982c05f"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "3e791dbead22cd7a87f174010f52863d6a99747c791a3823abb3d10d302020d0"
+            },
+            {
+              "id": "MP-001",
+              "entitySha256": "45fe97a13f0e735e0371af85050662a6c2fd63155cfa4296d5e9cfae938e8985"
+            },
+            {
+              "id": "MP-002",
+              "entitySha256": "dfdc52786f703444f6bac0dbc4199cc0aad4b762624c36a0c431cb8a0500d083"
+            },
+            {
+              "id": "MP-003",
+              "entitySha256": "7b73bceb6eed2e636e852d3a81dfb9053a95f6a7437245ac7c37a060aea0a7a1"
+            },
+            {
+              "id": "MP-004",
+              "entitySha256": "6e1c21321c6dff67955b0e4152df985de4620b62918db1d00efed4cc738f25e7"
+            },
+            {
+              "id": "LC-001",
+              "entitySha256": "a714a0d79248bd4f3971ee25f33359daa2928bb62a33ef789e42e65ab2932d29"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "19f4925fe785c71ecf0787831bc82e47ce6c1eac215f337485ec304073fb139d"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "487258508183d80288d643dc6e2cadade2b1b46dd7f9847dfa7edf48c444f523"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "1eccc98fa7a48edfbd9e5b0f4cc2d37bc4c63619287113947c3b110187d4b0fc"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "f4c158e2465482f90e7376dce7b9cbad0338c304ea3d43fc9faa707ebb3b1d39"
+            },
+            {
+              "id": "MS-005",
+              "entitySha256": "b8f608fe8d1818ec3e6d29354a8dfde35d7d166933cccb71a9f06c896466592b"
+            }
+          ]
+        },
+        "detailed": {
+          "count": 27,
+          "sheets": [
+            {
+              "id": "GA-001",
+              "entitySha256": "7f50ae81af992959be57d4b23b27df1c13f1071c77096ce89ddbfd1e0ea5995f"
+            },
+            {
+              "id": "EA-001",
+              "entitySha256": "ac8791cf4c71110ffbfa2d64e93a5f37d877370d93ae14d85768b8c155b5d1fa"
+            },
+            {
+              "id": "DS-001",
+              "entitySha256": "932d6d71632710eb508d86138b361118f00a3a992e5e084556d28d0e7ae89e7f"
+            },
+            {
+              "id": "CS-001",
+              "entitySha256": "ff52b42b8ebf832a907feed2e2ba92cdea9e77633d96a931c828caba6f2a107a"
+            },
+            {
+              "id": "ED-001",
+              "entitySha256": "adb3dbce0f772fdf573ce49386d2df695e27d843c22920c3897c82b56a3b741e"
+            },
+            {
+              "id": "ED-002",
+              "entitySha256": "f3585af72d3ee864a2ecda3073f90db6131c6ee84baf881bd5dd92e041c13324"
+            },
+            {
+              "id": "SC-001",
+              "entitySha256": "2ca2c804206208dd296526ff329eba567d34c03040f9316c41aa7eb417f83730"
+            },
+            {
+              "id": "FC-001",
+              "entitySha256": "315b97c5d071ae3c5c7dd38f308d1a0b9d8044490bb88b1c2aae5f59e07080c3"
+            },
+            {
+              "id": "FC-002",
+              "entitySha256": "231cfaaed7586b34f02871755968325e83c539b1c939153417d536bc6c1bbc01"
+            },
+            {
+              "id": "CP-001",
+              "entitySha256": "d685047864f6b1ec4358cd8571580baba29c2e2a7931fc02c24178aba4b610e6"
+            },
+            {
+              "id": "CP-002",
+              "entitySha256": "92dfb22e904e62a82053ad8434816c065eeed04cb68f6a31d908a6b12559dab5"
+            },
+            {
+              "id": "CP-003",
+              "entitySha256": "84ca830db90ab8a1d5bec55f6ff04bcbf6d8d7bbe6f977ffc090e7cd84050f2f"
+            },
+            {
+              "id": "MP-001",
+              "entitySha256": "5a3b35f3b33b289342acc02de18f2aae59aed9c1f8ad8ecd0433a3bdc3a46e82"
+            },
+            {
+              "id": "MN-001",
+              "entitySha256": "470b15a2365dc17fc90ec294c14291c88137eee55934742b944a85740234f3c6"
+            },
+            {
+              "id": "MP-002",
+              "entitySha256": "22b872a8f81a8bbf27e89917cf2d9ad4d2f88710484a923b01ced73611fb2e3f"
+            },
+            {
+              "id": "MN-101",
+              "entitySha256": "56c30065e09454332237035746e128adf7180684bd0faf040e571ccb96f30380"
+            },
+            {
+              "id": "MP-003",
+              "entitySha256": "1a03cfee4776a71f04f1b1901bdfd0b17b4e846e6c1db177c939471d870cd525"
+            },
+            {
+              "id": "MN-201",
+              "entitySha256": "2c9fd71cbb7684b0500b568252b32181cc3702a7d69a3621bcb2afffb0e1a465"
+            },
+            {
+              "id": "MP-004",
+              "entitySha256": "c9348283e94ec84dd4919f783ba0388dbdbfe70aaa4a56d598c8c366b5547fbb"
+            },
+            {
+              "id": "MN-301",
+              "entitySha256": "1c1178e4ec6866eb67fd78ff1c0ecb0edc805b58d986d3c67b6458d173463b80"
+            },
+            {
+              "id": "LC-001",
+              "entitySha256": "bd70d837f7761c35c592664ae321b24da0a270329ac0120444127708c8df310d"
+            },
+            {
+              "id": "MS-001",
+              "entitySha256": "83b74b6f5d39e1aaa0a9d2a49d6a2c3978a20f5bb31f1a9411043abd3182a2d2"
+            },
+            {
+              "id": "MS-002",
+              "entitySha256": "6b2c7469bb731ca4c380b1448ba77d2a7f84dd57c122b182c0cc8299c9ba0f22"
+            },
+            {
+              "id": "MS-003",
+              "entitySha256": "a4afe7ac913215a52f3717264666e3535a947179a667b9ffea59f3854f91c991"
+            },
+            {
+              "id": "MS-004",
+              "entitySha256": "694e8fc1daa29c51575ebfb38c5c7020e7248863fd5a63ebd8e143a378651688"
+            },
+            {
+              "id": "MS-005",
+              "entitySha256": "e9a7a92db154f308ff24ab42c46db5596413ff848e9fe6500440caa92a92255e"
+            },
+            {
+              "id": "HW-001",
+              "entitySha256": "676a50d8cbcd0bdf49949e2f4072a00b8ec258ddd3aafd0e317df6e6e8c744f5"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "customer": [
+    {
+      "paper": "A3",
+      "colour": "colour",
+      "exactEntitiesAndPdfStreams": true
+    },
+    {
+      "paper": "A3",
+      "colour": "monochrome",
+      "exactEntitiesAndPdfStreams": true
+    },
+    {
+      "paper": "A4",
+      "colour": "colour",
+      "exactEntitiesAndPdfStreams": true
+    },
+    {
+      "paper": "A4",
+      "colour": "monochrome",
+      "exactEntitiesAndPdfStreams": true
+    }
+  ],
+  "grouping": [
+    {
+      "name": "after-live-reference",
+      "physical": 29,
+      "variants": 29,
+      "members": [
+        {
+          "id": "manufacturing-variant:0c6b415b8588b17fba71651701d6cbcb",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:190bcf781116039871113c3cd3954674",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:1c719ff56dfad659696ce261756b87fd",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:214e7451546a702d65ec6b65eb933ec1",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:249e3f71507fe5bf7ad96831b06cbec7",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/rear"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:29ac769723301375ee609cdfbae7e1e5",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/back"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:2dfa959fbef9a4df6ffc187b12d461fb",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/bottom"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:3f817c26f68f8a58c6d4c85642f7b7e0",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/bottom"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:40755ce1f6e6fe8b19118b31504ce32b",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/bottom"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:5e59f6715db35617a02ccf41bf66602f",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:6468bc92579b90c0c6133642ef25e5f0",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:6d31b768a8df2f1eb59041f0de0df09e",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:722bbb92a21c1a1cea463e7aedc4844c",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:7b7a469c6f1ced10a32c47e0d2be2244",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/bottom"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:7fd2604aea04f1ce5510cec6b693a352",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:8a520963573f5f07a5bc197f3bbc5773",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/box-front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:9b3c5249d98e5d4bb17bb841c1f68f23",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/base"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:a37774e3ff6e659b41d63f1faf108bbf",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/rear"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:aa7d2444eaf9542eba394b3c04d739fe",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/rear"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:ae691bb9caa5eeb19b0537cddc0d636d",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:beaac9c2796fbb8e73b0a8d6c54c3392",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/top"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:c0543d0e8daecaa8a9dc8e6660509198",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:d4fa0f1e8e2834105a63a62ef0937570",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:da5ebf8a027876a82d9aaaba8ac28488",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/rear"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:e5185d2498bee9806b69d6781ac6a18c",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/box-front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:ee14c743406d769d968e253b4008f77d",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/box-front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:f80bece9a6d171b38a67e6c92bd705c3",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:f89bd32a67f9928c92e65e0a280d54a4",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/box-front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:fad526f6cb8417fe852d8c3a63101dd2",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/front"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "after-applied-D",
+      "physical": 29,
+      "variants": 29,
+      "members": [
+        {
+          "id": "manufacturing-variant:01d30fccbd6885cc61853c481213ed78",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/bottom"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:0a1bbd3b23c029ebfb30d06f519fc1ef",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:0bc6d702d8667050d4bbb2da35359fd8",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/top"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:1e6caea6a5e93872f7b0b4d2d91791fe",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/back"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:2a788bc7d435113b6e7b28bb65dfb0af",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:2b2abd8984c69b17eee9a251f57b9fbf",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:313d569ede9d33a499d187fec001dfa4",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/rear"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:3a1237d0cda7fa2885279c3c8c0dc77c",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/rear"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:41641537933a033b3eb1e4cbcb92c76f",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:42c466d9b58e7e9f8df12119569ac147",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/box-front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:4d78e7afefc3aca5341a4e2f0d18bbe5",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/box-front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:4dab56cf9b95788f66058d63db515003",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:77a8fef63761d440d6fcdd167d737f50",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:78a4c2919a3c71c743ad1541e9e8561f",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:7c32b30dac67940dcc502fb9f64d3ce1",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:7d05ad97bdded7251b14905f2dfeb33d",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:7fa37d6bd31f81ab6650356f9456ff8f",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/bottom"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:9a3a67ca338c65ac1cf6003aedd02254",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/rear"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:a347ea3825b90efc41892e6c845112b8",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/base"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:a3806467af094db79b4f9dbb2c01dff3",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/bottom"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:b1d73e0b142fb12b0c565fc7eff2441f",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-3/box-front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:b28e544ba9353c1ffb5bb14f3d752ef3",
+          "quantity": 1,
+          "ids": [
+            "chest/carcass/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:b777a59359a3a17b8da84ef79361bf57",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/left"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:c0d7a0fda2e96117f696490d95cee297",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/box-front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:c7ef519f8046fb172122fcfbee166633",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-2/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:e3d620e1516a79cb355dd6395db606ab",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/right"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:e470451d0c1b0c8be2a7bcede0b92b83",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/front"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:eb76f789cc361d1725c8d609d742254f",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-1/bottom"
+          ]
+        },
+        {
+          "id": "manufacturing-variant:f08c3444524b74dedaef3d3ce094df76",
+          "quantity": 1,
+          "ids": [
+            "chest/drawer-4/rear"
+          ]
+        }
+      ]
+    }
+  ]
+}

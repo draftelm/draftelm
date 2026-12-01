@@ -9,7 +9,7 @@ export default function FurnitureBOM({ result, selection, onSelect }: { result: 
       {result.geometryValid ? (
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[760px] text-left text-sm">
-            <thead className="text-slate-400"><tr><th scope="col" className="p-3">Part / material</th><th scope="col" className="p-3">Cut size (mm)</th><th scope="col" className="p-3">Qty</th><th scope="col" className="p-3">Inspect</th></tr></thead>
+            <thead className="text-slate-400"><tr><th scope="col" className="p-3">Part / material</th><th scope="col" className="p-3">Nominal geometry (mm)</th><th scope="col" className="p-3">Qty</th><th scope="col" className="p-3">Inspect</th></tr></thead>
             <tbody>{result.bom.map(line => {
               const selected = line.kind === "panel" && line.componentIds.some(id => selection.ids.includes(id));
               return (

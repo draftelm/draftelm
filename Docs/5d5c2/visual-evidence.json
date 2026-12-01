@@ -1,0 +1,92 @@
+[
+  {
+    "file": "before-process.png",
+    "source": "/tmp/draftelm-5d5c2/before/1590-restored-applied-calculation.png",
+    "bytes": 363244,
+    "sha256": "ab760c103937f7687cc7e15d8bd9571612c24063aaf2f9ea3e2395588389386d"
+  },
+  {
+    "file": "inspector-applied.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/1590-inspector-applied.png",
+    "bytes": 192706,
+    "sha256": "2484d3235957f5278cba37c8b35592cd97a53adc3f607657b9d5e7f6db8056ee"
+  },
+  {
+    "file": "bom-compact.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/1590-bom-compact.png",
+    "bytes": 239494,
+    "sha256": "6d3b97e769d0d6d514c807d1ef045756219588bef60b1948020f53a8afb7207a"
+  },
+  {
+    "file": "bom-manufacturing-details.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/1590-bom-manufacturing-details.png",
+    "bytes": 186501,
+    "sha256": "f451bb938a1bbbe3b3670c8062742b1278932d70e6a3c3b7c32ba07d762e37f4"
+  },
+  {
+    "file": "schedule-manufacturing-details.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/1590-schedule-manufacturing-details.png",
+    "bytes": 160209,
+    "sha256": "fb86c13a9a57724776e63d12454b3993486ae73888014a411c65b886c358bdc0"
+  },
+  {
+    "file": "draft-preview.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/1590-draft-versus-applied.png",
+    "bytes": 347412,
+    "sha256": "c2dfbfcd9724057d2a917302ce1bc2ffb865d5c4aa104a78f39e7f6c234e9a3a"
+  },
+  {
+    "file": "linked-selection.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/1590-linked-bom-selection.png",
+    "bytes": 160098,
+    "sha256": "c22322ccc7cdf68de7681aee5cc49451ae24457f6f13d651b5030b1fe6848876"
+  },
+  {
+    "file": "mobile-dimensions.png",
+    "source": "/tmp/draftelm-5d5c2/mobile-evidence/390-mobile-all-stage-values.png",
+    "bytes": 68569,
+    "sha256": "d843089f019b6834974fa6764c71526f5c04833a95bd85e37404ebe9c706567c"
+  },
+  {
+    "file": "non-default-project.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/1440-case-B-3-drawers.png",
+    "bytes": 173380,
+    "sha256": "e17d8ce6b3989be7482a17bdfb3ab482a9ce04dda92f13bcccc0119d1b628e69"
+  },
+  {
+    "file": "unresolved-requirements.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/1590-unresolved-stock-and-process.png",
+    "bytes": 191198,
+    "sha256": "e701867a1e141a704694d08cdf263d3d6eb79f60849082243f6af8217728a80b"
+  },
+  {
+    "file": "workshop-exported-component.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/Workshop-pdf-render/page-1.png",
+    "bytes": 286505,
+    "sha256": "d6033ebc1835675b8ad56199e5814ec7a92f2a1b948b2d544c4a3a4c58a939a2"
+  },
+  {
+    "file": "detailed-exported-component.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/Detailed-Engineering-pdf-render/page-1.png",
+    "bytes": 281313,
+    "sha256": "1ef7a5e0a1367b44140f787f2d810f470bdbb070d94fa5ef10f6eb22800c614e"
+  },
+  {
+    "file": "detailed-exported-continuation.png",
+    "source": "/tmp/draftelm-5d5c2/browser-final/Detailed-Engineering-pdf-render/page-2.png",
+    "bytes": 320348,
+    "sha256": "ac7dcd25b74851dbfacce51b64cfecfa1f01ae914df7a05acf23fd9594d8c1ef"
+  },
+  {
+    "file": "partial-applied-bom.png",
+    "source": "/tmp/draftelm-5d5c2/partial-evidence/1590-partial-applied-bom.png",
+    "bytes": 182548,
+    "sha256": "78f37bd3cb7dc7b5db65677bfd94ea9236ef5e3d7f916a9dd68671b654589b03"
+  },
+  {
+    "file": "projection-conventions.png",
+    "source": "/tmp/draftelm-5d5c2/projection-evidence/1590-third-angle-GA.png",
+    "bytes": 170909,
+    "sha256": "e8a5fde2b211fe7b5bf6f88bb1bf6430b04b7a569249b6bf914b570a36af4e43"
+  }
+]

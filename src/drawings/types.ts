@@ -112,7 +112,8 @@ export interface DrawingSheet {
   assemblyScope?: { kind: "general" | "exploded" | "drawer" | "carcass"; assemblyIds: string[]; representativeId: string };
   assemblyDiagnostics?: { code: "projected-overlap" | "concealed-panel" | "intentional-occlusion" | "insufficient-clearance"; componentIds: string[]; message: string }[];
 }
-/** Copies existing BOM data; lengths are nominal blanks, without cutting allowances. */
+/** Legacy schedule projection: cutSize is nominal size-sorted geometry only.
+ * Explicit applied stages live in document.manufacturing.appliedDimensions. */
 export interface DrawingScheduleRow {
   bomId: string; kind: BOMLine["kind"]; description: string; partNames: string[];
   componentIds: string[]; quantity: number; itemId: string; cutSize?: BOMLine["cutSize"];

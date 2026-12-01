@@ -1,5 +1,7 @@
 import type { ManufacturerCode, MaterialSpecification, EdgeTreatment, SurfaceFinish, StockOrientation, ProcessMetadata, ManufacturingProperty } from "./types";
 import { manufacturingFingerprint } from "./canonical";
+import { mergeProcessProfiles, validateProcessProfileEntry } from "./process/library";
+import type { ProcessProfileEntry, ProcessProfileReference } from "./process/library";
 
 export type CatalogueKind = "material" | "edge-treatment" | "finish";
 /** Optional supplied product facts. Absence never establishes a brand, decor or approval.
@@ -20,7 +22,7 @@ export interface CatalogueEntry {
     | { status: "provisional"; value: CatalogueDefinition; reason: string }
     | { status: "verified"; value: CatalogueDefinition; verification: { subjectFingerprint: string; evidenceRefs: string[]; reviewedBy: string } };
 }
-export interface ManufacturingCatalogue { schemaVersion: 1; id: string; entries: CatalogueEntry[] }
+export interface ManufacturingCatalogue { schemaVersion: 1; id: string; entries: CatalogueEntry[]; processProfiles?: ProcessProfileEntry[] }
 /** A pinned snapshot makes saved properties independent of later local library edits. */
 export interface CatalogueReference { catalogueId: string; fingerprint: string; entry: CatalogueEntry }
 const object = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
@@ -58,9 +60,16 @@ export function validateCatalogueEntry(input: unknown): string[] {
 }
 export function parseManufacturingCatalogue(value: string): ManufacturingCatalogue {
   const parsed: unknown = JSON.parse(value);
-  if (!shape(parsed, ["schemaVersion", "id", "entries"]) || parsed.schemaVersion !== 1 || !text(parsed.id) || !Array.isArray(parsed.entries) || parsed.entries.length > 200) throw new Error("Unsupported manufacturing catalogue.");
+  if (!shape(parsed, ["schemaVersion", "id", "entries"], ["processProfiles"]) || parsed.schemaVersion !== 1 || !text(parsed.id) || !Array.isArray(parsed.entries) || parsed.entries.length > 200) throw new Error("Unsupported manufacturing catalogue.");
+  if (parsed.processProfiles !== undefined && (!Array.isArray(parsed.processProfiles) || parsed.processProfiles.length > 100 || parsed.processProfiles.some(e => validateProcessProfileEntry(e).length) || !unique(parsed.processProfiles.map(e => manufacturingFingerprint([(e as ProcessProfileEntry).profile.owner, (e as ProcessProfileEntry).profile.pin.id, (e as ProcessProfileEntry).profile.pin.version]))))) throw new Error("Invalid or duplicate immutable process profile versions.");
   const entries = parsed.entries as CatalogueEntry[], identities = entries.map(e => object(e) ? manufacturingFingerprint([e.owner, e.id, e.version]) : "invalid");
   if (!unique(identities) || entries.some(e => validateCatalogueEntry(e).length)) throw new Error("Invalid catalogue entries, duplicate versions or unsupported approval fields.");
+  for (const profile of parsed.processProfiles as ProcessProfileEntry[] ?? []) {
+    for (const ref of [profile.material, ...profile.profile.rules.flatMap(r => r.supportedEdge?.product ? [r.supportedEdge.product] : [])]) {
+      const product = ref.catalogueId === parsed.id ? entries.find(e => e.id === ref.entry.id && e.version === ref.entry.version && manufacturingFingerprint(e.owner) === manufacturingFingerprint(ref.entry.owner)) : undefined;
+      if (product && catalogueSnapshotFingerprint(product) !== ref.fingerprint) throw new Error("A process profile conflicts with its immutable material or edge catalogue pin.");
+    }
+  }
   return structuredClone(parsed as unknown as ManufacturingCatalogue);
 }
 export function appendCatalogueVersion(catalogue: ManufacturingCatalogue, entry: CatalogueEntry): ManufacturingCatalogue {
@@ -111,7 +120,7 @@ export function collectCatalogueReferences(document: import("./types").PanelManu
 export const hasSyntheticCatalogue = (document: import("./types").PanelManufacturingDocument) => collectCatalogueReferences(document).some(r => r.entry.syntheticExample);
 
 /** Explicit local loads merge known versions, including pins from saved properties. */
-export function mergeManufacturingCatalogue(current: ManufacturingCatalogue, incoming: ManufacturingCatalogue, pins: CatalogueReference[] = []): ManufacturingCatalogue {
+export function mergeManufacturingCatalogue(current: ManufacturingCatalogue, incoming: ManufacturingCatalogue, pins: CatalogueReference[] = [], processPins: ProcessProfileReference[] = []): ManufacturingCatalogue {
   const a = parseManufacturingCatalogue(JSON.stringify(current)), b = parseManufacturingCatalogue(JSON.stringify(incoming));
   const entries = new Map<string, CatalogueEntry>();
   for (const e of [...(a.id === b.id ? a.entries : []), ...pins.filter(p => p.catalogueId === b.id).map(p => p.entry), ...b.entries]) {
@@ -119,5 +128,6 @@ export function mergeManufacturingCatalogue(current: ManufacturingCatalogue, inc
     if (old && catalogueSnapshotFingerprint(old) !== catalogueSnapshotFingerprint(e)) throw new Error("A known catalogue version has different content or evidence. Create a higher version instead of overwriting it.");
     entries.set(key, e);
   }
-  return parseManufacturingCatalogue(JSON.stringify({ ...b, entries: [...entries.values()] }));
+  const processes = mergeProcessProfiles(a.id === b.id ? a.processProfiles ?? [] : [], [...processPins.filter(p => p.catalogueId === b.id).map(p => p.entry), ...b.processProfiles ?? []]);
+  return parseManufacturingCatalogue(JSON.stringify({ ...b, entries: [...entries.values()], ...(processes.length ? { processProfiles: processes } : {}) }));
 }

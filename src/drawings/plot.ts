@@ -42,8 +42,7 @@ export function plotSheet(document: DrawingDocument, sheet: DrawingSheet): PlotE
   }
   for (const view of sheet.viewports) {
     const { heading } = viewportText(view);
-    const noteView = document.manufacturing && !view.manufacturingComponentId && view.projection === "panel-face"
-      ? { ...view, annotations: view.annotations.map(note => note === "Nominal blank; grain and edge treatment unspecified." ? "Nominal blank; bound panel properties are separate." : note) } : view;
+    const noteView = view;
     const notes = viewportNotes(noteView);
     heading.forEach((value, i) => text(view.frame.x + 3, view.frame.y + 4 + i * PRESENTATION.headingPitch, value, DRAWING_TEXT.heading, true));
     out.push(...plotSectionHatches(view, view.functionalContext ? document.functionalContextPlan?.sections.find(s => s.definition.id === view.functionalContext!.sectionId)?.geometry.cutFaces ?? [] : document.contextualSectionPlan.geometry?.cutFaces ?? []));

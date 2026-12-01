@@ -12,7 +12,7 @@ export async function exportDrawingPDF(document: DrawingDocument): Promise<Uint8
   if (!document.sheets.length || document.manufacturingReady || document.complianceVerified || !document.reconciliation.valid) throw new Error("Only reconciled preliminary, unverified drawing documents can be exported.");
   const pdf = await PDFDocument.create();
   pdf.setTitle(`${document.sheets[0].metadata.projectName} - Preliminary furniture drawings`);
-  pdf.setSubject("Nominal geometry; BS 8888 / ISO-style compliance not verified; not for manufacture");
+  pdf.setSubject("Design geometry and unverified manufacturing stages; standards compliance not verified; not for manufacture");
   pdf.setCreator("DRAFTELM drawing foundation");
   if (document.profile.titleBlock.companyName) pdf.setAuthor(pdfText(document.profile.titleBlock.companyName));
   const regular = await pdf.embedFont(StandardFonts.Helvetica), bold = await pdf.embedFont(StandardFonts.HelveticaBold);

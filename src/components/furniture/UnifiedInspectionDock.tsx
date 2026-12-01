@@ -1,4 +1,6 @@
 "use client";
+import type { AppliedManufacturingProjection } from "../../manufacturing/dimensions/applied";
+import AppliedDimensions from "./AppliedDimensions";
 import { TechnicalReference } from "../presentation/TechnicalSourceDetails";
 import { useEffect, useImperativeHandle, useMemo, useRef, useState } from "react";
 import type { PanelSelection } from "./viewerGeometry";
@@ -9,16 +11,18 @@ import type { PanelNavigationRequest } from "../../manufacturing/reviewIssues";
 import { panelLabel } from "../../manufacturing/schedulePresentation";
 import ManufacturingSchedule from "./ManufacturingSchedule";
 import FullInspection from "./FullInspection";
+import ProcessIssues from "./ProcessIssues";
+import type { ProcessIssueContext } from "./ProcessIssues";
 import WorkspaceTabs from "./WorkspaceTabs";
 import { dockHeight, unifiedInspection } from "./unifiedWorkspace";
 import type { InspectionTab } from "./FullInspection";
 
 export interface InspectionHandle { open: (tab?: InspectionTab) => void }
 
-export default function UnifiedInspectionDock({onPanelDrawing,ref,selectionEvent,source,properties,activeId,syntheticExample,onSelect,onNavigate}:{onPanelDrawing?: (id:string,resume:()=>void)=>void; ref?:Ref<InspectionHandle>;selectionEvent?: PanelSelection;source:FurnitureResult;properties:PanelManufacturingDocument|null;activeId:string|null;syntheticExample:boolean;onSelect:(ids:string[])=>void;onNavigate:(request:PanelNavigationRequest)=>void}) {
+export default function UnifiedInspectionDock({applied,processContext,onPanelDrawing,ref,selectionEvent,source,properties,activeId,syntheticExample,onSelect,onNavigate}:{applied?:AppliedManufacturingProjection;processContext?:ProcessIssueContext;onPanelDrawing?: (id:string,resume:()=>void)=>void; ref?:Ref<InspectionHandle>;selectionEvent?: PanelSelection;source:FurnitureResult;properties:PanelManufacturingDocument|null;activeId:string|null;syntheticExample:boolean;onSelect:(ids:string[])=>void;onNavigate:(request:PanelNavigationRequest)=>void}) {
   const [tab,setTab]=useState<"bom"|"schedule"|"issues">("bom"),[full,setFull]=useState(false),[expanded,setExpanded]=useState(false),[height,setHeight]=useState(190),[maximised,setMaximised]=useState(false);
   useImperativeHandle(ref, () => ({open: requestedTab => { if (requestedTab) setTab(requestedTab); setFull(true); }}), []);
-  const {groups,schedule,review}=useMemo(()=>unifiedInspection(source,properties),[source,properties]);
+  const {groups,schedule,review}=useMemo(()=>unifiedInspection(source,properties,applied),[source,properties,applied]);
   const body=useRef<HTMLDivElement>(null),drag=useRef<{y:number;height:number}|null>(null);
   useEffect(()=>{
     if(!activeId||tab!=="bom"||!expanded)return;
@@ -37,17 +41,17 @@ export default function UnifiedInspectionDock({onPanelDrawing,ref,selectionEvent
     <header className="unified-dock-toolbar"><WorkspaceTabs compact id="unified-dock" label="Inspection dock views" value={tab} onChange={value=>{setTab(value);setExpanded(true);}} items={[{id:"bom",label:"BOM"},{id:"schedule",label:"Schedule"},{id:"issues",label:"Issues"}]} /><div><button type="button" onClick={()=>setFull(true)}>Open full inspection</button><button type="button" aria-expanded={expanded} aria-controls="unified-dock-body" onClick={()=>setExpanded(!expanded)}>{expanded?"Collapse dock":"Open dock"}</button><button type="button" className="dock-maximise-button" onClick={()=>{setExpanded(true);setMaximised(!maximised);}}>{maximised?"Restore dock":"Maximise dock"}</button></div></header>
     <div id="unified-dock-body" ref={body} hidden={!expanded} className="unified-dock-body">
       <div role="tabpanel" id="unified-dock-panel-bom" aria-labelledby="unified-dock-tab-bom" hidden={tab!=="bom"}>
-      <p className="unified-muted">{source.components.filter(p=>p.kind==="panel").length} physical panels · nominal blanks (mm), not verified cutting or finished sizes. Expand groups to choose exact occurrences; summaries do not imply interchangeability.</p>
+      <p className="unified-muted">{source.components.filter(p=>p.kind==="panel").length} physical panels · {applied?.variants.length??"unresolved"} manufacturing variants · nominal geometry (mm), expand manufacturing dimensions for applied finished, prepared and calculated blank stages. Expand groups to choose exact occurrences; summaries do not imply interchangeability.</p>
       {groups.map(group=><details key={group.id} open className="unified-bom-group" data-dock-group={group.id}><summary>{group.label} · {group.quantity} panels</summary>{group.roles.map(role=><details key={role.id} open><summary>{role.label} · {role.quantity} physical panels</summary><ul>{role.componentIds.map(id=>{
         const line=source.bom.find(l=>l.kind==="panel"&&l.componentIds.includes(id)),panel=source.components.find(p=>p.id===id),o=schedule.flatMap(g=>g.roles.flatMap(r=>r.occurrences)).find(o=>o.row.componentId===id);
-        return <li key={id} data-dock-panel={id} data-variant={o?.row.variantId} className={activeId===id?"unified-selected":""}><button type="button" aria-pressed={activeId===id} aria-label={`Inspect ${panelLabel(source,id)}`} onClick={()=>onSelect([id])}><span>{panelLabel(source,id)}</span><span>Qty {panel?.quantity} · {line?.cutSize?`${line.cutSize.length} × ${line.cutSize.width} × ${line.cutSize.thickness} mm`:"Nominal size unavailable"}</span></button><details><summary>Occurrence / BOM / applied variant</summary><p>Occurrence: <span className="engineering-identifier">{id}</span></p><p>Source BOM: <span className="engineering-identifier">{line?.id}</span></p>{o && <details><summary>Technical source details</summary><TechnicalReference label="Manufacturing variant" value={o.row.variantId} /></details>}<p>{o?.material??"Current applied material unavailable"}</p></details></li>;
+        return <li key={id} data-dock-panel={id} data-variant={o?.row.variantId} className={activeId===id?"unified-selected":""}><button type="button" aria-pressed={activeId===id} aria-label={`Inspect ${panelLabel(source,id)}`} onClick={()=>onSelect([id])}><span>{panelLabel(source,id)}</span><span>Qty {panel?.quantity} · {line?.cutSize?`${line.cutSize.length} × ${line.cutSize.width} × ${line.cutSize.thickness} mm`:"Nominal size unavailable"}</span></button><details><summary>Occurrence / BOM / applied variant</summary><p>Occurrence: <span className="engineering-identifier">{id}</span></p><p>Source BOM: <span className="engineering-identifier">{line?.id}</span></p>{o && <details><summary>Technical source details</summary><TechnicalReference label="Manufacturing variant" value={o.row.variantId} /></details>}<p>{o?.material??"Current applied material unavailable"}</p><AppliedDimensions occurrence={o?.row.manufacturingDimensions}/></details></li>;
       })}</ul></details>)}</details>)}
       {!source.geometryValid&&<p>BOM withheld until the engineering inputs validate.</p>}
       <details><summary>Unverified hardware allowances · excluded from approved purchasing</summary><ul>{source.bom.filter(l=>l.kind==="hardware").map(l=><li key={l.id}>{l.partNames.join(" / ")} · {l.quantity} unverified allowance · approved purchasing quantity 0</li>)}</ul></details>
       <p className="unified-muted">{review.current?"Applied variants remain distinct; all physical identities and quantities are retained.":"Applied manufacturing data is stale or unavailable. Current nominal geometry is separate from those earlier specifications."}</p>
       </div>
-      <div role="tabpanel" id="unified-dock-panel-schedule" aria-labelledby="unified-dock-tab-schedule" hidden={tab!=="schedule"}><ManufacturingSchedule properties={properties} source={source} syntheticExample={syntheticExample} activeId={activeId} onNavigate={onNavigate}/></div>
-      <div role="tabpanel" id="unified-dock-panel-issues" aria-labelledby="unified-dock-tab-issues" hidden={tab!=="issues"}><ManufacturingSchedule view="issues" properties={properties} source={source} syntheticExample={syntheticExample} activeId={activeId} onNavigate={onNavigate}/></div>
+      <div role="tabpanel" id="unified-dock-panel-schedule" aria-labelledby="unified-dock-tab-schedule" hidden={tab!=="schedule"}><ManufacturingSchedule applied={applied} properties={properties} source={source} syntheticExample={syntheticExample} activeId={activeId} onNavigate={onNavigate}/></div>
+      <div role="tabpanel" id="unified-dock-panel-issues" aria-labelledby="unified-dock-tab-issues" hidden={tab!=="issues"}>{tab==="issues"&&properties&&processContext&&<ProcessIssues applied={applied} source={source} document={properties} context={processContext}/>}<ManufacturingSchedule applied={applied} view="issues" properties={properties} source={source} syntheticExample={syntheticExample} activeId={activeId} onNavigate={onNavigate}/></div>
     </div>
-  </section><FullInspection onPanelDrawing={onPanelDrawing ? (id,resume)=>onPanelDrawing(id,()=>{resume();setFull(true);}) : undefined} selectionEvent={selectionEvent} open={full} tab={tab} onTab={setTab} onClose={()=>setFull(false)} source={source} properties={properties} activeId={activeId} syntheticExample={syntheticExample} onSelect={onSelect} onNavigate={onNavigate} /></>;
+  </section><FullInspection applied={applied} processContext={processContext} onPanelDrawing={onPanelDrawing ? (id,resume)=>onPanelDrawing(id,()=>{resume();setFull(true);}) : undefined} selectionEvent={selectionEvent} open={full} tab={tab} onTab={setTab} onClose={()=>setFull(false)} source={source} properties={properties} activeId={activeId} syntheticExample={syntheticExample} onSelect={onSelect} onNavigate={onNavigate} /></>;
 }

@@ -1,0 +1,40 @@
+{
+  "result": "PASS",
+  "cases": [
+    {
+      "purpose": "Workshop",
+      "pdfPages": 18,
+      "componentPage": 9,
+      "svgTextItems": 61,
+      "exactSvgTextInPdf": true,
+      "physicalPaper": "A3 landscape",
+      "renderedPages": [
+        {
+          "id": "MP-001",
+          "label": "9/18 · Manufacturing panel: chest/drawer-1/front",
+          "index": 8
+        }
+      ]
+    },
+    {
+      "purpose": "Detailed Engineering",
+      "pdfPages": 27,
+      "componentPage": 13,
+      "svgTextItems": 85,
+      "exactSvgTextInPdf": true,
+      "physicalPaper": "A3 landscape",
+      "renderedPages": [
+        {
+          "id": "MP-001",
+          "label": "13/27 · Manufacturing panel: chest/drawer-1/front",
+          "index": 12
+        },
+        {
+          "id": "MN-001",
+          "label": "14/27 · Properties continuation: chest/drawer-1/front",
+          "index": 13
+        }
+      ]
+    }
+  ]
+}

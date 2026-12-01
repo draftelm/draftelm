@@ -1,0 +1,138 @@
+{
+  "phase": "5D.5A",
+  "date": "2026-11-30",
+  "head": "32c09eb236f4131c943839f8cf1a9b273f66298f",
+  "branch": "main",
+  "committed": false,
+  "pushed": false,
+  "scope": "Inactive architecture and typed preflight; no production cutting calculator or nester",
+  "baseline": {
+    "tests": 1245,
+    "failures": 0,
+    "initialStatusRecord": "/private/tmp/draftelm-5d5a/initial-status.txt"
+  },
+  "final": {
+    "tests": 1282,
+    "addedTests": 37,
+    "failures": 0,
+    "skipped": 0,
+    "typeScript": "PASS",
+    "eslint": "PASS",
+    "productionWebpack": "PASS",
+    "buildId": "VR7LhwaiYAt_T3LnHnXZ2",
+    "browserGroups": 68,
+    "browserReports": {
+      "pointer": {
+        "result": "PASS",
+        "groups": 20,
+        "captures": 28,
+        "buildId": "VR7LhwaiYAt_T3LnHnXZ2",
+        "browser": "158.0.8127.37",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "receipt": "/private/tmp/draftelm-5d5a/browser-pointer/verification.json",
+        "sha256": "4a8929409b54484e89750fd61e81a38c16df2a748e8c95fa3554bdbd9f957fd6"
+      },
+      "numeric": {
+        "result": "PASS",
+        "groups": 13,
+        "captures": 32,
+        "buildId": "VR7LhwaiYAt_T3LnHnXZ2",
+        "browser": "158.0.8127.37",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "receipt": "/private/tmp/draftelm-5d5a/browser-numeric/verification.json",
+        "sha256": "ba36707f3bea7026aa01f2e57593f5320911e59385827ee696847b88c26afe4a"
+      },
+      "preserved": {
+        "result": "PASS",
+        "groups": 35,
+        "captures": 125,
+        "buildId": "VR7LhwaiYAt_T3LnHnXZ2",
+        "browser": "158.0.8127.37",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "receipt": "/private/tmp/draftelm-5d5a/preserved/browser/verification.json",
+        "sha256": "73eb1894ea7a2cf44b2f788b668c9eb32e8b5fada906a0aef0cc0c59f8c2db2e"
+      }
+    }
+  },
+  "preservation": {
+    "initialTrackedFiles": 2701,
+    "unchangedTrackedFiles": 2698,
+    "changedExistingFiles": [
+      "Docs/feature-preservation-matrix.md",
+      "Docs/next-development-roadmap.md",
+      "Docs/sheet-nester-architecture.md"
+    ],
+    "deletedExistingFiles": [],
+    "inherited10BFrozenBuildInputs": 193,
+    "inheritedBuildInputMismatches": [],
+    "newContractAndTestHashes": {
+      "src/manufacturing/dimensions/contracts.ts": "90382ccdb6e9686a111a5b2b8b85558b825fecebb745169caf71188381583474",
+      "src/manufacturing/dimensions/validation.ts": "286509625bc714e158426f8205c7c4d43cbec046f99e7e2f7d717b41ce39a33a",
+      "tests/manufacturingDimensionFixtures.ts": "1e89d3a97434cf9dc963beb7d92cbd5dc5945a439a899380f26a68d606051df4",
+      "tests/manufacturingDimensions.test.ts": "1e965f0f6bae78a9d5b3b83d1187767334022821a59b17feaffed3e8afdd504c"
+    },
+    "physicalPanels": 29,
+    "nominalMeasurements": 87,
+    "coreFunctionalRelationships": 26,
+    "totalFunctionalRequests": 46,
+    "uniqueFunctionalMeasurements": 43,
+    "referenceWorkshopSheets": 12,
+    "referenceDetailedSheets": 17,
+    "referenceCustomSheets": 16,
+    "productionSourceAndGoldenFixturesUnchanged": true,
+    "schemaV1Unchanged": true,
+    "testsDeleted": 0
+  },
+  "boundaries": {
+    "productionCalculationValidated": false,
+    "arithmeticExamples": "NON-PRODUCTION ONLY",
+    "manufacturingReady": false,
+    "productionEligibility": "blocked-architecture-only",
+    "projectRelease": "not-released",
+    "noActivePersistenceFields": true
+  },
+  "logs": {
+    "baseline-tests": {
+      "path": "/private/tmp/draftelm-5d5a/baseline-tests.log",
+      "sha256": "7c0a18b60da8749ebb0afd5c5ccf5142857f5746f0dcb84514340d66bbc1eb5c"
+    },
+    "final-tests": {
+      "path": "/private/tmp/draftelm-5d5a/final-tests.log",
+      "sha256": "8cbdca7eb050055a6043e0719cae324a69cc2fa97870bbfd95f5199eecab7b95"
+    },
+    "types": {
+      "path": "/private/tmp/draftelm-5d5a/types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lint": {
+      "path": "/private/tmp/draftelm-5d5a/lint.log",
+      "sha256": "856f02a706a5653d3f4c8509deee4fc9deb0dd942cb91dc7f74f1835fbc6dc86"
+    },
+    "build": {
+      "path": "/private/tmp/draftelm-5d5a/build.log",
+      "sha256": "804cbe6e3ab70f95690d8631862e40ca350c5933c91ec102b85242ab4b6694a9"
+    },
+    "browser-pointer": {
+      "path": "/private/tmp/draftelm-5d5a/browser-pointer.log",
+      "sha256": "07e6f8a6596d5b6a69b973b7f4fffa0132b09358be53589c738884916183eebc"
+    },
+    "browser-numeric": {
+      "path": "/private/tmp/draftelm-5d5a/browser-numeric.log",
+      "sha256": "bf6f435a1f29ed587342652d61c1e3ecbff9e104f45ffdad335dd851210a9c77"
+    },
+    "browser-preserved": {
+      "path": "/private/tmp/draftelm-5d5a/browser-preserved.log",
+      "sha256": "7ba4ba99ddf81d84d07c8aad98650a93de3e35b3fbbc7397e752259c174a821b"
+    }
+  },
+  "localPhysicalTrace": "/private/tmp/draftelm-5d5a/physical-trace.json"
+}

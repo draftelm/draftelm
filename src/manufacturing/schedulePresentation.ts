@@ -1,3 +1,4 @@
+import type { AppliedManufacturingProjection } from "./dimensions/applied";
 import type { FurnitureResult } from "../furniture";
 import type { ManufacturingProperty, PanelManufacturingDocument } from "./types";
 import { createManufacturingSchedule } from "./schedule";
@@ -22,8 +23,8 @@ function summary(rows: WorkshopOccurrence[], key: "nominal" | "material" | "grai
 }
 /** Screen projection only. Ten-field rows/variant fingerprints and drawing outputs
  * are not edited or grouped by equal-looking summaries. */
-export function createWorkshopSchedule(source: FurnitureResult, properties: PanelManufacturingDocument): WorkshopGroup[] {
-  const plan = resolvePanelManufacturing(source, properties), rows = createManufacturingSchedule(source, properties, plan);
+export function createWorkshopSchedule(source: FurnitureResult, properties: PanelManufacturingDocument, applied?:AppliedManufacturingProjection): WorkshopGroup[] {
+  const plan = resolvePanelManufacturing(source, properties), rows = createManufacturingSchedule(source, properties, plan, applied);
   const occurrences = rows.map((row): WorkshopOccurrence => {
     const record = properties.panels.find(p => p.componentId === row.componentId)!, panel = source.components.find(p => p.id === row.componentId)!; if (panel.kind !== "panel") throw Error("Schedule requires physical panels.");
     const size = source.bom.find(b => b.id === row.sourceBomId)!.cutSize!, view = panelFaceView(createPanelTopology(panel, record.orientation), "a", 0);

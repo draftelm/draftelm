@@ -80,7 +80,7 @@ export function componentFaceViewport(plan: ComponentDimensionPlan, group: Compo
     thicknessDimension: { id: thickness.id, semanticDimensionId: thickness.id, equivalentDimensionIds: group.occurrences.map(o => o.dimensionIds.thickness),
       valueMm: thickness.valueMm, references, presentation: "normal-to-face-note", status: "placed" },
     annotations: [`Qty ${group.quantity}`, group.materialId.length <= 40 ? `Material: ${group.materialId}` : cuttingList ? `Material: see ${group.bomId} in schedule.` : "Full material ID retained internally; cutting list hidden.",
-      cuttingList ? `All ${group.componentIds.length} unique part IDs: ${group.bomId} in schedule.` : `BOM ${group.bomId}: ${group.componentIds.length} IDs retained internally; list hidden.`, "Nominal blank; grain and edge treatment unspecified."],
+      cuttingList ? `All ${group.componentIds.length} unique part IDs: ${group.bomId} in schedule.` : `BOM ${group.bomId}: ${group.componentIds.length} IDs retained internally; list hidden.`, "Nominal geometry; applied manufacturing requirements are separate."],
   };
 }
 

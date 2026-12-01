@@ -1,0 +1,20 @@
+{
+  "phase": "5D.5C.2",
+  "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "390px Size inspector: all three applied stages inspected together after ordinary vertical scrolling"
+  ],
+  "captures": [
+    {
+      "file": "390-mobile-all-stage-values.png",
+      "viewport": 390,
+      "scroll": 390,
+      "contexts": 1
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "PASS"
+}

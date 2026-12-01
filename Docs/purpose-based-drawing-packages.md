@@ -1,5 +1,7 @@
 # Purpose-based drawings and export — Phase 5UX.5D.2
 
+**Current phase:** [5D.5C.2 applied manufacturing output integration](5d5c2-manufacturing-output-integration.md). The phase section below supersedes earlier output-integration handoffs; production eligibility and release remain blocked.
+
 Manufacturing → Drawings & PDF now starts with **Workshop**, **Detailed Engineering** and **Custom**, an exact generated contents list and one **Generate draft PDF** action. Settings remain available through Customise / Advanced. The application continues to generate preliminary documentation, not manufacturing release or company approval.
 
 ## Actual capability audit
@@ -157,3 +159,10 @@ No geometry/BOM/manufacturing resolver, Apply business logic, project-file envel
 - The reference retains **29 physical panels / 87 nominal measurements / 26 core relationships**, reconciled BOM and variants, pinned versions, physical face/edge identities, preliminary markings, false readiness/compliance and unverified hardware excluded from approved purchasing.
 
 The [manifest](ux-5ux5d2/verification.json) contains the actual production build ID and all seven suite reports. Real project files and PDFs remain under the listed temporary artifact directories. No commits or pushes were performed.
+
+
+## Phase 5D.5C.2 stage information
+
+Workshop, Detailed Engineering and Custom use the same applied dimension source. Workshop includes concise finished/prepared/calculated initial blank and essential build-up/preparation requirements without repeating full provenance. Detailed retains existing engineering content and adds complete supported rule/profile/source and occurrence/variant inspection. Selected-and-edited named packages also include exact applied process members; no process-only occurrence is silently omitted. Custom keeps its actual selection and supported output-purpose controls.
+
+The historical 12 Workshop / 17 Detailed / 16 Custom checkpoint remains preserved. Current counts depend on applied scope and readable schedule/property continuations; actual old/new counts and reasons are in [5D.5C.2](5d5c2-manufacturing-output-integration.md) and its validation receipt. No redundant geometry is added to meet a count. Principal dimensions remain design/finished geometry, unknown stages are unresolved and every output remains preliminary. Customer output is excluded from these changes.

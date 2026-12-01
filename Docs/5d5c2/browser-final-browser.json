@@ -1,0 +1,386 @@
+{
+  "phase": "5D.5C.2",
+  "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "Inspector exposes exact applied finished/prepared/blank U/V/T and non-production status",
+    "Compact BOM has accessible manufacturing details and exact occurrence selection",
+    "Conservative applied variants preserve all 29 exact physical identities",
+    "BOM selected details and existing schedule show the identical applied stages",
+    "Dimension blockers retain exact-occurrence process navigation and trusted approval boundary",
+    "Draft override leaves applied outputs unchanged; reviewed Apply recomputes the shared source",
+    "Process Undo/Restore recomputes the appropriate applied results",
+    "Save/Open retains pins and recomputes stage results without serializing derived dimensions",
+    "Workshop: exact occurrence component map, stage-labelled information and actual exported PDF",
+    "Detailed Engineering: exact occurrence component map, stage-labelled information and actual exported PDF",
+    "Actual Customer CD-001/002/003, A4 monochrome, notes and PDF remain available without internal process information",
+    "1440px: inspector, compact BOM, linked selected details, readable controls and one retained WebGL context",
+    "1024px: inspector, compact BOM, linked selected details, readable controls and one retained WebGL context",
+    "390px: inspector, compact BOM, linked selected details, readable controls and one retained WebGL context",
+    "Case A: 4 drawers and non-default cabinet dimensions show consistent applied sizes",
+    "Case B: 3 drawers and non-default cabinet dimensions show consistent applied sizes",
+    "Case C: 5 drawers and non-default cabinet dimensions show consistent applied sizes"
+  ],
+  "captures": [
+    {
+      "file": "1590-inspector-applied.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-bom-compact.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-bom-manufacturing-details.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-variant-separation.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-linked-bom-selection.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-schedule.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-schedule-manufacturing-details.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-unresolved-stock-and-process.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-draft-versus-applied.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-Workshop-component.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-Detailed-Engineering-component.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-customer-protected.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1440-responsive-inspector.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-responsive-dimensions.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-responsive-bom.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-responsive-linked-details.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1024-responsive-inspector.png",
+      "viewport": 1024,
+      "scroll": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-responsive-dimensions.png",
+      "viewport": 1024,
+      "scroll": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-responsive-bom.png",
+      "viewport": 1024,
+      "scroll": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-responsive-linked-details.png",
+      "viewport": 1024,
+      "scroll": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "390-responsive-inspector.png",
+      "viewport": 390,
+      "scroll": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-responsive-dimensions.png",
+      "viewport": 390,
+      "scroll": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-responsive-bom.png",
+      "viewport": 390,
+      "scroll": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-responsive-linked-details.png",
+      "viewport": 390,
+      "scroll": 390,
+      "contexts": 1
+    },
+    {
+      "file": "1440-case-A-4-drawers.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-case-B-3-drawers.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-case-C-5-drawers.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "packages": {
+    "Workshop": {
+      "sheets": 18,
+      "pdf": "/private/tmp/draftelm-5d5c2/browser-final/Workshop.pdf",
+      "pages": [
+        {
+          "id": "GA-001",
+          "label": "1/18 · Drawer chest - General assembly"
+        },
+        {
+          "id": "EA-001",
+          "label": "2/18 · Exploded assembly - carcass panels and rigid drawer groups"
+        },
+        {
+          "id": "DS-001",
+          "label": "3/18 · Drawer subassembly - qty 4"
+        },
+        {
+          "id": "CS-001",
+          "label": "4/18 · Carcass subassembly - qty 1"
+        },
+        {
+          "id": "WR-001",
+          "label": "5/18 · Workshop assembly relationship register"
+        },
+        {
+          "id": "CP-001",
+          "label": "6/18 · Carcass components"
+        },
+        {
+          "id": "CP-002",
+          "label": "7/18 · Panel components"
+        },
+        {
+          "id": "CP-003",
+          "label": "8/18 · Panel components"
+        },
+        {
+          "id": "MP-001",
+          "label": "9/18 · Manufacturing panel: chest/drawer-1/front"
+        },
+        {
+          "id": "MP-002",
+          "label": "10/18 · Manufacturing panel: chest/drawer-2/front"
+        },
+        {
+          "id": "MP-003",
+          "label": "11/18 · Manufacturing panel: chest/drawer-3/front"
+        },
+        {
+          "id": "MP-004",
+          "label": "12/18 · Manufacturing panel: chest/drawer-4/front"
+        },
+        {
+          "id": "LC-001",
+          "label": "13/18 · Manufacturing library definitions - pinned preliminary snapshots"
+        },
+        {
+          "id": "MS-001",
+          "label": "14/18 · Panel manufacturing schedule - preliminary"
+        },
+        {
+          "id": "MS-002",
+          "label": "15/18 · Panel manufacturing schedule - preliminary"
+        },
+        {
+          "id": "MS-003",
+          "label": "16/18 · Panel manufacturing schedule - preliminary"
+        },
+        {
+          "id": "MS-004",
+          "label": "17/18 · Panel manufacturing schedule - preliminary"
+        },
+        {
+          "id": "MS-005",
+          "label": "18/18 · Panel manufacturing schedule - preliminary"
+        }
+      ]
+    },
+    "Detailed Engineering": {
+      "sheets": 27,
+      "pdf": "/private/tmp/draftelm-5d5c2/browser-final/Detailed-Engineering.pdf",
+      "pages": [
+        {
+          "id": "GA-001",
+          "label": "1/27 · Drawer chest - General assembly"
+        },
+        {
+          "id": "EA-001",
+          "label": "2/27 · Exploded assembly - carcass panels and rigid drawer groups"
+        },
+        {
+          "id": "DS-001",
+          "label": "3/27 · Drawer subassembly - qty 4"
+        },
+        {
+          "id": "CS-001",
+          "label": "4/27 · Carcass subassembly - qty 1"
+        },
+        {
+          "id": "ED-001",
+          "label": "5/27 · Engineering source and unresolved requirements"
+        },
+        {
+          "id": "ED-002",
+          "label": "6/27 · Engineering source and unresolved requirements"
+        },
+        {
+          "id": "SC-001",
+          "label": "7/27 · SC-001 - Assembly section A-A and contextual detail"
+        },
+        {
+          "id": "FC-001",
+          "label": "8/27 · FC-001 - Contextual functional relationships"
+        },
+        {
+          "id": "FC-002",
+          "label": "9/27 · FC-002 - Contextual functional relationships"
+        },
+        {
+          "id": "CP-001",
+          "label": "10/27 · Carcass components"
+        },
+        {
+          "id": "CP-002",
+          "label": "11/27 · Panel components"
+        },
+        {
+          "id": "CP-003",
+          "label": "12/27 · Panel components"
+        },
+        {
+          "id": "MP-001",
+          "label": "13/27 · Manufacturing panel: chest/drawer-1/front"
+        },
+        {
+          "id": "MN-001",
+          "label": "14/27 · Properties continuation: chest/drawer-1/front"
+        },
+        {
+          "id": "MP-002",
+          "label": "15/27 · Manufacturing panel: chest/drawer-2/front"
+        },
+        {
+          "id": "MN-101",
+          "label": "16/27 · Properties continuation: chest/drawer-2/front"
+        },
+        {
+          "id": "MP-003",
+          "label": "17/27 · Manufacturing panel: chest/drawer-3/front"
+        },
+        {
+          "id": "MN-201",
+          "label": "18/27 · Properties continuation: chest/drawer-3/front"
+        },
+        {
+          "id": "MP-004",
+          "label": "19/27 · Manufacturing panel: chest/drawer-4/front"
+        },
+        {
+          "id": "MN-301",
+          "label": "20/27 · Properties continuation: chest/drawer-4/front"
+        },
+        {
+          "id": "LC-001",
+          "label": "21/27 · Manufacturing library definitions - pinned preliminary snapshots"
+        },
+        {
+          "id": "MS-001",
+          "label": "22/27 · Panel manufacturing schedule - preliminary"
+        },
+        {
+          "id": "MS-002",
+          "label": "23/27 · Panel manufacturing schedule - preliminary"
+        },
+        {
+          "id": "MS-003",
+          "label": "24/27 · Panel manufacturing schedule - preliminary"
+        },
+        {
+          "id": "MS-004",
+          "label": "25/27 · Panel manufacturing schedule - preliminary"
+        },
+        {
+          "id": "MS-005",
+          "label": "26/27 · Panel manufacturing schedule - preliminary"
+        },
+        {
+          "id": "HW-001",
+          "label": "27/27 · UNVERIFIED hardware allowances"
+        }
+      ]
+    }
+  },
+  "result": "PASS"
+}

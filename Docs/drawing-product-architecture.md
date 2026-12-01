@@ -1,5 +1,7 @@
 # Drawing product architecture — after Phase 5UX.9C.1
 
+**Current phase:** [5D.5C.2 applied manufacturing output integration](5d5c2-manufacturing-output-integration.md). The phase section below supersedes earlier output-integration handoffs; production eligibility and release remain blocked.
+
 **Current gate:** [5UX.9C.1 Manufacturing corrections](5ux9c1-manufacturing-drawing-corrections.md) awaits product-owner visual acceptance before Phase 5UX.10A. Historical handoffs below are superseded by the final 9C.1 section.
 
 29 November 2026. Original 8B product proposal, updated through the [5UX.9A audience foundation](5ux9a-drawing-audience-architecture.md) and implemented [5UX.9B Customer generation](5ux9b-customer-drawing-generation.md). Phase 5UX.9C deliberately improves Manufacturing presentation under the revised invariant regression policy; original outputs remain preserved as baseline evidence. Historical wireframes and review proposals below are explicitly future designs where they exceed the implemented boundary.
@@ -156,3 +158,10 @@ The [corrections report](5ux9c1-manufacturing-drawing-corrections.md) supersedes
 GA reserves its top-right list before arranging aligned supporting projections. Large lists use AP continuations, retaining readable text. Shared GA/assembly/component sheets now carry useful purpose-specific notes. `informationPolicy.ts` classifies existing numerical information and supplies a concise Workshop WR register and detailed ED source/diagnostic/auxiliary-reference register. Register content is independently reconstructed at the render/export boundary. Shared IDs/values and engineering revision remain identical; printed audience headers and bound profile IDs distinguish editions. WR/ED prefixes identify their own information purpose, while existing sequential numbering follows actual document order.
 
 Reference package counts change **11/15/16 → 12/17/16** (Workshop/Detailed/Custom), for one WR and two ED pages. Custom still uses literal selected contents and exact selected-panel navigation. Existing schedule requirements, physical maps, catalogue/variant semantics, draft isolation and readiness/purchasing exclusions remain intact. Original fixtures and 9C evidence are retained; corrected presentation gets a separate fixture and concise gallery. Owner visual acceptance of this phase precedes Phase 5UX.10A.
+
+
+## Phase 5D.5C.2 manufacturing dimension integration
+
+Manufacturing input captures applied project identity and process configuration. Generation derives the shared applied projection and binds it with rows and stage-labelled component information. SVG and PDF consume the same bound document; validation recomputes its applied stages and rejects altered results. Principal geometry remains the supported finished envelope; prepared/initial blank notes never replace original design dimensions.
+
+Workshop uses concise stage/process/essential edge-preparation notes; Detailed includes per-edge, pin, provenance and exact occurrence/variant evidence in readable tables/continuations. Custom retains its selections. Printed legacy cut-size terminology is migrated to nominal/design geometry. Historical 9C.1 correction fixtures remain preserved; a separate reviewed 5D.5C.2 fixture records intentional output changes. Customer drawing code, fixtures and process-information exclusion remain unchanged. [Details and actual counts](5d5c2-manufacturing-output-integration.md).

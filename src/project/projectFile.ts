@@ -7,6 +7,9 @@ import { parseDrawingProfile } from "../drawings/profiles";
 import type { DrawingProfile } from "../drawings/types";
 import { parseCustomerPreferences } from "../drawings/customer/preferences";
 import type { CustomerDrawingPreferencesV1 } from "../drawings/customer/types";
+import type { ProcessConfiguration } from "../manufacturing/process/assignments";
+import { parseProcessConfiguration } from "../manufacturing/process/assignments";
+import { processProfileKey, processProfileFingerprint } from "../manufacturing/process/library";
 
 export const PROJECT_SCHEMA_VERSION = 1;
 export const MAX_PROJECT_BYTES = 16 * 1024 * 1024;
@@ -19,6 +22,8 @@ export interface AppliedSession { properties: PanelManufacturingDocument; synthe
 /** Explicit optional v1 extension. Absent settings preserve old project shape. */
 export interface DrawingProjectSettings { profile: DrawingProfile; baseProfileId: string; customer?: CustomerDrawingPreferencesV1 }
 export interface ManufacturingSessionSnapshot extends AppliedSession {
+  /** Optional strict v1 extension. Legacy absence leaves process unresolved. */
+  process?: ProcessConfiguration;
   beforeExample: AppliedSession | null;
   catalogue: ManufacturingCatalogue;
   panelViews: Record<string, { face: FaceKey; rotation: PanelViewRotation }>;
@@ -127,7 +132,11 @@ function validateDraft(d: unknown) {
   }
 }
 function draftPins(panels: PanelDraftRecovery[]): CatalogueReference[] { return panels.flatMap(p => p.draft.library ? [p.draft.library.material, ...Object.values(p.draft.library.faces), ...Object.values(p.draft.library.edges)].filter((r): r is CatalogueReference => !!r) : []); }
-function sessionPins(m: ProjectContent["manufacturing"], recovery: ProjectContent["recovery"]) { return [...collectCatalogueReferences(m.properties), ...(m.beforeExample ? collectCatalogueReferences(m.beforeExample.properties) : []), ...draftPins(recovery?.panels ?? [])]; }
+function sessionPins(m: ProjectContent["manufacturing"], recovery: ProjectContent["recovery"]) {
+  const profiles = [...m.catalogue.processProfiles ?? [], ...m.process?.assignments.map(a => a.profile.entry) ?? []];
+  const processPins = profiles.flatMap(e => [e.material, ...e.profile.rules.flatMap(r => r.supportedEdge?.product ? [r.supportedEdge.product] : [])]);
+  return [...collectCatalogueReferences(m.properties), ...(m.beforeExample ? collectCatalogueReferences(m.beforeExample.properties) : []), ...draftPins(recovery?.panels ?? []), ...processPins];
+}
 const pinKey = (ref: CatalogueReference) => fingerprint([ref.catalogueId, ref.entry.owner, ref.entry.id, ref.entry.version]);
 export function createProjectFile(content: ProjectContent, savedRevision: number, savedAt = new Date().toISOString()): DraftelmProjectFile {
   const file: DraftelmProjectFile = { ...structuredClone(content), format: "DRAFTELM", schemaVersion: 1, provenance: { application: "DRAFTELM", engineRevision: ENGINE_REVISION, savedAt, savedRevision, engineeringRevision: content.manufacturing.properties.binding.engineeringRevision }, cataloguePins: [...new Map(sessionPins(content.manufacturing, content.recovery).map(ref => [pinKey(ref), ref])).values()] };
@@ -152,7 +161,7 @@ export function parseProjectFile(raw: string): ProjectCandidate {
   const result = generateFurniture(parsed.specification);
   if (!result.geometryValid) fail(`Furniture configuration cannot be recovered: ${result.issues.filter(i => i.severity === "error").map(i => i.message).join(" ")}`);
   if (provenance.engineeringRevision !== result.specificationRevision) fail("Saved engineering revision differs from regenerated geometry. Source review is required.");
-  shape(parsed.manufacturing, ["properties", "syntheticExample", "beforeExample", "catalogue", "panelViews", "drawing", "mode", "area"]);
+  shape(parsed.manufacturing, ["properties", "syntheticExample", "beforeExample", "catalogue", "panelViews", "drawing", "mode", "area"], ["process"]);
   const m = parsed.manufacturing;
   const validateSession = (s: Record<string, unknown>) => { choice(s.syntheticExample, [true, false], "Synthetic provenance"); assertPanelManufacturingDocument(s.properties, result); if (hasSyntheticCatalogue(s.properties) && !s.syntheticExample) fail("Synthetic catalogue provenance cannot be removed."); };
   const portableAppliedFingerprint = fingerprint(m.properties);
@@ -160,6 +169,16 @@ export function parseProjectFile(raw: string): ProjectCandidate {
   validateSession(m);
   if (m.beforeExample !== null) { shape(m.beforeExample, ["properties", "syntheticExample"]); m.beforeExample.properties = hydrateDocument(m.beforeExample.properties, result); validateSession(m.beforeExample); }
   const catalogue = parseManufacturingCatalogue(JSON.stringify(m.catalogue));
+  if (m.process !== undefined) {
+    m.process = parseProcessConfiguration(m.process, result);
+    const knownProcesses = new Map((catalogue.processProfiles ?? []).map(e => [processProfileKey(e), processProfileFingerprint(e)]));
+    const pins = new Map<string, string>();
+    for (const a of (m.process as ProcessConfiguration).assignments) {
+      const key = `${a.profile.catalogueId}/${processProfileKey(a.profile.entry)}`, old = pins.get(key);
+      if (old && old !== a.profile.fingerprint || a.profile.catalogueId === catalogue.id && knownProcesses.has(processProfileKey(a.profile.entry)) && knownProcesses.get(processProfileKey(a.profile.entry)) !== a.profile.fingerprint) fail("Conflicting immutable process pins. Nothing was opened.");
+      pins.set(key, a.profile.fingerprint);
+    }
+  }
   choice(m.mode, ["basic", "advanced"], "Editor mode"); choice(m.area, ["panels", "schedule", "drawings"], "Manufacturing view");
   const panelIds = result.components.filter(p => p.kind === "panel").map(p => p.id);
   if (!object(m.panelViews)) fail("Panel drawing views must be an object.");
@@ -207,6 +226,7 @@ export function parseProjectFile(raw: string): ProjectCandidate {
     if (known.has(key) && known.get(key) !== catalogueSnapshotFingerprint(e)) fail(`Catalogue version ${e.name} v${e.version} conflicts with an existing pin. A newer product cannot replace it.`);
   }
   const warnings = ["Preliminary project: manufacturing readiness remains false; unverified hardware is excluded from purchasing."];
+  if (m.process !== undefined) warnings.push("Process assignments restore exact unverified profile/rule pins. Dimensions recompute from current geometry; no trusted approval is loaded. Unfinished process editor forms and Apply consent are session-only.");
   if (recovery !== null) warnings.push(`${(recovery.panels as unknown[]).length} uncommitted panel draft(s) will recover. Apply review and confirmation reset; no draft becomes applied.`);
   if (pins.some(r => catalogue.id === r.catalogueId && catalogue.entries.some(e => e.id === r.entry.id && fingerprint(e.owner) === fingerprint(r.entry.owner) && e.version > r.entry.version))) warnings.push("Newer catalogue versions are present. Existing exact older pins will be retained.");
   const validation = validatePanelManufacturingDocument(file.manufacturing.properties, result);

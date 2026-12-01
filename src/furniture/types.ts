@@ -102,7 +102,9 @@ export interface BOMLine {
   quantity: number;
   unit: "piece";
   componentIds: string[];
-  /** Cut dimensions: long face edge, short face edge, thickness; no grain rotation implied. */
+  /** Legacy nominal construction spans: long face edge, short face edge, thickness.
+   * Size-sorted, NOT verified cutting sizes; no grain rotation is implied.
+   * Manufacturing/nesting must use dimensions/engine + eligibility instead. */
   cutSize?: { length: number; width: number; thickness: number };
 }
 export interface FurnitureIssue {

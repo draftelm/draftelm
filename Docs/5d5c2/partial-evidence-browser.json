@@ -1,0 +1,33 @@
+{
+  "phase": "5D.5C.2",
+  "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "Applied partial result retains finished/prepared, withholds blank and shows the same state in BOM",
+    "Workshop partial result prints explicit unresolved blank instead of zero or stale values"
+  ],
+  "captures": [
+    {
+      "file": "1590-partial-applied-inspector.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-partial-applied-bom.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-Workshop-component.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "PASS"
+}

@@ -1,0 +1,26 @@
+{
+  "initialTrackedFiles": 2701,
+  "unchanged": 2687,
+  "changed": [
+    "Docs/feature-preservation-matrix.md",
+    "Docs/manual-component-inspection-plan.md",
+    "Docs/next-development-roadmap.md",
+    "src/components/furniture/AnimatedDrawer.tsx",
+    "src/components/furniture/ExplodablePanel.tsx",
+    "src/components/furniture/FurnitureCanvas.tsx",
+    "src/components/furniture/FurniturePreview.tsx",
+    "src/components/furniture/ManualMovementControls.tsx",
+    "src/components/furniture/ManualPanel.tsx",
+    "src/components/furniture/ModelFirstCameraControls.tsx",
+    "src/components/furniture/ModelToolsPanel.tsx",
+    "src/components/furniture/SceneTransforms.tsx",
+    "src/components/furniture/model-tools.css",
+    "src/components/presentation/WorkspaceDialog.tsx"
+  ],
+  "missing": [],
+  "protectedFiles": 97,
+  "protectedChanges": [],
+  "frozenBuildInputs": 193,
+  "buildInputDrift": [],
+  "original116FeatureLedgerUnchanged": true
+}

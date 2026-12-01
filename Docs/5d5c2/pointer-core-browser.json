@@ -1,0 +1,378 @@
+{
+  "phase": "5UX.10B",
+  "scope": "core",
+  "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+  "browser": "158.0.8127.37",
+  "emulatedMobile": true,
+  "checks": [
+    "real positive and negative XYZ pointer drags, one-axis constraint, camera/picking lock, attached gizmo and actual world positions",
+    "independent physical occurrences and numeric synchronization through shared validated state",
+    "Escape rolls back only the dragged occurrence, releases capture and restores camera",
+    "pointer cancellation rolls back only the dragged occurrence, releases capture and restores camera",
+    "focus loss rolls back only the dragged occurrence, releases capture and restores camera",
+    "capture loss rolls back only the dragged occurrence, releases capture and restores camera",
+    "tool deactivation rolls back only the dragged occurrence, releases capture and restores camera",
+    "selection change rolls back only the dragged occurrence, releases capture and restores camera",
+    "workspace switch rolls back only the dragged occurrence, releases capture and restores camera",
+    "dialog opening rolls back only the dragged occurrence, releases capture and restores camera",
+    "canvas relocation rolls back only the dragged occurrence, releases capture and restores camera",
+    "pointer release outside canvas commits a bounded finite offset and releases locks",
+    "actual pointer movement clamps both signed 10000 mm bounds",
+    "real XYZ pointer drags after orbit, pan and zoom retain project/world directions",
+    "end-on Z axis hidden safely; no NaN or screen-axis fallback",
+    "selected and all manual resets preserve their established scopes",
+    "real dragging composes once with drawer opening and panel explosion; saved drawer opening restores",
+    "unchanged authoritative engineering schema/revision and geometry; combined assembly reset",
+    "Open/New dialogs roll back active transactions before explicit session replacement and clear offsets",
+    "active-drag geometry regeneration and removal discard obsolete offsets without rollback resurrection",
+    "1440: unchanged canvas size, keyboard focus, real XYZ dragging with collapsed controls",
+    "1024: unchanged canvas size, keyboard focus, real XYZ dragging with collapsed controls",
+    "390: unchanged canvas size, keyboard focus, numeric mobile fallback; no physical touch claim",
+    "real BOM-linked and Drawing-linked gizmo drags use shared exact selection/state and the one retained Canvas",
+    "original workspace supports actual XYZ dragging with restored original camera controls"
+  ],
+  "captures": [
+    {
+      "file": "1590-before.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-selected-gizmo.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-xMm-positive-active.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-xMm-negative-active.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-yMm-positive-active.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-yMm-negative-active.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-zMm-positive-active.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-zMm-negative-active.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-independent-and-numeric-sync.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-cancel-Escape.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-cancel-pointer-cancellation.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-cancel-focus-loss.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-cancel-capture-loss.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-cancel-tool-deactivation.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-cancel-selection-change.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-cancel-workspace-switch.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-cancel-dialog-opening.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-cancel-canvas-relocation.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-release-outside-canvas.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-rotated-camera.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-panned-gizmo.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-zoomed-gizmo.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-near-axis-camera.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-reset-selected.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-reset-all.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-drawer-composition.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-explosion-composition.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-reset-assembly.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1440-numeric-controls.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-xMm-drag-compact-controls.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-yMm-drag-compact-controls.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-zMm-drag-compact-controls.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-numeric-synchronization.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1024-numeric-controls.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-xMm-drag-compact-controls.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-yMm-drag-compact-controls.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-zMm-drag-compact-controls.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-numeric-synchronization.png",
+      "width": 1024,
+      "viewportWidth": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "390-numeric-controls.png",
+      "width": 390,
+      "viewportWidth": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-mobile-numeric-fallback.png",
+      "width": 390,
+      "viewportWidth": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-mobile-model-gizmo.png",
+      "width": 390,
+      "viewportWidth": 390,
+      "contexts": 1
+    },
+    {
+      "file": "1590-bom-linked-gizmo.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-drawing-linked-gizmo.png",
+      "width": 1590,
+      "viewportWidth": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1440-legacy-gizmo.png",
+      "width": 1440,
+      "viewportWidth": 1440,
+      "contexts": 1
+    }
+  ],
+  "measurements": [
+    {
+      "viewport": {
+        "width": 1590,
+        "height": 990
+      },
+      "closed": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 1000,
+        "height": 643.078125
+      },
+      "opened": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 1000,
+        "height": 643.078125
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "closed": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 850,
+        "height": 553.078125
+      },
+      "opened": {
+        "x": 249,
+        "y": 253.046875,
+        "width": 850,
+        "height": 553.078125
+      }
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "closed": {
+        "x": 221,
+        "y": 289.046875,
+        "width": 502,
+        "height": 385.078125
+      },
+      "opened": {
+        "x": 221,
+        "y": 289.046875,
+        "width": 502,
+        "height": 385.078125
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "closed": {
+        "x": 7,
+        "y": 446.546875,
+        "width": 376,
+        "height": 291.703125
+      },
+      "opened": {
+        "x": 7,
+        "y": 446.546875,
+        "width": 376,
+        "height": 291.703125
+      }
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "PASS"
+}

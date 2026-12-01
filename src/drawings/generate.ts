@@ -30,7 +30,7 @@ import { drawingPurpose } from "./outputPackages";
 import { purposeComponentNotes, purposeInformationTables } from "./informationPolicy";
 import { assessComposition } from "./composition";
 
-import { buildManufacturingPanelSheets, buildCatalogueLegendSheets, manufacturingScheduleTables } from "./manufacturing";
+import { drawingAppliedDimensions, buildManufacturingPanelSheets, buildCatalogueLegendSheets, manufacturingScheduleTables } from "./manufacturing";
 import type { ManufacturingDrawingInput } from "./manufacturing";
 import { createManufacturingSchedule, resolvePanelManufacturing } from "../manufacturing";
 import { manufacturingOutput } from "./manufacturingOutput";
@@ -57,7 +57,8 @@ export function generateDrawingDocument(result: FurnitureResult, configuration: 
     const profile = parsed.profile, contents = profile.contents;
     if (manufacturingInput) contents.panelManufacturing = true;
     if (contents.panelManufacturing && !manufacturingInput) throw new Error("Manufacturing properties are required by the drawing binding.");
-    const manufacturing = manufacturingInput ? { ...structuredClone(manufacturingInput), rows: createManufacturingSchedule(result, manufacturingInput.properties, resolvePanelManufacturing(result, manufacturingInput.properties)) } : undefined;
+    const appliedDimensions = manufacturingInput ? drawingAppliedDimensions(result,manufacturingInput) : undefined;
+    const manufacturing = manufacturingInput ? { ...structuredClone(manufacturingInput), ...(appliedDimensions ? {appliedDimensions} : {}), rows: createManufacturingSchedule(result, manufacturingInput.properties, resolvePanelManufacturing(result, manufacturingInput.properties), appliedDimensions) } : undefined;
     const options: DrawingOptions = { template: profile.template, ...profile.sheet, projectName: profile.titleBlock.projectName,
       drawingPrefix: profile.numbering.prefix, revision: profile.numbering.revision };
     if (!result.geometryValid) throw new Error("Drawing withheld: engineering geometry is invalid.");
@@ -143,7 +144,7 @@ export function generateDrawingDocument(result: FurnitureResult, configuration: 
       const listSheet = sheet(`AP-${String(index + 1).padStart(3, "0")}`, "Assembly panel parts list", sheets.length + 1, []);
       listSheet.assemblyPartsList = table;
       if (gaAnnotations.groupingPolicy === "assembly-scope-v1") { listSheet.annotationModel = gaAnnotations; listSheet.assemblyScope = gaScope; }
-      listSheet.annotations = [contents.cuttingList.include ? "Same item numbers as GA balloons; nominal panels only. Complete cut sizes and IDs remain in the cutting list." : "Same GA item numbers; cutting list hidden. Full cut sizes and component IDs remain reconciled internally."];
+      listSheet.annotations = [contents.cuttingList.include ? "Same item numbers as GA balloons; nominal panels only. Complete nominal geometry and IDs remain in the component schedule." : "Same GA item numbers; cutting list hidden. Full nominal geometry and component IDs remain reconciled internally."];
       sheets.push(listSheet);
     });
     sheets.push(...buildAssemblySheets(result, profile, assemblyPlan, layoutPage, sheet));
@@ -159,22 +160,22 @@ export function generateDrawingDocument(result: FurnitureResult, configuration: 
       tables.forEach((table, index) => {
         const scheduleSheet = sheet(`${prefix}-${String(index + 1).padStart(3, "0")}`, subject, sheets.length + 1, []);
         scheduleSheet.table = table;
-        scheduleSheet.annotations = [prefix === "MS" ? "P = provisional / unverified; V = supplied verification record only. No manufacturing or purchasing approval. Finished dimensions: Not specified." : prefix === "CL" ? "Nominal blanks only; no grain, edge treatment, cutting allowance or tolerance specified." : "UNVERIFIED demonstration allowances. Excluded from purchasing totals; no approved hardware quantities."];
+        scheduleSheet.annotations = [prefix === "MS" ? "P = provisional / unverified; V = supplied verification record only. No manufacturing or purchasing approval. Unknown dimension stages remain unresolved." : prefix === "CL" ? "Nominal blanks only; no grain, edge treatment, cutting allowance or tolerance specified." : "UNVERIFIED demonstration allowances. Excluded from purchasing totals; no approved hardware quantities."];
         if (omittedSections.length) scheduleSheet.annotations.push("Configured subset; omitted sections remain internal.");
         sheets.push(scheduleSheet);
       });
     };
-    if (contents.cuttingList.placement === "before-components") addTables(manufacturing ? "MS" : "CL", manufacturing ? "Panel manufacturing schedule - preliminary" : "Component schedule / nominal cutting list", panelTables);
+    if (contents.cuttingList.placement === "before-components") addTables(manufacturing ? "MS" : "CL", manufacturing ? "Panel manufacturing schedule - preliminary" : "Component schedule / nominal geometry", panelTables);
     chunks.forEach((chunk, index) => {
       const fitted = chunk.map((v, i) => fitComponentDimensions({ ...v, frame: { x: 10 + i * (page.width - 20) / chunk.length, y: 28, width: (page.width - 20) / chunk.length, height: layoutPage.height - 100 } }));
       const carcassOnly = chunk.every(v => v.references.every(r => r.assemblyId === carcassAssembly.id));
       const componentSheet = sheet(`CP-${String(index + 1).padStart(3, "0")}`, carcassOnly ? "Carcass components" : "Panel components", sheets.length + 1, fitted);
       const unplaced = fitted.flatMap(v => v.componentDimensionLayout!.diagnostics).length;
-      componentSheet.annotations = [unplaced ? `Nominal blank dimensions: ${unplaced} placement diagnostics; see preview coverage. Thickness is normal to face.` : "Nominal blank dimensions; linked thickness is normal to face. No finished sizes or tolerances supplied."];
+      componentSheet.annotations = [unplaced ? `Nominal geometry dimensions: ${unplaced} placement diagnostics; see preview coverage. Thickness is normal to face.` : "Design geometry; linked thickness is normal to face. Applied finished and calculated blank stages are separate; tolerances unspecified."];
       sheets.push(componentSheet);
     });
-    if (manufacturing) { sheets.push(...buildManufacturingPanelSheets(result, componentDimensionPlan, profile, manufacturing, sheets, layoutPage, sheet)); sheets.push(...buildCatalogueLegendSheets(profile, manufacturing.properties, layoutPage, sheet)); }
-    if (contents.cuttingList.placement === "after-components") addTables(manufacturing ? "MS" : "CL", manufacturing ? "Panel manufacturing schedule - preliminary" : "Component schedule / nominal cutting list", panelTables);
+    if (manufacturing) { sheets.push(...buildManufacturingPanelSheets(result, componentDimensionPlan, profile, manufacturing, sheets, layoutPage, sheet, appliedDimensions)); sheets.push(...buildCatalogueLegendSheets(profile, manufacturing.properties, layoutPage, sheet)); }
+    if (contents.cuttingList.placement === "after-components") addTables(manufacturing ? "MS" : "CL", manufacturing ? "Panel manufacturing schedule - preliminary" : "Component schedule / nominal geometry", panelTables);
     addTables("HW", "UNVERIFIED hardware allowances", hardwareTables);
     if (!sheets.length) return { document: null, issues: ["No supported sheets can be generated for the selected functional relationship scope."] };
     sheets.forEach((s, index) => {

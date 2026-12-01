@@ -1,6 +1,7 @@
 import type { BOMLine, FurnitureComponent } from "./types";
 
-/** Group interchangeable rectangular blanks by stock and cut size; retain traceability. */
+/** Legacy nominal stock/size grouping; does not establish manufacturing
+ * interchangeability or eligible cutting blanks. Retains physical traceability. */
 export function generateFurnitureBOM(components: FurnitureComponent[]): BOMLine[] {
   const lines = new Map<string, BOMLine>();
   for (const c of components) {

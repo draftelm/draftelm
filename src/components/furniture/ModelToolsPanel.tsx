@@ -8,7 +8,7 @@ import "./model-tools.css";
 export default function ModelToolsPanel({open,onClose,children,explosion,drawers,movement,onInspectionActive}:{open:boolean;onClose:()=>void;children:ReactNode;explosion:ReactNode;drawers:ReactNode;movement:ReactNode;onInspectionActive:(active:boolean)=>void}) {
   const [tool,setTool]=useState<"explosion"|"drawers"|"move">("explosion");
   const panel=useRef<HTMLElement>(null),[height,setHeight]=useState(260),[collapsed,setCollapsed]=useState(false),[position,setPosition]=useState<{x:number;y:number}|null>(null);
-  useEffect(()=>{onInspectionActive(open && !collapsed && tool === "move");},[open,collapsed,tool,onInspectionActive]);
+  useEffect(()=>{onInspectionActive(open && tool === "move");},[open,tool,onInspectionActive]);
   const drag=useRef<{pointer:number;x:number;y:number;left:number;top:number}|null>(null),resize=useRef<{y:number;height:number}|null>(null);
   const clamp=useCallback((x:number,y:number) => { const p=panel.current,host=p?.parentElement;return {x:Math.max(8,Math.min(x,(host?.clientWidth??400)-(p?.offsetWidth??320)-8)),y:Math.max(8,Math.min(y,(host?.clientHeight??500)-(p?.offsetHeight??260)-8))}; },[]);
   function locate() { const p=panel.current,r=p?.getBoundingClientRect(),h=p?.parentElement?.getBoundingClientRect();return {x:r&&h?r.left-h.left:8,y:r&&h?r.top-h.top:8}; }

@@ -1,0 +1,324 @@
+{
+  "phase": "5UX.10B",
+  "date": "2026-11-30",
+  "head": "32c09eb236f4131c943839f8cf1a9b273f66298f",
+  "initialStatus": "?? Deliverables/",
+  "committed": false,
+  "pushed": false,
+  "baseline": {
+    "tests": 1220,
+    "buildId": "8QoanSC6-irz2J6KEuL5P",
+    "browserGroups": 10,
+    "typeScript": "PASS",
+    "eslint": "PASS",
+    "productionWebpack": "PASS"
+  },
+  "final": {
+    "tests": 1245,
+    "addedTests": 25,
+    "failures": 0,
+    "skipped": 0,
+    "typeScript": "PASS",
+    "eslint": "PASS",
+    "eslintWarnings": 0,
+    "productionWebpack": "PASS",
+    "buildId": "kcF9Dek4PzPgdf6Sa27zB",
+    "browserGroups": 74,
+    "browserCaptures": 201,
+    "reports": {
+      "pointer": {
+        "result": "PASS",
+        "buildId": "kcF9Dek4PzPgdf6Sa27zB",
+        "chrome": "158.0.8127.37",
+        "groups": 25,
+        "captures": 44,
+        "checks": [
+          "real positive and negative XYZ pointer drags, one-axis constraint, camera/picking lock, attached gizmo and actual world positions",
+          "independent physical occurrences and numeric synchronization through shared validated state",
+          "Escape rolls back only the dragged occurrence, releases capture and restores camera",
+          "pointer cancellation rolls back only the dragged occurrence, releases capture and restores camera",
+          "focus loss rolls back only the dragged occurrence, releases capture and restores camera",
+          "capture loss rolls back only the dragged occurrence, releases capture and restores camera",
+          "tool deactivation rolls back only the dragged occurrence, releases capture and restores camera",
+          "selection change rolls back only the dragged occurrence, releases capture and restores camera",
+          "workspace switch rolls back only the dragged occurrence, releases capture and restores camera",
+          "dialog opening rolls back only the dragged occurrence, releases capture and restores camera",
+          "canvas relocation rolls back only the dragged occurrence, releases capture and restores camera",
+          "pointer release outside canvas commits a bounded finite offset and releases locks",
+          "actual pointer movement clamps both signed 10000 mm bounds",
+          "real XYZ pointer drags after orbit, pan and zoom retain project/world directions",
+          "end-on Z axis hidden safely; no NaN or screen-axis fallback",
+          "selected and all manual resets preserve their established scopes",
+          "real dragging composes once with drawer opening and panel explosion; saved drawer opening restores",
+          "unchanged authoritative engineering schema/revision and geometry; combined assembly reset",
+          "Open/New dialogs roll back active transactions before explicit session replacement and clear offsets",
+          "active-drag geometry regeneration and removal discard obsolete offsets without rollback resurrection",
+          "1440: unchanged canvas size, keyboard focus, real XYZ dragging with collapsed controls",
+          "1024: unchanged canvas size, keyboard focus, real XYZ dragging with collapsed controls",
+          "390: unchanged canvas size, keyboard focus, numeric mobile fallback; no physical touch claim",
+          "real BOM-linked and Drawing-linked gizmo drags use shared exact selection/state and the one retained Canvas",
+          "original workspace supports actual XYZ dragging with restored original camera controls"
+        ],
+        "measurements": [
+          {
+            "viewport": {
+              "width": 1590,
+              "height": 990
+            },
+            "closed": {
+              "x": 249,
+              "y": 253.046875,
+              "width": 1000,
+              "height": 643.078125
+            },
+            "opened": {
+              "x": 249,
+              "y": 253.046875,
+              "width": 1000,
+              "height": 643.078125
+            }
+          },
+          {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "closed": {
+              "x": 249,
+              "y": 253.046875,
+              "width": 850,
+              "height": 553.078125
+            },
+            "opened": {
+              "x": 249,
+              "y": 253.046875,
+              "width": 850,
+              "height": 553.078125
+            }
+          },
+          {
+            "viewport": {
+              "width": 1024,
+              "height": 768
+            },
+            "closed": {
+              "x": 221,
+              "y": 289.046875,
+              "width": 502,
+              "height": 385.078125
+            },
+            "opened": {
+              "x": 221,
+              "y": 289.046875,
+              "width": 502,
+              "height": 385.078125
+            }
+          },
+          {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "closed": {
+              "x": 7,
+              "y": 446.546875,
+              "width": 376,
+              "height": 291.703125
+            },
+            "opened": {
+              "x": 7,
+              "y": 446.546875,
+              "width": 376,
+              "height": 291.703125
+            }
+          }
+        ],
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "pointerOutputs": {
+        "result": "PASS",
+        "buildId": "kcF9Dek4PzPgdf6Sa27zB",
+        "chrome": "158.0.8127.37",
+        "groups": 1,
+        "captures": 0,
+        "checks": [
+          "actual XYZ pointer drags leave all 16 Custom, 12 Workshop, 17 Detailed SVGs/PDF streams and Customer SVG/PDF outputs identical"
+        ],
+        "measurements": [],
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "preserved": {
+        "result": "PASS",
+        "buildId": "kcF9Dek4PzPgdf6Sa27zB",
+        "chrome": "158.0.8127.37",
+        "groups": 35,
+        "captures": 125,
+        "checks": [
+          "1590: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer",
+          "1440: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer",
+          "1024: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer",
+          "390: three real sheets, geometry labels, colour/monochrome, readable settings, vector zoom/pan and keyboard audiences; no document overflow / one renderer",
+          "E/G/L/M: applied summaries and pending draft isolation; Customer metadata persists in explicit optional v1 fields while exact engineering draft/scope/consent are preserved before file replacement",
+          "F/H/I/J: selected-sheet PDF count and physical A4 size match actual output; unsupported PDF glyphs stay visible and block export explicitly",
+          "B/C/D: 720×740×430 / three drawers and 1100×1120×620 / five drawers generate source-bound product/interior sheets and real PDFs",
+          "N/Q/R: audience changes retain Customer vectors; explosion is viewer-only; linked Model Tools remain non-modal, contained and independent of Canvas dimensions",
+          "K: changed source/applied binding withholds Customer export and preview; restored valid source regenerates current output",
+          "K/N: delayed Customer PDF cancels after metadata or audience-intent changes; zero stale downloads",
+          "1590: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context",
+          "1440: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context",
+          "1024: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context",
+          "390: all seven categories, focused scope/review/trace/Advanced, keyboard, readable controls, no document overflow and one WebGL context",
+          "A–D: front→carcass side→drawer bottom preserves compatible category; provisional edging and Material/Finish drafts remain separate from applied values",
+          "E/I: exact trace clipboard/category navigation preserve valid consent; individual edge Apply leaves other fields, occurrences and unrelated pending drafts unchanged",
+          "K: schema-v1 Save/Open restores exact applied pin and optional unrelated pending fields, without restoring consent",
+          "H: all eight physical face/rotation views retain the same selected edge ID and applied treatment",
+          "I/J: Advanced Undo/history and nested trace survive; exact selected-panel drawing returns to Advanced or contextual category without changing the draft",
+          "F/G: reviewed compatible four-front scope applies only grain and preserves the individual Face A exception",
+          "Material/L: all seven product facts remain visible; unfinished custom fields survive category and original/professional workspace changes; immutable applied v1 pins survive library Save/Load",
+          "M: exact assembly-tree selection synchronises with the inspector; BOM/Schedule/Issues remain accessible with 29 panels and 290 cells",
+          "M/N: real raycast↔BOM selection, hidden-filter reveal, hardware purchasing zero, proof-checked Issues→Grain focus, non-modal tools, explosion/drawer movement and source dialog retained",
+          "H: imported mirrored signed frame, keyboard physical-edge selection and trace identity agree through both faces / four rotations",
+          "F/G/N: incompatible recovered scope is retained visibly and blocked; only an explicit narrower choice enables a new unconfirmed review",
+          "16 exact Custom SVG strings and decoded PDF streams; Workshop 12 / Detailed Engineering 17 PDF streams reviewed presentation; package counts retained",
+          "Customer metadata/colour/paper/sheets survive Manufacturing profile select, reset and local preference load without changing applied records",
+          "Applied catalogue pins, user-indicative colour, A4, selected sheets and metadata round-trip through project v1; real PDF includes source-derived applied facts",
+          "Exact panel requests force Manufacturing after Customer configuration; returning preserves Customer vectors. Invalid approval-bearing imports are rejected without replacement",
+          "Manufacturing: changing projection moves the real named views and printed convention together; sixteen A3 PDF pages downloaded",
+          "1590: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context",
+          "1440: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context",
+          "1024: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context",
+          "390: Manufacturing sheet navigation, first-angle actual positions, readable preliminary title block and one WebGL context",
+          "Final build: all sixteen actual SVG line/text sets match the same-capture vector PDF, physical sizes and no raster images"
+        ],
+        "measurements": [],
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      },
+      "manual": {
+        "result": "PASS",
+        "buildId": "kcF9Dek4PzPgdf6Sa27zB",
+        "chrome": "158.0.8127.37",
+        "groups": 13,
+        "captures": 32,
+        "checks": [
+          "1590: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+          "1590: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+          "exact selected-panel drawing navigation, linked-model editing and drawing return retain manual offsets and one Canvas",
+          "Open/New clear offsets, geometry regeneration clears surviving IDs, removed panels disappear and three-drawer source supports XYZ",
+          "1440: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+          "1440: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+          "1024: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+          "1024: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+          "390: signed XYZ, exact independent panels, invalid input, selected reset, unchanged schema-v1 engineering and unchanged canvas bounds",
+          "390: keyboard, orbit/zoom/Fit, shared BOM selection, retained Canvas and Design/Manufacturing navigation",
+          "automatic Assembly/Individual Panels explosion, drawer suspend/restore, separate resets, real 3D picking/tree selection, layers, camera/maximise and combined Reset assembly",
+          "original workspace retains numeric inspection and camera reset without changing geometry",
+          "all 16/12/17 Manufacturing SVGs and PDF streams plus Customer SVG/PDF content are identical before/after displacement"
+        ],
+        "measurements": [
+          {
+            "viewport": {
+              "width": 1590,
+              "height": 990
+            },
+            "closed": {
+              "x": 249,
+              "y": 253.046875,
+              "width": 1000,
+              "height": 643.078125
+            },
+            "opened": {
+              "x": 249,
+              "y": 253.046875,
+              "width": 1000,
+              "height": 643.078125
+            }
+          },
+          {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "closed": {
+              "x": 249,
+              "y": 253.046875,
+              "width": 850,
+              "height": 553.078125
+            },
+            "opened": {
+              "x": 249,
+              "y": 253.046875,
+              "width": 850,
+              "height": 553.078125
+            }
+          },
+          {
+            "viewport": {
+              "width": 1024,
+              "height": 768
+            },
+            "closed": {
+              "x": 221,
+              "y": 289.046875,
+              "width": 502,
+              "height": 385.078125
+            },
+            "opened": {
+              "x": 221,
+              "y": 289.046875,
+              "width": 502,
+              "height": 385.078125
+            }
+          },
+          {
+            "viewport": {
+              "width": 390,
+              "height": 844
+            },
+            "closed": {
+              "x": 7,
+              "y": 446.546875,
+              "width": 376,
+              "height": 291.703125
+            },
+            "opened": {
+              "x": 7,
+              "y": 446.546875,
+              "width": 376,
+              "height": 291.703125
+            }
+          }
+        ],
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0
+      }
+    }
+  },
+  "isolation": "engineering-isolation.json",
+  "sourceIntegrity": "source-integrity.json",
+  "mobile": "390px viewport emulation and numeric fallback; no direct touch or physical-device claim",
+  "deferred": [
+    "explicit group movement",
+    "optional snapping",
+    "direct touch translation",
+    "drawing refinements",
+    "Phase 5D.5 verified manufacturing dimensions"
+  ],
+  "logSHA256": {
+    "baseline-tests": "f36c86aae338426468acd4005a20552bf81088cdfca529c995c006c84bc587c6",
+    "full-tests": "ab457bbc1064c840d45c064e5be2f2eb82aa252ef877f8ae3a479dcc881a318c",
+    "typescript": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lint": "856f02a706a5653d3f4c8509deee4fc9deb0dd942cb91dc7f74f1835fbc6dc86",
+    "build": "b74eb3f1913f070cd554e04c003cf817cc85e9e3376aa349150aad9d4ed34f4a",
+    "pointer": "c5a63b2d5d55fc62fc6a7f6448876512f2cd93b7c174584d25b820bc191520b2",
+    "pointer-outputs": "e4c2d7cda6ae1871b3161e71e7d53051ec399ac2e5a208fff0ad72c4cd4db5e5",
+    "preserved": "7ba4ba99ddf81d84d07c8aad98650a93de3e35b3fbbc7397e752259c174a821b",
+    "manual-final": "bf6f435a1f29ed587342652d61c1e3ecbff9e104f45ffdad335dd851210a9c77"
+  }
+}

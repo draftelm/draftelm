@@ -1,0 +1,367 @@
+{
+  "equal": true,
+  "baseline": "/private/tmp/draftelm-5d5b/compiled",
+  "current": "/private/tmp/draftelm-5d5c1/compiled",
+  "engineeringSnapshotSHA256": "b46a4a110a2f0bb1d48b320cae4678d43785c3300e4ccae77a6d8e9ec3575a12",
+  "panels": 29,
+  "nominalMeasurements": 87,
+  "coreFunctionalRelationships": 26,
+  "manufacturingReady": false,
+  "acceptedOutputs": {
+    "custom": 16,
+    "workshop": 12,
+    "detailed": 17,
+    "customer": 3
+  },
+  "comparison": "Exact source/applied/topology/BOM/variants/measurement snapshots. Exact Manufacturing vector primitives and Customer entities; exact decoded PDF page content streams. No fixtures rewritten.",
+  "drawingSHA256": "61001d0cb970b9b39eebffa817da2f543ace2b6bec3c593d58282606ab2e825c",
+  "outputs": {
+    "custom": {
+      "sheets": [
+        {
+          "id": "GA-001",
+          "vectorEntities": "994a93a2b6644dd7ba1b7ee1feb1e305c80ef8ccd0afb6fcff9fdaa9167d6ee9"
+        },
+        {
+          "id": "EA-001",
+          "vectorEntities": "96ad1752a379de7bbc0bf6513ff4c61ed4d1ae946220500d97e0c3ccffb31da5"
+        },
+        {
+          "id": "DS-001",
+          "vectorEntities": "464c53b13ed3b9e17631b8700e2eb017446f5a7e99be60c411e1a539e7fb15d5"
+        },
+        {
+          "id": "CS-001",
+          "vectorEntities": "59c8470e8e147781a1b4024c31b69308b255ff388832b99a03e657a8f67858f6"
+        },
+        {
+          "id": "SC-001",
+          "vectorEntities": "1fd5cccab78ba1869b966296274a3ac20056c41a62c7a0e636b40f543fa2b061"
+        },
+        {
+          "id": "FC-001",
+          "vectorEntities": "5ddf5abb2b190411e471fda6035681e761d1a94c7615b07647351abfdd128a3a"
+        },
+        {
+          "id": "FC-002",
+          "vectorEntities": "e389198c2739e3d7ca1bb0d837f2d1ee200df47bae457039d4497befe1ff0f56"
+        },
+        {
+          "id": "CP-001",
+          "vectorEntities": "63179ece45975e084c383ba5e586b628932e7fc0fee27ebaaa8278fa096459c2"
+        },
+        {
+          "id": "CP-002",
+          "vectorEntities": "a89dd25b1bef4d36dfa9fec3f755b058a023e05ee3253e506477fc2dff9962dd"
+        },
+        {
+          "id": "CP-003",
+          "vectorEntities": "f5b51d95ad8a238be871d71985467ae9732843e1677865739fa1f164585bdf05"
+        },
+        {
+          "id": "MP-001",
+          "vectorEntities": "a54a3b0dfe68fd6d1a16bfe4817a53c4f794bdb9b49bc391ed8e16562e95f5d3"
+        },
+        {
+          "id": "MS-001",
+          "vectorEntities": "fb12bd1f73a04443b604b56b3430329ab06e1e84d6843ff34d80de90bc490b9f"
+        },
+        {
+          "id": "MS-002",
+          "vectorEntities": "13fb7e456c75e8b89df25a4d7ad854c28545fbfaca0e73332657deac6613527d"
+        },
+        {
+          "id": "MS-003",
+          "vectorEntities": "0c3e1e86a17251d121520fee36ad1cecab249211c8715b0b97e39791b83cf418"
+        },
+        {
+          "id": "MS-004",
+          "vectorEntities": "fc81b57fe61f5ead84840ea6b3f051a82a1452f3781e072ada16a37ed1f074fd"
+        },
+        {
+          "id": "HW-001",
+          "vectorEntities": "207a4072b736e1c18f450ecea6ae464fb5046b8c8265ef50176a805fae0509a9"
+        }
+      ],
+      "pdf": [
+        [
+          "0842382bb44e272f80846757a5b38c1d4cfe2e9a76a4927326b9f1c529db628a"
+        ],
+        [
+          "92fa87b5e97154c838ce7554adda943c0b1976401ef6999be0ac3a1d0cda27b3"
+        ],
+        [
+          "994191c13bd53545ac6a3edae9f3dc345384718cbea408b72b60bc7a17d58ff1"
+        ],
+        [
+          "29dd40096f7ace98866f7b3f6344addd128f8ce7279a4daaedf7363b98daa173"
+        ],
+        [
+          "8eeee8b9633f21ea46fbf31e92035ea673ed243f3411c1706c7545fdc3ed2b5c"
+        ],
+        [
+          "f17c06c9105d98dadf22a85e219cab6781d2f5dedec2653af418016c629d3e3e"
+        ],
+        [
+          "d2b283b656fd001807736d22e93632d0d686e92f7e836b4d75ffd0a41fefa9db"
+        ],
+        [
+          "5934a5032896312756c86ea23c6539a7c0870eea06fe4a30bbba31be27d61e0f"
+        ],
+        [
+          "13170b30e4ac1239745d06f2c6284a29b89f64dc639c6dc674de0f058e39205f"
+        ],
+        [
+          "91a0c94948cba97735d1bce64194b7103d88da6fa49fc5c58dbd5b936042bf16"
+        ],
+        [
+          "12f00c2d9a096774de987a9c0a3387b7ef10d15341698cfd5aa6004750d035ba"
+        ],
+        [
+          "dea7359f9726c6b5e33ab39e10aa5b6ea97af2b7c004b5e22b8c0845b7da9f71"
+        ],
+        [
+          "b572e791e7abe6c73888332daaee70cb19fdb4fe134ca04fd87eca9c8db95077"
+        ],
+        [
+          "81d0a8cfbd44380f5ec3ffcb2a2cff2b72c26e8621035d75420601c6bed2e778"
+        ],
+        [
+          "05372e1f42946886c6e1760008a91833ebcaa4dacd9cbc9e01765c8b809fcd00"
+        ],
+        [
+          "e0a8d1e8c5472318f961811e6889f46eee2cf74ce08a35a58c83e89c445194e2"
+        ]
+      ]
+    },
+    "workshop": {
+      "sheets": [
+        {
+          "id": "GA-001",
+          "vectorEntities": "7304853df1aaa021ec4a83330aa0118aa5f7258decdcc9a0bbf0dc8194054f7f"
+        },
+        {
+          "id": "EA-001",
+          "vectorEntities": "be83b4334798017902bb59d798add25cbcb5aa4ae276f9a929c5e6eadaa990a3"
+        },
+        {
+          "id": "DS-001",
+          "vectorEntities": "3433cd434338f984a76c7980c137458e95cc8153c276ffe471d794325a861cbf"
+        },
+        {
+          "id": "CS-001",
+          "vectorEntities": "8f050fef4b142d459539145f1768a6336ad2b272562d6cb6ed3571d82ce616cc"
+        },
+        {
+          "id": "WR-001",
+          "vectorEntities": "78df6cc6be3e16eecad8f1d7910ca5cfa07e7597940367d91f060f409bbe102b"
+        },
+        {
+          "id": "CP-001",
+          "vectorEntities": "12a6ef2cbda438cb5b783ab37316c1be409df3691f6f7f33fb823511f867efdf"
+        },
+        {
+          "id": "CP-002",
+          "vectorEntities": "bcdafbfc65d96d5db228f106ae2839dbc6f7bdb0e2a2d6717dc5537c371d71c0"
+        },
+        {
+          "id": "CP-003",
+          "vectorEntities": "dea7aa57aaf22d3d4db68398ac481d7c95def79f91978f3d08eeb0bbd635ec55"
+        },
+        {
+          "id": "MS-001",
+          "vectorEntities": "0522adb68430091973c8fe34c0f5d25e2565c0458bfcdb3bde58e14fbab3f178"
+        },
+        {
+          "id": "MS-002",
+          "vectorEntities": "19fb3ad028812d2d3003871b87c34afe5cf7a56a83c8e5a26894a114c2c8e699"
+        },
+        {
+          "id": "MS-003",
+          "vectorEntities": "04ff617bbd93c9c1f1ce112e47efaed862d1bba8419095d101bac102c1ca78d9"
+        },
+        {
+          "id": "MS-004",
+          "vectorEntities": "ee795f537cc4c76ec720c8c7a1f37a1553133bbb03ac05846b39fdb92fe1259c"
+        }
+      ],
+      "pdf": [
+        [
+          "dcc1db0a915f55d415fa56b3a3444c402ffac8136379742eb82a3907d16116d4"
+        ],
+        [
+          "c2aa507964b77f1f04a4d79780b8ef8036e496adbad9a90c5e564e03b6f254a0"
+        ],
+        [
+          "fc161cc21d9c88d028306f74238fb2e1502f2bb087bd0b97fa613e58b897c9b1"
+        ],
+        [
+          "8dc21939745ba22871d7bb6ac396471d506a6a64ca34c8f62b9c34108a439d60"
+        ],
+        [
+          "b48ce20425ff1a2ed79a98e09d825204af0b68b39838238fd6c3fd9a64717728"
+        ],
+        [
+          "90c76616ad464bb977c64899e8d4606dead157118e835b46f24b277a0c9baeae"
+        ],
+        [
+          "012cdc049e29db96743fbc58990e2dc4a9d4178146e499a1c9f46025901f25d3"
+        ],
+        [
+          "72525bf03af6c29eb01331b68759458eabe25ea82d4eaafcac8afc045cc7467b"
+        ],
+        [
+          "8045e8f3d1e18f9d0db6b7e3187cb4a67b118e529d25988acf73214dc769ca7d"
+        ],
+        [
+          "67ea8173c3655a81a0fd44c424821c07ad5092695eddaea2257f7e6f8b965995"
+        ],
+        [
+          "5c4fcff4c4785c7a47fdcc6cbd62adeb76519bab79f72f13301a540518c7918d"
+        ],
+        [
+          "690ba14fb38ff0797a889769ed2effd3d8f4346d9b71d70272d61ae4aaff7f11"
+        ]
+      ]
+    },
+    "detailed": {
+      "sheets": [
+        {
+          "id": "GA-001",
+          "vectorEntities": "af77f4bfcbaf13e7344ea10e7397244ce598dae01d5b955a354c3cdb7d1f0ae6"
+        },
+        {
+          "id": "EA-001",
+          "vectorEntities": "fdc8cbc6ff36b2c778aedf6251e8a3fda542913272b6d529af164697616241bc"
+        },
+        {
+          "id": "DS-001",
+          "vectorEntities": "b22c36adbf8104d68c0827758bf25790a4ad69bff1efa4a7acbaa23e22833b8c"
+        },
+        {
+          "id": "CS-001",
+          "vectorEntities": "81679cc90ea4d866da765fbd27a642efd64a9ea2703424785375fb2e02db8fd3"
+        },
+        {
+          "id": "ED-001",
+          "vectorEntities": "43d99f7d5c286a308e4ac5fbfc529df2bb8770d34340a41fb49457caf64d5bbb"
+        },
+        {
+          "id": "ED-002",
+          "vectorEntities": "8a8222615b7393c186b74de9fd6a085c116b5131803064f329566fc7e6e836f0"
+        },
+        {
+          "id": "SC-001",
+          "vectorEntities": "f216ebb854a6534de9673a8f7bc197390ef56c51370fa3e2b4a65862dc23c1a5"
+        },
+        {
+          "id": "FC-001",
+          "vectorEntities": "348c0fac2cd0af20cdb83faeea6fe5db5b6b6d783cbc3aae8014eda3611adc54"
+        },
+        {
+          "id": "FC-002",
+          "vectorEntities": "70d53693431912ecbc807f6a09cdd6182ea9e8942bd50ca10869c2627f1fc27a"
+        },
+        {
+          "id": "CP-001",
+          "vectorEntities": "f719453a505e290d002d01f1fdc0d372b1c423b5bae97fb773f1f53a58cf2e03"
+        },
+        {
+          "id": "CP-002",
+          "vectorEntities": "b4a2262baf1c5c7403ec4d2adc8a6788fb5b36e787542b3de0651b71e2ee52c5"
+        },
+        {
+          "id": "CP-003",
+          "vectorEntities": "2fe69fdac7c6ceeb8da3e568c59849f3dd0775c7da262cb4bd59a095b20dfbdb"
+        },
+        {
+          "id": "MS-001",
+          "vectorEntities": "e9f981e7065bd2993f79f25932d63f38c5777296809a8615ccf8ef38d657912d"
+        },
+        {
+          "id": "MS-002",
+          "vectorEntities": "1405c91ddf7a17d354543a0ede59c64414a53a609591fb21f4ab1ccc4e3eea31"
+        },
+        {
+          "id": "MS-003",
+          "vectorEntities": "4172409e6c01f311e731e0062828d00d025f44767e05e2f90efc7a0d2025a5d6"
+        },
+        {
+          "id": "MS-004",
+          "vectorEntities": "fa23f0a543ff6bbf1d15b4a7a2f4d4be46275d98c9d8777c01cd59267e4d64df"
+        },
+        {
+          "id": "HW-001",
+          "vectorEntities": "149e876ca99cb547357fdccd538ea8025d24a0a26a75a47e2668907e57835710"
+        }
+      ],
+      "pdf": [
+        [
+          "9682e1cd9263886162e45ebc5cb2ca7958c6935c216bda907910b48c40afe23f"
+        ],
+        [
+          "c86bcdfbbad0edc9fc414930a302bdc01ccd2827ef17ee6410d537c4dd86d99d"
+        ],
+        [
+          "79b616149729d1cbf3add891b55bc8126d345e8d3462baa432a533973c88804e"
+        ],
+        [
+          "539e307ca60206d223063996d354f6bf738833e6cc6cab5c6ea22b8f817d9fac"
+        ],
+        [
+          "820765a8e292e501d6bb2c408196f7938c94d770ec9e6405d548530395d015e2"
+        ],
+        [
+          "cc0ecf58c82a6126a5630fb026c8e263e2e8d377745d8bc100559358794232b9"
+        ],
+        [
+          "183ea0eccc46a7244a8e1fcec910403df0cbbf5bfca1ad7e6a608de6408f669c"
+        ],
+        [
+          "a9f04c782789916510e05340528eecbe72571edd2d198b8bfbf11c4bb822acf0"
+        ],
+        [
+          "c17763fe3d280f64b58e5b470ce6ede7306f8b3653d8900bb28a86c1d95a093a"
+        ],
+        [
+          "2f2b1d71cec944c21f40e87205b4773309cb0af479f6a28f7007b8b7abff57e0"
+        ],
+        [
+          "b477c6ee16758076a9a1b7457443a80fbba6b24a569ffb0fac3563a1300aad7b"
+        ],
+        [
+          "e3c9198524f27af4deeb9fc141ac9bd5fa164fbe43f8ada7989f19c70acd56b1"
+        ],
+        [
+          "97ae146e0d4e49dffb14216762eab0813ebd4d672de162a606fa111ce5160bcb"
+        ],
+        [
+          "479836efe1ce32938dede016920935af83208dbe32378a54f35ccd484d16127a"
+        ],
+        [
+          "062435a6a4931d81763299e9c9b4cd69ed689cfb15dccf6954267d7cbe35e32d"
+        ],
+        [
+          "89c434caf7dfd8b8f43140802b336f48572362dedad37cc587414fd73c42e88f"
+        ],
+        [
+          "7bb030c727ecda7692d357982254e0ecc38851ddd3300f3df4ddb56f04ee99e5"
+        ]
+      ]
+    },
+    "customer": {
+      "entities": "d1791f0cdaa2ba26d678407f60519913ac24fed7de3cd3e023a911d5f5a13d5e",
+      "pdf": [
+        [
+          "538616f65a4c1e873884de50841b1bb773a2d6c1c058c2521126222a64c5d5c4"
+        ],
+        [
+          "ec8148b0c9a7723191001685f41516cf64aac5d80fb023203b6672c891580941"
+        ],
+        [
+          "3ad6fa0db8730a2df1834c46e3d946e3e95efcc1d1eed49ca4dc4af9c54461e9"
+        ]
+      ]
+    }
+  }
+}

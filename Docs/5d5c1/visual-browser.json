@@ -1,0 +1,34 @@
+{
+  "phase": "5D.5C.1",
+  "buildId": "oKNLOi-DdM_2B7m1n9sf6",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "inspected complete applied stage calculation and physical contributions after actual Open",
+    "inspected immutable profile material applicability, thickness and source configuration",
+    "inspected missing preparation with known finished/prepared stages and withheld initial blank"
+  ],
+  "captures": [
+    {
+      "file": "1590-restored-applied-calculation.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-profile-applicability.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-missing-preparation-preview.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "PASS"
+}

@@ -1,3 +1,5 @@
+import type { AppliedManufacturingProjection, AppliedDimensionOccurrence } from "./dimensions/applied";
+import { dimensionSize } from "./dimensions/presentation";
 import type { FurnitureResult } from "../furniture";
 import type { ManufacturingProperty, PanelManufacturingDocument, PanelManufacturingPlan, PanelManufacturingProperties } from "./types";
 import { resolvePanelManufacturing } from "./variants";
@@ -14,6 +16,8 @@ export interface ManufacturingScheduleRow {
   id: string; componentId: string; sourceBomId: string; variantId: string; quantity: number;
   /** Ten business fields; identities/technical references remain separate. */
   cells: string[];
+  /** Explicit U/V/T derived stages, separate from nominal size-sorted geometry. */
+  manufacturingDimensions?: AppliedDimensionOccurrence;
 }
 export interface ManufacturingScheduleGroup {
   id: string; equivalence: "verified-properties-only" | "unresolved-occurrence"; quantity: number; rows: ManufacturingScheduleRow[];
@@ -53,20 +57,21 @@ export function compactPanelPropertyNotes(p: PanelManufacturingProperties): { la
     return e.treatment.status === "unassigned" ? [] : [{ label: key, sourceId: e.edgeId, text: propertyText(e.treatment, t => t.kind === "none" ? "No treatment" : `${t.kind}: ${t.specificationId ?? "Specification: Not specified"}; thickness ${propertyText(t.nominalThicknessMm, n => n === null ? "Not applicable" : `${n} mm`)}`) }];
   }), ...(p.otherRequirements.status === "unassigned" ? [] : [notes[10]]), ...(p.grainMatching.status === "unassigned" ? [] : [{ label: "Grain matching", text: matchingRequirementText(p) }]), ...(p.edges.some(e => e.treatment.status === "unassigned") ? [{ label: "Unlisted edge treatments", text: "Not specified" }] : [])];
 }
-export function createManufacturingSchedule(source: FurnitureResult, properties: PanelManufacturingDocument, plan: PanelManufacturingPlan = resolvePanelManufacturing(source, properties)): ManufacturingScheduleRow[] {
+export function createManufacturingSchedule(source: FurnitureResult, properties: PanelManufacturingDocument, plan: PanelManufacturingPlan = resolvePanelManufacturing(source, properties), applied?: AppliedManufacturingProjection): ManufacturingScheduleRow[] {
   const library = collectCatalogueReferences(properties);
   const libraryText = (ref: CatalogueReference) => `L${library.findIndex(r => r.fingerprint === ref.fingerprint && r.catalogueId === ref.catalogueId) + 1} ${ref.entry.name}`;
   return properties.panels.map(p => {
     const panel = source.components.find(c => c.kind === "panel" && c.id === p.componentId)!;
     const bom = source.bom.find(b => b.kind === "panel" && b.componentIds.includes(p.componentId))!, size = bom.cutSize!;
-    const variant = plan.variants.find(v => v.componentIds.includes(p.componentId))!;
+    const dimension = applied?.occurrences.find(o => o.occurrenceId === p.componentId);
+    const variant = (applied?.variants ?? plan.variants).find(v => v.componentIds.includes(p.componentId))!;
     const material = p.material.status !== "unassigned" && p.material.value.catalogue ? propertyText(p.material, m => `${libraryText(m.catalogue!)}; stock ${m.stockMaterialId}`) : panelPropertyNotes(p)[0].text;
     const assignedEdges = p.edges.filter(e => e.treatment.status !== "unassigned");
     const edges = assignedEdges.length ? [...assignedEdges.map(e => `${EDGE_KEYS.find(k => panelEdgeId(p.componentId, k) === e.edgeId)}: ${propertyText(e.treatment, t => t.kind === "none" ? "None" : `${t.catalogue ? libraryText(t.catalogue) : `${t.kind} ${t.specificationId ?? "Specification: Not specified"}`}${t.nominalThicknessMm.status === "unassigned" ? "" : ` ${t.nominalThicknessMm.value ?? "N/A"} mm`}`)}`), ...(assignedEdges.length < 4 ? ["Other edges: Not specified"] : [])].join("\n") : "Not specified";
     const finish = p.faces.every(f => f.finish.status === "unassigned") ? "Not specified" : p.faces.map(f => `${f.faceId.endsWith(":a") ? "A" : "B"}: ${propertyText(f.finish, f => f.kind === "none" ? "No applied finish" : `${f.catalogue ? libraryText(f.catalogue) : f.specificationId}${f.appearance.status === "unassigned" ? "" : `; ${f.appearance.value ?? "Not applicable"}`}`)}`).join("\n");
     const good = p.faces.filter(f => f.requirements.status !== "unassigned").map(f => `${f.faceId.endsWith(":a") ? "A" : "B"}: ${propertyText(f.requirements, r => [r.decorative ? "decorative" : r.reverse ? "reverse" : "ordinary", ...(r.visibleInService ? ["visible"] : []), ...r.goodFaceRequirements.map(g => g.description)].join(", "))}`).join("\n");
-    return { id: `manufacturing-row:${encodeURIComponent(p.componentId)}`, componentId: p.componentId, sourceBomId: bom.id, variantId: variant.id, quantity: panel.quantity,
+    return { id: `manufacturing-row:${encodeURIComponent(p.componentId)}`, componentId: p.componentId, sourceBomId: bom.id, variantId: variant.id, quantity: panel.quantity, ...(dimension ? {manufacturingDimensions:dimension} : {}),
       cells: ["Not specified", `${panel.name}\n${p.componentId}\nBOM ${bom.id}`, String(panel.quantity), `${size.length} x ${size.width} x ${size.thickness}`, material,
-        propertyText(p.grain, g => g.direction === "non-directional" ? "Non-directional" : `${g.direction === "longitudinal" ? "U" : "V"} (${g.sense})`), edges, "Not specified", finish, `${good || "Good face: Not specified"}${p.otherRequirements.status === "unassigned" ? "" : `\n${propertyText(p.otherRequirements, rs => rs.map(r => `${r.requirementId}: ${r.specification}`).join("; ") || "No additional requirements")}`}${p.grainMatching.status === "unassigned" ? "" : `\n${matchingRequirementText(p)}`}\nUnverified / preliminary`] };
+        propertyText(p.grain, g => g.direction === "non-directional" ? "Non-directional" : `${g.direction === "longitudinal" ? "U" : "V"} (${g.sense})`), edges, dimension ? dimensionSize(dimension.result.finished," x ") : "Not specified", finish, `${good || "Good face: Not specified"}${p.otherRequirements.status === "unassigned" ? "" : `\n${propertyText(p.otherRequirements, rs => rs.map(r => `${r.requirementId}: ${r.specification}`).join("; ") || "No additional requirements")}`}${p.grainMatching.status === "unassigned" ? "" : `\n${matchingRequirementText(p)}`}\nUnverified / preliminary${dimension ? dimension.profileName ? `\nPrepared U/V/T: ${dimensionSize(dimension.result.preparedSubstrate," x ")}\nCalculated initial blank U/V/T: ${dimensionSize(dimension.result.cuttingBlank," x ")}\n${dimension.profileName} v${dimension.result.processPin.state === "known" ? dimension.result.processPin.value.version : "?"}\nUnverified calculation; production blocked` : "\nProcess / manufacturing dimensions unresolved" : ""}`] };
   }).sort((a, b) => a.componentId < b.componentId ? -1 : a.componentId > b.componentId ? 1 : 0);
 }

@@ -133,9 +133,9 @@ test("real PDF preserves A3 physical size, actual sheet order/count and prelimin
 });
 // Golden hashes are adopted only after actual SVG/PDF inspection; the historical
 // sixteen outputs remain separately preserved and are never overwritten here.
-test("reviewed Manufacturing presentation fixture matches all sixteen reference plots", async () => {
+test("reviewed 5D.5C.2 Manufacturing fixture matches all sixteen legacy reference plots", async () => {
   const { createHash } = await import("node:crypto");
-  const expected = JSON.parse(readFileSync("tests/fixtures/manufacturing-corrections-v1.json", "utf8")).cases.find((c: { key: string }) => c.key === "reference");
+  const expected = JSON.parse(readFileSync("tests/fixtures/manufacturing-output-integration-v1.json", "utf8")).cases.find((c: { key: string }) => c.key === "reference");
   assert.deepEqual(reference.document.sheets.map(s => ({ id: s.id, entitySha256: createHash("sha256").update(JSON.stringify(plotSheet(reference.document, s))).digest("hex") })), expected.sheets);
 });
 
@@ -192,7 +192,7 @@ test("wrapped nominal panel notes retain their applied-property distinction at r
   const d = reference.document;
   for (const sheet of d.sheets.filter(s => s.id.startsWith("CP-"))) {
     const text = plotSheet(d, sheet).filter(e => e.kind === "text").map(e => e.text);
-    assert(text.join(" ").includes("bound panel properties are separate"), sheet.id);
+    assert(text.join(" ").includes("applied manufacturing requirements are separate"), sheet.id);
     assert(!text.some(t => t.includes("grain and edge treatment")), sheet.id);
   }
 });

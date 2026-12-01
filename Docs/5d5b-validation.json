@@ -1,0 +1,346 @@
+{
+  "phase": "5D.5B",
+  "date": "2026-11-30",
+  "head": "32c09eb236f4131c943839f8cf1a9b273f66298f",
+  "branch": "main",
+  "committed": false,
+  "pushed": false,
+  "scope": "Isolated deterministic rectangular pre-faced MFC engine, illustrative fixtures, compatibility and fail-closed future nester admission; no live output, persistence, nesting or release activation",
+  "productOwnerDecision": {
+    "option": "B",
+    "semantics": "finished-envelope",
+    "family": "rectangular-prefaced-mfc-1",
+    "legacyGeometryMigration": false
+  },
+  "baseline": {
+    "tests": 1282,
+    "failures": 0,
+    "skipped": 0,
+    "initialStatusRecord": "/private/tmp/draftelm-5d5b/initial-status.txt",
+    "frozenFileHashes": "/private/tmp/draftelm-5d5b/starting-hashes.json"
+  },
+  "final": {
+    "tests": 1376,
+    "addedTests": 94,
+    "failures": 0,
+    "skipped": 0,
+    "typeScript": "PASS",
+    "eslint": "PASS (zero warnings)",
+    "productionWebpack": "PASS",
+    "buildId": "huYA4Zh0_gOe5Dx6HVDja",
+    "browserGroups": 68,
+    "browserCaptures": 185,
+    "browserReports": {
+      "pointer": {
+        "result": "PASS",
+        "groups": 20,
+        "captures": 28,
+        "buildId": "huYA4Zh0_gOe5Dx6HVDja",
+        "browser": "158.0.8127.37",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "receipt": "/private/tmp/draftelm-5d5b/browser-pointer/verification.json",
+        "sha256": "7fd447937781e55d9d1e4ead1740995943703c2158cc0482204ca319c3170f62"
+      },
+      "numericAndOutput": {
+        "result": "PASS",
+        "groups": 13,
+        "captures": 32,
+        "buildId": "huYA4Zh0_gOe5Dx6HVDja",
+        "browser": "158.0.8127.37",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "receipt": "/private/tmp/draftelm-5d5b/browser-numeric/verification.json",
+        "sha256": "265ce5d738e0f8ffb5d44398180321220005c21e81ef5190a0d6f408b13f9ba2"
+      },
+      "preserved": {
+        "result": "PASS",
+        "groups": 35,
+        "captures": 125,
+        "buildId": "huYA4Zh0_gOe5Dx6HVDja",
+        "browser": "158.0.8127.37",
+        "pageErrors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "activeWebGLContextsPerCapture": 1,
+        "receipt": "/private/tmp/draftelm-5d5b/preserved/browser/verification.json",
+        "sha256": "7713e181c86f7393c30dc0f8bda5b9e42057a5700efb65041c523817d36f21af"
+      }
+    }
+  },
+  "fixtureResults": [
+    {
+      "fixture": "A",
+      "finished": {
+        "state": "known",
+        "value": {
+          "u": 896,
+          "v": 200,
+          "t": 18
+        }
+      },
+      "prepared": {
+        "state": "known",
+        "value": {
+          "u": 892,
+          "v": 196,
+          "t": 18
+        }
+      },
+      "cutting": {
+        "state": "known",
+        "value": {
+          "u": 893,
+          "v": 197,
+          "t": 18
+        }
+      },
+      "buildE1E2E3E4": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "removalE1E2E3E4": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "calculation": "illustrative",
+      "approval": "unverified",
+      "cuttingEligibility": "blocked",
+      "manufacturingReady": false
+    },
+    {
+      "fixture": "B",
+      "finished": {
+        "state": "known",
+        "value": {
+          "u": 600,
+          "v": 400,
+          "t": 18
+        }
+      },
+      "prepared": {
+        "state": "known",
+        "value": {
+          "u": 600,
+          "v": 400,
+          "t": 18
+        }
+      },
+      "cutting": {
+        "state": "known",
+        "value": {
+          "u": 600,
+          "v": 400,
+          "t": 18
+        }
+      },
+      "buildE1E2E3E4": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removalE1E2E3E4": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "calculation": "illustrative",
+      "approval": "unverified",
+      "cuttingEligibility": "blocked",
+      "manufacturingReady": false
+    },
+    {
+      "fixture": "C",
+      "finished": {
+        "state": "known",
+        "value": {
+          "u": 600,
+          "v": 400,
+          "t": 18
+        }
+      },
+      "prepared": {
+        "state": "known",
+        "value": {
+          "u": 598,
+          "v": 400,
+          "t": 18
+        }
+      },
+      "cutting": {
+        "state": "known",
+        "value": {
+          "u": 598.5,
+          "v": 400,
+          "t": 18
+        }
+      },
+      "buildE1E2E3E4": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "removalE1E2E3E4": [
+        0.5,
+        0,
+        0,
+        0
+      ],
+      "calculation": "illustrative",
+      "approval": "unverified",
+      "cuttingEligibility": "blocked",
+      "manufacturingReady": false
+    },
+    {
+      "fixture": "D",
+      "finished": {
+        "state": "known",
+        "value": {
+          "u": 600,
+          "v": 400,
+          "t": 18
+        }
+      },
+      "prepared": {
+        "state": "known",
+        "value": {
+          "u": 597,
+          "v": 399.2,
+          "t": 18
+        }
+      },
+      "cutting": {
+        "state": "known",
+        "value": {
+          "u": 597.75,
+          "v": 399.4,
+          "t": 18
+        }
+      },
+      "buildE1E2E3E4": [
+        2,
+        1,
+        0.8,
+        0
+      ],
+      "removalE1E2E3E4": [
+        0.5,
+        0.25,
+        0.2,
+        0
+      ],
+      "calculation": "illustrative",
+      "approval": "unverified",
+      "cuttingEligibility": "blocked",
+      "manufacturingReady": false
+    }
+  ],
+  "engineeringSnapshotComparison": {
+    "equal": true,
+    "comparison": "Inherited 5A compiled domain versus current compiled domain",
+    "sha256": "b46a4a110a2f0bb1d48b320cae4678d43785c3300e4ccae77a6d8e9ec3575a12",
+    "panels": 29,
+    "nominalMeasurements": 87,
+    "coreFunctionalRelationships": 26,
+    "allFunctionalRequests": 46,
+    "allFunctionalDimensions": 43,
+    "manufacturingReady": false
+  },
+  "drawingComparison": {
+    "beforeAfterNumericMovementEqual": true,
+    "inherited5AAndCurrentOutputsEqual": true,
+    "manufacturingSVGAndDecodedPDFCounts": {
+      "Custom": 16,
+      "Workshop": 12,
+      "Detailed Engineering": 17
+    },
+    "customerSVGAndDecodedPDFContentEqual": true,
+    "currentReceipt": "/private/tmp/draftelm-5d5b/browser-numeric/drawing-isolation.json",
+    "currentSha256": "2280f514de118efb198b26419839056fd89f3e7f1ba6f5db4774c22b62575e39",
+    "inheritedReceipt": "/private/tmp/draftelm-5d5a/browser-numeric/drawing-isolation.json"
+  },
+  "sourceIntegrity": {
+    "inheritedFiles": 2739,
+    "unchanged": 2731,
+    "changedWithAuthorisedScope": [
+      "Docs/manufacturing-dimension-engineering-decisions.md",
+      "Docs/manufacturing-dimension-rule-contract.md",
+      "src/manufacturing/dimensions/contracts.ts",
+      "Docs/feature-preservation-matrix.md",
+      "Docs/next-development-roadmap.md",
+      "Docs/sheet-nester-architecture.md",
+      "src/furniture/bom.ts",
+      "src/furniture/types.ts"
+    ],
+    "missing": [],
+    "acceptedAndHistoricalFixturesUnchanged": 4,
+    "inheritedApplicationAndBuildInputsUnchanged": 84,
+    "bomAndFurnitureTypeChanges": "comments only",
+    "inherited10BAnd5AWorkPreserved": true
+  },
+  "approvalAndRelease": {
+    "realCompanyApprovalsFabricated": false,
+    "trustedApprovalResolverInstalled": false,
+    "cuttingEligibility": "blocked for all results in this phase",
+    "manufacturingReady": false,
+    "projectRelease": "not-released"
+  },
+  "logs": {
+    "baseline-tests.log": {
+      "path": "/private/tmp/draftelm-5d5b/baseline-tests.log",
+      "sha256": "1326b15255028bc50aed079696f5c584fe3aa524d487a33d26050de61b717077"
+    },
+    "focused-tests.log": {
+      "path": "/private/tmp/draftelm-5d5b/focused-tests.log",
+      "sha256": "7e4c9598a61bc7e23ded40dad58b6d0b434094dc339d0159f8eb2bf3163d3377"
+    },
+    "final-tests.log": {
+      "path": "/private/tmp/draftelm-5d5b/final-tests.log",
+      "sha256": "e8ca14ee06d175594987cd577a7bebdaa89eb023200819c5e1f9eac988bf9581"
+    },
+    "typescript.log": {
+      "path": "/private/tmp/draftelm-5d5b/typescript.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lint.log": {
+      "path": "/private/tmp/draftelm-5d5b/lint.log",
+      "sha256": "856f02a706a5653d3f4c8509deee4fc9deb0dd942cb91dc7f74f1835fbc6dc86"
+    },
+    "build.log": {
+      "path": "/private/tmp/draftelm-5d5b/build.log",
+      "sha256": "d4e565842cf65d906a29ad071dcf80424cc6771feada7401013e5c0c96e12e49"
+    },
+    "browser-pointer.log": {
+      "path": "/private/tmp/draftelm-5d5b/browser-pointer.log",
+      "sha256": "07e6f8a6596d5b6a69b973b7f4fffa0132b09358be53589c738884916183eebc"
+    },
+    "browser-numeric.log": {
+      "path": "/private/tmp/draftelm-5d5b/browser-numeric.log",
+      "sha256": "bf6f435a1f29ed587342652d61c1e3ecbff9e104f45ffdad335dd851210a9c77"
+    },
+    "browser-preserved.log": {
+      "path": "/private/tmp/draftelm-5d5b/browser-preserved.log",
+      "sha256": "7ba4ba99ddf81d84d07c8aad98650a93de3e35b3fbbc7397e752259c174a821b"
+    }
+  },
+  "limitations": [
+    "Illustrative arithmetic verification does not verify an actual manufacturing process.",
+    "No verified default process values or current trusted approval/authority/revocation resolver.",
+    "Typed domain API only; no schema-v1 profile/override decoder or live input adapter.",
+    "Unsupported painted MDF, veneer, applied face laminates, changed thickness, solid timber, curves/nonrectangles, lipping and other machining sequences.",
+    "No live BOM/schedule/drawing/export integration, nesting, utilisation, cut sequencing, machine rounding or release.",
+    "Desktop Chrome and viewport emulation only; no physical mobile/manufacturer/print/assistive-technology validation."
+  ],
+  "evidenceRoot": "/private/tmp/draftelm-5d5b"
+}

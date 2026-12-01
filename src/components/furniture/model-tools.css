@@ -39,7 +39,7 @@
 .manual-movement-controls [role=alert] { color:#a3202e; }
 .manual-movement-controls details { font-size:12px; margin-top:8px; }
 .legacy-workspace [aria-label="3D panel canvas"] { position:relative; }
-.live-model-tools:has(#model-motion-tab-move[aria-selected=true]) { height:400px; }
+.live-model-tools:not(.tools-collapsed):has(#model-motion-tab-move[aria-selected=true]) { height:400px; }
 @media(max-width:760px) { .live-model-tools:has(#model-motion-tab-move[aria-selected=true]) { max-height:92%; } }
 
 .model-display-status { min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }

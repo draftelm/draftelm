@@ -1,3 +1,7 @@
+import type { ProcessConfiguration } from "../manufacturing/process/assignments";
+import type { AppliedManufacturingProjection } from "../manufacturing/dimensions/applied";
+import { createAppliedManufacturingProjection } from "../manufacturing/dimensions/applied";
+import { appliedDimensionNotes } from "../manufacturing/dimensions/presentation";
 import { formatManufacturingNumber } from "./presentation";
 import type { FurnitureResult } from "../furniture";
 import { compactPanelPropertyNotes, createManufacturingSchedule, createPanelManufacturingDocument, createPanelTopology, panelLocalToWorld, panelPropertyNotes, panelPresentationFingerprint, validatePanelManufacturingDocument } from "../manufacturing";
@@ -17,8 +21,11 @@ import { catalogueLegendRows } from "./catalogueLegend";
 import { hasSyntheticCatalogue } from "../manufacturing";
 import { manufacturingOutput } from "./manufacturingOutput";
 
-export interface ManufacturingDrawingInput { properties: PanelManufacturingDocument; requestedPanelIds: string[]; syntheticExample: boolean; panelViews?: Record<string, ManufacturingFaceView> }
-export interface ManufacturingDrawingBinding extends ManufacturingDrawingInput { rows: ManufacturingScheduleRow[] }
+export interface ManufacturingDrawingInput { appliedProcess?:{projectId:string;configuration:ProcessConfiguration}; properties: PanelManufacturingDocument; requestedPanelIds: string[]; syntheticExample: boolean; panelViews?: Record<string, ManufacturingFaceView> }
+export interface ManufacturingDrawingBinding extends ManufacturingDrawingInput { rows: ManufacturingScheduleRow[]; appliedDimensions?:AppliedManufacturingProjection }
+/** Legacy API callers without process context retain unknown semantics. Live output
+ * always supplies this exact applied context; previews never supply draft proposals. */
+export const drawingAppliedDimensions = (source:FurnitureResult,input:ManufacturingDrawingInput) => input.appliedProcess ? createAppliedManufacturingProjection(source,input.properties,input.appliedProcess.configuration,input.appliedProcess.projectId) : undefined;
 export type ManufacturingSheetFactory = (id: string, subject: string, number: number, views: DrawingViewport[]) => DrawingSheet;
 
 /** Readable paper text never scales with model geometry. Quantity is printed once
@@ -75,7 +82,7 @@ export function formatNominalScheduleCell(value: string): string {
     ? parts.map(p => formatManufacturingNumber(Number(p))).join(" x ") : value;
 }
 export function manufacturingScheduleTables(rows: ManufacturingScheduleRow[], page: { width: number; height: number }): DrawingTable[] {
-  const labels = ["Part number", "Description / occurrence", "Qty", "L x W x T (mm)", "Material / code", "Grain direction", "Edge banding / treatments", "Finished dimensions", "Surface finish", "Manufacturing notes"];
+  const labels = ["Part number", "Description / occurrence", "Qty", "Nominal L x W x T (mm)", "Material / code", "Grain direction", "Edge banding / treatments", "Finished U x V x T (mm)", "Surface finish", "Manufacturing notes"];
   const fractions = [28, 65, 12, 40, 45, 28, 50, 30, 44, 58].map(w => w / 400), width = page.width - 20;
   return balanceSchedulePages(paginateManufacturingTable(labels.map((label, i) => ({ label, width: width * fractions[i] })), rows.map(row => ({ ...row, cells: row.cells.map((cell, i) => i === 3 ? formatNominalScheduleCell(cell) : cell) })), { x: 10, y: 26, width, height: page.height - 90 }, 2));
 }
@@ -143,21 +150,27 @@ export function manufacturingPanelInk(source: FurnitureResult, p: PanelManufactu
   if (keyed) { const badge = manufacturingFaceBadge(p, view.manufacturingFaceView); if (badge) addText(badge.sourceId, badge.text, { x: image.x + image.width / 2, y: image.y + 15 }); }
   return out;
 }
-export function buildManufacturingPanelSheets(source: FurnitureResult, plan: ComponentDimensionPlan, profile: DrawingProfile, input: ManufacturingDrawingInput, baseSheets: DrawingSheet[], page: { width: number; height: number }, factory: ManufacturingSheetFactory): DrawingSheet[] {
+export function buildManufacturingPanelSheets(source: FurnitureResult, plan: ComponentDimensionPlan, profile: DrawingProfile, input: ManufacturingDrawingInput, baseSheets: DrawingSheet[], page: { width: number; height: number }, factory: ManufacturingSheetFactory, applied = drawingAppliedDimensions(source,input)): DrawingSheet[] {
   if (typeof input.syntheticExample !== "boolean" || !Array.isArray(input.requestedPanelIds) || new Set(input.requestedPanelIds).size !== input.requestedPanelIds.length || input.requestedPanelIds.some(id => !input.properties.panels.some(p => p.componentId === id))) throw new Error("Manufacturing drawing scope must contain explicit existing panel IDs and a labelled example state.");
   if (input.panelViews !== undefined && (!input.panelViews || typeof input.panelViews !== "object" || Array.isArray(input.panelViews) || Object.entries(input.panelViews).some(([id, v]) => !input.properties.panels.some(p => p.componentId === id) || !v || Object.keys(v).some(k => !["face", "rotation"].includes(k)) || !["a", "b"].includes(v.face) || ![0, 90, 180, 270].includes(v.rotation)))) throw new Error("Invalid manufacturing face-view references.");
   const output = manufacturingOutput(profile);
   if (!profile.contents.componentDrawings || !output.propertyDrawings && !output.detailedTables) return [];
-  const original = createPanelManufacturingDocument(source), ids = [...new Set([...input.requestedPanelIds, ...(output.panelScope === "selected-and-edited" ? input.properties.panels.filter(p => panelPresentationFingerprint(p) !== panelPresentationFingerprint(original.panels.find(r => r.componentId === p.componentId)!)).map(p => p.componentId) : [])])].sort();
+  const original = createPanelManufacturingDocument(source), ids = [...new Set([...input.requestedPanelIds, ...(output.panelScope === "selected-and-edited" ? applied?.occurrences.filter(o=>o.profileName).map(o=>o.occurrenceId)??[] : []), ...(output.panelScope === "selected-and-edited" ? input.properties.panels.filter(p => panelPresentationFingerprint(p) !== panelPresentationFingerprint(original.panels.find(r => r.componentId === p.componentId)!)).map(p => p.componentId) : [])])].sort();
   const sheets: DrawingSheet[] = [], body = drawingRegion(page), tableWidth = Math.min(190, body.width * 0.44), leftWidth = body.width - tableWidth - 6;
   for (const [i, id] of ids.entries()) {
     const p = input.properties.panels.find(p => p.componentId === id); if (!p) throw new Error(`Unknown manufacturing drawing occurrence: ${id}.`);
+    const dimension=applied?.occurrences.find(o=>o.occurrenceId===id);
+    const notes=(advanced:boolean)=>{
+      const properties=(advanced?panelPropertyNotes(p):compactPanelPropertyNotes(p)).filter(n=>!dimension||n.label!=="Finished dimensions");
+      return dimension?[...appliedDimensionNotes(dimension,advanced),...properties]:properties;
+    };
+    const status=dimension?"Applied dimension stages; unverified calculation. Production cutting eligibility blocked.":"Finished dimensions unresolved; no applicable process assigned.";
     if (!output.propertyDrawings) {
-      const tables = paginateManufacturingTable([{ label: "Property / physical reference", width: body.width * 0.36 }, { label: "Value / verification state", width: body.width * 0.64 }], panelPropertyNotes(p).map((n, j) => ({ id: n.sourceId ?? `manufacturing-note:${id}:${j}`, cells: [n.label, n.text] })), body);
+      const tables = paginateManufacturingTable([{ label: "Property / physical reference", width: body.width * 0.36 }, { label: "Value / verification state", width: body.width * 0.64 }], notes(true).map((n, j) => ({ id: n.sourceId ?? `manufacturing-note:${id}:${j}`, cells: [n.label, n.text] })), body);
       tables.forEach((table, j) => {
         const next = factory(`MN-${String(i * 100 + j + 1).padStart(3, "0")}`, `Panel properties: ${id}`, 0, []);
         next.manufacturingComponentId = id; next.manufacturingTable = table;
-        next.annotations = ["Detailed table only; physical panel map hidden by profile. P = provisional; V = supplied record only.", "No manufacturing or purchasing approval. Finished dimensions: Not specified."];
+        next.annotations = ["Detailed table only; physical panel map hidden by profile. P = provisional; V = supplied record only.", status];
         sheets.push(next);
       });
       continue;
@@ -167,14 +180,14 @@ export function buildManufacturingPanelSheets(source: FurnitureResult, plan: Com
     if (!originalView) throw new Error(`Missing nominal component drawing for ${id}.`);
     const scoped = { ...group, id: `manufacturing-panel:${encodeURIComponent(id)}`, representativeId: id, componentIds: [id], occurrences: [occurrence], quantity: source.components.find(c => c.id === id)!.quantity };
     let view = componentFaceViewport(plan, scoped, profile.contents.cuttingList.include);
-    view = { ...view, id: scoped.id, label: "PHYSICAL PANEL / LOCAL FACE MAP", manufacturingComponentId: id, frame: { ...body, width: leftWidth }, annotations: [id, "A: local T=0; B: opposite broad face.", `U: ${p.orientation.u.sign > 0 ? "+" : "-"}${p.orientation.u.axis.toUpperCase()}; V: ${p.orientation.v.sign > 0 ? "+" : "-"}${p.orientation.v.axis.toUpperCase()}; T: ${p.orientation.normal.sign > 0 ? "+" : "-"}${p.orientation.normal.axis.toUpperCase()}.`, "REF dimensions repeat the nominal component measurements.", "Edge strips are symbols; no thickness deduction."], dimensions: view.dimensions.map(d => ({ ...d, prefix: "REF " })) };
+    view = { ...view, id: scoped.id, label: "PHYSICAL PANEL / LOCAL FACE MAP", manufacturingComponentId: id, frame: { ...body, width: leftWidth }, annotations: [id, "A: local T=0; B: opposite broad face.", `U: ${p.orientation.u.sign > 0 ? "+" : "-"}${p.orientation.u.axis.toUpperCase()}; V: ${p.orientation.v.sign > 0 ? "+" : "-"}${p.orientation.v.axis.toUpperCase()}; T: ${p.orientation.normal.sign > 0 ? "+" : "-"}${p.orientation.normal.axis.toUpperCase()}.`, dimension?.result.finished.state === "known" ? "REF dimensions repeat the finished component envelope." : "REF dimensions repeat nominal geometry; finished semantics unresolved.", "Edge strips are symbols; no thickness deduction."], dimensions: view.dimensions.map(d => ({ ...d, prefix: "REF " })) };
     view.keyedManufacturingAnnotations = output.keyedAnnotations ?? false;
     if (input.panelViews?.[id]) { const physical = source.components.find(c => c.id === id)!; if (physical.kind !== "panel") throw new Error("Missing physical panel."); view = orientManufacturingViewport(view, physical, p, scoped, input.panelViews[id]); }
     if (output.keyedAnnotations) view.annotations.push("Edge keys: E1=u-min; E2=u-max; E3=v-min; E4=v-max. * = assigned treatment.", "Grain arrow = explicit local pattern; continuity is not inferred.");
     const unfitted = view;
     const retainScale = !view.manufacturingFaceView;
     if (!output.detailedTables) {
-      const compact = compactPanelPropertyNotes(p);
+      const compact = notes(false);
       const text = compact.map(n => `${output.keyedAnnotations && ["u-min", "u-max", "v-min", "v-max"].includes(n.label) ? `${treatmentKey(n.label as "u-min")} (${n.label})` : n.label}: ${n.text}`);
       const base = { ...unfitted, noteTextSizeMm: 2.5 as const, frame: body };
       let continuation = false;
@@ -192,7 +205,7 @@ export function buildManufacturingPanelSheets(source: FurnitureResult, plan: Com
       view.manufacturingInk = manufacturingPanelInk(source, p, plan, view);
       const main = factory(`MP-${String(i + 1).padStart(3, "0")}`, `Manufacturing panel: ${id}`, 0, [view]);
       main.manufacturingComponentId = id;
-      main.annotations = ["Compact property presentation; full source-bound properties retained. P = provisional; V = supplied record only.", "No manufacturing or purchasing approval. Finished dimensions: Not specified."];
+      main.annotations = ["Compact property presentation; full source-bound properties retained. P = provisional; V = supplied record only.", status];
       sheets.push(main);
       if (continuation) paginateManufacturingTable([{ label: "Property", width: body.width * 0.3 }, { label: "Value / status", width: body.width * 0.7 }], compact.map((n, j) => ({ id: n.sourceId ?? `manufacturing-note:${id}:${j}`, cells: [n.label, n.text] })), body).forEach((table, j) => {
         const next = factory(`MN-${String(i * 100 + j + 1).padStart(3, "0")}`, `Compact properties: ${id}`, 0, []);
@@ -206,13 +219,19 @@ export function buildManufacturingPanelSheets(source: FurnitureResult, plan: Com
     if ((retainScale && Math.abs(view.scale - originalView.scale) > 1e-12) || view.componentDimensionLayout!.diagnostics.length) throw new Error(`Manufacturing panel ${id} cannot retain its nominal scale readably at this sheet size.`);
     view.manufacturingInk = manufacturingPanelInk(source, p, plan, view);
     const tableFrame = fullPage ? { ...body } : { x: body.x + leftWidth + 6, y: body.y, width: tableWidth, height: body.height };
-    const tables = paginateManufacturingTable([{ label: "Property / physical reference", width: tableFrame.width * 0.36 }, { label: "Value / verification state", width: tableFrame.width * 0.64 }], panelPropertyNotes(p).map((n, j) => ({ id: n.sourceId ?? `manufacturing-note:${id}:${j}`, cells: [n.label, n.text] })), tableFrame);
+    const noteRows=notes(true).map((n,j)=>({id:n.sourceId??`manufacturing-note:${id}:${j}`,cells:[n.label,n.text]}));
+    const tables = paginateManufacturingTable([{ label: "Property / physical reference", width: tableFrame.width * 0.36 }, { label: "Value / verification state", width: tableFrame.width * 0.64 }], noteRows, tableFrame);
     const main = factory(`MP-${String(i + 1).padStart(3, "0")}`, `Manufacturing panel: ${id}`, 0, [view]);
     main.manufacturingComponentId = id;
-    main.annotations = ["P = provisional / unverified. V = supplied verification record only. No manufacturing or purchasing approval.", "Finished dimensions: Not specified. No treatment allowances or manufacturing processes validated."];
+    main.annotations = ["P = provisional / unverified. V = supplied verification record only. No manufacturing or purchasing approval.", status];
     if (!fullPage) main.manufacturingTable = tables[0];
     sheets.push(main);
-    tables.slice(fullPage ? 0 : 1).forEach((table, j) => {
+    // Standalone continuations have the full drawing region available. Reflow
+    // complete original notes; keep the existing fragment policy for oversized rows.
+    const continuations=!fullPage&&!tables.some(t=>t.rows.some(r=>r.continuation))
+      ? paginateManufacturingTable([{label:"Property / physical reference",width:body.width*.36},{label:"Value / verification state",width:body.width*.64}],noteRows.slice(tables[0].rows.length),body)
+      : tables.slice(fullPage?0:1);
+    continuations.forEach((table, j) => {
       const sheet = factory(`MN-${String(i * 100 + j + 1).padStart(3, "0")}`, `Properties continuation: ${id}`, 0, []);
       sheet.manufacturingComponentId = id; sheet.manufacturingTable = table; sheet.annotations = [...main.annotations]; sheets.push(sheet);
     });
@@ -233,11 +252,13 @@ export function validateManufacturingDrawings(document: DrawingDocument, source:
   const validation = validatePanelManufacturingDocument(input.properties, source);
   if (!validation.valid) return ["Manufacturing properties are stale or invalid; regenerate after review."];
   if (hasSyntheticCatalogue(input.properties) && !input.syntheticExample) return ["Synthetic catalogue selections must retain the labelled example state."];
-  const rows = createManufacturingSchedule(source, input.properties);
+  const applied=drawingAppliedDimensions(source,input);
+  if(canonicalDrawingSnapshot(applied)!==canonicalDrawingSnapshot(input.appliedDimensions))return ["Applied manufacturing calculation is stale or altered; regenerate from current process assignments."];
+  const rows = createManufacturingSchedule(source, input.properties, undefined, applied);
   if (canonicalDrawingSnapshot(rows) !== canonicalDrawingSnapshot(input.rows)) return ["Manufacturing schedule differs from its bound properties/source."];
   const first = document.sheets[0], page = { width: first.widthMm, height: first.heightMm - titleBlockExtraHeight(document.profile.titleBlock) };
   const factory: ManufacturingSheetFactory = (id, subject, number, views) => ({ ...first, id, metadata: { ...first.metadata, subject, number }, annotations: [], viewports: views, manufacturingComponentId: undefined, manufacturingTable: undefined, table: undefined });
-  const expected = buildManufacturingPanelSheets(source, document.componentDimensionPlan, document.profile, input, document.sheets, page, factory);
+  const expected = buildManufacturingPanelSheets(source, document.componentDimensionPlan, document.profile, input, document.sheets, page, factory, applied);
   const actual = document.sheets.filter(s => s.manufacturingComponentId);
   const core = (s: DrawingSheet) => ({ id: s.id, subject: s.metadata.subject, componentId: s.manufacturingComponentId, table: s.manufacturingTable, views: s.viewports, annotations: s.annotations });
   const issues: string[] = [];

@@ -1,0 +1,232 @@
+{
+  "phase": "5D.5C.1",
+  "date": "2026-11-30",
+  "head": "32c09eb236f4131c943839f8cf1a9b273f66298f",
+  "committed": false,
+  "pushed": false,
+  "baseline": {
+    "tests": 1376,
+    "failures": 0,
+    "inheritedWorkPreserved": true,
+    "initialManifest": "/tmp/draftelm-5d5c1-initial.json"
+  },
+  "final": {
+    "tests": 1449,
+    "addedTests": 73,
+    "focusedTests": 73,
+    "failures": 0,
+    "skipped": 0,
+    "typeScript": "PASS",
+    "lint": "PASS (zero warnings)",
+    "productionWebpack": "PASS",
+    "buildId": "oKNLOi-DdM_2B7m1n9sf6",
+    "browserGroups": 60,
+    "browserCaptures": 82,
+    "browserReports": {
+      "process": {
+        "result": "PASS",
+        "groups": 24,
+        "captures": 19,
+        "buildId": "oKNLOi-DdM_2B7m1n9sf6",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c1/process-browser.json",
+        "sha256": "0fccc43597851bd03e464b24e2655ce0a8da31bec586041d7434645b4825ccdb",
+        "artifactRoot": "/tmp/draftelm-5d5c1/browser"
+      },
+      "numeric": {
+        "result": "PASS",
+        "groups": 13,
+        "captures": 32,
+        "buildId": "oKNLOi-DdM_2B7m1n9sf6",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c1/numeric-browser.json",
+        "sha256": "44a0d52c57d06c39ea3a79f46ac53a3ba240de8b5921954d5bbfbc95f1c2f5e0",
+        "artifactRoot": "/tmp/draftelm-5d5c1/numeric"
+      },
+      "pointer": {
+        "result": "PASS",
+        "groups": 20,
+        "captures": 28,
+        "buildId": "oKNLOi-DdM_2B7m1n9sf6",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c1/pointer-browser.json",
+        "sha256": "62b636e51bde3ff677f3b3a0030d5e89ed8158f3e8452248041c22a75516a706",
+        "artifactRoot": "/tmp/draftelm-5d5c1/pointer"
+      },
+      "visual": {
+        "result": "PASS",
+        "groups": 3,
+        "captures": 3,
+        "buildId": "oKNLOi-DdM_2B7m1n9sf6",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c1/visual-browser.json",
+        "sha256": "ee16785bee37885c6ec4f29b535081e3bf6c905120aa0705c8c1f8589255bf57",
+        "artifactRoot": "/tmp/draftelm-5d5c1/evidence"
+      }
+    },
+    "selectedScreenshots": 10,
+    "selectedScreenshotBytes": 2955883,
+    "activeWebGLContextsPerCapture": 1
+  },
+  "preserved": {
+    "physicalPanels": 29,
+    "nominalMeasurements": 87,
+    "coreFunctionalRelationships": 26,
+    "bomAndActiveGrouping": true,
+    "acceptedManufacturingSheets": {
+      "workshop": 12,
+      "detailed": 17,
+      "custom": 16
+    },
+    "customerTypes": 3,
+    "existingGoldenFixturesUnchanged": true,
+    "legacyV1Loads": true,
+    "manufacturingReady": false,
+    "productionCuttingEligibility": "blocked",
+    "projectRelease": "not-released"
+  },
+  "persistence": {
+    "schemaVersion": 1,
+    "strategy": "Strict optional catalogue.processProfiles and manufacturing.process v1 extensions",
+    "olderApplications": "Previous strict v1 applications safely reject extension-bearing files",
+    "pendingProcessForms": "Session-only; existing opt-in panel draft recovery is unchanged"
+  },
+  "trustBoundary": {
+    "authenticatedCompanyAdministration": false,
+    "trustedApprovalServiceInstalled": false,
+    "localAuthorisedProcessClaimsRejected": true,
+    "modifiedProjectClaimsRejectBeforeReplacement": true,
+    "externalRevocationCurrentness": "Missing service; all cutting remains blocked"
+  },
+  "sourceIntegrity": "5d5c1/source-integrity.json",
+  "outputComparison": "5d5c1/output-isolation.json",
+  "visualEvidence": [
+    {
+      "file": "5d5c1/screens/1440-process-library.png",
+      "original": "/tmp/draftelm-5d5c1/browser/1440-responsive-library.png",
+      "sha256": "5a36d141cf08fd7b0862c39db15f24eb2a3ff68e0d263a7b32f5570012eee2b0",
+      "bytes": 291308
+    },
+    {
+      "file": "5d5c1/screens/1590-new-draft.png",
+      "original": "/tmp/draftelm-5d5c1/browser/1590-new-draft.png",
+      "sha256": "0a203d3190e57c5b1dca47860c14bf36abde56680ecaf4777b1630b01c6b6122",
+      "bytes": 316699
+    },
+    {
+      "file": "5d5c1/screens/1590-profile-applicability.png",
+      "original": "/tmp/draftelm-5d5c1/evidence/1590-profile-applicability.png",
+      "sha256": "702ec4f0582d40821f1aa54cc93aebf766546353112d33621ef5ff3af3bc978e",
+      "bytes": 325448
+    },
+    {
+      "file": "5d5c1/screens/1590-edge-parameters.png",
+      "original": "/tmp/draftelm-5d5c1/browser/1590-advanced-edge-rules-preview.png",
+      "sha256": "5e4b9c3a8e6649ed317c6100de6c43223e36fb5b1d920240677c6e2f4eded0f0",
+      "bytes": 295678
+    },
+    {
+      "file": "5d5c1/screens/1590-basic-assignment.png",
+      "original": "/tmp/draftelm-5d5c1/browser/1590-basic-assignment.png",
+      "sha256": "8f8ebf00c3d09b379201b42750e3f48249857dca472db79e08db4035acc56d8e",
+      "bytes": 369740
+    },
+    {
+      "file": "5d5c1/screens/1590-group-review.png",
+      "original": "/tmp/draftelm-5d5c1/browser/1590-group-preserved-exception.png",
+      "sha256": "7f845b86581915088e7db5c94840e05ae3248be4f611aecf950d740f69178421",
+      "bytes": 389817
+    },
+    {
+      "file": "5d5c1/screens/1590-restored-calculation.png",
+      "original": "/tmp/draftelm-5d5c1/evidence/1590-restored-applied-calculation.png",
+      "sha256": "ab760c103937f7687cc7e15d8bd9571612c24063aaf2f9ea3e2395588389386d",
+      "bytes": 363244
+    },
+    {
+      "file": "5d5c1/screens/1590-missing-preparation.png",
+      "original": "/tmp/draftelm-5d5c1/evidence/1590-missing-preparation-preview.png",
+      "sha256": "16dd44c538c153bfb3a3c141ec852691a21f8d225dba4712f905920928d4de33",
+      "bytes": 327391
+    },
+    {
+      "file": "5d5c1/screens/1024-basic-assignment.png",
+      "original": "/tmp/draftelm-5d5c1/browser/1024-responsive-basic.png",
+      "sha256": "0f9fe58f9e5108a7ca7d59a07f97fb53d7f4bc37d0e835e8b63ad9ba6ed92cff",
+      "bytes": 192454
+    },
+    {
+      "file": "5d5c1/screens/390-advanced-inspection.png",
+      "original": "/tmp/draftelm-5d5c1/browser/390-responsive-advanced.png",
+      "sha256": "996253bf7522f1dce5c0b7a759531932d5b86b0807152a613679bf1e6d46a6ef",
+      "bytes": 84104
+    }
+  ],
+  "logs": {
+    "baseline-tests": {
+      "path": "/tmp/draftelm-5d5c1-baseline-tests.log",
+      "sha256": "8cdc19c2640bc9af6ace1342ad99db92445bf07da0a9756d0e5f590335080bc0"
+    },
+    "full-tests": {
+      "path": "/tmp/draftelm-5d5c1-full-tests.log",
+      "sha256": "2063c7b046b46f0f39f9a2b7257d6b8a86860c3ec862003f00b6dc4371f50923"
+    },
+    "focused-tests": {
+      "path": "/tmp/draftelm-5d5c1-focused-tests.log",
+      "sha256": "d00fb4d84bca31950a2a6d7fef6898d7ffa6c250d4fadbe7de63bd30641a3193"
+    },
+    "types": {
+      "path": "/tmp/draftelm-5d5c1-types.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lint": {
+      "path": "/tmp/draftelm-5d5c1-lint.log",
+      "sha256": "856f02a706a5653d3f4c8509deee4fc9deb0dd942cb91dc7f74f1835fbc6dc86"
+    },
+    "build": {
+      "path": "/tmp/draftelm-5d5c1-build.log",
+      "sha256": "54cd39c7fd3164b5e6060fed2e5b3442be7453a4b1a15b92f26ce1616a8d1782"
+    },
+    "browser": {
+      "path": "/tmp/draftelm-5d5c1-browser.log",
+      "sha256": "a82be80ad56888dfd446a82387c755fc5d89c29e07ff1770d44ee9e8d8bc19ee"
+    },
+    "numeric": {
+      "path": "/tmp/draftelm-5d5c1-numeric.log",
+      "sha256": "bf6f435a1f29ed587342652d61c1e3ecbff9e104f45ffdad335dd851210a9c77"
+    },
+    "pointer": {
+      "path": "/tmp/draftelm-5d5c1-pointer.log",
+      "sha256": "07e6f8a6596d5b6a69b973b7f4fffa0132b09358be53589c738884916183eebc"
+    },
+    "evidence": {
+      "path": "/tmp/draftelm-5d5c1-evidence.log",
+      "sha256": "84c666ca3d47494b0b6ce1ba18760aa2b18bc8f5be0b8fcae5b8d67e131e7d85"
+    },
+    "output-isolation": {
+      "path": "/tmp/draftelm-5d5c1-output-isolation.log",
+      "sha256": "19c293ce6201f90ce99fda23d9192f9d44e8d87bd11ae8c7bcc02fef071acbf9"
+    }
+  },
+  "limitations": [
+    "Only explicitly declared rectangular pre-faced MFC; supplied family/material data remains unverified",
+    "Unfinished process forms and undo/consent are not portable",
+    "External approval/source revocation cannot be verified without authenticated infrastructure",
+    "Stock-layout face/reversal/rotation constraints remain unresolved",
+    "BOM/schedule/drawing stage partitions and printed terminology migration are 5D.5C.2",
+    "No nesting or production cutting activation; no CNC/DXF/DWG/drilling/routing",
+    "Chrome mobile viewport emulation, not physical-device or manufacturer acceptance"
+  ]
+}

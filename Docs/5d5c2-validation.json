@@ -1,0 +1,390 @@
+{
+  "phase": "5D.5C.2",
+  "started": "2026-11-30",
+  "completed": "2026-12-01",
+  "timezone": "Europe/London",
+  "head": "32c09eb236f4131c943839f8cf1a9b273f66298f",
+  "committed": false,
+  "pushed": false,
+  "baseline": {
+    "tests": 1449,
+    "failures": 0,
+    "initialManifest": "/tmp/draftelm-5d5c2/initial-files.json",
+    "testLog": "/tmp/draftelm-5d5c2-baseline.log",
+    "testLogSHA256": "f9e30af2b47e3a9639655433d2f879f41d17b3f0793a1b20dd24a7882fa2d5ba"
+  },
+  "final": {
+    "tests": 1485,
+    "addedTests": 36,
+    "focusedTests": 36,
+    "failures": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "typeScript": "PASS",
+    "lint": "PASS (zero warnings)",
+    "productionWebpack": "PASS",
+    "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+    "browserGroups": 82,
+    "browserCaptures": 129,
+    "browserReports": {
+      "browser-final": {
+        "result": "PASS",
+        "groups": 17,
+        "captures": 27,
+        "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c2/browser-final-browser.json",
+        "sha256": "0b0a6c9cbd3172f12428465faf50fc8b3ae71eec359f241e397f0df7e6346b37",
+        "artifactRoot": "/tmp/draftelm-5d5c2/browser-final"
+      },
+      "numeric": {
+        "result": "PASS",
+        "groups": 10,
+        "captures": 30,
+        "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c2/numeric-browser.json",
+        "sha256": "cc75ec56e702856c6422a3570687744e7a8c09ac969e1fc87d429b909195a894",
+        "artifactRoot": "/tmp/draftelm-5d5c2/numeric"
+      },
+      "process": {
+        "result": "PASS",
+        "groups": 24,
+        "captures": 19,
+        "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c2/process-browser.json",
+        "sha256": "de5b669b89bf7d3f549c7e47fa0f2f72bcffffa8d210cc3d834420c5b88e0225",
+        "artifactRoot": "/tmp/draftelm-5d5c2/process"
+      },
+      "pointer-core": {
+        "result": "PASS",
+        "groups": 25,
+        "captures": 44,
+        "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c2/pointer-core-browser.json",
+        "sha256": "7fc733d381ae325b87a6b0b036a9c53cab8ed28a61b627087c4f9a53b2f4f9cb",
+        "artifactRoot": "/tmp/draftelm-5d5c2/pointer-core"
+      },
+      "pointer-outputs": {
+        "result": "PASS",
+        "groups": 1,
+        "captures": 0,
+        "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c2/pointer-outputs-browser.json",
+        "sha256": "04d3168f31c4b6b0d5cb16ae40d8dadadc3baa280a7982b1bc1e8d2f32cd8a83",
+        "artifactRoot": "/tmp/draftelm-5d5c2/pointer-outputs"
+      },
+      "mobile-evidence": {
+        "result": "PASS",
+        "groups": 1,
+        "captures": 1,
+        "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c2/mobile-evidence-browser.json",
+        "sha256": "49ee85838782e3692cf2a4558eb9739fc59d16f87a8114f65297a272682818d7",
+        "artifactRoot": "/tmp/draftelm-5d5c2/mobile-evidence"
+      },
+      "projection-evidence": {
+        "result": "PASS",
+        "groups": 2,
+        "captures": 5,
+        "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c2/projection-evidence-browser.json",
+        "sha256": "662cd7ea5f2eaf47979640f104c457d18669d81104963c6652cb264e22ff37d3",
+        "artifactRoot": "/tmp/draftelm-5d5c2/projection-evidence"
+      },
+      "partial-evidence": {
+        "result": "PASS",
+        "groups": 2,
+        "captures": 3,
+        "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+        "browser": "158.0.8127.37",
+        "errors": 0,
+        "consoleErrors": 0,
+        "networkErrors": 0,
+        "receipt": "5d5c2/partial-evidence-browser.json",
+        "sha256": "ecae1a83eb409b43fdbd856716aafa8fd8d4fb35caea878c930ad1725ffea928",
+        "artifactRoot": "/tmp/draftelm-5d5c2/partial-evidence"
+      }
+    },
+    "activeWebGLContextsPerCapture": 1,
+    "actualPdfValidation": "5d5c2/actual-pdf-validation.json",
+    "allBrowserReportsUseFinalBuild": true,
+    "allBrowserReportsHaveZeroPageConsoleNetworkErrors": true,
+    "logs": {
+      "tests": {
+        "path": "/tmp/draftelm-5d5c2/full-tests.log",
+        "sha256": "b096454dbd35654b7e9f1ce4a30d607f2410c942a81ec47bd8e8deba837e135d"
+      },
+      "focused": {
+        "path": "/tmp/draftelm-5d5c2/focused.log",
+        "sha256": "4722fa5beab1774ae0dbe0bae57a99f1919b8d970a2a716850b5ef72521f72a2"
+      },
+      "types": {
+        "path": "/tmp/draftelm-5d5c2/types.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "lint": {
+        "path": "/tmp/draftelm-5d5c2/lint.log",
+        "sha256": "856f02a706a5653d3f4c8509deee4fc9deb0dd942cb91dc7f74f1835fbc6dc86"
+      },
+      "webpack": {
+        "path": "/tmp/draftelm-5d5c2/build.log",
+        "sha256": "dcfff1717bfc0b22bc0203609206e624bd463c14dfdac6c5821f59385ff4d6eb"
+      }
+    }
+  },
+  "engineering": {
+    "sourceEqualsInherited": true,
+    "physicalPanels": 29,
+    "nominalMeasurements": 87,
+    "coreFunctionalRelationships": 26,
+    "manufacturingReady": false,
+    "hardwareApprovedPurchasingExcluded": true,
+    "oldReferenceVariants": 29,
+    "newReferenceVariants": 29,
+    "quantity": 29,
+    "exactMembershipReconciled": true,
+    "referenceAndAppliedVariantGrouping": "Conservative unresolved occurrences remain separate; complete compatible contract grouping verified deterministically."
+  },
+  "planning": {
+    "status": "Non-production contract only; no layouts or optimisation",
+    "caseD": {
+      "candidates": 4,
+      "excluded": 25,
+      "quantity": 29,
+      "trustedProductionItems": 0
+    },
+    "requiredInputs": [
+      "Exact material and stock pins",
+      "Stock sheet U/V/thickness",
+      "Kerf and perimeter trims",
+      "Guillotine restrictions and sequence",
+      "Minimum reusable offcuts",
+      "Grain, face/reversal and rotation constraints"
+    ],
+    "physicalRequirementsPreserved": [
+      "faces",
+      "edges",
+      "grainMatching",
+      "stockOrientation",
+      "otherRequirements"
+    ],
+    "staleOrAlteredProjectionRejected": true,
+    "productionEligibility": "blocked; genuine trusted approval/evidence/scope/revocation infrastructure absent"
+  },
+  "drawings": {
+    "actualPackageCounts": {
+      "before-reference": {
+        "custom": 16,
+        "workshop": 12,
+        "detailed": 17
+      },
+      "after-legacy-reference": {
+        "custom": 16,
+        "workshop": 12,
+        "detailed": 17
+      },
+      "after-live-reference": {
+        "custom": 17,
+        "workshop": 13,
+        "detailed": 18
+      },
+      "after-applied-D": {
+        "custom": 18,
+        "workshop": 18,
+        "detailed": 27
+      }
+    },
+    "principalGeometryUnchanged": true,
+    "legacyCutSizeMeaning": "Nominal size-sorted geometry only; never a trusted initial blank",
+    "customerSourceAndFixturesUnchanged": true,
+    "customerExactEntityAndPdfStreamComparisons": [
+      {
+        "paper": "A3",
+        "colour": "colour",
+        "exactEntitiesAndPdfStreams": true
+      },
+      {
+        "paper": "A3",
+        "colour": "monochrome",
+        "exactEntitiesAndPdfStreams": true
+      },
+      {
+        "paper": "A4",
+        "colour": "colour",
+        "exactEntitiesAndPdfStreams": true
+      },
+      {
+        "paper": "A4",
+        "colour": "monochrome",
+        "exactEntitiesAndPdfStreams": true
+      }
+    ],
+    "customerLiveBrowser": [
+      "CD-001",
+      "CD-002",
+      "CD-003",
+      "A4 monochrome",
+      "Customer notes",
+      "PDF export",
+      "No internal process calculations"
+    ],
+    "historicalCorrectionFixtureUnchanged": true,
+    "newReviewedFixture": "tests/fixtures/manufacturing-output-integration-v1.json",
+    "fixtureSHA256": "2346453dbf8d266f0a9cd0a7631e04b28b511d4318e5b05c63c1a5f2ba355839",
+    "actualPdfCases": [
+      {
+        "purpose": "Workshop",
+        "pdfPages": 18,
+        "componentPage": 9,
+        "svgTextItems": 61,
+        "exactSvgTextInPdf": true,
+        "physicalPaper": "A3 landscape",
+        "renderedPages": [
+          {
+            "id": "MP-001",
+            "label": "9/18 \u00b7 Manufacturing panel: chest/drawer-1/front",
+            "index": 8
+          }
+        ]
+      },
+      {
+        "purpose": "Detailed Engineering",
+        "pdfPages": 27,
+        "componentPage": 13,
+        "svgTextItems": 85,
+        "exactSvgTextInPdf": true,
+        "physicalPaper": "A3 landscape",
+        "renderedPages": [
+          {
+            "id": "MP-001",
+            "label": "13/27 \u00b7 Manufacturing panel: chest/drawer-1/front",
+            "index": 12
+          },
+          {
+            "id": "MN-001",
+            "label": "14/27 \u00b7 Properties continuation: chest/drawer-1/front",
+            "index": 13
+          }
+        ]
+      }
+    ]
+  },
+  "visualReview": {
+    "agentInspectedActualScreensAndCoreGraphicsPdfRenders": true,
+    "selectedImages": 15,
+    "selectedImageBytes": 3324434,
+    "evidenceManifest": "5d5c2/visual-evidence.json",
+    "viewports": [
+      [
+        1590,
+        990
+      ],
+      [
+        1440,
+        900
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "emulatedMobile": true,
+    "physicalDeviceOrPrintAcceptanceClaimed": false,
+    "firstAndThirdAngleBrowserEvidence": true,
+    "appliedPartialResultsBrowserEvidence": true,
+    "ownerManufacturingApprovalClaimed": false
+  },
+  "preservation": {
+    "initialHashScope": [
+      "src",
+      "tests",
+      "Docs",
+      "scripts"
+    ],
+    "initialFiles": 2760,
+    "missing": [],
+    "changedInheritedFiles": [
+      "src/drawings/manufacturing.ts",
+      "src/drawings/titleBlock.ts",
+      "src/drawings/types.ts",
+      "src/drawings/pdf.ts",
+      "src/drawings/generate.ts",
+      "src/drawings/plot.ts",
+      "src/drawings/planning/componentDimensions.ts",
+      "src/manufacturing/schedule.ts",
+      "src/manufacturing/schedulePresentation.ts",
+      "src/manufacturing/dimensions/contracts.ts",
+      "src/components/drawings/DrawingPanel.tsx",
+      "src/components/drawings/DrawingSettings.tsx",
+      "src/components/furniture/InspectionOccurrence.tsx",
+      "src/components/furniture/unifiedWorkspace.ts",
+      "src/components/furniture/PanelManufacturingEditor.tsx",
+      "src/components/furniture/UnifiedInspector.tsx",
+      "src/components/furniture/FullInspection.tsx",
+      "src/components/furniture/manufacturing-processes.css",
+      "src/components/furniture/PanelPropertyForm.tsx",
+      "src/components/furniture/UnifiedInspectionDock.tsx",
+      "src/components/furniture/GuidedPanelSetup.tsx",
+      "src/components/furniture/ManufacturingSchedule.tsx",
+      "src/components/furniture/ProcessIssues.tsx",
+      "tests/manufacturingPresentation.test.ts",
+      "tests/manufacturingProcessFixtures.ts",
+      "Docs/drawing-product-architecture.md",
+      "Docs/purpose-based-drawing-packages.md",
+      "Docs/next-development-roadmap.md",
+      "Docs/intelligent-manufacturing-schedule.md",
+      "Docs/manufacturing-dimension-engineering-decisions.md",
+      "Docs/manufacturing-dimension-rule-contract.md",
+      "Docs/sheet-nester-architecture.md",
+      "Docs/feature-preservation-matrix.md",
+      "Docs/standards/drawing-validation-checklist.md",
+      "scripts/check-manual-inspection.mjs",
+      "scripts/check-draggable-inspection.mjs"
+    ],
+    "customerPathsChanged": [],
+    "deliverablesTouched": false,
+    "gitResetDiscardCommitPushPerformed": false
+  },
+  "limitations": [
+    "Only the explicit rectangular pre-faced MFC family is calculated.",
+    "Live grouping stays conservative while face/rotation compatibility is unresolved; complete compatible grouping is verified through deterministic contracts, not an invented live consent path.",
+    "Planning candidate assembly is domain-tested; no nester UI or solver exists in this phase.",
+    "Stock, machine and face/rotation configuration remain future inputs.",
+    "Trusted production approval, scoped authority/evidence and revocation infrastructure are absent.",
+    "Physical devices, manufacturer/print acceptance and licensed drawing standards conformity are not established.",
+    "Broader drawing-space utilisation and global balloon optimisation remain deferred.",
+    "Existing PDF built-in-font restrictions remain."
+  ],
+  "nextPhase": "5N.1 planning-only visual nester can build on the candidate contract after explicit stock/placement constraints; trusted production cutting remains blocked."
+}

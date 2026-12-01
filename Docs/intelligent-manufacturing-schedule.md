@@ -1,5 +1,7 @@
 # Workshop schedule and issue-to-panel navigation — Phase 5UX.5D.1
 
+**Current phase:** [5D.5C.2 applied manufacturing output integration](5d5c2-manufacturing-output-integration.md). The phase section below supersedes earlier output-integration handoffs; production eligibility and release remain blocked.
+
 **Phase 5UX.5D.2:** [Purpose-based drawing packages](purpose-based-drawing-packages.md) adds Workshop / Detailed Engineering / Custom, exact generated contents and linked review. Original output remains available; project schema v1 and drawing engines remain unchanged.
 
 Schedule now presents the existing applied specification as short role summaries and expandable individual occurrences. The normal view has no horizontally scrolling ten-column table. The complete original ten-field dataset remains available under each occurrence and remains the source used by printed schedules/PDF.
@@ -106,3 +108,10 @@ Captures use the actual production application, including explicitly synthetic t
 - All **16 reference SVG sheets and 16 A3 PDF vector/text streams matched** the prior phase. The reference retains 29 panel identities, 87 measurements, 26 core functional relationships, reconciled BOM/variant identities, preliminary status, `manufacturingReady=false` and unverified hardware excluded from approved purchasing.
 
 The [complete manifest](ux-5ux5d1/verification.json) records the production build ID and each suite's report. Local demonstration downloads/PDFs remain in `/private/tmp/draftelm-5ux5d1/`; selected screenshots and the report are retained in the repository. No commits or pushes were performed.
+
+
+## Phase 5D.5C.2 applied dimensions
+
+The existing ten-field schedule now accepts the shared applied manufacturing projection. Finished U/V/T populates its existing field; prepared substrate, calculated initial blank, process/version and unverified status remain accessible in notes and compact occurrence details. Material/code, grain, matching, faces, edges and finish remain. Role summaries remain design navigation rather than manufacturing equivalence. Exact rows use refined applied variant references with conserved physical quantities.
+
+New calculation/process issues reuse the existing views and source-checked navigation. Approval, stock/nesting and overall release blockers remain explicit. Drafts never affect applied rows. Printed unknowns remain Unresolved, and nominal geometry never becomes a trusted cutting blank. [Implementation and validation](5d5c2-manufacturing-output-integration.md).

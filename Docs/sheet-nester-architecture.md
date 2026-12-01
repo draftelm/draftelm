@@ -1,5 +1,17 @@
 # Sheet Nester architecture — Phase 5UX.8B
 
+**Current phase:** [5D.5C.2 applied manufacturing output integration](5d5c2-manufacturing-output-integration.md). The phase section below supersedes earlier output-integration handoffs; production eligibility and release remain blocked.
+
+**5D.5C.1 current handoff:** [Reusable process configuration](5d5c1-manufacturing-process-configuration.md) is now integrated with local project/company catalogues, exact pinned assignments, reviewed Apply, non-production previews and strict optional project persistence. Individual/group/default precedence, per-edge replacements, recomputation and a future trusted approval/revocation resolver interface are implemented. The previous paragraphs describing all workflow integration as future work are historical.
+
+**Next: 5D.5C.2 output integration**, including separate finished/prepared/initial-cutting fields, manufacturing variant refinements, BOM/schedule/Workshop/Detailed drawings, explicit eligibility display and trusted nester input assembly. Existing nominal outputs remain unchanged here. There is still no authenticated current approval/evidence/revocation service, eligible production cutting component, exact stock/job setup or solver. Process arithmetic and a local profile checkbox cannot satisfy that gate. Face/reversal/rotation/stock-layout constraints remain explicit future requirements; no guessed defaults. Kerf/trims remain job-level data and Sheet Nester is not implemented. `manufacturingReady=false`.
+
+
+**30 November 2026 update:** [5D.5A](5d5a-manufacturing-dimension-architecture.md) establishes inactive dimension architecture only. The staged prerequisites are 5D.5A → 5D.5B deterministic engine → 5D.5C workflow integration → 5N.1 Visual Sheet Nester. No trusted production cutting blanks exist yet.
+
+**5D.5B superseding handoff:** [The isolated engine](5d5b-manufacturing-dimension-engine.md) now calculates only explicitly applicable rectangular pre-faced MFC finished-envelope inputs through preparation and applied edging. `assessNestingEligibility` recomputes current inputs/binding and rejects nominal-only/unresolved/illustrative data, stale/altered source/rule/process/approval assertions, missing stock, incompatible material/thickness/grain and unresolved face/rotation compatibility. It deliberately cannot mint a `TrustedNestingComponent`: trusted current authority, applicability/scope/evidence and revocation resolution do not exist. The reserved handoff now includes a deterministic manufacturing compatibility signature and exact rule pins. Future 5C/5N.1 must reconcile every occurrence/quantity once, resolve actual stock and authenticated current scoped approval before solve/export. No nesting, sheet utilisation, cut sequencing or live output exists. Legacy `cutSize` remains nominal and is excluded from admission; machine/job kerf and sheet perimeter trims remain separate from component allowances. Read the 5A handoff below as historical architecture; [current rule contract](manufacturing-dimension-rule-contract.md) governs the implemented assessment.
+
+
 Future dedicated workspace · 28 November 2026 · no optimiser, production layout or application source is implemented here.
 
 ## Production gate
@@ -61,6 +73,14 @@ An eventual cutting requirement should contain at least:
 - Explicit scope and quantity reconciliation; nonrectangular/unsupported parts remain unplaced/blocked with reasons.
 
 This is a future contract, not an addition to schema v1 or a claim that current `finishedDimensions` are established. Revalidate immediately before solving and again before export. Parameter edits, material/pin/edge/face/grain/process changes or evidence changes invalidate the affected job. Remove stale result usability, preserve it only as clearly historic evidence and require new validation.
+
+## Phase 5D.5A trusted dimension handoff
+
+The inactive `TrustedNestingComponent` proposal in [dimension contracts](../src/manufacturing/dimensions/contracts.ts) describes exact physical occurrence IDs, reconciled quantity, original manufacturing variant/BOM, engineering/applied/source revision, eligible initial cutting blank U/V/T in mm, raw thickness, exact pinned material and stock, grain/sense, permitted rotations, active face/reversal, physical edge frame, process/profile version, result fingerprint, scoped authorisation and zero unresolved requirements. A type annotation cannot confer trust; future admission must resolve authority, recheck all pins/revisions and reconcile occurrences exactly once immediately before solve/export. This phase implements no admission function or nester.
+
+Nominal BOM `cutSize` and size-sorted drawing display axes cannot populate that contract directly. Manufacturing U is length and V width even when V is longer; preserve signed physical edge/face/grain mapping when rotating a blank. Keep distinct finished variants where edge treatment, finish allowances, grain or applicable rules differ; compatible cutting rectangles can share stock only with reviewed evidence.
+
+Keep saw kerf, stock-sheet trimming, actual sheet sizes/quantities, guillotine restrictions, minimum reusable offcut and cutting sequence in the machine/job layer. Never subtract kerf from finished dimensions or apply component compensation a second time. See the [rule contract](manufacturing-dimension-rule-contract.md) and [pending engineering decisions](manufacturing-dimension-engineering-decisions.md). Current readiness remains false.
 
 ## Exact stock-board grouping and inputs
 
@@ -131,3 +151,12 @@ Initial prototypes may keep job/results session-local. Durable stock/nest/offcut
 | PDF/list export | Same captured validated result and provenance, exact labels/quantities, stale cancellation; current readiness false and hardware exclusion retained |
 
 The [development roadmap](next-development-roadmap.md) keeps these gates separate. No stock dimension, kerf, trim, part spacing, machine limit, supplier identity or cost is fabricated by this architecture.
+
+
+## Phase 5D.5C.2 planning-demand foundation
+
+`dimensions/planning.ts::assemblePlanningCandidates` is a deterministic assembly seam, not a layout solver. It recomputes current applied projections, rejects stale/altered project inputs/results and reconciles every physical panel into a numeric candidate or structured exclusion. Complete arithmetic with exact material, process, raw thickness and grain is required. Each candidate preserves exact occurrence/quantity/variant, initial blank U/V/T, product and process/rule pins, frame, face/rotation Requirements, stock requirement, source identity and blockers.
+
+Candidates carry `kind=calculated-planning-candidate`, `productionEligible=false` and blocked eligibility. Missing stock/layout constraints remain placement blockers even where numeric arithmetic is valid. `trustedProductionItems` stays empty, through the existing fail-closed trusted adapter. No booleans, filenames, URLs, local namespace or arithmetic result supplies authority/revocation evidence.
+
+Stock U/V/thickness, kerf, perimeter trims, guillotine/sequence constraints and minimum reusable offcuts remain separate from panel preparation. No supplier sizes or machine values are invented. Phase 5N.1 may implement a separately labelled planning-only workspace after explicit stock/constraint configuration. Trusted production nesting/exports remain blocked independently. [Applied contract and limitations](5d5c2-manufacturing-output-integration.md).

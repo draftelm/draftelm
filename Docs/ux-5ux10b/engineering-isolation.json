@@ -1,0 +1,43 @@
+{
+  "actualPointerOperations": true,
+  "fullSourceAppliedVariantsPinsRecoveryIdentityEqual": true,
+  "beforeSHA256": "5ba3a7c6b07001794494da1277453dda2802f7759ecb2ff8c6f1cd37bb7ad9dd",
+  "afterSHA256": "5ba3a7c6b07001794494da1277453dda2802f7759ecb2ff8c6f1cd37bb7ad9dd",
+  "sourceRevision": "{\"engineRevision\":\"drawer-chest-contact-layout-3-zero-gap-back\",\"parameters\":{\"construction\":{\"back\":{\"bracketCount\":8,\"edgeClearance\":0,\"fixing\":\"surface-brackets\",\"mountingEdgeOffset\":25,\"rearInset\":10,\"screwsPerBracket\":2,\"type\":\"square-cut-inset\"},\"carcass\":\"full-width-top-base\",\"carcassScrewsPerJoint\":4,\"drawer\":{\"bottom\":\"under-box\",\"bottomClearance\":8,\"bottomFixing\":\"screws-through-bottom\",\"bottomScrewCount\":8,\"depth\":400,\"frontBottomOffset\":24,\"height\":130,\"joint\":\"front-rear-between-sides\",\"rearClearance\":10,\"screwsPerCorner\":2,\"topClearance\":8},\"fronts\":{\"attachmentEdgeMargin\":10,\"edgeGap\":{\"bottom\":2,\"left\":2,\"right\":2,\"top\":2},\"fixing\":\"screws-from-box\",\"overlay\":{\"bottom\":18,\"left\":18,\"right\":18,\"top\":18},\"rearFaceSetback\":0,\"screwsPerFront\":4,\"verticalGap\":3}},\"dimensions\":{\"depth\":500,\"height\":850,\"width\":900},\"drawerCount\":4,\"family\":\"drawer-chest\",\"hardware\":{\"backBracketId\":\"generic-unverified-back-bracket\",\"runner\":{\"bottomOffset\":20,\"definitionId\":\"generic-unverified-runner\",\"envelopeHeight\":45,\"envelopeWidth\":12.7,\"frontOffset\":0,\"length\":400,\"screwsPerMember\":3,\"sideClearance\":12.7,\"type\":\"side-mounted-ball-bearing\"},\"screwId\":\"generic-unverified-screw\"},\"materials\":[{\"id\":\"demo-sheet\",\"kind\":\"sheet\",\"name\":\"Demonstration carcass/front sheet — grade unverified\"},{\"id\":\"demo-plywood\",\"kind\":\"sheet\",\"name\":\"Demonstration plywood — grade unverified\"}],\"panels\":{\"back\":{\"materialId\":\"demo-plywood\",\"thickness\":6},\"carcass\":{\"materialId\":\"demo-sheet\",\"thickness\":18},\"drawerBottom\":{\"materialId\":\"demo-plywood\",\"thickness\":6},\"drawerFront\":{\"materialId\":\"demo-sheet\",\"thickness\":18},\"drawerWall\":{\"materialId\":\"demo-plywood\",\"thickness\":12}},\"schemaVersion\":2,\"units\":\"mm\"}}",
+  "reference": [
+    {
+      "purpose": "workshop",
+      "sheets": 12,
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "coreRelationships": 26,
+      "manufacturingReady": false,
+      "approvedUnverifiedHardware": 0
+    },
+    {
+      "purpose": "detailed",
+      "sheets": 17,
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "coreRelationships": 26,
+      "manufacturingReady": false,
+      "approvedUnverifiedHardware": 0
+    },
+    {
+      "purpose": "custom",
+      "sheets": 16,
+      "panels": 29,
+      "nominalMeasurements": 87,
+      "coreRelationships": 26,
+      "manufacturingReady": false,
+      "approvedUnverifiedHardware": 0
+    }
+  ],
+  "drawings": {
+    "allManufacturingSVGAndPDFStreamsEqual": true,
+    "allCustomerSVGAndPDFStreamsEqual": true,
+    "comparison": "SVG attribute order canonicalised only; exact values/text/child order. Decoded PDF page content streams exact; metadata timestamps excluded.",
+    "beforeSHA256": "22f7daea25ed147f0903170f2f46e08428d6068ce641d7940dd44b928c0c229c",
+    "afterSHA256": "22f7daea25ed147f0903170f2f46e08428d6068ce641d7940dd44b928c0c229c"
+  }
+}

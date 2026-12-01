@@ -1,4 +1,6 @@
 "use client";
+import AppliedDimensions from "./AppliedDimensions";
+import type { AppliedDimensionOccurrence } from "../../manufacturing/dimensions/applied";
 import InspectorCategories from "./InspectorCategories";
 import type { InspectorCategory } from "./InspectorCategories";
 import WorkspaceDialog, { RetainedSurface } from "../presentation/WorkspaceDialog";
@@ -26,6 +28,7 @@ const panelCount = (n: number) => `${n} ${n === 1 ? "panel" : "panels"}`;
 const input = "mt-2 w-full rounded-lg border border-white/20 bg-slate-900 px-3 py-2 text-sm";
 type Question = "material" | "face" | "grain" | "edge" | "finish";
 interface Props {
+  appliedOccurrence?:AppliedDimensionOccurrence;
   category?: InspectorCategory; onCategory?: (category: InspectorCategory) => void; onAdvanced?: () => void; onSource?: () => void;
   unified?: boolean; appliedFeedback?: boolean; projectFileDirty?: boolean;
   navigationIntent?: PanelNavigationIntent;
@@ -35,7 +38,7 @@ interface Props {
   selectedEdge: EdgeKey; onEdge: (key: EdgeKey) => void; onPending: (pending: boolean) => void; epoch: number; currentRevision: string; sourceCurrent: boolean; syntheticExample: boolean;
   onCommit: (next: PanelManufacturingDocument, fields: PanelProposalField[], ids: string[]) => void; onRequestApply: (ids: string[], apply: () => void) => void;
 }
-export default function GuidedPanelSetup({ category="material",onCategory,onAdvanced,onSource,unified=false,appliedFeedback=false,projectFileDirty=true,diagnostics, group, record, source, document, catalogue, onCatalogueChange, draft, onStage, view, onView, selectedEdge, onEdge, onPending, epoch, currentRevision, sourceCurrent, syntheticExample, onCommit, onRequestApply, initialRecovery, onRecovery, navigationIntent }: Props) {
+export default function GuidedPanelSetup({ appliedOccurrence, category="material",onCategory,onAdvanced,onSource,unified=false,appliedFeedback=false,projectFileDirty=true,diagnostics, group, record, source, document, catalogue, onCatalogueChange, draft, onStage, view, onView, selectedEdge, onEdge, onPending, epoch, currentRevision, sourceCurrent, syntheticExample, onCommit, onRequestApply, initialRecovery, onRecovery, navigationIntent }: Props) {
   const propertyEditorId = useId();
   const propertyEditorSlot = <RetainedSurface open selector={`[id="${propertyEditorId}"]`} className="inspector-property-slot" />;
   const navigationRoot = useRef<HTMLElement>(null), handledNavigation = useRef<number | undefined>(undefined);
@@ -147,8 +150,9 @@ export default function GuidedPanelSetup({ category="material",onCategory,onAdva
 
       <InspectorCategories value={category} onChange={onCategory!} summary={<header className="inspector-component-summary"><div><h3>{panelDisplayName(source,record.componentId).replace(" (bottom to top)", "").replace("Separate drawer front", "Drawer front")}</h3><p>{display.widthMm} × {display.heightMm} × {panel.thickness} mm nominal panel</p></div><span className="inspector-draft-badge">{pendingDraft ? "Pending draft" : "Applied values"}</span></header>}>
         <div hidden={category !== "size"} className="inspector-size" aria-label="Component sizes">
-          <h4>Nominal dimensions</h4><dl className="inspector-facts"><dt>Physical model · X × Y × Z</dt><dd>{panel.dimensions.x} × {panel.dimensions.y} × {panel.dimensions.z} mm</dd><dt>Physical panel · U × V × thickness</dt><dd>{topology.frame.size.u} × {topology.frame.size.v} × {panel.thickness} mm</dd><dt>Verified cutting size</dt><dd>Not established</dd><dt>Verified finished size</dt><dd>Not established</dd></dl>
-          <p>Panel sizes follow the parametric construction. Change whole-unit width, height, depth and drawer count in Design → Parts → Construction. No independent panel resizing is supported.</p><p>Allowances require verified engineering rules; these are nominal dimensions.</p>
+          <details><summary>Nominal design geometry</summary><dl className="inspector-facts"><dt>Physical model · X × Y × Z</dt><dd>{panel.dimensions.x} × {panel.dimensions.y} × {panel.dimensions.z} mm</dd><dt>Physical panel · U × V × thickness</dt><dd>{topology.frame.size.u} × {topology.frame.size.v} × {panel.thickness} mm</dd></dl></details>
+          <AppliedDimensions occurrence={sourceCurrent?appliedOccurrence:undefined}/>
+          <p>Panel sizes follow the parametric construction. Change whole-unit width, height, depth and drawer count in Design → Parts → Construction. No independent panel resizing is supported.</p><p>Calculated stages use applied process rules and remain unverified. Production approval requires trusted evidence.</p>
         </div>
         <section hidden={!["edge","grain","face","finish"].includes(category)} aria-label="Physical panel orientation" className="inspector-physical-panel">
           <div className="inspector-face-controls">{(["a", "b"] as const).map(f => <button type="button" key={f} data-focus-face={f} aria-pressed={view.face === f} onClick={() => onView({ ...view, face: f })}>Face {f.toUpperCase()}</button>)}<button type="button" aria-label="Rotate visual panel 90 degrees" onClick={() => onView({ ...view, rotation: ((view.rotation + 90) % 360) as PanelViewRotation })}>↻ 90°</button><span>{view.rotation}° · {roleCaption(face.role)}</span></div>

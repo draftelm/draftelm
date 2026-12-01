@@ -41,7 +41,7 @@ export function plotManufacturingTitleBlock(document: DrawingDocument, sheet: Dr
     rule(34 + i / 2 * 10);
   }
   text(r.x + 3, r.y + 29 + extra, m.status, 3, true);
-  text(r.x + 3, r.y + 34 + extra, document.template === "engineering" ? "Standards assessment pending; no conformity claim." : "Nominal only; finished/cutting sizes unverified.", 2.5);
+  text(r.x + 3, r.y + 34 + extra, document.template === "engineering" ? "Standards assessment pending; no conformity claim." : document.manufacturing?.appliedDimensions ? "Applied stages unverified; production cutting blocked." : "Design geometry only; production cutting blocked.", 2.5);
   const controlX = r.x + r.width * 0.65;
   text(controlX, r.y + 29 + extra, "APPROVAL: Not recorded", 2.5);
   text(controlX, r.y + 34 + extra, "ISSUE DATE: Not recorded", 2.5);

@@ -84,9 +84,13 @@ function resolve(document: PanelManufacturingDocument, source: FurnitureResult, 
   return { review, next };
 }
 export function reviewPanelFields(document: PanelManufacturingDocument, source: FurnitureResult, proposal: PanelFieldProposal, catalogue: ManufacturingCatalogue, syntheticExample = false): PanelFieldReview { return resolve(document, source, proposal, catalogue, syntheticExample).review; }
+/** Shared reviewed-command boundary: all captured inputs and scope must still match. */
+export function assertCurrentReviewedConsent(current: unknown, review: unknown, confirmed: boolean): void {
+  if (!confirmed || !review || fingerprint(current) !== fingerprint(review)) throw new Error("Review and confirm the current fields, scope, catalogue and source before applying.");
+}
 export function applyReviewedPanelFields(document: PanelManufacturingDocument, source: FurnitureResult, proposal: PanelFieldProposal, catalogue: ManufacturingCatalogue, review: PanelFieldReview | null, confirmed: boolean, syntheticExample = false): PanelManufacturingDocument {
   const current = resolve(document, source, proposal, catalogue, syntheticExample);
-  if (!confirmed || !review || fingerprint(current.review) !== fingerprint(review)) throw new Error("Review and confirm the current fields, scope, catalogue and source before applying.");
+  assertCurrentReviewedConsent(current.review, review, confirmed);
   if (current.review.issues.some(i => i.blocking)) throw new Error("Resolve the blocking conflicts before applying this proposal.");
   return current.next;
 }

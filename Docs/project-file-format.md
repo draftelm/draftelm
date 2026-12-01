@@ -1,5 +1,12 @@
 # DRAFTELM project file format — version 1
 
+**5D.5C.1 optional process extension:** [Exact implementation and compatibility policy](5d5c1-manufacturing-process-configuration.md#persistence-and-older-application-compatibility). Schema remains **1**. `manufacturing.catalogue.processProfiles?` holds immutable supported process definitions, including unreviewed incomplete parameters. `manufacturing.process? = {schemaVersion:1, assignments:[...]}` holds exact project/group/individual scope snapshots, embedded profile/rule pins, sources/evidence and permitted individual per-edge overrides. The existing product `cataloguePins` also includes references needed by saved process versions and applied historical snapshots.
+
+The new reader preserves absence on legacy files and supplies no process/family defaults. **Previous strict v1 applications reject files containing these extensions**; they cannot silently strip or downgrade them. This follows the established optional drawing extension strategy and is backward-compatible reading, not forward compatibility. Process/profile schemas reject unsupported/extra fields, overlapping scopes, conflicting same-version products/profiles, malformed numbers and fabricated approval/eligibility/results before atomic project replacement. Calculations recompute from current source/applied inputs on Open; no derived stage becomes geometry.
+
+Saved definitions and applied assignments/overrides persist. Existing opt-in panel draft recovery is preserved. Unfinished process profile/assignment forms, checked consent and process undo history are session-only, excluded even when panel recovery is enabled. They remain retained across dialog/navigation close and reset on New/Open. No locally editable process record can grant trusted approval or production eligibility. See [validation](5d5c1-validation.json).
+
+
 **Phase 5UX.5D.2:** [Purpose-based drawing packages](purpose-based-drawing-packages.md) adds Workshop / Detailed Engineering / Custom, exact generated contents and linked review. Original output remains available; project schema v1 and drawing engines remain unchanged.
 
 **Phase 5UX.5C compatibility:** Project schema remains 1. [Four-group manufacturing navigation](all-component-manufacturing.md) and structural role views derive from saved physical IDs. Older broad carcass/box draft scopes are preserved exactly by the existing import boundary; Basic flags cross-role scopes and requires explicit narrowing before review/Apply. Applied data, pins, drawing settings and draft fields are not migrated or discarded.

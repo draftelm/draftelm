@@ -1,3 +1,4 @@
+import type { AppliedManufacturingProjection } from "../../manufacturing/dimensions/applied";
 import type { FurnitureResult } from "../../furniture";
 import type { PanelManufacturingDocument } from "../../manufacturing";
 import { createWorkshopSchedule } from "../../manufacturing/schedulePresentation";
@@ -16,7 +17,7 @@ export function unifiedFlag(search: string, enabled?: string) {
 export const taskArea = (task: UnifiedTask): ManufacturingArea => task === "drawings" ? "drawings" : task === "inspect" ? "schedule" : "panels";
 export function dockHeight(value: number) { return Number.isFinite(value) ? Math.max(160, Math.min(520, Math.round(value))) : 240; }
 /** Read-only projections, never a second BOM or manufacturing authority. */
-export function unifiedInspection(source: FurnitureResult, properties: PanelManufacturingDocument | null) {
+export function unifiedInspection(source: FurnitureResult, properties: PanelManufacturingDocument | null, applied?:AppliedManufacturingProjection) {
   const review = createManufacturingReview(source, properties);
-  return { review, groups: source.geometryValid ? manufacturingNavigationGroups(source) : [], schedule: review.current && properties ? createWorkshopSchedule(source, properties) : [] };
+  return { review, groups: source.geometryValid ? manufacturingNavigationGroups(source) : [], schedule: review.current && properties ? createWorkshopSchedule(source, properties, applied) : [] };
 }

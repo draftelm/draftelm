@@ -46,8 +46,9 @@ export function RetainedSurface({ open, selector, className = "" }: { open: bool
     if (!surface) return;
     const marker = document.createComment("retained workspace surface");
     surface.before(marker);
+    surface.querySelectorAll("canvas").forEach(canvas => canvas.dispatchEvent(new Event("inspectioncancel")));
     slot.current.append(surface);
-    return () => { marker.replaceWith(surface); };
+    return () => { surface.querySelectorAll("canvas").forEach(canvas => canvas.dispatchEvent(new Event("inspectioncancel"))); marker.replaceWith(surface); };
   }, [open, selector]);
   return <div ref={slot} className={`retained-surface ${className}`} />;
 }

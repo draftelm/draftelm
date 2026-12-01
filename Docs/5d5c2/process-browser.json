@@ -1,0 +1,151 @@
+{
+  "phase": "5D.5C.1",
+  "buildId": "MhtTy8QyVQ5JpZAr-iKNa",
+  "browser": "158.0.8127.37",
+  "checks": [
+    "unfinished profile form survives closing, library navigation and reopening",
+    "missing preparation is unresolved; explicit zero restores the deterministic blank",
+    "draft profile creation, explicit family/source/zero inputs, independent E1-E4 rules and immutable library save",
+    "library save and draft preview do not create an applied manufacturing specification",
+    "Basic exact individual assignment requires review and explicit consent; geometry and unrelated fields unchanged",
+    "unrelated pending material draft survives process Apply and opt-in Save recovery",
+    "group scope preserves exact individual exception and reports all affected physical occurrences",
+    "shrinking an existing assignment reviews every removed occurrence and fallback before consent; Undo restores membership",
+    "mixed incompatible material/thickness project scope is rejected with conflicts",
+    "explicit Advanced project subset supports project/group/individual precedence without expanding scope",
+    "Undo/Restore changes only process assignment history and retains exact pins",
+    "creating v2 preserves all applied v1 profile/rule pins",
+    "changing scope invalidates review consent before Apply",
+    "profile version migration is explicit and reviewed",
+    "Advanced project override uses exact rule replacement and persists unverified source provenance",
+    "Save/Open restores immutable process/rule pins and overrides; calculations recompute and remain unverified",
+    "loaded explicit overrides are inspectable, removable through review and restorable with Undo",
+    "existing browser library Save/Load retains process versions alongside product entries",
+    "modified project approval claims reject atomically and preserve current work",
+    "process issue navigation selects the exact affected occurrence and retains existing issue categories",
+    "UI rejects overlapping registered group/role assignment before consent or project mutation",
+    "1440px responsive Basic/Advanced/library, Save/Open, exact pins and one retained WebGL context",
+    "1024px responsive Basic/Advanced/library, Save/Open, exact pins and one retained WebGL context",
+    "390px responsive Basic/Advanced/library, Save/Open, exact pins and one retained WebGL context"
+  ],
+  "captures": [
+    {
+      "file": "1590-library-empty.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-new-draft.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-advanced-edge-rules-preview.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-versioned-library.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-basic-assignment.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-reviewed-apply.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-advanced-contributions.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-group-preserved-exception.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-save-open-restored.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1590-actionable-missing-requirements.png",
+      "viewport": 1590,
+      "scroll": 1590,
+      "contexts": 1
+    },
+    {
+      "file": "1440-responsive-basic.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-responsive-advanced.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1440-responsive-library.png",
+      "viewport": 1440,
+      "scroll": 1440,
+      "contexts": 1
+    },
+    {
+      "file": "1024-responsive-basic.png",
+      "viewport": 1024,
+      "scroll": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-responsive-advanced.png",
+      "viewport": 1024,
+      "scroll": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "1024-responsive-library.png",
+      "viewport": 1024,
+      "scroll": 1024,
+      "contexts": 1
+    },
+    {
+      "file": "390-responsive-basic.png",
+      "viewport": 390,
+      "scroll": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-responsive-advanced.png",
+      "viewport": 390,
+      "scroll": 390,
+      "contexts": 1
+    },
+    {
+      "file": "390-responsive-library.png",
+      "viewport": 390,
+      "scroll": 390,
+      "contexts": 1
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "networkErrors": [],
+  "result": "PASS"
+}

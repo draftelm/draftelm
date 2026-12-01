@@ -53,3 +53,15 @@ The [current report](../5ux9c1-manufacturing-drawing-corrections.md) and [receip
 | Evidence retention | Original checkpoint untouched; separate reviewed correction fixture; concise gallery/one representative PDF in repository; full local artifacts and regeneration commands documented |
 
 Phase 5UX.10A follows product-owner visual acceptance of these corrections. Manufacturing release, verified cutting sizes and licensed standards assessment remain unresolved.
+
+
+## Phase 5D.5C.2 additional checks
+
+- Check exact shared finished/prepared/initial blank U/V/T against A–D solver fixtures, applied rows, component notes and actual PDF text. Unknown is never zero.
+- Preserve 87 design measurements, 26 required core relationships, 29 reference panels, assembly order/lists/balloons and both projection conventions. Do not replace principal geometry with blank dimensions.
+- Compare Workshop essential edge/preparation information against Detailed pins/provenance and exact occurrence/variant tables; inspect readable continuations rather than shrinking text.
+- Review intentional terminology/layout/old-new page counts before adopting the separate Manufacturing fixture; retain the accepted 9C.1 checkpoint.
+- Compare Customer entities and decoded PDF streams with the inherited baseline for CD-001/002/003, A3/A4, colour/mono and metadata. Leave Customer fixtures unchanged.
+- Keep unverified calculation, approval blockers, production cutting eligibility blocked and `manufacturingReady=false` explicit. Software/PDF review is not physical print acceptance or BS 8888 conformity.
+
+Evidence: [5D.5C.2 report](../5d5c2-manufacturing-output-integration.md), [receipt](../5d5c2-validation.json).
